@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "total": {
-    "checked": 1081,
-    "reachable": 967,
-    "listed": 394,
-    "llmsTxt": 532,
-    "llmsGenerated": 144,
-    "businessRecord": 632,
-    "declaredAction": 23,
-    "bookingProvider": 112,
-    "blocksAi": 86,
+    "checked": 1113,
+    "reachable": 999,
+    "listed": 409,
+    "llmsTxt": 544,
+    "llmsGenerated": 152,
+    "businessRecord": 653,
+    "declaredAction": 24,
+    "bookingProvider": 121,
+    "blocksAi": 89,
     "blockedByRobots": 32,
-    "blockedByServer": 74,
-    "sitemap": 902
+    "blockedByServer": 77,
+    "sitemap": 934
   },
   "industries": {
     "dental": {
@@ -30,32 +30,32 @@
       "sitemap": 109
     },
     "legal": {
-      "checked": 41,
-      "reachable": 34,
-      "listed": 14,
-      "llmsTxt": 15,
-      "llmsGenerated": 7,
-      "businessRecord": 28,
+      "checked": 52,
+      "reachable": 45,
+      "listed": 20,
+      "llmsTxt": 21,
+      "llmsGenerated": 11,
+      "businessRecord": 37,
       "declaredAction": 0,
       "bookingProvider": 2,
+      "blocksAi": 4,
+      "blockedByRobots": 0,
+      "blockedByServer": 4,
+      "sitemap": 45
+    },
+    "home-services": {
+      "checked": 54,
+      "reachable": 47,
+      "listed": 29,
+      "llmsTxt": 24,
+      "llmsGenerated": 10,
+      "businessRecord": 34,
+      "declaredAction": 1,
+      "bookingProvider": 18,
       "blocksAi": 3,
       "blockedByRobots": 0,
       "blockedByServer": 3,
-      "sitemap": 34
-    },
-    "home-services": {
-      "checked": 44,
-      "reachable": 37,
-      "listed": 24,
-      "llmsTxt": 19,
-      "llmsGenerated": 6,
-      "businessRecord": 28,
-      "declaredAction": 1,
-      "bookingProvider": 14,
-      "blocksAi": 1,
-      "blockedByRobots": 0,
-      "blockedByServer": 1,
-      "sitemap": 37
+      "sitemap": 47
     },
     "health-and-wellness": {
       "checked": 139,
@@ -72,32 +72,32 @@
       "sitemap": 122
     },
     "restaurants-and-hospitality": {
-      "checked": 41,
-      "reachable": 28,
-      "listed": 11,
-      "llmsTxt": 3,
+      "checked": 52,
+      "reachable": 38,
+      "listed": 15,
+      "llmsTxt": 4,
       "llmsGenerated": 0,
-      "businessRecord": 14,
-      "declaredAction": 4,
-      "bookingProvider": 12,
+      "businessRecord": 19,
+      "declaredAction": 5,
+      "bookingProvider": 17,
       "blocksAi": 2,
       "blockedByRobots": 0,
       "blockedByServer": 2,
-      "sitemap": 24
+      "sitemap": 34
     },
     "agencies-and-consultants": {
       "checked": 127,
-      "reachable": 122,
+      "reachable": 123,
       "listed": 45,
       "llmsTxt": 56,
       "llmsGenerated": 27,
-      "businessRecord": 101,
+      "businessRecord": 102,
       "declaredAction": 0,
       "bookingProvider": 18,
       "blocksAi": 19,
       "blockedByRobots": 7,
       "blockedByServer": 17,
-      "sitemap": 120
+      "sitemap": 121
     },
     "saas-and-dev-tools": {
       "checked": 552,

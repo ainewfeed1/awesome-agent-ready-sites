@@ -2,11 +2,11 @@
 
 Law firms and legal services that tell assistants what they handle, where, and how to start a consultation.
 
-Updated 2026-12-12 · 41 sites checked · 14 listed · [back to the list](../README.md)
+Updated 2026-12-13 · 52 sites checked · 20 listed · [back to the list](../README.md)
 
 | | Sites checked | Listed | llms.txt | …auto-generated | Business record | Declared action | Booking provider | Blocks an AI crawler |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|
-| Legal | 41 | 14 | 44% | 47% | 82% | 0% | 6% | 9% |
+| Legal | 52 | 20 | 47% | 52% | 82% | 0% | 4% | 9% |
 
 Percentages are of the sites that answered; *auto-generated* is the share of llms.txt files signed by an SEO plugin or still carrying a default summary. Only sites that show at least two signals and let AI crawlers in are listed below.
 
@@ -309,6 +309,88 @@ Selected pages from dolmanlaw.com, the website of Dolman Law Group. Every link b
 
 ---
 
+### [Hepworth Legal](https://www.hepworthlegal.com)
+`hepworthlegal.com` · Fecto score 72/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ LegalService (15 fields) | — | link only | allowed |
+
+<details><summary>llms.txt · custom summary · 39 lines, 15 links</summary>
+
+~~~markdown
+# Hepworth Legal
+
+> Hepworth Legal is a Utah law firm focused on business law, estate planning, and real estate. Based in Bountiful, Utah (Davis County), serving clients statewide. Consultations start at $250 and can be booked online. Rated 4.6/5 from 415+ Google reviews.
+
+- Phone: (801) 872-2222 (call or text)
+- Email: info@hepworthlegal.com
+- Office: 320 W 500 S Ste. 200, Bountiful, UT 84010
+- Hours: Monday-Friday, 8:00 AM - 9:00 PM (Mountain Time)
+- Book a consultation: https://www.hepworthlegal.com/schedule/
+- Contact: https://www.hepworthlegal.com/contact-us/
+
+## Practice Areas
+
+- [Business Law](https://www.hepworthlegal.com/practice-areas/business-law/): Contracts, entity formation, and non-compete/NDA review for Utah businesses. Covers: Contracts, LLCs & Corporations, Non-Compete & NDAs, Partnerships.
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "LegalService",
+  "name": "Hepworth Legal",
+  "url": "https://www.hepworthlegal.com/",
+  "telephone": "(801) 872-2222",
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "320 W 500 S Ste. 200",
+    "addressLocality": "Bountiful",
+    "addressRegion": "UT",
+    "postalCode": "84010",
+    "addressCountry": "US"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 40.8893,
+    "longitude": -111.8808
+  },
+  "openingHoursSpecification": {
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
+    ],
+    "opens": "08:00",
+    "closes": "21:00"
+  },
+  "areaServed": {
+    "@type": "State",
+    "name": "Utah"
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.6",
+    "reviewCount": "415"
+  },
+  "sameAs": [
+    "https://g.page/hepworthlegal",
+    "https://www.facebook.com/hepworthlegal"
+  ]
+}
+```
+</details>
+
+[Full report for hepworthlegal.com](https://fecto.ai/report/hepworthlegal.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [Morgan & Morgan](https://www.forthepeople.com)
 `forthepeople.com` · Fecto score 72/100
 
@@ -443,90 +525,8 @@ LawRank works with law firms in practice areas including personal injury, crimin
 
 ---
 
-### [Hepworth Legal](https://www.hepworthlegal.com)
-`hepworthlegal.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ LegalService (15 fields) | — | link only | allowed |
-
-<details><summary>llms.txt · custom summary · 39 lines, 15 links</summary>
-
-~~~markdown
-# Hepworth Legal
-
-> Hepworth Legal is a Utah law firm focused on business law, estate planning, and real estate. Based in Bountiful, Utah (Davis County), serving clients statewide. Consultations start at $250 and can be booked online. Rated 4.6/5 from 415+ Google reviews.
-
-- Phone: (801) 872-2222 (call or text)
-- Email: info@hepworthlegal.com
-- Office: 320 W 500 S Ste. 200, Bountiful, UT 84010
-- Hours: Monday-Friday, 8:00 AM - 9:00 PM (Mountain Time)
-- Book a consultation: https://www.hepworthlegal.com/schedule/
-- Contact: https://www.hepworthlegal.com/contact-us/
-
-## Practice Areas
-
-- [Business Law](https://www.hepworthlegal.com/practice-areas/business-law/): Contracts, entity formation, and non-compete/NDA review for Utah businesses. Covers: Contracts, LLCs & Corporations, Non-Compete & NDAs, Partnerships.
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "LegalService",
-  "name": "Hepworth Legal",
-  "url": "https://www.hepworthlegal.com/",
-  "telephone": "(801) 872-2222",
-  "priceRange": "$$",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "320 W 500 S Ste. 200",
-    "addressLocality": "Bountiful",
-    "addressRegion": "UT",
-    "postalCode": "84010",
-    "addressCountry": "US"
-  },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 40.8893,
-    "longitude": -111.8808
-  },
-  "openingHoursSpecification": {
-    "@type": "OpeningHoursSpecification",
-    "dayOfWeek": [
-      "Monday",
-      "Tuesday",
-      "Wednesday",
-      "Thursday",
-      "Friday"
-    ],
-    "opens": "08:00",
-    "closes": "21:00"
-  },
-  "areaServed": {
-    "@type": "State",
-    "name": "Utah"
-  },
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.6",
-    "reviewCount": "415"
-  },
-  "sameAs": [
-    "https://g.page/hepworthlegal",
-    "https://www.facebook.com/hepworthlegal"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
 ### [Lobo Law](https://www.lvcriminallawfirm.com)
-`lvcriminallawfirm.com`
+`lvcriminallawfirm.com` · Fecto score 24/100
 
 | llms.txt | Business record | Declared action | Booking path | AI crawlers |
 |:-:|:-:|:-:|:-:|:-:|
@@ -572,7 +572,274 @@ LawRank works with law firms in practice areas including personal injury, crimin
 ```
 </details>
 
+[Full report for lvcriminallawfirm.com](https://fecto.ai/report/lvcriminallawfirm.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Richard Harris Law Firm](https://richardharrislaw.com)
+`richardharrislaw.com`
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (10 fields) | ✅ ReadAction | — | allowed |
+
+<details><summary>llms.txt · custom summary · 39 lines, 20 links</summary>
+
+~~~markdown
+# Richard Harris Personal Injury Law Firm
+
+> Las Vegas personal injury law firm founded by Richard Harris. Nevada injury cases only: car, truck and motorcycle accidents, wrongful death, medical malpractice, workers' compensation, slip and fall, dog bites, nursing home abuse, dangerous drugs, casino injuries and Social Security disability. Free consultations, contingency fees (no fee unless the firm wins), 24/7 phone line, English and Spanish.
+
+## Contact
+
+- Phone: [702-444-4444](tel:+17024444444) · answered 24/7
+- Headquarters: Las Vegas, Nevada (see https://richardharrislaw.com/contact/ for office addresses)
+- Service area: all of Nevada · Las Vegas, Henderson, Reno and statewide
+- Fees: contingency · no attorney fee unless money is recovered; consultations are free
+
+## Practice areas
+
+- [Car Accident Lawyer](https://richardharrislaw.com/car-accident-lawyer/)
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": [
+    "Organization",
+    "LegalService"
+  ],
+  "name": "Richard Harris Law Firm",
+  "url": "https://richardharrislaw.com/",
+  "telephone": "+17023740436",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "801 South 4th Street, Suite 200",
+    "addressLocality": "Las Vegas",
+    "addressRegion": "NV",
+    "postalCode": "89101",
+    "addressCountry": "US"
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.7",
+    "reviewCount": "2892"
+  },
+  "sameAs": [
+    "https://www.facebook.com/RichardHarrisLaw",
+    "https://www.instagram.com/richardharrislawfirm/",
+    "https://www.tiktok.com/@richardharrislaw"
+  ]
+}
+```
+</details>
+
+- **ReadAction** → `https://richardharrislaw.com/`
+
 [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Utah Personal Injury Lawyer](https://siegfriedandjensen.com)
+`siegfriedandjensen.com`
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ LegalService (12 fields) | ✅ ReadAction, CommunicateAction | — | allowed |
+
+<details><summary>llms.txt · custom summary · 195 lines, 141 links</summary>
+
+~~~markdown
+# Siegfried & Jensen
+
+> Siegfried & Jensen is a personal injury law firm based in Salt Lake City, Utah, that has represented people hurt in car accidents, truck accidents and other injuries caused by negligence since 1990. The firm has offices in Salt Lake City, Ogden, Orem, Layton, Logan and St. George in Utah, Boise in Idaho, and Seattle and Spokane in Washington, and offers a free case review.
+
+English pages are listed first; the Spanish-language pages follow in the sections marked "Español".
+
+Full page list: [Sitemap index](https://siegfriedandjensen.com/sitemap_index.xml)
+
+## About the Firm
+
+- [Utah Personal Injury Lawyer (Home)](https://siegfriedandjensen.com/): Overview of the firm and the injury cases it handles across Utah, Idaho and Washington
+- [About Us](https://siegfriedandjensen.com/about-us/): The firm, its history since 1990 and how it works with injured clients
+- [Attorneys](https://siegfriedandjensen.com/attorneys/): Index of the firm's attorneys
+- [Case Results](https://siegfriedandjensen.com/results/): Examples of past case results
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "LegalService",
+  "name": "Utah Personal Injury Lawyer",
+  "url": "https://siegfriedandjensen.com/",
+  "telephone": "801-266-0999",
+  "priceRange": "Call us today for your consultation.",
+  "address": [
+    {
+      "@type": "PostalAddress",
+      "addressLocality": "Salt Lake City",
+      "addressRegion": "UT",
+      "streetAddress": "5664 S Green St",
+      "postalCode": "84123",
+      "addressCountry": "US"
+    }
+  ],
+  "openingHours": "Mo-Su",
+  "areaServed": [
+    {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Utah",
+        "addressRegion": "UT",
+        "addressCountry": "US"
+      }
+    }
+  ],
+  "sameAs": [
+    "https://www.facebook.com/SiegfriedandJensen/",
+    "https://www.linkedin.com/company/siegfried-and-jensen",
+    "https://www.instagram.com/siegfriedandjensen/"
+  ],
+  "makesOffer": "Utah Personal Injury Lawyer"
+}
+```
+</details>
+
+- **ReadAction** → `https://siegfriedandjensen.com/`
+- **CommunicateAction** → `tel:+18016573185`
+
+[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Bachus & Schanker, Personal Injury Lawyers](https://www.coloradolaw.net)
+`coloradolaw.net` · Fecto score 81/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ LegalService (10 fields) | — | — | allowed |
+
+<details><summary>llms.txt · generated by Rank Math · 89 lines, 54 links</summary>
+
+~~~markdown
+# Bachus & Schanker
+
+## Sitemaps
+- [XML Sitemap](https://www.coloradolaw.net/sitemap_index.xml): Includes all crawlable and indexable pages.
+
+## Key facts
+
+- Firm name: Bachus & Schanker (personal injury law firm)
+- Founded: 1996, by Kyle Bachus and Darin Schanker
+- Practice: personal injury law only, representing injured people and families of wrongful death victims
+- Team: 32 attorneys and more than 100 legal professionals, including Victim Advocates
+- Service area: all of Colorado, with offices in Denver, Aurora, Englewood, Fort Collins and Colorado Springs; also handles cases nationwide
+- Fees: free consultation; contingency fee, so clients pay nothing unless the firm wins their case
+- Languages: English and Spanish, with Spanish-speaking attorneys (Spanish site: https://www.coloradolaw.net/es/)
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "LegalService",
+  "name": "Bachus & Schanker, Personal Injury Lawyers | Denver Office",
+  "url": "https://www.coloradolaw.net/denver/",
+  "telephone": "(303)222-2222",
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "1801 California St Suite 4800",
+    "addressLocality": "Denver",
+    "addressRegion": "CO",
+    "postalCode": "80202",
+    "addressCountry": "US"
+  },
+  "openingHours": "Mo-Su 00:00-23:59",
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.7",
+    "ratingCount": "1947",
+    "bestRating": "5",
+    "worstRating": "1"
+  },
+  "sameAs": [
+    "https://www.facebook.com/bachusschanker/",
+    "https://www.instagram.com/bachusschanker/",
+    "https://x.com/BachusSchanker"
+  ]
+}
+```
+</details>
+
+[Full report for coloradolaw.net](https://fecto.ai/report/coloradolaw.net?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [The Traub Law Office](https://austinaccidentlawyer.com)
+`austinaccidentlawyer.com` · Fecto score 79/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ LegalService (10 fields) | — | — | allowed |
+
+<details><summary>llms.txt · generated by Rank Math · 179 lines, 166 links</summary>
+
+~~~markdown
+# The Traub Law Office
+
+## Sitemaps
+- [XML Sitemap](https://austinaccidentlawyer.com/sitemap_index.xml): Includes all crawlable and indexable pages.
+
+## Posts
+- [What to do After a Car Accident](https://austinaccidentlawyer.com/injury-tips/what-to-do-after-a-car-accident/): Auto Accidents are unexpected and stressful. Even the most careful drivers may be involved.  Hopefully, these tips will give you guidance on what to do after a car accident.
+- [Dog Attacks in the Austin Area: Local Incidents and What Victims Should Know](https://austinaccidentlawyer.com/dog-bites/dog-attacks-in-the-austin-area-local-incidents-and-what-victims-should-know/): Dog attacks happen more often in the Austin area than most residents realize, and the aftermath is rarely limited to the physical bite wound. Below are three local incidents from recent years — each one illustrates a different legal issue that comes up again and again in dog bite claims we handle for Austin-area families.
+- [The Hidden Insurance Danger of Riding in an Uber or Waymo on Texas](https://austinaccidentlawyer.com/accidents-lawyer/the-hidden-insurance-danger-of-riding-in-an-uber-or-waymo-on-texas/): Imagine that you decide to take an Uber home one evening. As you are being driven to your destination, the Uber is suddenly struck from behind by a drunk driver who failed to brake.
+- [Are Insurance Companies Overcharging You? New St
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": [
+    "LegalService",
+    "Organization"
+  ],
+  "name": "The Traub Law Office",
+  "url": "https://austinaccidentlawyer.com",
+  "telephone": "+1-512-246-9191",
+  "priceRange": "$$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "8701 Shoal Creek Boulevard, Suite 401",
+    "addressLocality": "Austin",
+    "addressRegion": "Texas",
+    "postalCode": "78757",
+    "addressCountry": "US"
+  },
+  "openingHours": [
+    "Mo,Tu,We,Th,Fr 09:00-17:00"
+  ],
+  "sameAs": [
+    "https://www.facebook.com/AustinAccidentLawyer/",
+    "https://twitter.com/AustinAttorney",
+    "https://www.youtube.com/channel/UC4o5hiFbXaly7bYBgTSe-tw"
+  ]
+}
+```
+</details>
+
+[Full report for austinaccidentlawyer.com](https://fecto.ai/report/austinaccidentlawyer.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -672,6 +939,72 @@ Generated by Yoast SEO v29.0, this is an llms.txt file, meant for consumption by
 
 ---
 
+### [Emery Reddy, PC](https://www.emeryreddy.com)
+`emeryreddy.com` · Fecto score 76/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ LocalBusiness (9 fields) | ✅ ReadAction | — | allowed |
+
+<details><summary>llms.txt · generated by Yoast SEO · 58 lines, 33 links</summary>
+
+~~~markdown
+# Emery Reddy: Washington L\&I, Employment \& Injury Lawyers
+
+> Emery \| Reddy represents Washington workers in L\&I claims, employment disputes, and personal injury cases\. Free case review\. No fee unless we recover for you\.
+
+Generated by Yoast SEO v29.0, this is an llms.txt file, meant for consumption by LLMs.
+
+## Pages
+- [Paul Cipriani Jr\.](https://www.emeryreddy.com/attorneys/paul-cipriani-jr)
+- [Employment Law](https://www.emeryreddy.com/employment-law)
+- [Home](https://www.emeryreddy.com/)
+- [Attorneys](https://www.emeryreddy.com/attorneys)
+- [Personal Injury](https://www.emeryreddy.com/injury-law)
+
+## Posts
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Emery Reddy, PC",
+  "url": "https://www.emeryreddy.com/",
+  "telephone": [
+    "206-442-9106"
+  ],
+  "priceRange": "$$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "600 Stewart Street, Suite 1100",
+    "addressLocality": "Seattle",
+    "addressRegion": "WA",
+    "postalCode": "98101",
+    "addressCountry": "US"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": "47.614002",
+    "longitude": "-122.337148"
+  },
+  "sameAs": [
+    "https://www.facebook.com/Emery-Reddy-173202662728473/",
+    "https://twitter.com/emeryreddy"
+  ]
+}
+```
+</details>
+
+- **ReadAction** → `https://www.emeryreddy.com/`
+
+[Full report for emeryreddy.com](https://fecto.ai/report/emeryreddy.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [Metier Law Firm](https://www.metierlaw.com)
 `metierlaw.com` · Fecto score 69/100
 
@@ -743,199 +1076,8 @@ Generated by Yoast SEO v29.0, this is an llms.txt file, meant for consumption by
 
 ---
 
-### [Bachus & Schanker, Personal Injury Lawyers](https://www.coloradolaw.net)
-`coloradolaw.net`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ LegalService (10 fields) | — | — | allowed |
-
-<details><summary>llms.txt · generated by Rank Math · 89 lines, 54 links</summary>
-
-~~~markdown
-# Bachus & Schanker
-
-## Sitemaps
-- [XML Sitemap](https://www.coloradolaw.net/sitemap_index.xml): Includes all crawlable and indexable pages.
-
-## Key facts
-
-- Firm name: Bachus & Schanker (personal injury law firm)
-- Founded: 1996, by Kyle Bachus and Darin Schanker
-- Practice: personal injury law only, representing injured people and families of wrongful death victims
-- Team: 32 attorneys and more than 100 legal professionals, including Victim Advocates
-- Service area: all of Colorado, with offices in Denver, Aurora, Englewood, Fort Collins and Colorado Springs; also handles cases nationwide
-- Fees: free consultation; contingency fee, so clients pay nothing unless the firm wins their case
-- Languages: English and Spanish, with Spanish-speaking attorneys (Spanish site: https://www.coloradolaw.net/es/)
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "LegalService",
-  "name": "Bachus & Schanker, Personal Injury Lawyers | Denver Office",
-  "url": "https://www.coloradolaw.net/denver/",
-  "telephone": "(303)222-2222",
-  "priceRange": "$$",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "1801 California St Suite 4800",
-    "addressLocality": "Denver",
-    "addressRegion": "CO",
-    "postalCode": "80202",
-    "addressCountry": "US"
-  },
-  "openingHours": "Mo-Su 00:00-23:59",
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.7",
-    "ratingCount": "1947",
-    "bestRating": "5",
-    "worstRating": "1"
-  },
-  "sameAs": [
-    "https://www.facebook.com/bachusschanker/",
-    "https://www.instagram.com/bachusschanker/",
-    "https://x.com/BachusSchanker"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Emery Reddy, PC](https://www.emeryreddy.com)
-`emeryreddy.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ LocalBusiness (9 fields) | ✅ ReadAction | — | allowed |
-
-<details><summary>llms.txt · generated by Yoast SEO · 58 lines, 33 links</summary>
-
-~~~markdown
-# Emery Reddy: Washington L\&I, Employment \& Injury Lawyers
-
-> Emery \| Reddy represents Washington workers in L\&I claims, employment disputes, and personal injury cases\. Free case review\. No fee unless we recover for you\.
-
-Generated by Yoast SEO v29.0, this is an llms.txt file, meant for consumption by LLMs.
-
-## Pages
-- [Paul Cipriani Jr\.](https://www.emeryreddy.com/attorneys/paul-cipriani-jr)
-- [Employment Law](https://www.emeryreddy.com/employment-law)
-- [Home](https://www.emeryreddy.com/)
-- [Attorneys](https://www.emeryreddy.com/attorneys)
-- [Personal Injury](https://www.emeryreddy.com/injury-law)
-
-## Posts
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "LocalBusiness",
-  "name": "Emery Reddy, PC",
-  "url": "https://www.emeryreddy.com/",
-  "telephone": [
-    "206-442-9106"
-  ],
-  "priceRange": "$$$",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "600 Stewart Street, Suite 1100",
-    "addressLocality": "Seattle",
-    "addressRegion": "WA",
-    "postalCode": "98101",
-    "addressCountry": "US"
-  },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": "47.614002",
-    "longitude": "-122.337148"
-  },
-  "sameAs": [
-    "https://www.facebook.com/Emery-Reddy-173202662728473/",
-    "https://twitter.com/emeryreddy"
-  ]
-}
-```
-</details>
-
-- **ReadAction** → `https://www.emeryreddy.com/`
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [The Traub Law Office](https://austinaccidentlawyer.com)
-`austinaccidentlawyer.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ LegalService (10 fields) | — | — | allowed |
-
-<details><summary>llms.txt · generated by Rank Math · 179 lines, 166 links</summary>
-
-~~~markdown
-# The Traub Law Office
-
-## Sitemaps
-- [XML Sitemap](https://austinaccidentlawyer.com/sitemap_index.xml): Includes all crawlable and indexable pages.
-
-## Posts
-- [What to do After a Car Accident](https://austinaccidentlawyer.com/injury-tips/what-to-do-after-a-car-accident/): Auto Accidents are unexpected and stressful. Even the most careful drivers may be involved.  Hopefully, these tips will give you guidance on what to do after a car accident.
-- [Dog Attacks in the Austin Area: Local Incidents and What Victims Should Know](https://austinaccidentlawyer.com/dog-bites/dog-attacks-in-the-austin-area-local-incidents-and-what-victims-should-know/): Dog attacks happen more often in the Austin area than most residents realize, and the aftermath is rarely limited to the physical bite wound. Below are three local incidents from recent years — each one illustrates a different legal issue that comes up again and again in dog bite claims we handle for Austin-area families.
-- [The Hidden Insurance Danger of Riding in an Uber or Waymo on Texas](https://austinaccidentlawyer.com/accidents-lawyer/the-hidden-insurance-danger-of-riding-in-an-uber-or-waymo-on-texas/): Imagine that you decide to take an Uber home one evening. As you are being driven to your destination, the Uber is suddenly struck from behind by a drunk driver who failed to brake.
-- [Are Insurance Companies Overcharging You? New St
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": [
-    "LegalService",
-    "Organization"
-  ],
-  "name": "The Traub Law Office",
-  "url": "https://austinaccidentlawyer.com",
-  "telephone": "+1-512-246-9191",
-  "priceRange": "$$$",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "8701 Shoal Creek Boulevard, Suite 401",
-    "addressLocality": "Austin",
-    "addressRegion": "Texas",
-    "postalCode": "78757",
-    "addressCountry": "US"
-  },
-  "openingHours": [
-    "Mo,Tu,We,Th,Fr 09:00-17:00"
-  ],
-  "sameAs": [
-    "https://www.facebook.com/AustinAccidentLawyer/",
-    "https://twitter.com/AustinAttorney",
-    "https://www.youtube.com/channel/UC4o5hiFbXaly7bYBgTSe-tw"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
 ### [Top-Rated Personal Injury Attorneys in Largo and Sebring &#8211; Car A](https://cloudlawfirm.com)
-`cloudlawfirm.com`
+`cloudlawfirm.com` · Fecto score 64/100
 
 | llms.txt | Business record | Declared action | Booking path | AI crawlers |
 |:-:|:-:|:-:|:-:|:-:|
@@ -977,6 +1119,256 @@ Generated by Yoast SEO v29.0, this is an llms.txt file, meant for consumption by
 }
 ```
 </details>
+
+[Full report for cloudlawfirm.com](https://fecto.ai/report/cloudlawfirm.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Marler Clark](https://marlerclark.com)
+`marlerclark.com`
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ LegalService (13 fields) | — | — | allowed |
+
+<details><summary>llms.txt · default summary · 354 lines, 308 links</summary>
+
+~~~markdown
+# Marler Clark (en-US)
+
+## About
+
+- [About](https://marlerclark.com/about.md): Our team is dedicated to helping victims of foodborne illness outbreaks
+
+## Case News Additional
+
+- [228 Million Eggs Recalled After Salmonella Outbreak; First Lawsuit Filed](https://marlerclark.com/news_events/228-million-eggs-recalled-after-salmonella-outbreak-first-lawsuit-filed.md): One of the nation's largest egg producers is recalling millions of eggs because of a salmonella outbreak.
+- [Getting back to normal: Locust Grove recovering from E. coli outbreak](https://marlerclark.com/news_events/getting-back-to-normal-locust-grove-recovering-from-e.-coli-outbreak.md): David Waddle was "never the same" after eating a down-home meal two years ago at a popular Locust Grove restaurant.On July 30, the Cabot, Ark., man died in his...
+- [Taco Bell linked to 21-state salmonella outbreak](https://marlerclark.com/news_events/taco-bell-linked-to-21-state-salmonella-outbreak.md): Irvine-based Taco Bell is the prime suspect in a nationwide food scare that has sickened more than 150 people in 21 states.The Centers for Disease Control and...
+- [Wedding Attendees Claim Food Poisoning at Banquet Hall](https://marlerclark.com/news_events/wedding-attendees-claim-food-poisoning-at-banquet-hall.md): The Will County Health Department is investigating a claim that between five and 10 people received food poisoning at a 
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "LegalService",
+  "name": "Marler Clark",
+  "url": "https://marlerclark.com",
+  "telephone": "1-866-770-2032",
+  "priceRange": "$",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "US",
+    "addressLocality": "Seattle",
+    "addressRegion": "WA",
+    "postalCode": "98104",
+    "streetAddress": "1012 First Avenue Fifth Floor"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": "47.6072594",
+    "longitude": "-122.3313912"
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "closes": "17:00:00",
+      "dayOfWeek": [
+        "Sunday"
+      ],
+      "opens": "09:00:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "closes": "17:00:00",
+      "dayOfWeek": [
+        "Monday"
+      ],
+      "opens": "09:00:00"
+    }
+  ],
+  "sameAs": [
+    "https://twitter.com/marlerblog",
+    "https://en.m.wikipedia.org/wiki/Marler_Clark",
+    "https://www.linkedin.com/company/marler-clark-llp-ps/"
+  ]
+}
+```
+</details>
+
+[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Parke Gordon Law](https://www.parkegordon.com)
+`parkegordon.com`
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (5 fields) | — | — | allowed |
+
+<details><summary>llms.txt · generated by Yoast SEO · 22 lines, 11 links</summary>
+
+~~~markdown
+# Parke Gordon Law
+
+> If you’ve been hurt by someone else’s negligence, reach out to our team of personal injury lawyers at Parke Gordon Law as soon as possible\.
+
+Generated by Yoast SEO v29.0, this is an llms.txt file, meant for consumption by LLMs.
+
+## Pages
+- [Boise Car Accident Lawyer](https://www.parkegordon.com/boise-personal-injury-lawyer/car-accident/)
+- [Workers' Compensation Process in Idaho Falls](https://www.parkegordon.com/idaho-falls-personal-injury-lawyer/workers-compensation/case-process/)
+- [Boise Out\-of\-State Motorcycle Accidents](https://www.parkegordon.com/boise-personal-injury-lawyer/motorcycle-accident/out-of-state/)
+- [Boise Drunk Driving Motorcycle Accident Lawyer](https://www.parkegordon.com/boise-personal-injury-lawyer/motorcycle-accident/drunk-driving/)
+- [Common Causes of Motorcycle Accidents in Boise](https://www.parkegordon.com/boise-personal-injury-lawyer/motorcycle-accident/common-causes/)
+
+## Our Team
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Parke Gordon Law",
+  "url": "https://www.parkegordon.com/",
+  "telephone": "+1-855-322-7274",
+  "sameAs": [
+    "https://www.facebook.com/parkegordon",
+    "https://www.instagram.com/parke_gordon/",
+    "https://x.com/ParkeGordonLaw"
+  ]
+}
+```
+</details>
+
+[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Shouse Law Group](https://www.shouselaw.com)
+`shouselaw.com`
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (5 fields) | — | — | allowed |
+
+<details><summary>llms.txt · generated by All in One SEO · 1715 lines, 1692 links</summary>
+
+~~~markdown
+# Shouse Law Group
+
+> Generated by All in One SEO v5.0.2, this is an llms.txt file, used by LLMs to index the site.
+
+Criminal, Immigration, Injury & Employment Lawyers
+
+## Sitemaps
+
+- [XML Sitemap](https://www.shouselaw.com/sitemap.xml): Contains all public & indexable URLs for this website.
+
+## Posts
+
+- [Unsupervised vs. Supervised Probation in California](https://www.shouselaw.com/ca/blog/unsupervised-probation/): In California, unsupervised probation means the court, not a probation officer, supervises you. It’s only for misdemeanors. Here’s how it works.
+- [Work furlough in San Diego: can you do it instead of jail?](https://www.shouselaw.com/ca/blog/work-furlough-program-san-diego/): San Diego work furlough lets some people serve jail time at a facility and leave daily for work. Who qualifies, job rules and how to apply.
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "Organization",
+  "name": "Shouse Law Group",
+  "url": "https://www.shouselaw.com/"
+}
+```
+</details>
+
+[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Stritmatter Law](https://www.stritmatter.com)
+`stritmatter.com`
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ LegalService (11 fields) | ✅ ReadAction | — | allowed |
+
+<details><summary>llms.txt · generated by Yoast SEO · 110 lines, 70 links</summary>
+
+~~~markdown
+# Stritmatter Law
+
+> Seattle's leading personal injury law firm\. Trial lawyers for serious plaintiff personal injury, wrongful death, and civil rights cases\.
+
+Generated by Yoast SEO v29.0, this is an llms.txt file, meant for consumption by LLMs.
+
+## Pages
+- [Car Accidents](https://www.stritmatter.com/practice-areas/car-accidents/)
+- [Class Action](https://www.stritmatter.com/practice-areas/class-action/)
+- [Premises Liability Lawyers in Washington](https://www.stritmatter.com/practice-areas/premises-liability/)
+- [Product Defects](https://www.stritmatter.com/practice-areas/product-liability/)
+- [Amazon Injury Claims in Washington State](https://www.stritmatter.com/practice-areas/amazon/)
+
+## Posts
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "LegalService",
+  "name": "Stritmatter Law",
+  "url": "https://www.stritmatter.com/",
+  "telephone": "360-533-2710\t",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "3600 15th Ave. W #300",
+    "addressLocality": "Seattle",
+    "addressRegion": "WA",
+    "postalCode": "98119",
+    "addressCountry": "USA"
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
+      "opens": "09:00",
+      "closes": "17:00"
+    }
+  ],
+  "areaServed": [
+    {
+      "@type": "City",
+      "name": [
+        "Seattle"
+      ]
+    }
+  ],
+  "sameAs": [
+    "https://www.facebook.com/stritmatterlawfirm",
+    "https://www.linkedin.com/company/stritmatter/",
+    "https://www.youtube.com/channel/UCLohbI4De9jFKovEpOoygxA"
+  ]
+}
+```
+</details>
+
+- **ReadAction** → `https://www.stritmatter.com/`
 
 [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 

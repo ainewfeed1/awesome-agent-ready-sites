@@ -2,7 +2,7 @@
 
 Software companies with llms.txt files and clean structured data. Most of the real llms.txt examples live here.
 
-Updated 2026-12-12 · 552 sites checked · 227 listed · [back to the list](../README.md)
+Updated 2026-12-13 · 552 sites checked · 227 listed · [back to the list](../README.md)
 
 | | Sites checked | Listed | llms.txt | …auto-generated | Business record | Declared action | Booking provider | Blocks an AI crawler |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|
@@ -7025,7 +7025,7 @@ Parseable Enterprise is free to download directly and runs as a single binary, c
 |:-:|:-:|:-:|:-:|:-:|
 | ✅ | ✅ Organization (6 fields) | — | — | allowed |
 
-<details><summary>llms.txt · custom summary · 291 lines, 220 links</summary>
+<details><summary>llms.txt · custom summary · 292 lines, 221 links</summary>
 
 ~~~markdown
 # Pinecone
@@ -8869,14 +8869,14 @@ Workflows follow INPUT → PROCESS → OUTPUT: upload or import files, chain Rob
 |:-:|:-:|:-:|:-:|:-:|
 | ✅ | — SoftwareApplication (3 fields) | — | ✅ Cal.com | allowed |
 
-<details><summary>llms.txt · custom summary · 80 lines, 41 links</summary>
+<details><summary>llms.txt · custom summary · 85 lines, 46 links</summary>
 
 ~~~markdown
 # Trigger.dev
 
 > Build AI agents and workflows in TypeScript. Open source platform for durable, long-running tasks. Write normal async/await code, deploy with one command, run for hours or days without timeouts. Apache 2.0 licensed. Self-host or use Trigger.dev Cloud.
 
-Last updated: 2026-10-28
+Last updated: 2026-12-08
 
 Every page on this site is available as Markdown: append .md to the URL (for example https://trigger.dev/pricing.md or https://trigger.dev/vs/inngest.md), or request the HTML URL with the header "Accept: text/markdown".
 

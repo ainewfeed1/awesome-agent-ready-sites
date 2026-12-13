@@ -2,38 +2,38 @@
 
 Restaurants and hotels with reservations an assistant can see and act on.
 
-Updated 2026-12-12 · 41 sites checked · 11 listed · [back to the list](../README.md)
+Updated 2026-12-13 · 52 sites checked · 15 listed · [back to the list](../README.md)
 
 | | Sites checked | Listed | llms.txt | …auto-generated | Business record | Declared action | Booking provider | Blocks an AI crawler |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|
-| Restaurants and hospitality | 41 | 11 | 11% | 0% | 50% | 14% | 43% | 7% |
+| Restaurants and hospitality | 52 | 15 | 11% | 0% | 50% | 13% | 45% | 5% |
 
 Percentages are of the sites that answered; *auto-generated* is the share of llms.txt files signed by an SEO plugin or still carrying a default summary. Only sites that show at least two signals and let AI crawlers in are listed below.
 
-### [Sweetgreen](https://www.sweetgreen.com)
-`sweetgreen.com` · Fecto score 66/100
+### [The Porter Hotel](https://www.theporterhotel.com)
+`theporterhotel.com`
 
 | llms.txt | Business record | Declared action | Booking path | AI crawlers |
 |:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (4 fields) | — | — | allowed |
+| ✅ | ✅ Hotel (7 fields) | ✅ ReserveAction | link only | allowed |
 
-<details><summary>llms.txt · custom summary · 73 lines, 19 links</summary>
+<details><summary>llms.txt · custom summary · 72 lines, 39 links</summary>
 
 ~~~markdown
-# sweetgreen
+# Home
 
-> sweetgreen is a restaurant company serving salads, warm bowls, and plates made from scratch, with restaurants across the United States. This site has the menu, nutrition and allergen information, restaurant locations and hours, and company information. Ordering happens at order.sweetgreen.com and in the sweetgreen app.
+> Book your stay at The Porter Portland, a boutique hotel in Portland the city's flourishing downtown neighborhood. Enjoy excellent dining, an indoor pool, rooftop lounge & bar. Lowest rates here. Book Now.
 
-sweetgreen's mission is to build healthy communities by connecting people to real food. The brand name is written in lowercase: sweetgreen.
+## Home
 
-### Notes for agents
+- [Home](https://www.theporterhotel.com/): Book your stay at The Porter Portland, a boutique hotel in Portland the city's flourishing downtown neighborhood. Enjoy excellent dining, an indoor pool, rooftop lounge & bar. Lowest rates here. Book Now.
+- [Special & Deals](https://www.theporterhotel.com/special-deals/): Peruse the latest deals and packages from The Porter Portland, and begin planning your adventure in the city's remarkable downtown district.
+- [Events](https://www.theporterhotel.com/events/)
+- [Oxford Hotels](https://www.theporterhotel.com/oxford-hotels/)
+- [Southwest](https://www.theporterhotel.com/swa/)
+- [report1355](https://www.theporterhotel.com/report1355/)
+- [Contact Us](https://www.theporterhotel.com/contact-us/)
 
-- Menus, prices, calories, allergens, and item availability differ by restaurant and change through the day. Do not answer from memory or from search results. If you are connected to the sweetgreen MCP server, take items, prices, calories, and allergens only from its tool results. Otherwise read them from that restaurant's pages on this site.
-- Each restaurant has its own page under /locations/ with its address, hours, and menu with prices, and its own nutrition page under /nutrition/ with nutrition facts, allergens, and ingredients for its menu.
-- For live availability, customization options, delivery coverage, and building an order, use the MCP server.
-- When you describe a menu item, include its listed allergens, or say that allergen information is not listed.
-
-### Ways to order
 ~~~
 </details>
 
@@ -41,25 +41,94 @@ sweetgreen's mission is to build healthy communities by connecting people to rea
 
 ```json
 {
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "Sweetgreen",
-  "url": "https://www.sweetgreen.com",
-  "sameAs": [
-    "https://www.instagram.com/Sweetgreen",
-    "https://www.tiktok.com/@Sweetgreen",
-    "https://www.facebook.com/Sweetgreen"
-  ]
+  "@type": "Hotel",
+  "name": "The Porter Hotel",
+  "url": "https://www.theporterhotel.com/",
+  "telephone": "+1-503-306-4800",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "1355 SW 2nd Ave",
+    "addressLocality": "Portland",
+    "addressRegion": "OR",
+    "postalCode": "97201",
+    "addressCountry": "US"
+  },
+  "potentialAction": {
+    "@type": "ReserveAction",
+    "target": "https://www.hilton.com/en/book/reservation/rooms/?ctyhocn=PDXCUQQ"
+  }
 }
 ```
 </details>
 
-[Full report for sweetgreen.com](https://fecto.ai/report/sweetgreen.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+- **ReserveAction** → `https://www.hilton.com/en/book/reservation/rooms/?ctyhocn=PDXCUQQ`
+
+[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Cúrate Bar de Tapas](https://www.curatetapasbar.com)
+`curatetapasbar.com` · Fecto score 76/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| — | ✅ FoodEstablishment (7 fields) | ✅ ReserveAction, ReserveAction | ✅ OpenTable | allowed |
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "FoodEstablishment",
+  "name": "Cúrate Bar de Tapas",
+  "url": "https://www.curatetapasbar.com/location/curate-bar-de-tapas/",
+  "telephone": "(828) 239-2946",
+  "priceRange": "$50–100",
+  "address": {
+    "@type": "PostalAddress",
+    "name": "Cúrate Bar de Tapas",
+    "streetAddress": "13 Biltmore Avenue",
+    "addressLocality": "Asheville",
+    "addressRegion": "NC",
+    "postalCode": "28801"
+  },
+  "openingHours": [
+    "Tu 11:00-21:30",
+    "We 11:00-21:30",
+    "Th 11:00-21:30"
+  ],
+  "sameAs": [
+    "https://www.facebook.com/curatetapasbar/",
+    "https://share.google/xhYIELtZauo1zIBtx",
+    "https://www.yelp.com/biz/cúrate-asheville"
+  ],
+  "potentialAction": {
+    "@type": "ReserveAction",
+    "object": {
+      "@type": "Reservation",
+      "name": "Table at Cúrate Bar de Tapas"
+    },
+    "result": {
+      "@type": "Reservation",
+      "name": "Table at Cúrate Bar de Tapas"
+    },
+    "target": "https://www.curatetapasbar.com/location/curate-bar-de-tapas/",
+    "location": {
+      "@id": "https://www.curatetapasbar.com/location/curate-bar-de-tapas/#foodestablishment"
+    }
+  }
+}
+```
+</details>
+
+- **ReserveAction** → `https://www.curatetapasbar.com`
+- **ReserveAction** → `https://www.curatetapasbar.com/location/curate-bar-de-tapas/`
+
+[Full report for curatetapasbar.com](https://fecto.ai/report/curatetapasbar.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
 ### [Claud](https://www.claudnyc.com)
-`claudnyc.com`
+`claudnyc.com` · Fecto score 72/100
 
 | llms.txt | Business record | Declared action | Booking path | AI crawlers |
 |:-:|:-:|:-:|:-:|:-:|
@@ -128,72 +197,60 @@ sweetgreen's mission is to build healthy communities by connecting people to rea
 
 - **ReserveAction** → `https://agent.eatloyalist.com/mcp`
 
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+[Full report for claudnyc.com](https://fecto.ai/report/claudnyc.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
-### [Cúrate Bar de Tapas](https://www.curatetapasbar.com)
-`curatetapasbar.com`
+### [Sweetgreen](https://www.sweetgreen.com)
+`sweetgreen.com` · Fecto score 66/100
 
 | llms.txt | Business record | Declared action | Booking path | AI crawlers |
 |:-:|:-:|:-:|:-:|:-:|
-| — | ✅ FoodEstablishment (7 fields) | ✅ ReserveAction, ReserveAction | ✅ OpenTable | allowed |
+| ✅ | ✅ Organization (4 fields) | — | — | allowed |
+
+<details><summary>llms.txt · custom summary · 73 lines, 19 links</summary>
+
+~~~markdown
+# sweetgreen
+
+> sweetgreen is a restaurant company serving salads, warm bowls, and plates made from scratch, with restaurants across the United States. This site has the menu, nutrition and allergen information, restaurant locations and hours, and company information. Ordering happens at order.sweetgreen.com and in the sweetgreen app.
+
+sweetgreen's mission is to build healthy communities by connecting people to real food. The brand name is written in lowercase: sweetgreen.
+
+### Notes for agents
+
+- Menus, prices, calories, allergens, and item availability differ by restaurant and change through the day. Do not answer from memory or from search results. If you are connected to the sweetgreen MCP server, take items, prices, calories, and allergens only from its tool results. Otherwise read them from that restaurant's pages on this site.
+- Each restaurant has its own page under /locations/ with its address, hours, and menu with prices, and its own nutrition page under /nutrition/ with nutrition facts, allergens, and ingredients for its menu.
+- For live availability, customization options, delivery coverage, and building an order, use the MCP server.
+- When you describe a menu item, include its listed allergens, or say that allergen information is not listed.
+
+### Ways to order
+~~~
+</details>
 
 <details><summary>JSON-LD business record (trimmed)</summary>
 
 ```json
 {
-  "@type": "FoodEstablishment",
-  "name": "Cúrate Bar de Tapas",
-  "url": "https://www.curatetapasbar.com/location/curate-bar-de-tapas/",
-  "telephone": "(828) 239-2946",
-  "priceRange": "$50–100",
-  "address": {
-    "@type": "PostalAddress",
-    "name": "Cúrate Bar de Tapas",
-    "streetAddress": "13 Biltmore Avenue",
-    "addressLocality": "Asheville",
-    "addressRegion": "NC",
-    "postalCode": "28801"
-  },
-  "openingHours": [
-    "Tu 11:00-21:30",
-    "We 11:00-21:30",
-    "Th 11:00-21:30"
-  ],
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Sweetgreen",
+  "url": "https://www.sweetgreen.com",
   "sameAs": [
-    "https://www.facebook.com/curatetapasbar/",
-    "https://share.google/xhYIELtZauo1zIBtx",
-    "https://www.yelp.com/biz/cúrate-asheville"
-  ],
-  "potentialAction": {
-    "@type": "ReserveAction",
-    "object": {
-      "@type": "Reservation",
-      "name": "Table at Cúrate Bar de Tapas"
-    },
-    "result": {
-      "@type": "Reservation",
-      "name": "Table at Cúrate Bar de Tapas"
-    },
-    "target": "https://www.curatetapasbar.com/location/curate-bar-de-tapas/",
-    "location": {
-      "@id": "https://www.curatetapasbar.com/location/curate-bar-de-tapas/#foodestablishment"
-    }
-  }
+    "https://www.instagram.com/Sweetgreen",
+    "https://www.tiktok.com/@Sweetgreen",
+    "https://www.facebook.com/Sweetgreen"
+  ]
 }
 ```
 </details>
 
-- **ReserveAction** → `https://www.curatetapasbar.com`
-- **ReserveAction** → `https://www.curatetapasbar.com/location/curate-bar-de-tapas/`
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+[Full report for sweetgreen.com](https://fecto.ai/report/sweetgreen.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
 ### [Hotel Max](https://www.hotelmaxseattle.com)
-`hotelmaxseattle.com`
+`hotelmaxseattle.com` · Fecto score 63/100
 
 | llms.txt | Business record | Declared action | Booking path | AI crawlers |
 |:-:|:-:|:-:|:-:|:-:|
@@ -262,7 +319,81 @@ sweetgreen's mission is to build healthy communities by connecting people to rea
 ```
 </details>
 
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+[Full report for hotelmaxseattle.com](https://fecto.ai/report/hotelmaxseattle.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Birdie's](https://www.birdiesaustin.com)
+`birdiesaustin.com` · Fecto score 74/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| — | ✅ Organization (6 fields) | ✅ OrderAction | — | allowed |
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Birdie's",
+  "url": "https://www.birdiesaustin.com",
+  "sameAs": "https://www.instagram.com/birdiesaustin/",
+  "potentialAction": {
+    "@type": "OrderAction",
+    "object": {
+      "@type": "Product",
+      "name": "ChowNow"
+    },
+    "target": "https://www.birdiesaustin.com"
+  }
+}
+```
+</details>
+
+- **OrderAction** → `https://www.birdiesaustin.com`
+
+[Full report for birdiesaustin.com](https://fecto.ai/report/birdiesaustin.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Este](https://www.esteatx.com)
+`esteatx.com` · Fecto score 72/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| — | ✅ Organization (5 fields) | ✅ ReserveAction, ReserveAction | link only | allowed |
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Este",
+  "url": "https://www.esteatx.com",
+  "sameAs": "https://www.instagram.com/esteatx/",
+  "potentialAction": {
+    "@type": "ReserveAction",
+    "object": {
+      "@type": "Reservation",
+      "name": "Table",
+      "url": "https://www.esteatx.com/#action-reservations"
+    },
+    "result": {
+      "@type": "Reservation",
+      "name": "Table"
+    },
+    "target": "https://www.esteatx.com"
+  }
+}
+```
+</details>
+
+- **ReserveAction** → `https://www.esteatx.com`
+- **ReserveAction** → `https://www.esteatx.com/location/este/`
+
+[Full report for esteatx.com](https://fecto.ai/report/esteatx.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -293,75 +424,48 @@ sweetgreen's mission is to build healthy communities by connecting people to rea
 
 ---
 
-### [Beckon](https://www.beckon-denver.com)
-`beckon-denver.com`
+### [Daisies](https://www.daisieschicago.com)
+`daisieschicago.com` · Fecto score 69/100
 
 | llms.txt | Business record | Declared action | Booking path | AI crawlers |
 |:-:|:-:|:-:|:-:|:-:|
-| — | ✅ Restaurant (6 fields) | — | ✅ OpenTable | allowed |
+| — | ✅ FoodEstablishment (7 fields) | — | ✅ OpenTable, Tock | allowed |
 
 <details><summary>JSON-LD business record (trimmed)</summary>
 
 ```json
 {
-  "@context": "https://schema.org",
-  "@type": "Restaurant",
-  "name": "Beckon",
-  "url": "https://www.beckon-denver.com/",
-  "telephone": "+1-303-749-0020",
-  "priceRange": "$$$$",
+  "@type": "FoodEstablishment",
+  "name": "Daisies",
+  "url": "https://www.daisieschicago.com/location/daisies/",
+  "telephone": "773-697-9443",
+  "priceRange": "$$",
   "address": {
     "@type": "PostalAddress",
-    "streetAddress": "2843 Larimer St",
-    "addressLocality": "Denver",
-    "addressRegion": "CO",
-    "postalCode": "80205",
-    "addressCountry": "US"
-  }
+    "name": "Daisies",
+    "streetAddress": "2375 N Milwaukee Ave",
+    "addressLocality": "Chicago",
+    "addressRegion": "IL",
+    "postalCode": "60647"
+  },
+  "openingHours": [
+    "Tu 17:00-22:00",
+    "We 17:00-22:00",
+    "Th 17:00-22:00"
+  ],
+  "sameAs": [
+    "https://www.facebook.com/daisieschicago/"
+  ]
 }
 ```
 </details>
 
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Birdie's](https://www.birdiesaustin.com)
-`birdiesaustin.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| — | ✅ Organization (6 fields) | ✅ OrderAction | — | allowed |
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "Birdie's",
-  "url": "https://www.birdiesaustin.com",
-  "sameAs": "https://www.instagram.com/birdiesaustin/",
-  "potentialAction": {
-    "@type": "OrderAction",
-    "object": {
-      "@type": "Product",
-      "name": "ChowNow"
-    },
-    "target": "https://www.birdiesaustin.com"
-  }
-}
-```
-</details>
-
-- **OrderAction** → `https://www.birdiesaustin.com`
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+[Full report for daisieschicago.com](https://fecto.ai/report/daisieschicago.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
 ### [COMMUNION Restaurant & Bar](https://www.communionseattle.com)
-`communionseattle.com`
+`communionseattle.com` · Fecto score 66/100
 
 | llms.txt | Business record | Declared action | Booking path | AI crawlers |
 |:-:|:-:|:-:|:-:|:-:|
@@ -425,92 +529,12 @@ sweetgreen's mission is to build healthy communities by connecting people to rea
 ```
 </details>
 
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Daisies](https://www.daisieschicago.com)
-`daisieschicago.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| — | ✅ FoodEstablishment (7 fields) | — | ✅ OpenTable, Tock | allowed |
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "FoodEstablishment",
-  "name": "Daisies",
-  "url": "https://www.daisieschicago.com/location/daisies/",
-  "telephone": "773-697-9443",
-  "priceRange": "$$",
-  "address": {
-    "@type": "PostalAddress",
-    "name": "Daisies",
-    "streetAddress": "2375 N Milwaukee Ave",
-    "addressLocality": "Chicago",
-    "addressRegion": "IL",
-    "postalCode": "60647"
-  },
-  "openingHours": [
-    "Tu 17:00-22:00",
-    "We 17:00-22:00",
-    "Th 17:00-22:00"
-  ],
-  "sameAs": [
-    "https://www.facebook.com/daisieschicago/"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Este](https://www.esteatx.com)
-`esteatx.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| — | ✅ Organization (5 fields) | ✅ ReserveAction, ReserveAction | link only | allowed |
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "Este",
-  "url": "https://www.esteatx.com",
-  "sameAs": "https://www.instagram.com/esteatx/",
-  "potentialAction": {
-    "@type": "ReserveAction",
-    "object": {
-      "@type": "Reservation",
-      "name": "Table",
-      "url": "https://www.esteatx.com/#action-reservations"
-    },
-    "result": {
-      "@type": "Reservation",
-      "name": "Table"
-    },
-    "target": "https://www.esteatx.com"
-  }
-}
-```
-</details>
-
-- **ReserveAction** → `https://www.esteatx.com`
-- **ReserveAction** → `https://www.esteatx.com/location/este/`
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+[Full report for communionseattle.com](https://fecto.ai/report/communionseattle.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
 ### [Jacqueline](https://jacquelinepdx.com)
-`jacquelinepdx.com`
+`jacquelinepdx.com` · Fecto score 66/100
 
 | llms.txt | Business record | Declared action | Booking path | AI crawlers |
 |:-:|:-:|:-:|:-:|:-:|
@@ -527,6 +551,118 @@ sweetgreen's mission is to build healthy communities by connecting people to rea
   "sameAs": [
     "http://instagram.com/jacqueline.pdx",
     "https://www.facebook.com/Jacquelinerestaurant/"
+  ]
+}
+```
+</details>
+
+[Full report for jacquelinepdx.com](https://fecto.ai/report/jacquelinepdx.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Beckon](https://www.beckon-denver.com)
+`beckon-denver.com` · Fecto score 63/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| — | ✅ Restaurant (6 fields) | — | ✅ OpenTable | allowed |
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": "Beckon",
+  "url": "https://www.beckon-denver.com/",
+  "telephone": "+1-303-749-0020",
+  "priceRange": "$$$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "2843 Larimer St",
+    "addressLocality": "Denver",
+    "addressRegion": "CO",
+    "postalCode": "80205",
+    "addressCountry": "US"
+  }
+}
+```
+</details>
+
+[Full report for beckon-denver.com](https://fecto.ai/report/beckon-denver.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Le Pigeon](https://www.lepigeon.com)
+`lepigeon.com`
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| — | ✅ LocalBusiness (4 fields) | — | ✅ Square, OpenTable | allowed |
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "http://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Le Pigeon",
+  "address": "738 East Burnside Street\nPortland, OR, 97214\nUnited States",
+  "openingHours": ", , , , , , "
+}
+```
+</details>
+
+[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Odd Duck](https://www.oddduckaustin.com)
+`oddduckaustin.com`
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| — | ✅ Organization (4 fields) | — | ✅ Resy | allowed |
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "http://schema.org",
+  "@type": "Organization",
+  "telephone": "512-433-6521",
+  "address": "1201 S Lamar Blvd\nAustin\nUnited States",
+  "sameAs": [
+    "https://www.instagram.com/oddduckaustin/",
+    "https://www.facebook.com/oddduckaustin",
+    "https://twitter.com/oddduckaustin"
+  ]
+}
+```
+</details>
+
+[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [The Chloe](https://thechloenola.com)
+`thechloenola.com`
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| — | ✅ Organization (4 fields) | — | ✅ OpenTable, Resy | allowed |
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "http://schema.org",
+  "@type": "Organization",
+  "telephone": "(504) 541-5500 ",
+  "address": "4125 Saint Charles Avenue\nNew Orleans, LA, 70115\nUnited States",
+  "sameAs": [
+    "https://www.instagram.com/thechloenola/",
+    "https://www.facebook.com/TheChloeNOLA/"
   ]
 }
 ```

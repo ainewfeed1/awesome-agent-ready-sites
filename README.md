@@ -4,7 +4,7 @@ Real websites that AI assistants can read, understand and act on, sorted by indu
 
 A bot re-checks the list every day, so entries come and go as sites change.
 
-**Updated 2026-12-12 · 1081 sites checked · 394 listed**
+**Updated 2026-12-13 · 1113 sites checked · 409 listed**
 
 People now ask ChatGPT, Claude, Gemini and Perplexity to find a dentist, a lawyer or a plumber, and more and more often to book one. The assistant can only recommend what it can read, and can only book what it can find a way to book. Most advice on this is abstract. This list is the concrete version: what the sites that get it right actually publish.
 
@@ -27,13 +27,13 @@ A site is listed when it lets AI crawlers in and shows at least two of the first
 | | Sites checked | Listed | llms.txt | …auto-generated | Business record | Declared action | Booking provider | Blocks an AI crawler |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|
 | [Dental](industries/dental.md) | 137 | 37 | 33% | 47% | 80% | 4% | 14% | 17% |
-| [Legal](industries/legal.md) | 41 | 14 | 44% | 47% | 82% | 0% | 6% | 9% |
-| [Home services](industries/home-services.md) | 44 | 24 | 51% | 32% | 76% | 3% | 38% | 3% |
+| [Legal](industries/legal.md) | 52 | 20 | 47% | 52% | 82% | 0% | 4% | 9% |
+| [Home services](industries/home-services.md) | 54 | 29 | 51% | 42% | 72% | 2% | 38% | 6% |
 | [Health and wellness](industries/health-and-wellness.md) | 139 | 36 | 33% | 39% | 70% | 2% | 6% | 10% |
-| [Restaurants and hospitality](industries/restaurants-and-hospitality.md) | 41 | 11 | 11% | 0% | 50% | 14% | 43% | 7% |
-| [Agencies and consultants](industries/agencies-and-consultants.md) | 127 | 45 | 46% | 48% | 83% | 0% | 15% | 16% |
+| [Restaurants and hospitality](industries/restaurants-and-hospitality.md) | 52 | 15 | 11% | 0% | 50% | 13% | 45% | 5% |
+| [Agencies and consultants](industries/agencies-and-consultants.md) | 127 | 45 | 46% | 48% | 83% | 0% | 15% | 15% |
 | [SaaS and developer tools](industries/saas-and-dev-tools.md) | 552 | 227 | 71% | 19% | 56% | 2% | 8% | 6% |
-| **All** | 1081 | 394 | 55% | 27% | 65% | 2% | 12% | 9% |
+| **All** | 1113 | 409 | 54% | 28% | 65% | 2% | 12% | 9% |
 
 These are the sites in [`data/candidates`](data/candidates), not a random sample. Dental and agency sites are mostly independent businesses in mid-size US cities; SaaS sites come largely from an llms.txt directory, so their llms.txt share runs high. *Auto-generated* is the share of llms.txt files signed by an SEO plugin (Rank Math, Yoast, AIOSEO) or still carrying a default summary.
 
@@ -49,21 +49,21 @@ These are the sites in [`data/candidates`](data/candidates), not a random sample
 | [Lindgren Dental](industries/dental.md#lindgren-dental) | Dental | ✅ | ✅ | — | Flex Dental |
 | [7 Gold Agency](industries/agencies-and-consultants.md#7-gold-agency) | Agencies and consultants | ✅ | ✅ | — | Calendly |
 | [James Dental](industries/dental.md#james-dental) | Dental | ✅ | ✅ | ✅ | — |
+| [Sky Heating, AC, Plumbing & Electrical](industries/home-services.md#sky-heating-ac-plumbing--electrical) | Home services | ✅ | ✅ | — | ServiceTitan |
+| [The Porter Hotel](industries/restaurants-and-hospitality.md#the-porter-hotel) | Restaurants and hospitality | ✅ | ✅ | ✅ | — |
 | [Through Therapy Collective](industries/health-and-wellness.md#through-therapy-collective) | Health and wellness | ✅ | ✅ | ✅ | — |
-| [NXT GEN WEB](industries/agencies-and-consultants.md#nxt-gen-web) | Agencies and consultants | ✅ | ✅ | — | — |
-| [Puget Sound Psychotherapy and Psychiatry](industries/health-and-wellness.md#puget-sound-psychotherapy-and-psychiatry) | Health and wellness | ✅ | ✅ | — | — |
-| [Sweet James Accident Attorneys](industries/legal.md#sweet-james-accident-attorneys) | Legal | ✅ | ✅ | — | — |
+| [Brothers Plumbing, Heating, &amp; Electric](industries/home-services.md#brothers-plumbing-heating-amp-electric) | Home services | ✅ | ✅ | — | ServiceTitan |
 
 ## Newly listed
 
-- [Lobo Law](industries/legal.md#lobo-law) · Legal · 2026-12-12
-- [Maids and Moore Cleaning Austin](industries/home-services.md#maids-and-moore-cleaning-austin) · Home services · 2026-12-12
-- [Getzschman Heating](industries/home-services.md#getzschman-heating) · Home services · 2026-12-12
-- [Hotel Max](industries/restaurants-and-hospitality.md#hotel-max) · Restaurants and hospitality · 2026-12-12
-- [Jacqueline](industries/restaurants-and-hospitality.md#jacqueline) · Restaurants and hospitality · 2026-12-12
-- [Fischer Plumbing &amp; Drain Cleaning](industries/home-services.md#fischer-plumbing-amp-drain-cleaning) · Home services · 2026-12-12
-- [Hepworth Legal](industries/legal.md#hepworth-legal) · Legal · 2026-12-12
-- [Blue Sky Plumbing, Heating, Cooling & Electric](industries/home-services.md#blue-sky-plumbing-heating-cooling--electric) · Home services · 2026-12-12
+- [The Porter Hotel](industries/restaurants-and-hospitality.md#the-porter-hotel) · Restaurants and hospitality · 2026-12-13
+- [Stritmatter Law](industries/legal.md#stritmatter-law) · Legal · 2026-12-13
+- [The Chloe](industries/restaurants-and-hospitality.md#the-chloe) · Restaurants and hospitality · 2026-12-13
+- [Western Heating &amp; Air Conditioning](industries/home-services.md#western-heating-amp-air-conditioning) · Home services · 2026-12-13
+- [Utah Personal Injury Lawyer](industries/legal.md#utah-personal-injury-lawyer) · Legal · 2026-12-13
+- [Shouse Law Group](industries/legal.md#shouse-law-group) · Legal · 2026-12-13
+- [Sky Heating, AC, Plumbing & Electrical](industries/home-services.md#sky-heating-ac-plumbing--electrical) · Home services · 2026-12-13
+- [Perfect Plumbing, Heating &amp; Air](industries/home-services.md#perfect-plumbing-heating-amp-air) · Home services · 2026-12-13
 
 ## Guides
 

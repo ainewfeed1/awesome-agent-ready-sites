@@ -2,11 +2,11 @@
 
 Marketing agencies, coaches and consultants that make their offer and their intro call readable to assistants.
 
-Updated 2026-12-12 · 127 sites checked · 45 listed · [back to the list](../README.md)
+Updated 2026-12-13 · 127 sites checked · 45 listed · [back to the list](../README.md)
 
 | | Sites checked | Listed | llms.txt | …auto-generated | Business record | Declared action | Booking provider | Blocks an AI crawler |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|
-| Agencies and consultants | 127 | 45 | 46% | 48% | 83% | 0% | 15% | 16% |
+| Agencies and consultants | 127 | 45 | 46% | 48% | 83% | 0% | 15% | 15% |
 
 Percentages are of the sites that answered; *auto-generated* is the share of llms.txt files signed by an SEO plugin or still carrying a default summary. Only sites that show at least two signals and let AI crawlers in are listed below.
 
@@ -554,7 +554,7 @@ Phone +1 502-387-1142. Email shaun@shaunwilsondesigns.com. Hours Monday to Frida
 |:-:|:-:|:-:|:-:|:-:|
 | ✅ | ✅ ProfessionalService (13 fields) | — | — | allowed |
 
-<details><summary>llms.txt · custom summary · 106 lines, 72 links</summary>
+<details><summary>llms.txt · custom summary · 109 lines, 75 links</summary>
 
 ~~~markdown
 # Dentalfone
@@ -951,6 +951,57 @@ Prices on these pages are starting points. The exact figure is confirmed on the 
 </details>
 
 [Full report for bungalowwebdesign.com](https://fecto.ai/report/bungalowwebdesign.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [The VA Solutions](https://thevasolutions.com)
+`thevasolutions.com` · Fecto score 71/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (6 fields) | — | link only | allowed |
+
+<details><summary>llms.txt · custom summary · 41 lines, 23 links</summary>
+
+~~~markdown
+# The VA Solutions
+> The VA Solutions is a remote web design and virtual assistant agency run from Punjab, Pakistan, serving US small businesses. The team has 12+ years of experience and has delivered 700+ websites. Services are delivered remotely during US business hours. There is no US office; clients are served online across the United States.
+
+## Services
+- [Services overview](https://thevasolutions.com/services/): All services in one place.
+- [Web Design & Development](https://thevasolutions.com/services/web-design-development-services/): Mobile-friendly, SEO-ready sites on WordPress, Shopify, Wix, Squarespace, GoHighLevel and Systeme.io.
+- [Virtual Assistance](https://thevasolutions.com/services/virtual-assistance-services/): Dedicated remote assistants for email, scheduling, CRM, research and customer support. Packages from $199/month.
+- [Website Maintenance](https://thevasolutions.com/services/website-maintenance-services/): Updates, security monitoring, backups and speed checks. Care plans from $99/month.
+- [SEO & Content](https://thevasolutions.com/services/seo-content-services/): On-page SEO, blog writing and keyword research.
+- [Social Media Management](https://thevasolutions.com/services/social-media-management-services/): Content creation, scheduling and management for Facebook, Instagram, LinkedIn and X.
+
+## Company
+- [About](https://thevasolutions.com/about/): W
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "Organization",
+  "name": "The VA Solutions",
+  "url": "https://thevasolutions.com",
+  "address": {
+    "@type": "PostalAddress",
+    "addressRegion": "Punjab",
+    "addressCountry": "PK"
+  },
+  "sameAs": [
+    "https://www.facebook.com/thevasolutions/",
+    "https://twitter.com/thevasolutions",
+    "https://www.instagram.com/thevasolutions/"
+  ]
+}
+```
+</details>
+
+[Full report for thevasolutions.com](https://fecto.ai/report/thevasolutions.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -1740,57 +1791,6 @@ Sitemap: https://michellejonescreative.com/sitemaps.xml
 </details>
 
 [Full report for michellejonescreative.com](https://fecto.ai/report/michellejonescreative.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [The VA Solutions](https://thevasolutions.com)
-`thevasolutions.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (6 fields) | — | link only | allowed |
-
-<details><summary>llms.txt · custom summary · 41 lines, 23 links</summary>
-
-~~~markdown
-# The VA Solutions
-> The VA Solutions is a remote web design and virtual assistant agency run from Punjab, Pakistan, serving US small businesses. The team has 12+ years of experience and has delivered 700+ websites. Services are delivered remotely during US business hours. There is no US office; clients are served online across the United States.
-
-## Services
-- [Services overview](https://thevasolutions.com/services/): All services in one place.
-- [Web Design & Development](https://thevasolutions.com/services/web-design-development-services/): Mobile-friendly, SEO-ready sites on WordPress, Shopify, Wix, Squarespace, GoHighLevel and Systeme.io.
-- [Virtual Assistance](https://thevasolutions.com/services/virtual-assistance-services/): Dedicated remote assistants for email, scheduling, CRM, research and customer support. Packages from $199/month.
-- [Website Maintenance](https://thevasolutions.com/services/website-maintenance-services/): Updates, security monitoring, backups and speed checks. Care plans from $99/month.
-- [SEO & Content](https://thevasolutions.com/services/seo-content-services/): On-page SEO, blog writing and keyword research.
-- [Social Media Management](https://thevasolutions.com/services/social-media-management-services/): Content creation, scheduling and management for Facebook, Instagram, LinkedIn and X.
-
-## Company
-- [About](https://thevasolutions.com/about/): W
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "Organization",
-  "name": "The VA Solutions",
-  "url": "https://thevasolutions.com",
-  "address": {
-    "@type": "PostalAddress",
-    "addressRegion": "Punjab",
-    "addressCountry": "PK"
-  },
-  "sameAs": [
-    "https://www.facebook.com/thevasolutions/",
-    "https://twitter.com/thevasolutions",
-    "https://www.instagram.com/thevasolutions/"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -2809,6 +2809,33 @@ Generate Design was founded by Tiffany and Paul Barth in 1998. The agency specia
 
 ---
 
+### [Career Coaching in Nashville, TN](https://www.thriveconsult.org)
+`thriveconsult.org` · Fecto score 65/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| — | ✅ Organization (4 fields) | — | ✅ Acuity | allowed |
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "http://schema.org",
+  "@type": "Organization",
+  "telephone": "615-549-5033",
+  "address": "210 25th Avenue North\nNashville, TN, 37203\nUnited States",
+  "sameAs": [
+    "https://www.pinterest.com/thriveconsulting/",
+    "http://www.linkedin.com/in/luke-delavergne-3b454511"
+  ]
+}
+```
+</details>
+
+[Full report for thriveconsult.org](https://fecto.ai/report/thriveconsult.org?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [The Lyon Brand](https://www.thelyonbrand.com)
 `thelyonbrand.com` · Fecto score 65/100
 
@@ -2920,33 +2947,6 @@ Generated by Yoast SEO v29.0, this is an llms.txt file, meant for consumption by
 - **ReadAction** → `https://www.localmighty.com/`
 
 [Full report for localmighty.com](https://fecto.ai/report/localmighty.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Career Coaching in Nashville, TN](https://www.thriveconsult.org)
-`thriveconsult.org`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| — | ✅ Organization (4 fields) | — | ✅ Acuity | allowed |
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "http://schema.org",
-  "@type": "Organization",
-  "telephone": "615-549-5033",
-  "address": "210 25th Avenue North\nNashville, TN, 37203\nUnited States",
-  "sameAs": [
-    "https://www.pinterest.com/thriveconsulting/",
-    "http://www.linkedin.com/in/luke-delavergne-3b454511"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
