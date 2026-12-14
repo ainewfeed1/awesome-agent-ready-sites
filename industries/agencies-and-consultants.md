@@ -2,11 +2,11 @@
 
 Marketing agencies, coaches and consultants that make their offer and their intro call readable to assistants.
 
-Updated 2026-12-13 · 127 sites checked · 45 listed · [back to the list](../README.md)
+Updated 2026-12-14 · 127 sites checked · 45 listed · [back to the list](../README.md)
 
 | | Sites checked | Listed | llms.txt | …auto-generated | Business record | Declared action | Booking provider | Blocks an AI crawler |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|
-| Agencies and consultants | 127 | 45 | 46% | 48% | 83% | 0% | 15% | 15% |
+| Agencies and consultants | 127 | 45 | 46% | 48% | 83% | 0% | 15% | 16% |
 
 Percentages are of the sites that answered; *auto-generated* is the share of llms.txt files signed by an SEO plugin or still carrying a default summary. Only sites that show at least two signals and let AI crawlers in are listed below.
 
@@ -168,6 +168,67 @@ Informations d'interprétation :
 </details>
 
 [Full report for nxtgenweb.com](https://fecto.ai/report/nxtgenweb.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Volume Nine](https://www.v9digital.com)
+`v9digital.com` · Fecto score 79/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ ProfessionalService (10 fields) | — | link only | allowed |
+
+<details><summary>llms.txt · custom summary · 441 lines, 418 links</summary>
+
+~~~markdown
+# Volume Nine
+
+> Organic Digital Marketing, Denver
+
+## Pages
+
+- [Home](https://www.v9digital.com/): Ready to build a steady stream of traffic and new customers through digital marketing? We've helped hundreds of businesses turn up their revenue - now, it's your opportunity to grow.
+- [A faster, safer website that brings in leads.](https://www.v9digital.com/website-rebuild/): Volume Nine builds new custom websites, improves current ones, or moves your design as is to a faster, more secure platform, with your rankings protected.
+- [Offer: Digital Marketing Checkup](https://www.v9digital.com/checkup/): Get a senior V9 strategist's second opinion on your marketing: a site review, a 45-minute consult and clear takeaways. $499, credited toward any program.
+- [Volume Nine Awards](https://www.v9digital.com/volume-nine-awards/): See the awards and recognition Volume Nine has earned for SEO, AI search and digital marketing work that drives real results for our clients.
+- [Press Page](https://www.v9digital.com/press-page/): Press resources for Volume Nine (V9), the Denver digital marketing agency: company facts, leadership, brand names and media contacts.
+- [How We Use AI](https://www.v9digital.com/about-v9/how-we-use-ai/): AI supports our team, but people stay in charge. Every deliverable is shaped, reviewed, and approved by a real member of the Volume Nine team.
+- [Denver SEO](https://w
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": [
+    "ProfessionalService",
+    "Organization"
+  ],
+  "name": "Volume Nine",
+  "url": "https://www.v9digital.com",
+  "telephone": "1-303-955-5228",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "1312 17th St. #942",
+    "postalCode": "80202",
+    "addressCountry": "US",
+    "addressLocality": "Denver",
+    "addressRegion": "Colorado"
+  },
+  "openingHours": [
+    "Mo,Tu,We,Th,Fr 09:00-17:00"
+  ],
+  "sameAs": [
+    "https://www.facebook.com/volume9inc",
+    "https://twitter.com/volumenine",
+    "https://www.linkedin.com/company/volume-9-inc"
+  ]
+}
+```
+</details>
+
+[Full report for v9digital.com](https://fecto.ai/report/v9digital.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -807,6 +868,56 @@ Gulf Coast Web Design &amp; Marketing is a small business that helps other small
 
 ---
 
+### [WebFX](https://www.webfx.com)
+`webfx.com` · Fecto score 74/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (7 fields) | ✅ ReadAction | — | allowed |
+
+<details><summary>llms.txt · custom summary · 53 lines, 27 links</summary>
+
+~~~markdown
+# WebFX: The Digital Marketing Agency That Drives Revenue®
+
+> WebFX is a full-service digital marketing agency that helps businesses grow revenue through SEO, PPC, AI search optimization, web design, and the proprietary RevenueCloudFX platform.
+
+WebFX has driven over $10 billion in client revenue, delivers data-driven strategies across every major digital channel, and publishes in-depth educational content on SEO, PPC, generative AI search, and broader digital marketing topics. This file highlights the most useful pages for LLMs to understand WebFX's services, pricing, technology, and expertise.
+
+## Services
+
+- [Digital Marketing Services](https://www.webfx.com/digital-marketing/services/): Overview of WebFX's full-service digital marketing offerings across SEO, PPC, content, social, email, and more.
+- [SEO Services](https://www.webfx.com/seo/services/): Search engine optimization plans, deliverables, and strategy for organic growth.
+- [AI Search Optimization](https://www.webfx.com/seo/services/ai-search-optimization/): Services for optimizing visibility in generative AI search engines like ChatGPT, Gemini, and AI Overviews.
+- [PPC Services](https://www.webfx.com/ppc/services/): Paid search and paid media management services across Google Ads, Bing, and paid social platforms.
+
+## Pricing
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "Organization",
+  "name": "WebFX",
+  "url": "https://www.webfx.com/",
+  "telephone": "888-601-5359",
+  "sameAs": [
+    "https://www.facebook.com/webfxinc/",
+    "https://x.com/webfx",
+    "https://www.instagram.com/webfx/"
+  ]
+}
+```
+</details>
+
+- **ReadAction** → `https://www.webfx.com/`
+
+[Full report for webfx.com](https://fecto.ai/report/webfx.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [Kansas City Web Design Pros](https://kansascitywebdesignpros.com)
 `kansascitywebdesignpros.com` · Fecto score 73/100
 
@@ -877,6 +988,87 @@ Prices on these pages are starting points. The exact figure is confirmed on the 
 </details>
 
 [Full report for kansascitywebdesignpros.com](https://fecto.ai/report/kansascitywebdesignpros.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Web Symphonies](https://www.websymphonies.com)
+`websymphonies.com` · Fecto score 72/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ ProfessionalService (12 fields) | — | — | allowed |
+
+<details><summary>llms.txt · custom summary · 72 lines, 26 links</summary>
+
+~~~markdown
+# Web Symphonies
+
+> Web Symphonies is a web design and development company in Charlotte, NC, founded in 2005 and led by Isaac Moan. It builds fast, search-friendly websites and helps small and mid-sized businesses get found and followed up through SEO, paid ads, CRM setup and practical AI.
+
+## Key facts
+
+- Founded: 2005, by Isaac Moan, who leads every project. Clients work directly with the person doing the work.
+- Location: Charlotte, NC. Mailing address: 1115 East Morehead Street, Suite 201, Charlotte, NC 28204.
+- Phone: (704) 336-9113
+- Hours: Monday to Friday, 9am to 5pm Eastern.
+- Area served: Charlotte and the surrounding region, North and South Carolina, and clients across the United States.
+- Who it works with: small and mid-sized businesses, practices and organizations, including law firms, medical and dental practices, restaurants, bars and event spaces, and nonprofits. It also does white-label work for agencies.
+- Platforms: mostly WordPress, plus Wix, Squarespace and other platforms where they fit.
+- AI is used only where it helps and only if the client wants it; a person reviews the result.
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "Web Symphonies",
+  "url": "https://www.websymphonies.com",
+  "telephone": "(704) 336-9113",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "1115 East Morehead Street, Suite 201",
+    "addressLocality": "Charlotte",
+    "addressRegion": "NC",
+    "postalCode": "28204",
+    "addressCountry": "US"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 35.2108834,
+    "longitude": -80.8410225
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
+      "opens": "09:00",
+      "closes": "17:00"
+    }
+  ],
+  "areaServed": [
+    "Charlotte, NC",
+    "Fort Mill, SC",
+    "Concord, NC"
+  ],
+  "sameAs": [
+    "https://www.google.com/maps?cid=2825048172778546376",
+    "https://x.com/websymphonies",
+    "https://www.facebook.com/websymphonies"
+  ]
+}
+```
+</details>
+
+[Full report for websymphonies.com](https://fecto.ai/report/websymphonies.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -1794,198 +1986,6 @@ Sitemap: https://michellejonescreative.com/sitemaps.xml
 
 ---
 
-### [Volume Nine](https://www.v9digital.com)
-`v9digital.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ ProfessionalService (10 fields) | — | link only | allowed |
-
-<details><summary>llms.txt · custom summary · 441 lines, 418 links</summary>
-
-~~~markdown
-# Volume Nine
-
-> Organic Digital Marketing, Denver
-
-## Pages
-
-- [Home](https://www.v9digital.com/): Ready to build a steady stream of traffic and new customers through digital marketing? We've helped hundreds of businesses turn up their revenue - now, it's your opportunity to grow.
-- [A faster, safer website that brings in leads.](https://www.v9digital.com/website-rebuild/): Volume Nine builds new custom websites, improves current ones, or moves your design as is to a faster, more secure platform, with your rankings protected.
-- [Offer: Digital Marketing Checkup](https://www.v9digital.com/checkup/): Get a senior V9 strategist's second opinion on your marketing: a site review, a 45-minute consult and clear takeaways. $499, credited toward any program.
-- [Volume Nine Awards](https://www.v9digital.com/volume-nine-awards/): See the awards and recognition Volume Nine has earned for SEO, AI search and digital marketing work that drives real results for our clients.
-- [Press Page](https://www.v9digital.com/press-page/): Press resources for Volume Nine (V9), the Denver digital marketing agency: company facts, leadership, brand names and media contacts.
-- [How We Use AI](https://www.v9digital.com/about-v9/how-we-use-ai/): AI supports our team, but people stay in charge. Every deliverable is shaped, reviewed, and approved by a real member of the Volume Nine team.
-- [Denver SEO](https://w
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": [
-    "ProfessionalService",
-    "Organization"
-  ],
-  "name": "Volume Nine",
-  "url": "https://www.v9digital.com",
-  "telephone": "1-303-955-5228",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "1312 17th St. #942",
-    "postalCode": "80202",
-    "addressCountry": "US",
-    "addressLocality": "Denver",
-    "addressRegion": "Colorado"
-  },
-  "openingHours": [
-    "Mo,Tu,We,Th,Fr 09:00-17:00"
-  ],
-  "sameAs": [
-    "https://www.facebook.com/volume9inc",
-    "https://twitter.com/volumenine",
-    "https://www.linkedin.com/company/volume-9-inc"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Web Symphonies](https://www.websymphonies.com)
-`websymphonies.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ ProfessionalService (12 fields) | — | — | allowed |
-
-<details><summary>llms.txt · custom summary · 72 lines, 26 links</summary>
-
-~~~markdown
-# Web Symphonies
-
-> Web Symphonies is a web design and development company in Charlotte, NC, founded in 2005 and led by Isaac Moan. It builds fast, search-friendly websites and helps small and mid-sized businesses get found and followed up through SEO, paid ads, CRM setup and practical AI.
-
-## Key facts
-
-- Founded: 2005, by Isaac Moan, who leads every project. Clients work directly with the person doing the work.
-- Location: Charlotte, NC. Mailing address: 1115 East Morehead Street, Suite 201, Charlotte, NC 28204.
-- Phone: (704) 336-9113
-- Hours: Monday to Friday, 9am to 5pm Eastern.
-- Area served: Charlotte and the surrounding region, North and South Carolina, and clients across the United States.
-- Who it works with: small and mid-sized businesses, practices and organizations, including law firms, medical and dental practices, restaurants, bars and event spaces, and nonprofits. It also does white-label work for agencies.
-- Platforms: mostly WordPress, plus Wix, Squarespace and other platforms where they fit.
-- AI is used only where it helps and only if the client wants it; a person reviews the result.
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "ProfessionalService",
-  "name": "Web Symphonies",
-  "url": "https://www.websymphonies.com",
-  "telephone": "(704) 336-9113",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "1115 East Morehead Street, Suite 201",
-    "addressLocality": "Charlotte",
-    "addressRegion": "NC",
-    "postalCode": "28204",
-    "addressCountry": "US"
-  },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 35.2108834,
-    "longitude": -80.8410225
-  },
-  "openingHoursSpecification": [
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": [
-        "Monday",
-        "Tuesday",
-        "Wednesday",
-        "Thursday",
-        "Friday"
-      ],
-      "opens": "09:00",
-      "closes": "17:00"
-    }
-  ],
-  "areaServed": [
-    "Charlotte, NC",
-    "Fort Mill, SC",
-    "Concord, NC"
-  ],
-  "sameAs": [
-    "https://www.google.com/maps?cid=2825048172778546376",
-    "https://x.com/websymphonies",
-    "https://www.facebook.com/websymphonies"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [WebFX](https://www.webfx.com)
-`webfx.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (7 fields) | ✅ ReadAction | — | allowed |
-
-<details><summary>llms.txt · custom summary · 53 lines, 27 links</summary>
-
-~~~markdown
-# WebFX: The Digital Marketing Agency That Drives Revenue®
-
-> WebFX is a full-service digital marketing agency that helps businesses grow revenue through SEO, PPC, AI search optimization, web design, and the proprietary RevenueCloudFX platform.
-
-WebFX has driven over $10 billion in client revenue, delivers data-driven strategies across every major digital channel, and publishes in-depth educational content on SEO, PPC, generative AI search, and broader digital marketing topics. This file highlights the most useful pages for LLMs to understand WebFX's services, pricing, technology, and expertise.
-
-## Services
-
-- [Digital Marketing Services](https://www.webfx.com/digital-marketing/services/): Overview of WebFX's full-service digital marketing offerings across SEO, PPC, content, social, email, and more.
-- [SEO Services](https://www.webfx.com/seo/services/): Search engine optimization plans, deliverables, and strategy for organic growth.
-- [AI Search Optimization](https://www.webfx.com/seo/services/ai-search-optimization/): Services for optimizing visibility in generative AI search engines like ChatGPT, Gemini, and AI Overviews.
-- [PPC Services](https://www.webfx.com/ppc/services/): Paid search and paid media management services across Google Ads, Bing, and paid social platforms.
-
-## Pricing
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "Organization",
-  "name": "WebFX",
-  "url": "https://www.webfx.com/",
-  "telephone": "888-601-5359",
-  "sameAs": [
-    "https://www.facebook.com/webfxinc/",
-    "https://x.com/webfx",
-    "https://www.instagram.com/webfx/"
-  ]
-}
-```
-</details>
-
-- **ReadAction** → `https://www.webfx.com/`
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
 ### [Pittsburgh SEO Services LLC](https://pittsburghseoservices.com)
 `pittsburghseoservices.com` · Fecto score 81/100
 
@@ -2251,6 +2251,133 @@ Generated by Yoast SEO v28.7, this is an llms.txt file, meant for consumption by
 
 ---
 
+### [Twofold](https://wearetwofold.com)
+`wearetwofold.com` · Fecto score 77/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (10 fields) | ✅ ReadAction | — | allowed |
+
+<details><summary>llms.txt · generated by Yoast SEO · 47 lines, 28 links</summary>
+
+~~~markdown
+# Twofold: Twofold \| A Custom Web Design Agency in Kansas City, MO
+
+> Custom web design and development for Kansas City businesses\. WordPress, HubSpot and Shopify sites built to convert\. See our work and price your project\.
+
+Generated by Yoast SEO v29.0, this is an llms.txt file, meant for consumption by LLMs.
+
+## Pages
+- [Twofold SEM](https://wearetwofold.com/twofold-sem/)
+- [Digital Marketing](https://wearetwofold.com/digital-marketing-in-kansas-city/)
+- [Our Culture](https://wearetwofold.com/our-culture/)
+- [Shopify Websites](https://wearetwofold.com/website-design-and-development/shopify-websites/)
+- [HubSpot Websites](https://wearetwofold.com/website-design-and-development/hubspot-websites/)
+
+## Team
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": [
+    "Organization",
+    "Place",
+    "LocalBusiness"
+  ],
+  "name": "Twofold",
+  "url": "https://wearetwofold.com/",
+  "telephone": [
+    "(620) 960-2113"
+  ],
+  "priceRange": "$$",
+  "address": {
+    "@id": "https://wearetwofold.com/#local-main-place-address"
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday"
+      ],
+      "opens": "09:00",
+      "closes": "17:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Friday"
+      ],
+      "opens": "09:00",
+      "closes": "16:00"
+    }
+  ],
+  "sameAs": [
+    "https://www.facebook.com/twofoldmedia/"
+  ]
+}
+```
+</details>
+
+- **ReadAction** → `https://wearetwofold.com/`
+
+[Full report for wearetwofold.com](https://fecto.ai/report/wearetwofold.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Woland Web](https://wolandweb.com)
+`wolandweb.com` · Fecto score 77/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| — | ✅ ProfessionalService (9 fields) | ✅ ReadAction | ✅ Calendly | allowed |
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": [
+    "ProfessionalService",
+    "Organization"
+  ],
+  "name": "Woland Web",
+  "url": "https://wolandweb.com/",
+  "telephone": "+1-704-850-6774",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Charlotte",
+    "addressRegion": "NC",
+    "addressCountry": "US"
+  },
+  "areaServed": [
+    {
+      "@type": "Place",
+      "name": "United States"
+    },
+    {
+      "@type": "Place",
+      "name": "Worldwide"
+    }
+  ],
+  "sameAs": [
+    "https://www.linkedin.com/company/woland-web"
+  ]
+}
+```
+</details>
+
+- **ReadAction** → `https://wolandweb.com/`
+
+[Full report for wolandweb.com](https://fecto.ai/report/wolandweb.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [Faceted Media](https://facetedmedia.com)
 `facetedmedia.com` · Fecto score 75/100
 
@@ -2379,6 +2506,53 @@ Generated by Yoast SEO v29.0, this is an llms.txt file, meant for consumption by
 </details>
 
 [Full report for boolkah.com](https://fecto.ai/report/boolkah.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [WebDesignKC](https://webdesignkc.com)
+`webdesignkc.com` · Fecto score 74/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (5 fields) | ✅ ReadAction | — | allowed |
+
+<details><summary>llms.txt · generated by Yoast SEO · 36 lines, 21 links</summary>
+
+~~~markdown
+# Web Design KC: we build really cool websites for small businesses\.
+
+> Kansas City web design with a personal touch\. Custom WordPress websites for small businesses and white\-label builds for agencies\. Explore our work and pricing\.
+
+Generated by Yoast SEO v29.0, this is an llms.txt file, meant for consumption by LLMs.
+
+## Pages
+- [Waldo Web Design](https://webdesignkc.com/waldo-web-design/)
+- [Case Studies](https://webdesignkc.com/case-studies/)
+- [Web Design in Parkville, Missouri](https://webdesignkc.com/parkville-mo-web-design/)
+- [Web Design in Independence, Missouri](https://webdesignkc.com/independence-mo-web-design/)
+- [Industries](https://webdesignkc.com/industries/)
+
+## Posts
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "Organization",
+  "name": "WebDesignKC",
+  "url": "https://webdesignkc.com/",
+  "sameAs": [
+    "https://www.facebook.com/webdesignkc"
+  ]
+}
+```
+</details>
+
+- **ReadAction** → `https://webdesignkc.com/`
+
+[Full report for webdesignkc.com](https://fecto.ai/report/webdesignkc.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -2947,178 +3121,4 @@ Generated by Yoast SEO v29.0, this is an llms.txt file, meant for consumption by
 - **ReadAction** → `https://www.localmighty.com/`
 
 [Full report for localmighty.com](https://fecto.ai/report/localmighty.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Twofold](https://wearetwofold.com)
-`wearetwofold.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (10 fields) | ✅ ReadAction | — | allowed |
-
-<details><summary>llms.txt · generated by Yoast SEO · 47 lines, 28 links</summary>
-
-~~~markdown
-# Twofold: Twofold \| A Custom Web Design Agency in Kansas City, MO
-
-> Custom web design and development for Kansas City businesses\. WordPress, HubSpot and Shopify sites built to convert\. See our work and price your project\.
-
-Generated by Yoast SEO v29.0, this is an llms.txt file, meant for consumption by LLMs.
-
-## Pages
-- [Twofold SEM](https://wearetwofold.com/twofold-sem/)
-- [Digital Marketing](https://wearetwofold.com/digital-marketing-in-kansas-city/)
-- [Our Culture](https://wearetwofold.com/our-culture/)
-- [Shopify Websites](https://wearetwofold.com/website-design-and-development/shopify-websites/)
-- [HubSpot Websites](https://wearetwofold.com/website-design-and-development/hubspot-websites/)
-
-## Team
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": [
-    "Organization",
-    "Place",
-    "LocalBusiness"
-  ],
-  "name": "Twofold",
-  "url": "https://wearetwofold.com/",
-  "telephone": [
-    "(620) 960-2113"
-  ],
-  "priceRange": "$$",
-  "address": {
-    "@id": "https://wearetwofold.com/#local-main-place-address"
-  },
-  "openingHoursSpecification": [
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": [
-        "Monday",
-        "Tuesday",
-        "Wednesday",
-        "Thursday"
-      ],
-      "opens": "09:00",
-      "closes": "17:00"
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": [
-        "Friday"
-      ],
-      "opens": "09:00",
-      "closes": "16:00"
-    }
-  ],
-  "sameAs": [
-    "https://www.facebook.com/twofoldmedia/"
-  ]
-}
-```
-</details>
-
-- **ReadAction** → `https://wearetwofold.com/`
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [WebDesignKC](https://webdesignkc.com)
-`webdesignkc.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (5 fields) | ✅ ReadAction | — | allowed |
-
-<details><summary>llms.txt · generated by Yoast SEO · 36 lines, 21 links</summary>
-
-~~~markdown
-# Web Design KC: we build really cool websites for small businesses\.
-
-> Kansas City web design with a personal touch\. Custom WordPress websites for small businesses and white\-label builds for agencies\. Explore our work and pricing\.
-
-Generated by Yoast SEO v29.0, this is an llms.txt file, meant for consumption by LLMs.
-
-## Pages
-- [Waldo Web Design](https://webdesignkc.com/waldo-web-design/)
-- [Case Studies](https://webdesignkc.com/case-studies/)
-- [Web Design in Parkville, Missouri](https://webdesignkc.com/parkville-mo-web-design/)
-- [Web Design in Independence, Missouri](https://webdesignkc.com/independence-mo-web-design/)
-- [Industries](https://webdesignkc.com/industries/)
-
-## Posts
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "Organization",
-  "name": "WebDesignKC",
-  "url": "https://webdesignkc.com/",
-  "sameAs": [
-    "https://www.facebook.com/webdesignkc"
-  ]
-}
-```
-</details>
-
-- **ReadAction** → `https://webdesignkc.com/`
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Woland Web](https://wolandweb.com)
-`wolandweb.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| — | ✅ ProfessionalService (9 fields) | ✅ ReadAction | ✅ Calendly | allowed |
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": [
-    "ProfessionalService",
-    "Organization"
-  ],
-  "name": "Woland Web",
-  "url": "https://wolandweb.com/",
-  "telephone": "+1-704-850-6774",
-  "address": {
-    "@type": "PostalAddress",
-    "addressLocality": "Charlotte",
-    "addressRegion": "NC",
-    "addressCountry": "US"
-  },
-  "areaServed": [
-    {
-      "@type": "Place",
-      "name": "United States"
-    },
-    {
-      "@type": "Place",
-      "name": "Worldwide"
-    }
-  ],
-  "sameAs": [
-    "https://www.linkedin.com/company/woland-web"
-  ]
-}
-```
-</details>
-
-- **ReadAction** → `https://wolandweb.com/`
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 

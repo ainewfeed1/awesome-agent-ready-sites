@@ -4,7 +4,7 @@ Real websites that AI assistants can read, understand and act on, sorted by indu
 
 A bot re-checks the list every day, so entries come and go as sites change.
 
-**Updated 2026-12-13 · 1113 sites checked · 409 listed**
+**Updated 2026-12-14 · 1113 sites checked · 409 listed**
 
 People now ask ChatGPT, Claude, Gemini and Perplexity to find a dentist, a lawyer or a plumber, and more and more often to book one. The assistant can only recommend what it can read, and can only book what it can find a way to book. Most advice on this is abstract. This list is the concrete version: what the sites that get it right actually publish.
 
@@ -26,14 +26,14 @@ A site is listed when it lets AI crawlers in and shows at least two of the first
 
 | | Sites checked | Listed | llms.txt | …auto-generated | Business record | Declared action | Booking provider | Blocks an AI crawler |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|
-| [Dental](industries/dental.md) | 137 | 37 | 33% | 47% | 80% | 4% | 14% | 17% |
+| [Dental](industries/dental.md) | 137 | 37 | 34% | 47% | 80% | 4% | 14% | 17% |
 | [Legal](industries/legal.md) | 52 | 20 | 47% | 52% | 82% | 0% | 4% | 9% |
 | [Home services](industries/home-services.md) | 54 | 29 | 51% | 42% | 72% | 2% | 38% | 6% |
 | [Health and wellness](industries/health-and-wellness.md) | 139 | 36 | 33% | 39% | 70% | 2% | 6% | 10% |
 | [Restaurants and hospitality](industries/restaurants-and-hospitality.md) | 52 | 15 | 11% | 0% | 50% | 13% | 45% | 5% |
-| [Agencies and consultants](industries/agencies-and-consultants.md) | 127 | 45 | 46% | 48% | 83% | 0% | 15% | 15% |
+| [Agencies and consultants](industries/agencies-and-consultants.md) | 127 | 45 | 46% | 48% | 83% | 0% | 15% | 16% |
 | [SaaS and developer tools](industries/saas-and-dev-tools.md) | 552 | 227 | 71% | 19% | 56% | 2% | 8% | 6% |
-| **All** | 1113 | 409 | 54% | 28% | 65% | 2% | 12% | 9% |
+| **All** | 1113 | 409 | 55% | 28% | 65% | 2% | 12% | 9% |
 
 These are the sites in [`data/candidates`](data/candidates), not a random sample. Dental and agency sites are mostly independent businesses in mid-size US cities; SaaS sites come largely from an llms.txt directory, so their llms.txt share runs high. *Auto-generated* is the share of llms.txt files signed by an SEO plugin (Rank Math, Yoast, AIOSEO) or still carrying a default summary.
 
@@ -42,17 +42,17 @@ These are the sites in [`data/candidates`](data/candidates), not a random sample
 | Site | Industry | llms.txt | Business record | Declared action | Booking path |
 |---|---|:-:|:-:|:-:|:-:|
 | [Capital Dental](industries/dental.md#capital-dental) | Dental | ✅ | ✅ | ✅ | Flex Dental |
+| [Sky Heating, AC, Plumbing & Electrical](industries/home-services.md#sky-heating-ac-plumbing--electrical) | Home services | ✅ | ✅ | — | ServiceTitan |
 | [Horizon](industries/home-services.md#horizon) | Home services | ✅ | ✅ | — | ServiceTitan |
 | [Sheyenne Dental](industries/dental.md#sheyenne-dental) | Dental | ✅ | ✅ | ✅ | — |
 | [Parkway Dental](industries/dental.md#parkway-dental) | Dental | ✅ | ✅ | — | NexHealth |
 | [Bowers & Oki Family Dentistry](industries/dental.md#bowers--oki-family-dentistry) | Dental | ✅ | ✅ | — | Flex Dental |
+| [The Porter Hotel](industries/restaurants-and-hospitality.md#the-porter-hotel) | Restaurants and hospitality | ✅ | ✅ | ✅ | — |
+| [Through Therapy Collective](industries/health-and-wellness.md#through-therapy-collective) | Health and wellness | ✅ | ✅ | ✅ | — |
 | [Lindgren Dental](industries/dental.md#lindgren-dental) | Dental | ✅ | ✅ | — | Flex Dental |
 | [7 Gold Agency](industries/agencies-and-consultants.md#7-gold-agency) | Agencies and consultants | ✅ | ✅ | — | Calendly |
 | [James Dental](industries/dental.md#james-dental) | Dental | ✅ | ✅ | ✅ | — |
-| [Sky Heating, AC, Plumbing & Electrical](industries/home-services.md#sky-heating-ac-plumbing--electrical) | Home services | ✅ | ✅ | — | ServiceTitan |
-| [The Porter Hotel](industries/restaurants-and-hospitality.md#the-porter-hotel) | Restaurants and hospitality | ✅ | ✅ | ✅ | — |
-| [Through Therapy Collective](industries/health-and-wellness.md#through-therapy-collective) | Health and wellness | ✅ | ✅ | ✅ | — |
-| [Brothers Plumbing, Heating, &amp; Electric](industries/home-services.md#brothers-plumbing-heating-amp-electric) | Home services | ✅ | ✅ | — | ServiceTitan |
+| [Utah Personal Injury Lawyer](industries/legal.md#utah-personal-injury-lawyer) | Legal | ✅ | ✅ | — | — |
 
 ## Newly listed
 

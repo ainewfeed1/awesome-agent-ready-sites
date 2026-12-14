@@ -2,7 +2,7 @@
 
 Software companies with llms.txt files and clean structured data. Most of the real llms.txt examples live here.
 
-Updated 2026-12-13 · 552 sites checked · 227 listed · [back to the list](../README.md)
+Updated 2026-12-14 · 552 sites checked · 227 listed · [back to the list](../README.md)
 
 | | Sites checked | Listed | llms.txt | …auto-generated | Business record | Declared action | Booking provider | Blocks an AI crawler |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|
@@ -644,6 +644,62 @@ Framework URLs are case-sensitive on the canonical path (`/docs/frameworks/Nextj
     "https://twitter.com/CosmicJS",
     "https://www.linkedin.com/company/cosmicjs",
     "https://www.youtube.com/CosmicJS"
+  ]
+}
+```
+</details>
+
+[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Dub](https://dub.co)
+`dub.co`
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (9 fields) | — | ✅ Cal.com | allowed |
+
+<details><summary>llms.txt · custom summary · 93 lines, 53 links</summary>
+
+~~~markdown
+# Dub
+
+> Dub is a link attribution platform that helps teams understand which links, campaigns, and partners drive revenue.
+
+- Dub Links lets teams create branded short links and QR codes, send visitors to different destinations by device or location, and A/B test destinations.
+- Dub Analytics connects link clicks to signups and sales so teams can see which campaigns bring in paying customers.
+- Dub Partners helps teams run affiliate, creator, and customer referral programs, track what each partner earns, and pay commissions.
+
+How to read this index:
+
+- Append `.md` to any docs or help center URL to get the page as markdown, for example `https://dub.co/docs/quickstart/server.md`. The links below already point to the markdown versions.
+- Each section lists the main entry points. The full list of docs and help pages is at https://dub.co/docs/llms.txt, and all docs in one file are at https://dub.co/docs/llms-full.txt.
+- The Dub API uses workspace API keys. The Dub Partner API is a separate API for partners, with partner API keys. Pick the one that matches who is calling.
+
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Dub",
+  "url": "https://dub.co",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "2261 Market Street STE 5906",
+    "addressLocality": "San Francisco",
+    "addressCountry": "US",
+    "addressRegion": "CA",
+    "postalCode": "94114"
+  },
+  "sameAs": [
+    "https://github.com/dubinc/dub",
+    "https://x.com/dubdotco",
+    "https://www.linkedin.com/company/dubinc"
   ]
 }
 ```
@@ -1608,147 +1664,8 @@ Company:
 
 ---
 
-### [Abstract](https://www.abstractapi.com)
-`abstractapi.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (7 fields) | — | — | allowed |
-
-<details><summary>llms.txt · custom summary · 758 lines, 729 links</summary>
-
-~~~markdown
-# Abstract API
-
-> Abstract provides powerful, developer-friendly APIs for data validation, enrichment, and security. Our suite includes Email Validation, IP Geolocation, IP Intelligence, Phone Validation, Company Enrichment, and more, trusted by thousands of developers and businesses worldwide.
-
-Abstract API helps developers and businesses validate user data, detect fraud, enrich customer profiles, and automate workflows through simple REST APIs with generous free tiers.
-
-Last updated: 2026-08-19
-
-## Main Pages
-
-- [Abstract: Email, Phone & IP Verification](https://www.abstractapi.com/): Verify emails, phone numbers and IPs, block fraud and bots, and enrich your data with Abstract. Trusted by 10,000+ developers and teams.
-- [About | Abstract](https://www.abstractapi.com/about): Abstract helps teams verify emails, phone numbers and IPs, stop fraud, and enrich their data. Trusted by 10,000+ developers and teams.
-- [Affiliate program - Become an affiliate](https://www.abstractapi.com/affiliate-program): Join Abstract's affiliate program and earn an average of $500 per month in commission.
-- [Contact us | Reduce Risk with Abstract API](https://www.abstractapi.com/contact-us): Schedule a call with Abstract API’s sales team to learn how our risk and validation APIs can help you reduce fraud, verify users, and protect your business.
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "Organization",
-  "name": "Abstract",
-  "url": "https://www.abstractapi.com/",
-  "sameAs": [
-    "https://www.linkedin.com/company/abstractapi",
-    "https://github.com/abstractapi",
-    "https://twitter.com/abstractapi"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [ACRCloud](https://www.acrcloud.com)
-`acrcloud.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (5 fields) | — | — | allowed |
-
-<details><summary>llms.txt · custom summary · 66 lines, 55 links</summary>
-
-~~~markdown
-# ACRCloud
-
-> ACRCloud provides audio recognition APIs for music recognition, broadcast monitoring, copyright compliance, music metadata, and second-screen experiences. The music recognition service uses a reference database of more than 150 million tracks, constantly updated, with ISRC, UPC and streaming links in the results; 70,000+ radio and TV stations are already indexed for broadcast monitoring. Teams work with APIs, SDKs and a console, with a 14-day free trial and no credit card required.
-
-Most links point to Markdown versions of the pages, generated from the HTML pages at the same path, which are canonical; pages without a Markdown version are linked directly.
-
-## Solutions
-
-- [Music Recognition](https://www.acrcloud.com/music-recognition/index.md): The New Standard for Music Recognition.
-- [Audio Fingerprinting](https://www.acrcloud.com/audio-fingerprinting/index.md): Recognize songs, ads and broadcast content from a short audio sample, across files, live streams and radio and TV, with an API built for production scale.
-- [Music Metadata](https://www.acrcloud.com/music-metadata/index.md): Search across global DSPs and get rich composition data in one request.
-- [AI Music Detection API](https://www.acrcloud.com/ai-music-detection-api/index.md): Check uploads and whole catalogues for AI-generated music. Each track gets a verdict, an AI probability and separate results fo
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "Organization",
-  "name": "ACRCloud",
-  "url": "https://www.acrcloud.com/",
-  "sameAs": [
-    "https://www.linkedin.com/company/acrcloud/",
-    "https://github.com/acrcloud/",
-    "https://twitter.com/acrcloud"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Activepieces](https://www.activepieces.com)
-`activepieces.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (5 fields) | — | — | allowed |
-
-<details><summary>llms.txt · custom summary · 118 lines, 84 links</summary>
-
-~~~markdown
-# Activepieces
-
-> Open-source workflow automation and AI agents. Teams build flows that connect the tools
-> they already use, with hundreds of ready-made pieces, self-hosted or on our cloud.
-
-Every page on this site is available as clean markdown: add `.md` to its URL (the home page is
-https://www.activepieces.com/index.md), or request it with `Accept: text/markdown`. Each markdown page starts
-with a YAML front matter block holding its title, description, canonical URL and update date.
-
-## Core pages
-
-- [Activepieces](https://www.activepieces.com/index.md): What Activepieces is and who builds on it.
-- [Pricing](https://www.activepieces.com/pricing.md): Plans, credits and limits. Free to start, self-hosting on every tier.
-- [AI governance](https://www.activepieces.com/ai-governance.md): Giving a whole company AI without losing control of it.
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "Organization",
-  "name": "Activepieces",
-  "url": "https://www.activepieces.com",
-  "sameAs": [
-    "https://github.com/activepieces",
-    "https://www.youtube.com/@activepiecesco",
-    "https://discord.com/invite/2jUXBKDdP8"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
 ### [Adiacent](https://www.adiacent.com)
-`adiacent.com`
+`adiacent.com` · Fecto score 71/100
 
 | llms.txt | Business record | Declared action | Booking path | AI crawlers |
 |:-:|:-:|:-:|:-:|:-:|
@@ -1792,7 +1709,146 @@ with a YAML front matter block holding its title, description, canonical URL and
 
 - **ReadAction** → `https://www.adiacent.com/`
 
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+[Full report for adiacent.com](https://fecto.ai/report/adiacent.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Abstract](https://www.abstractapi.com)
+`abstractapi.com` · Fecto score 68/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (7 fields) | — | — | allowed |
+
+<details><summary>llms.txt · custom summary · 758 lines, 729 links</summary>
+
+~~~markdown
+# Abstract API
+
+> Abstract provides powerful, developer-friendly APIs for data validation, enrichment, and security. Our suite includes Email Validation, IP Geolocation, IP Intelligence, Phone Validation, Company Enrichment, and more, trusted by thousands of developers and businesses worldwide.
+
+Abstract API helps developers and businesses validate user data, detect fraud, enrich customer profiles, and automate workflows through simple REST APIs with generous free tiers.
+
+Last updated: 2026-08-19
+
+## Main Pages
+
+- [Abstract: Email, Phone & IP Verification](https://www.abstractapi.com/): Verify emails, phone numbers and IPs, block fraud and bots, and enrich your data with Abstract. Trusted by 10,000+ developers and teams.
+- [About | Abstract](https://www.abstractapi.com/about): Abstract helps teams verify emails, phone numbers and IPs, stop fraud, and enrich their data. Trusted by 10,000+ developers and teams.
+- [Affiliate program - Become an affiliate](https://www.abstractapi.com/affiliate-program): Join Abstract's affiliate program and earn an average of $500 per month in commission.
+- [Contact us | Reduce Risk with Abstract API](https://www.abstractapi.com/contact-us): Schedule a call with Abstract API’s sales team to learn how our risk and validation APIs can help you reduce fraud, verify users, and protect your business.
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "Organization",
+  "name": "Abstract",
+  "url": "https://www.abstractapi.com/",
+  "sameAs": [
+    "https://www.linkedin.com/company/abstractapi",
+    "https://github.com/abstractapi",
+    "https://twitter.com/abstractapi"
+  ]
+}
+```
+</details>
+
+[Full report for abstractapi.com](https://fecto.ai/report/abstractapi.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Activepieces](https://www.activepieces.com)
+`activepieces.com` · Fecto score 66/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (5 fields) | — | — | allowed |
+
+<details><summary>llms.txt · custom summary · 118 lines, 84 links</summary>
+
+~~~markdown
+# Activepieces
+
+> Open-source workflow automation and AI agents. Teams build flows that connect the tools
+> they already use, with hundreds of ready-made pieces, self-hosted or on our cloud.
+
+Every page on this site is available as clean markdown: add `.md` to its URL (the home page is
+https://www.activepieces.com/index.md), or request it with `Accept: text/markdown`. Each markdown page starts
+with a YAML front matter block holding its title, description, canonical URL and update date.
+
+## Core pages
+
+- [Activepieces](https://www.activepieces.com/index.md): What Activepieces is and who builds on it.
+- [Pricing](https://www.activepieces.com/pricing.md): Plans, credits and limits. Free to start, self-hosting on every tier.
+- [AI governance](https://www.activepieces.com/ai-governance.md): Giving a whole company AI without losing control of it.
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "Organization",
+  "name": "Activepieces",
+  "url": "https://www.activepieces.com",
+  "sameAs": [
+    "https://github.com/activepieces",
+    "https://www.youtube.com/@activepiecesco",
+    "https://discord.com/invite/2jUXBKDdP8"
+  ]
+}
+```
+</details>
+
+[Full report for activepieces.com](https://fecto.ai/report/activepieces.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [ACRCloud](https://www.acrcloud.com)
+`acrcloud.com` · Fecto score 63/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (5 fields) | — | — | allowed |
+
+<details><summary>llms.txt · custom summary · 66 lines, 55 links</summary>
+
+~~~markdown
+# ACRCloud
+
+> ACRCloud provides audio recognition APIs for music recognition, broadcast monitoring, copyright compliance, music metadata, and second-screen experiences. The music recognition service uses a reference database of more than 150 million tracks, constantly updated, with ISRC, UPC and streaming links in the results; 70,000+ radio and TV stations are already indexed for broadcast monitoring. Teams work with APIs, SDKs and a console, with a 14-day free trial and no credit card required.
+
+Most links point to Markdown versions of the pages, generated from the HTML pages at the same path, which are canonical; pages without a Markdown version are linked directly.
+
+## Solutions
+
+- [Music Recognition](https://www.acrcloud.com/music-recognition/index.md): The New Standard for Music Recognition.
+- [Audio Fingerprinting](https://www.acrcloud.com/audio-fingerprinting/index.md): Recognize songs, ads and broadcast content from a short audio sample, across files, live streams and radio and TV, with an API built for production scale.
+- [Music Metadata](https://www.acrcloud.com/music-metadata/index.md): Search across global DSPs and get rich composition data in one request.
+- [AI Music Detection API](https://www.acrcloud.com/ai-music-detection-api/index.md): Check uploads and whole catalogues for AI-generated music. Each track gets a verdict, an AI probability and separate results fo
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "Organization",
+  "name": "ACRCloud",
+  "url": "https://www.acrcloud.com/",
+  "sameAs": [
+    "https://www.linkedin.com/company/acrcloud/",
+    "https://github.com/acrcloud/",
+    "https://twitter.com/acrcloud"
+  ]
+}
+```
+</details>
+
+[Full report for acrcloud.com](https://fecto.ai/report/acrcloud.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -4018,61 +4074,6 @@ We serve marketing leaders, business owners, and growth-focused executives (COO,
 - [Get Started with Drizzle and SingleStore in existing project](https://orm.drizzle.team/docs/get-started/singlestore-existing)
 - [Get Started with Drizzle and Neon](https://orm.drizzle.team/docs/get-started/neon-new)
 ~~~
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Dub](https://dub.co)
-`dub.co`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (9 fields) | — | ✅ Cal.com | allowed |
-
-<details><summary>llms.txt · generated by Mintlify · 289 lines, 281 links</summary>
-
-~~~markdown
-# Dub
-
-- [Introduction](https://dub.co/docs.md)
-- [How attribution works](https://dub.co/docs/concepts/attribution.md): A deep-dive into Dub's attribution infrastructure and how conversion tracking works from click → lead → sale → commission.
-- [Server-side tracking](https://dub.co/docs/quickstart/server.md): Learn how to track conversion events with Dub using server-side tracking.
-- [Client-side tracking](https://dub.co/docs/quickstart/client.md): Learn how to track sales conversion events with Dub on the client-side
-- [Swift](https://dub.co/docs/sdks/client-side-mobile/installation-guides/swift.md): How to add the Dub iOS SDK to your Swift project
-- [React Native](https://dub.co/docs/sdks/client-side-mobile/installation-guides/react-native.md): How to add the Dub React Native SDK to your React Native project
-- [Stripe](https://dub.co/docs/integrations/stripe.md): Learn how to track sale conversion events with Stripe and Dub
-- [Google Tag Manager](https://dub.co/docs/integrations/google-tag-manager.md): Learn how to track sales conversion events with Google Tag Manager and Dub
-- [Shopify](https://dub.co/docs/integrations/shopify.md): Learn how to track sale conversion events with Shopify and Dub
-- [HubSpot](https://dub.co/docs/integrations/hubspot.md): Learn how to track lead conversion events with HubSpot and Dub
-- [Segment](https://dub.co/docs/integrations/segment.md): Learn
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "Dub",
-  "url": "https://dub.co",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "2261 Market Street STE 5906",
-    "addressLocality": "San Francisco",
-    "addressCountry": "US",
-    "addressRegion": "CA",
-    "postalCode": "94114"
-  },
-  "sameAs": [
-    "https://github.com/dubinc/dub",
-    "https://x.com/dubdotco",
-    "https://www.linkedin.com/company/dubinc"
-  ]
-}
-```
 </details>
 
 [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
@@ -9026,7 +9027,7 @@ from, and separate timestamps for the product data and the stock observation.
 |:-:|:-:|:-:|:-:|:-:|
 | ✅ | ✅ Organization (7 fields) | — | — | allowed |
 
-<details><summary>llms.txt · custom summary · 82 lines, 35 links</summary>
+<details><summary>llms.txt · custom summary · 83 lines, 35 links</summary>
 
 ~~~markdown
 # Upstash

@@ -2,7 +2,7 @@
 
 HVAC, plumbing, electrical, cleaning and repair companies with service areas and online booking an agent can use.
 
-Updated 2026-12-13 · 54 sites checked · 29 listed · [back to the list](../README.md)
+Updated 2026-12-14 · 54 sites checked · 29 listed · [back to the list](../README.md)
 
 | | Sites checked | Listed | llms.txt | …auto-generated | Business record | Declared action | Booking provider | Blocks an AI crawler |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|
@@ -10,55 +10,8 @@ Updated 2026-12-13 · 54 sites checked · 29 listed · [back to the list](../REA
 
 Percentages are of the sites that answered; *auto-generated* is the share of llms.txt files signed by an SEO plugin or still carrying a default summary. Only sites that show at least two signals and let AI crawlers in are listed below.
 
-### [Horizon](https://www.horizonservices.com)
-`horizonservices.com` · Fecto score 76/100
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (6 fields) | — | ✅ ServiceTitan | allowed |
-
-<details><summary>llms.txt · custom summary · 109 lines, 86 links</summary>
-
-~~~markdown
-# Horizon Services
-
-> Full-service home services provider offering HVAC, plumbing, and electrical solutions with fast response times, transparent pricing, and strong service guarantees across Pennsylvania, Maryland, New Jersey, and Delaware.
-
-Horizon Services focuses on residential air conditioning, heating, plumbing, and electrical services with an emphasis on reliability, emergency availability, financing flexibility, and customer-first service.
-
-## Key Pages
-
-- [Home Service Booking](https://www.horizonservices.com/): Primary conversion hub for scheduling HVAC, plumbing, and electrical services.
-- [Horizon Services Service Locations](https://www.horizonservices.com/locations/): Pennsylvania, Maryland, New Jersey, and Delaware service coverage.
-- [Pennsylvania Locations](https://www.horizonservices.com/locations/pennsylvania/): HVAC, plumbing, and electrical services across Pennsylvania.
-- [Maryland Locations](https://www.horizonservices.com/locations/maryland/): HVAC, plumbing, and electrical services across Maryland.
-- [New Jersey Locations](https://www.horizonservices.com/locations/new-jersey/): HVAC, plumbing, and electrical services across New Jersey.
-- [Delaware Locations](https://www.horizonservices.com/locations/delaware/): HVAC, plumbing, and electrical services across Delaware.
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "Organization",
-  "name": "Horizon",
-  "url": "https://www.horizonservices.com",
-  "sameAs": [
-    "https://www.facebook.com/HorizonServices/",
-    "https://twitter.com/horizonservices",
-    "https://www.instagram.com/horizonservices/"
-  ]
-}
-```
-</details>
-
-[Full report for horizonservices.com](https://fecto.ai/report/horizonservices.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
 ### [Sky Heating, AC, Plumbing & Electrical](https://skyheating.com)
-`skyheating.com`
+`skyheating.com` · Fecto score 77/100
 
 | llms.txt | Business record | Declared action | Booking path | AI crawlers |
 |:-:|:-:|:-:|:-:|:-:|
@@ -119,7 +72,54 @@ Sky Heating, AC, Plumbing & Electrical has served the Portland metro, The Dalles
 ```
 </details>
 
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+[Full report for skyheating.com](https://fecto.ai/report/skyheating.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Horizon](https://www.horizonservices.com)
+`horizonservices.com` · Fecto score 76/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (6 fields) | — | ✅ ServiceTitan | allowed |
+
+<details><summary>llms.txt · custom summary · 109 lines, 86 links</summary>
+
+~~~markdown
+# Horizon Services
+
+> Full-service home services provider offering HVAC, plumbing, and electrical solutions with fast response times, transparent pricing, and strong service guarantees across Pennsylvania, Maryland, New Jersey, and Delaware.
+
+Horizon Services focuses on residential air conditioning, heating, plumbing, and electrical services with an emphasis on reliability, emergency availability, financing flexibility, and customer-first service.
+
+## Key Pages
+
+- [Home Service Booking](https://www.horizonservices.com/): Primary conversion hub for scheduling HVAC, plumbing, and electrical services.
+- [Horizon Services Service Locations](https://www.horizonservices.com/locations/): Pennsylvania, Maryland, New Jersey, and Delaware service coverage.
+- [Pennsylvania Locations](https://www.horizonservices.com/locations/pennsylvania/): HVAC, plumbing, and electrical services across Pennsylvania.
+- [Maryland Locations](https://www.horizonservices.com/locations/maryland/): HVAC, plumbing, and electrical services across Maryland.
+- [New Jersey Locations](https://www.horizonservices.com/locations/new-jersey/): HVAC, plumbing, and electrical services across New Jersey.
+- [Delaware Locations](https://www.horizonservices.com/locations/delaware/): HVAC, plumbing, and electrical services across Delaware.
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "Organization",
+  "name": "Horizon",
+  "url": "https://www.horizonservices.com",
+  "sameAs": [
+    "https://www.facebook.com/HorizonServices/",
+    "https://twitter.com/horizonservices",
+    "https://www.instagram.com/horizonservices/"
+  ]
+}
+```
+</details>
+
+[Full report for horizonservices.com](https://fecto.ai/report/horizonservices.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -1030,6 +1030,109 @@ Mr. Handyman helps homeowners and businesses with handyman services, including b
 
 ---
 
+### [Radiant Plumbing, Air Conditioning & Electrical](https://radiantplumbing.com)
+`radiantplumbing.com` · Fecto score 84/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| — | ✅ Plumber (14 fields) | — | ✅ ServiceTitan | allowed |
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": [
+    "Plumber",
+    "HVACBusiness",
+    "Electrician"
+  ],
+  "name": "Radiant Plumbing, Air Conditioning & Electrical",
+  "url": "https://radiantplumbing.com/",
+  "telephone": "(833) 656-4056",
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "901 Reinli St.",
+    "addressLocality": "Austin",
+    "addressRegion": "TX",
+    "postalCode": "78751",
+    "addressCountry": "US"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 0,
+    "longitude": 0
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
+      "opens": "00:00",
+      "closes": "23:59"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Saturday",
+        "Sunday"
+      ],
+      "opens": "00:00",
+      "closes": "23:59"
+    }
+  ],
+  "areaServed": [
+    {
+      "@type": "City",
+      "name": "Austin",
+      "containedInPlace": {
+        "@type": "AdministrativeArea",
+        "name": "TX"
+      }
+    },
+    {
+      "@type": "City",
+      "name": "Buda",
+      "containedInPlace": {
+        "@type": "AdministrativeArea",
+        "name": "TX"
+      }
+    },
+    {
+      "@type": "City",
+      "name": "Cedar Park",
+      "containedInPlace": {
+        "@type": "AdministrativeArea",
+        "name": "TX"
+      }
+    }
+  ],
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.8",
+    "reviewCount": 18341,
+    "bestRating": "5",
+    "worstRating": "1"
+  },
+  "sameAs": [
+    "https://www.facebook.com/CallRadiantSA/?ref=page_internal",
+    "https://www.instagram.com/callradiant/",
+    "https://www.youtube.com/channel/UCzF2rbAhD-3MpLMPg2RaxHQ"
+  ]
+}
+```
+</details>
+
+[Full report for radiantplumbing.com](https://fecto.ai/report/radiantplumbing.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [Blue Sky Plumbing, Heating, Cooling & Electric](https://www.blueskyplumbing.com)
 `blueskyplumbing.com` · Fecto score 78/100
 
@@ -1223,6 +1326,93 @@ Mr. Handyman helps homeowners and businesses with handyman services, including b
 </details>
 
 [Full report for getzschman.com](https://fecto.ai/report/getzschman.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Western Heating &amp; Air Conditioning](https://westernhvac.com)
+`westernhvac.com` · Fecto score 77/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| — | ✅ HVACBusiness (8 fields) | — | ✅ ServiceTitan | allowed |
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": [
+    "HVACBusiness",
+    "Organization"
+  ],
+  "name": "Western Heating &amp; Air Conditioning",
+  "url": "https://westernhvac.com/",
+  "telephone": "+1-208-319-1736",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "4980 E. Bradley Street",
+    "addressLocality": "Boise",
+    "addressRegion": "ID",
+    "postalCode": "83714",
+    "addressCountry": "United States"
+  },
+  "openingHours": [
+    "Mo,Tu,We,Th,Fr,Sa,Su 00:00-00:00"
+  ],
+  "sameAs": [
+    "https://www.facebook.com/WesternHVAC",
+    "https://twitter.com/westernhvac"
+  ]
+}
+```
+</details>
+
+[Full report for westernhvac.com](https://fecto.ai/report/westernhvac.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [NW Maids](https://nwmaids.com)
+`nwmaids.com` · Fecto score 76/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (5 fields) | — | — | allowed |
+
+<details><summary>llms.txt · generated by All in One SEO · 1158 lines, 1144 links</summary>
+
+~~~markdown
+# NW Maids House Cleaning Service
+
+NW Maids
+
+## Sitemaps
+
+- [XML Sitemap](https://nwmaids.com/sitemap.xml): Contains all public & indexable URLs for this website.
+
+## Posts
+
+- [Things To Do in Seattle - PACCAR and Boeing IMAX Theaters at Pacific Science Center](https://nwmaids.com/things-to-do-in-seattle-paccar-and-boeing-imax-theaters-at-pacific-science-center/) - PACCAR and Boeing IMAX Theaters at Pacific Science Center in Seattle WA PACCAR and Boeing IMAX Theaters at Pacific Science Center are on their way to becoming the largest screen in Washington. Built in 1962, this science center is now home to two new theaters among the most technologically advanced of its kind. With a
+- [Things To Do in Seattle - Museum of Pop Culture](https://nwmaids.com/things-to-do-in-seattle-museum-of-pop-culture/) - Museum of Pop Culture in Seattle, WA If you will be in Seattle, WA, and looking for a fun attraction, the Museum of Pop Culture is a great choice. Located near downtown Seattle, this museum has it all, from music exhibits to games that have been inspired by pop culture. This family-friendly museum will keep
+- [Things To Do in Seattle - Olympic Sculpture Park](https://nwmaids.com/things-to-do-in-seattle-olympic-sculpture-park/) - Olympic Sculpture Park The Olympic Sculpture Park in Seattle, WA, is a great place to visit with friends and family. This park has fantastic views of the wat
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "Organization",
+  "name": "NW Maids",
+  "url": "https://nwmaids.com",
+  "sameAs": [
+    "https://www.facebook.com/NwMaids/",
+    "https://twitter.com/nwmaids",
+    "https://www.instagram.com/northwestmaids/"
+  ]
+}
+```
+</details>
+
+[Full report for nwmaids.com](https://fecto.ai/report/nwmaids.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -2108,6 +2298,55 @@ Mr. Handyman helps homeowners and businesses with handyman services, including b
 
 ---
 
+### [Perfect Plumbing, Heating &amp; Air](https://perfectplumbingheatingair.com)
+`perfectplumbingheatingair.com` · Fecto score 72/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ HomeAndConstructionBusiness (8 fields) | — | — | allowed |
+
+<details><summary>llms.txt · generated by Rank Math · 194 lines, 179 links</summary>
+
+~~~markdown
+# Perfect Plumbing, Heating & Air
+
+## Sitemaps
+- [XML Sitemap](https://perfectplumbingheatingair.com/sitemap_index.xml): Includes all crawlable and indexable pages.
+
+## Posts
+- [When to Call for Emergency Furnace Repair](https://perfectplumbingheatingair.com/blog/when-to-call-for-emergency-furnace-repair/): You should call for emergency furnace repair when your furnace stops heating in freezing weather, when you smell gas or burning, or when your carbon monoxide alarm goes off. Those situations affect your safety or your home, and they shouldn’t wait until morning. Other furnace problems are real but can usually be scheduled for a regular visit.
+- [Winter Safety Tips for the Whole Home](https://perfectplumbingheatingair.com/blog/winter-safety-tips-whole-home-boise/): Treasure Valley winters can settle in for weeks at a time. Cold air gets trapped under inversions in the valley, while McCall, Cascade, and the mountain towns dig out from heavy snow. In both places, your furnace runs harder, doors and windows stay shut, and small safety issues get more chances to become big ones. These winter safety tips for the whole home walk through your house room by room so nothing gets missed.
+- [The FORTRESS-Inspired Home Preparedness Checklist for Boise Homeowners](https://perfectplumbingheatingair.com/blog/fortress-plan-boise-power-outage-checklist/): When the Pentagon announced its FORTR
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": [
+    "HomeAndConstructionBusiness",
+    "Organization"
+  ],
+  "name": "Perfect Plumbing, Heating &amp; Air",
+  "url": "https://perfectplumbingheatingair.com",
+  "telephone": "208-845-5572",
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "109 W 44th St",
+    "addressLocality": "Garden City",
+    "addressRegion": "ID",
+    "postalCode": "83714"
+  }
+}
+```
+</details>
+
+[Full report for perfectplumbingheatingair.com](https://fecto.ai/report/perfectplumbingheatingair.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [bluefrog Plumbing + Drain](https://bluefrogplumbing.com)
 `bluefrogplumbing.com` · Fecto score 64/100
 
@@ -2180,243 +2419,4 @@ up-to-date site content - no scraping required.
 </details>
 
 [Full report for brightlymaid.com](https://fecto.ai/report/brightlymaid.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [NW Maids](https://nwmaids.com)
-`nwmaids.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (5 fields) | — | — | allowed |
-
-<details><summary>llms.txt · generated by All in One SEO · 1158 lines, 1144 links</summary>
-
-~~~markdown
-# NW Maids House Cleaning Service
-
-NW Maids
-
-## Sitemaps
-
-- [XML Sitemap](https://nwmaids.com/sitemap.xml): Contains all public & indexable URLs for this website.
-
-## Posts
-
-- [Things To Do in Seattle - PACCAR and Boeing IMAX Theaters at Pacific Science Center](https://nwmaids.com/things-to-do-in-seattle-paccar-and-boeing-imax-theaters-at-pacific-science-center/) - PACCAR and Boeing IMAX Theaters at Pacific Science Center in Seattle WA PACCAR and Boeing IMAX Theaters at Pacific Science Center are on their way to becoming the largest screen in Washington. Built in 1962, this science center is now home to two new theaters among the most technologically advanced of its kind. With a
-- [Things To Do in Seattle - Museum of Pop Culture](https://nwmaids.com/things-to-do-in-seattle-museum-of-pop-culture/) - Museum of Pop Culture in Seattle, WA If you will be in Seattle, WA, and looking for a fun attraction, the Museum of Pop Culture is a great choice. Located near downtown Seattle, this museum has it all, from music exhibits to games that have been inspired by pop culture. This family-friendly museum will keep
-- [Things To Do in Seattle - Olympic Sculpture Park](https://nwmaids.com/things-to-do-in-seattle-olympic-sculpture-park/) - Olympic Sculpture Park The Olympic Sculpture Park in Seattle, WA, is a great place to visit with friends and family. This park has fantastic views of the wat
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "Organization",
-  "name": "NW Maids",
-  "url": "https://nwmaids.com",
-  "sameAs": [
-    "https://www.facebook.com/NwMaids/",
-    "https://twitter.com/nwmaids",
-    "https://www.instagram.com/northwestmaids/"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Perfect Plumbing, Heating &amp; Air](https://perfectplumbingheatingair.com)
-`perfectplumbingheatingair.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ HomeAndConstructionBusiness (8 fields) | — | — | allowed |
-
-<details><summary>llms.txt · generated by Rank Math · 194 lines, 179 links</summary>
-
-~~~markdown
-# Perfect Plumbing, Heating & Air
-
-## Sitemaps
-- [XML Sitemap](https://perfectplumbingheatingair.com/sitemap_index.xml): Includes all crawlable and indexable pages.
-
-## Posts
-- [When to Call for Emergency Furnace Repair](https://perfectplumbingheatingair.com/blog/when-to-call-for-emergency-furnace-repair/): You should call for emergency furnace repair when your furnace stops heating in freezing weather, when you smell gas or burning, or when your carbon monoxide alarm goes off. Those situations affect your safety or your home, and they shouldn’t wait until morning. Other furnace problems are real but can usually be scheduled for a regular visit.
-- [Winter Safety Tips for the Whole Home](https://perfectplumbingheatingair.com/blog/winter-safety-tips-whole-home-boise/): Treasure Valley winters can settle in for weeks at a time. Cold air gets trapped under inversions in the valley, while McCall, Cascade, and the mountain towns dig out from heavy snow. In both places, your furnace runs harder, doors and windows stay shut, and small safety issues get more chances to become big ones. These winter safety tips for the whole home walk through your house room by room so nothing gets missed.
-- [The FORTRESS-Inspired Home Preparedness Checklist for Boise Homeowners](https://perfectplumbingheatingair.com/blog/fortress-plan-boise-power-outage-checklist/): When the Pentagon announced its FORTR
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": [
-    "HomeAndConstructionBusiness",
-    "Organization"
-  ],
-  "name": "Perfect Plumbing, Heating &amp; Air",
-  "url": "https://perfectplumbingheatingair.com",
-  "telephone": "208-845-5572",
-  "priceRange": "$$",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "109 W 44th St",
-    "addressLocality": "Garden City",
-    "addressRegion": "ID",
-    "postalCode": "83714"
-  }
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Radiant Plumbing, Air Conditioning & Electrical](https://radiantplumbing.com)
-`radiantplumbing.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| — | ✅ Plumber (14 fields) | — | ✅ ServiceTitan | allowed |
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": [
-    "Plumber",
-    "HVACBusiness",
-    "Electrician"
-  ],
-  "name": "Radiant Plumbing, Air Conditioning & Electrical",
-  "url": "https://radiantplumbing.com/",
-  "telephone": "(833) 656-4056",
-  "priceRange": "$$",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "901 Reinli St.",
-    "addressLocality": "Austin",
-    "addressRegion": "TX",
-    "postalCode": "78751",
-    "addressCountry": "US"
-  },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 0,
-    "longitude": 0
-  },
-  "openingHoursSpecification": [
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": [
-        "Monday",
-        "Tuesday",
-        "Wednesday",
-        "Thursday",
-        "Friday"
-      ],
-      "opens": "00:00",
-      "closes": "23:59"
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": [
-        "Saturday",
-        "Sunday"
-      ],
-      "opens": "00:00",
-      "closes": "23:59"
-    }
-  ],
-  "areaServed": [
-    {
-      "@type": "City",
-      "name": "Austin",
-      "containedInPlace": {
-        "@type": "AdministrativeArea",
-        "name": "TX"
-      }
-    },
-    {
-      "@type": "City",
-      "name": "Buda",
-      "containedInPlace": {
-        "@type": "AdministrativeArea",
-        "name": "TX"
-      }
-    },
-    {
-      "@type": "City",
-      "name": "Cedar Park",
-      "containedInPlace": {
-        "@type": "AdministrativeArea",
-        "name": "TX"
-      }
-    }
-  ],
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.8",
-    "reviewCount": 18341,
-    "bestRating": "5",
-    "worstRating": "1"
-  },
-  "sameAs": [
-    "https://www.facebook.com/CallRadiantSA/?ref=page_internal",
-    "https://www.instagram.com/callradiant/",
-    "https://www.youtube.com/channel/UCzF2rbAhD-3MpLMPg2RaxHQ"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Western Heating &amp; Air Conditioning](https://westernhvac.com)
-`westernhvac.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| — | ✅ HVACBusiness (8 fields) | — | ✅ ServiceTitan | allowed |
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": [
-    "HVACBusiness",
-    "Organization"
-  ],
-  "name": "Western Heating &amp; Air Conditioning",
-  "url": "https://westernhvac.com/",
-  "telephone": "+1-208-319-1736",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "4980 E. Bradley Street",
-    "addressLocality": "Boise",
-    "addressRegion": "ID",
-    "postalCode": "83714",
-    "addressCountry": "United States"
-  },
-  "openingHours": [
-    "Mo,Tu,We,Th,Fr,Sa,Su 00:00-00:00"
-  ],
-  "sameAs": [
-    "https://www.facebook.com/WesternHVAC",
-    "https://twitter.com/westernhvac"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 

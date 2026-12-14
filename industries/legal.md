@@ -2,13 +2,155 @@
 
 Law firms and legal services that tell assistants what they handle, where, and how to start a consultation.
 
-Updated 2026-12-13 · 52 sites checked · 20 listed · [back to the list](../README.md)
+Updated 2026-12-14 · 52 sites checked · 20 listed · [back to the list](../README.md)
 
 | | Sites checked | Listed | llms.txt | …auto-generated | Business record | Declared action | Booking provider | Blocks an AI crawler |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|
 | Legal | 52 | 20 | 47% | 52% | 82% | 0% | 4% | 9% |
 
 Percentages are of the sites that answered; *auto-generated* is the share of llms.txt files signed by an SEO plugin or still carrying a default summary. Only sites that show at least two signals and let AI crawlers in are listed below.
+
+### [Utah Personal Injury Lawyer](https://siegfriedandjensen.com)
+`siegfriedandjensen.com` · Fecto score 84/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ LegalService (12 fields) | ✅ ReadAction, CommunicateAction | — | allowed |
+
+<details><summary>llms.txt · custom summary · 195 lines, 141 links</summary>
+
+~~~markdown
+# Siegfried & Jensen
+
+> Siegfried & Jensen is a personal injury law firm based in Salt Lake City, Utah, that has represented people hurt in car accidents, truck accidents and other injuries caused by negligence since 1990. The firm has offices in Salt Lake City, Ogden, Orem, Layton, Logan and St. George in Utah, Boise in Idaho, and Seattle and Spokane in Washington, and offers a free case review.
+
+English pages are listed first; the Spanish-language pages follow in the sections marked "Español".
+
+Full page list: [Sitemap index](https://siegfriedandjensen.com/sitemap_index.xml)
+
+## About the Firm
+
+- [Utah Personal Injury Lawyer (Home)](https://siegfriedandjensen.com/): Overview of the firm and the injury cases it handles across Utah, Idaho and Washington
+- [About Us](https://siegfriedandjensen.com/about-us/): The firm, its history since 1990 and how it works with injured clients
+- [Attorneys](https://siegfriedandjensen.com/attorneys/): Index of the firm's attorneys
+- [Case Results](https://siegfriedandjensen.com/results/): Examples of past case results
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "LegalService",
+  "name": "Utah Personal Injury Lawyer",
+  "url": "https://siegfriedandjensen.com/",
+  "telephone": "801-266-0999",
+  "priceRange": "Call us today for your consultation.",
+  "address": [
+    {
+      "@type": "PostalAddress",
+      "addressLocality": "Salt Lake City",
+      "addressRegion": "UT",
+      "streetAddress": "5664 S Green St",
+      "postalCode": "84123",
+      "addressCountry": "US"
+    }
+  ],
+  "openingHours": "Mo-Su",
+  "areaServed": [
+    {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Utah",
+        "addressRegion": "UT",
+        "addressCountry": "US"
+      }
+    }
+  ],
+  "sameAs": [
+    "https://www.facebook.com/SiegfriedandJensen/",
+    "https://www.linkedin.com/company/siegfried-and-jensen",
+    "https://www.instagram.com/siegfriedandjensen/"
+  ],
+  "makesOffer": "Utah Personal Injury Lawyer"
+}
+```
+</details>
+
+- **ReadAction** → `https://siegfriedandjensen.com/`
+- **CommunicateAction** → `tel:+18016573185`
+
+[Full report for siegfriedandjensen.com](https://fecto.ai/report/siegfriedandjensen.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Richard Harris Law Firm](https://richardharrislaw.com)
+`richardharrislaw.com` · Fecto score 81/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (10 fields) | ✅ ReadAction | — | allowed |
+
+<details><summary>llms.txt · custom summary · 39 lines, 20 links</summary>
+
+~~~markdown
+# Richard Harris Personal Injury Law Firm
+
+> Las Vegas personal injury law firm founded by Richard Harris. Nevada injury cases only: car, truck and motorcycle accidents, wrongful death, medical malpractice, workers' compensation, slip and fall, dog bites, nursing home abuse, dangerous drugs, casino injuries and Social Security disability. Free consultations, contingency fees (no fee unless the firm wins), 24/7 phone line, English and Spanish.
+
+## Contact
+
+- Phone: [702-444-4444](tel:+17024444444) · answered 24/7
+- Headquarters: Las Vegas, Nevada (see https://richardharrislaw.com/contact/ for office addresses)
+- Service area: all of Nevada · Las Vegas, Henderson, Reno and statewide
+- Fees: contingency · no attorney fee unless money is recovered; consultations are free
+
+## Practice areas
+
+- [Car Accident Lawyer](https://richardharrislaw.com/car-accident-lawyer/)
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": [
+    "Organization",
+    "LegalService"
+  ],
+  "name": "Richard Harris Law Firm",
+  "url": "https://richardharrislaw.com/",
+  "telephone": "+17023740436",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "801 South 4th Street, Suite 200",
+    "addressLocality": "Las Vegas",
+    "addressRegion": "NV",
+    "postalCode": "89101",
+    "addressCountry": "US"
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.7",
+    "reviewCount": "2892"
+  },
+  "sameAs": [
+    "https://www.facebook.com/RichardHarrisLaw",
+    "https://www.instagram.com/richardharrislawfirm/",
+    "https://www.tiktok.com/@richardharrislaw"
+  ]
+}
+```
+</details>
+
+- **ReadAction** → `https://richardharrislaw.com/`
+
+[Full report for richardharrislaw.com](https://fecto.ai/report/richardharrislaw.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
 
 ### [Sweet James Accident Attorneys](https://sweetjames.com)
 `sweetjames.com` · Fecto score 80/100
@@ -576,148 +718,6 @@ LawRank works with law firms in practice areas including personal injury, crimin
 
 ---
 
-### [Richard Harris Law Firm](https://richardharrislaw.com)
-`richardharrislaw.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (10 fields) | ✅ ReadAction | — | allowed |
-
-<details><summary>llms.txt · custom summary · 39 lines, 20 links</summary>
-
-~~~markdown
-# Richard Harris Personal Injury Law Firm
-
-> Las Vegas personal injury law firm founded by Richard Harris. Nevada injury cases only: car, truck and motorcycle accidents, wrongful death, medical malpractice, workers' compensation, slip and fall, dog bites, nursing home abuse, dangerous drugs, casino injuries and Social Security disability. Free consultations, contingency fees (no fee unless the firm wins), 24/7 phone line, English and Spanish.
-
-## Contact
-
-- Phone: [702-444-4444](tel:+17024444444) · answered 24/7
-- Headquarters: Las Vegas, Nevada (see https://richardharrislaw.com/contact/ for office addresses)
-- Service area: all of Nevada · Las Vegas, Henderson, Reno and statewide
-- Fees: contingency · no attorney fee unless money is recovered; consultations are free
-
-## Practice areas
-
-- [Car Accident Lawyer](https://richardharrislaw.com/car-accident-lawyer/)
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": [
-    "Organization",
-    "LegalService"
-  ],
-  "name": "Richard Harris Law Firm",
-  "url": "https://richardharrislaw.com/",
-  "telephone": "+17023740436",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "801 South 4th Street, Suite 200",
-    "addressLocality": "Las Vegas",
-    "addressRegion": "NV",
-    "postalCode": "89101",
-    "addressCountry": "US"
-  },
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.7",
-    "reviewCount": "2892"
-  },
-  "sameAs": [
-    "https://www.facebook.com/RichardHarrisLaw",
-    "https://www.instagram.com/richardharrislawfirm/",
-    "https://www.tiktok.com/@richardharrislaw"
-  ]
-}
-```
-</details>
-
-- **ReadAction** → `https://richardharrislaw.com/`
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Utah Personal Injury Lawyer](https://siegfriedandjensen.com)
-`siegfriedandjensen.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ LegalService (12 fields) | ✅ ReadAction, CommunicateAction | — | allowed |
-
-<details><summary>llms.txt · custom summary · 195 lines, 141 links</summary>
-
-~~~markdown
-# Siegfried & Jensen
-
-> Siegfried & Jensen is a personal injury law firm based in Salt Lake City, Utah, that has represented people hurt in car accidents, truck accidents and other injuries caused by negligence since 1990. The firm has offices in Salt Lake City, Ogden, Orem, Layton, Logan and St. George in Utah, Boise in Idaho, and Seattle and Spokane in Washington, and offers a free case review.
-
-English pages are listed first; the Spanish-language pages follow in the sections marked "Español".
-
-Full page list: [Sitemap index](https://siegfriedandjensen.com/sitemap_index.xml)
-
-## About the Firm
-
-- [Utah Personal Injury Lawyer (Home)](https://siegfriedandjensen.com/): Overview of the firm and the injury cases it handles across Utah, Idaho and Washington
-- [About Us](https://siegfriedandjensen.com/about-us/): The firm, its history since 1990 and how it works with injured clients
-- [Attorneys](https://siegfriedandjensen.com/attorneys/): Index of the firm's attorneys
-- [Case Results](https://siegfriedandjensen.com/results/): Examples of past case results
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "LegalService",
-  "name": "Utah Personal Injury Lawyer",
-  "url": "https://siegfriedandjensen.com/",
-  "telephone": "801-266-0999",
-  "priceRange": "Call us today for your consultation.",
-  "address": [
-    {
-      "@type": "PostalAddress",
-      "addressLocality": "Salt Lake City",
-      "addressRegion": "UT",
-      "streetAddress": "5664 S Green St",
-      "postalCode": "84123",
-      "addressCountry": "US"
-    }
-  ],
-  "openingHours": "Mo-Su",
-  "areaServed": [
-    {
-      "@type": "Place",
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Utah",
-        "addressRegion": "UT",
-        "addressCountry": "US"
-      }
-    }
-  ],
-  "sameAs": [
-    "https://www.facebook.com/SiegfriedandJensen/",
-    "https://www.linkedin.com/company/siegfried-and-jensen",
-    "https://www.instagram.com/siegfriedandjensen/"
-  ],
-  "makesOffer": "Utah Personal Injury Lawyer"
-}
-```
-</details>
-
-- **ReadAction** → `https://siegfriedandjensen.com/`
-- **CommunicateAction** → `tel:+18016573185`
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
 ### [Bachus & Schanker, Personal Injury Lawyers](https://www.coloradolaw.net)
 `coloradolaw.net` · Fecto score 81/100
 
@@ -848,7 +848,7 @@ Full page list: [Sitemap index](https://siegfriedandjensen.com/sitemap_index.xml
 
 | llms.txt | Business record | Declared action | Booking path | AI crawlers |
 |:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (11 fields) | ✅ ReadAction | — | allowed |
+| ✅ | ✅ Organization (10 fields) | ✅ ReadAction | — | allowed |
 
 <details><summary>llms.txt · generated by Yoast SEO · 90 lines, 73 links</summary>
 
@@ -892,16 +892,6 @@ Generated by Yoast SEO v29.0, this is an llms.txt file, meant for consumption by
       "name": "California"
     }
   ],
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.7",
-    "reviewCount": "1,938",
-    "bestRating": "5",
-    "worstRating": "1",
-    "itemReviewed": {
-      "@id": "https://www.jacobyandmeyers.com/#organization"
-    }
-  },
   "sameAs": [
     "https://www.facebook.com/JacobyAndMeyers",
     "https://x.com/JMLawyersCA",
@@ -1005,296 +995,8 @@ Generated by Yoast SEO v29.0, this is an llms.txt file, meant for consumption by
 
 ---
 
-### [Metier Law Firm](https://www.metierlaw.com)
-`metierlaw.com` · Fecto score 69/100
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ LegalService (10 fields) | — | link only | allowed |
-
-<details><summary>llms.txt · default summary · 201 lines, 100 links</summary>
-
-~~~markdown
-# https://www.metierlaw.com/ llms.txt
-
-- [Washington Personal Injury Attorneys | Metier Law Firm](https://www.metierlaw.com/washington): Washington personal injury attorneys offering free consultations. Committed to client advocacy and legal support for injury cases.
-
-- [Best Nebraska Personal Injury Lawyer | Metier Law](https://www.metierlaw.com/nebraska): Trusted Nebraska personal injury attorneys offering expert legal representation. Free consultations available. Strength when you need it most.
-
-- [Personal Injury Lawyer Reviews - Metier Law - Client Reviews](https://www.metierlaw.com/about-us/reviews): Read client reviews and testimonials about Metier Law Firm's personal injury services. Includes video testimonials highlighting successful case outcomes and client experiences.
-
-- [Personal Injury Lawyer in Colorado | Metier Law Firm](https://www.metierlaw.com/colorado): Metier Law Firm offers experienced personal injury legal services in Colorado. With over 40 years of expertise, they help victims secure compensation. Free consultations available.
-
-- [Blog - Metier Law Firm Car And Truck Accident Attorneys](https://www.metierlaw.com/blog): Explore legal guidance on truck accidents, maintenance records, deadheading impacts, and motorcycle injury claims. Expert advice for maximizing compensation after accidents.
-
-- [Personal Injury Lawyer in Oregon | Metier Law](https://www.me
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "LegalService",
-  "name": "Metier Law Firm",
-  "url": "https://www.metierlaw.com/",
-  "telephone": "+1-866-377-3800",
-  "address": {
-    "@type": "PostalAddress",
-    "name": "Administrative Office",
-    "streetAddress": "4820 S College Ave",
-    "addressLocality": "Fort Collins",
-    "addressRegion": "CO",
-    "postalCode": "80525",
-    "addressCountry": "US"
-  },
-  "areaServed": [
-    {
-      "@type": "State",
-      "name": "Colorado"
-    },
-    {
-      "@type": "State",
-      "name": "Oregon"
-    },
-    {
-      "@type": "State",
-      "name": "Washington"
-    }
-  ],
-  "sameAs": [
-    "https://www.facebook.com/TheTruckAccidentLawyers",
-    "https://www.instagram.com/truck_accident_lawyer/",
-    "https://www.youtube.com/@metierlaw"
-  ]
-}
-```
-</details>
-
-[Full report for metierlaw.com](https://fecto.ai/report/metierlaw.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Top-Rated Personal Injury Attorneys in Largo and Sebring &#8211; Car A](https://cloudlawfirm.com)
-`cloudlawfirm.com` · Fecto score 64/100
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Product (4 fields) | — | — | allowed |
-
-<details><summary>llms.txt · generated by All in One SEO · 126 lines, 109 links</summary>
-
-~~~markdown
-# Cloud Law Firm
-
-> Top-Rated Personal Injury Attorneys in Largo - Auto Accident, Personal Injury, & Social Security Disability Lawyers - Clearwater Car Accident Lawyer
-
-> Generated by All in One SEO v5.0.5, this is an llms.txt file, used by LLMs to index the site.
-
-## Sitemaps
-
-- [XML Sitemap](https://cloudlawfirm.com/sitemap.xml): Contains all public & indexable URLs for this website.
-
-## Posts
-
-- [What's the Car Accident Claims Process in Florida?](https://cloudlawfirm.com/car-accident-insurance-claim-process-florida-car-wreck-injury-claims-steps/): Navigate the car accident claims process in Florida with confidence. Get expert guidance on car accident insurance claims, car wreck claims, and the complete car accident injury claims process to maximize your settlement.
-- [Car Accident Without Insurance in Florida: What Happens if You Have No Insurance but the Other Driver Was at Fault?](https://cloudlawfirm.com/car-accident-without-insurance-florida-what-happens-if-you-have-no-insurance-but-the-other-driver-was-at-fault/): If you were in an accident in Florida but don't have auto insurance, you may still be eligible to collect money (depending on the situation).
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org/",
-  "@type": "Product",
-  "name": "Top-Rated Personal Injury Attorneys in Largo and Sebring &#8211; Car Accident Lawyer Near You &#8211; Auto Accident, Personal Injury, &amp; Social Security Disability Lawyers &#8211; Clearwater Car Accident Lawyer",
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.8",
-    "ratingCount": "390",
-    "reviewCount": "390"
-  }
-}
-```
-</details>
-
-[Full report for cloudlawfirm.com](https://fecto.ai/report/cloudlawfirm.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Marler Clark](https://marlerclark.com)
-`marlerclark.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ LegalService (13 fields) | — | — | allowed |
-
-<details><summary>llms.txt · default summary · 354 lines, 308 links</summary>
-
-~~~markdown
-# Marler Clark (en-US)
-
-## About
-
-- [About](https://marlerclark.com/about.md): Our team is dedicated to helping victims of foodborne illness outbreaks
-
-## Case News Additional
-
-- [228 Million Eggs Recalled After Salmonella Outbreak; First Lawsuit Filed](https://marlerclark.com/news_events/228-million-eggs-recalled-after-salmonella-outbreak-first-lawsuit-filed.md): One of the nation's largest egg producers is recalling millions of eggs because of a salmonella outbreak.
-- [Getting back to normal: Locust Grove recovering from E. coli outbreak](https://marlerclark.com/news_events/getting-back-to-normal-locust-grove-recovering-from-e.-coli-outbreak.md): David Waddle was "never the same" after eating a down-home meal two years ago at a popular Locust Grove restaurant.On July 30, the Cabot, Ark., man died in his...
-- [Taco Bell linked to 21-state salmonella outbreak](https://marlerclark.com/news_events/taco-bell-linked-to-21-state-salmonella-outbreak.md): Irvine-based Taco Bell is the prime suspect in a nationwide food scare that has sickened more than 150 people in 21 states.The Centers for Disease Control and...
-- [Wedding Attendees Claim Food Poisoning at Banquet Hall](https://marlerclark.com/news_events/wedding-attendees-claim-food-poisoning-at-banquet-hall.md): The Will County Health Department is investigating a claim that between five and 10 people received food poisoning at a 
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "LegalService",
-  "name": "Marler Clark",
-  "url": "https://marlerclark.com",
-  "telephone": "1-866-770-2032",
-  "priceRange": "$",
-  "address": {
-    "@type": "PostalAddress",
-    "addressCountry": "US",
-    "addressLocality": "Seattle",
-    "addressRegion": "WA",
-    "postalCode": "98104",
-    "streetAddress": "1012 First Avenue Fifth Floor"
-  },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": "47.6072594",
-    "longitude": "-122.3313912"
-  },
-  "openingHoursSpecification": [
-    {
-      "@type": "OpeningHoursSpecification",
-      "closes": "17:00:00",
-      "dayOfWeek": [
-        "Sunday"
-      ],
-      "opens": "09:00:00"
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "closes": "17:00:00",
-      "dayOfWeek": [
-        "Monday"
-      ],
-      "opens": "09:00:00"
-    }
-  ],
-  "sameAs": [
-    "https://twitter.com/marlerblog",
-    "https://en.m.wikipedia.org/wiki/Marler_Clark",
-    "https://www.linkedin.com/company/marler-clark-llp-ps/"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Parke Gordon Law](https://www.parkegordon.com)
-`parkegordon.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (5 fields) | — | — | allowed |
-
-<details><summary>llms.txt · generated by Yoast SEO · 22 lines, 11 links</summary>
-
-~~~markdown
-# Parke Gordon Law
-
-> If you’ve been hurt by someone else’s negligence, reach out to our team of personal injury lawyers at Parke Gordon Law as soon as possible\.
-
-Generated by Yoast SEO v29.0, this is an llms.txt file, meant for consumption by LLMs.
-
-## Pages
-- [Boise Car Accident Lawyer](https://www.parkegordon.com/boise-personal-injury-lawyer/car-accident/)
-- [Workers' Compensation Process in Idaho Falls](https://www.parkegordon.com/idaho-falls-personal-injury-lawyer/workers-compensation/case-process/)
-- [Boise Out\-of\-State Motorcycle Accidents](https://www.parkegordon.com/boise-personal-injury-lawyer/motorcycle-accident/out-of-state/)
-- [Boise Drunk Driving Motorcycle Accident Lawyer](https://www.parkegordon.com/boise-personal-injury-lawyer/motorcycle-accident/drunk-driving/)
-- [Common Causes of Motorcycle Accidents in Boise](https://www.parkegordon.com/boise-personal-injury-lawyer/motorcycle-accident/common-causes/)
-
-## Our Team
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "Parke Gordon Law",
-  "url": "https://www.parkegordon.com/",
-  "telephone": "+1-855-322-7274",
-  "sameAs": [
-    "https://www.facebook.com/parkegordon",
-    "https://www.instagram.com/parke_gordon/",
-    "https://x.com/ParkeGordonLaw"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Shouse Law Group](https://www.shouselaw.com)
-`shouselaw.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (5 fields) | — | — | allowed |
-
-<details><summary>llms.txt · generated by All in One SEO · 1715 lines, 1692 links</summary>
-
-~~~markdown
-# Shouse Law Group
-
-> Generated by All in One SEO v5.0.2, this is an llms.txt file, used by LLMs to index the site.
-
-Criminal, Immigration, Injury & Employment Lawyers
-
-## Sitemaps
-
-- [XML Sitemap](https://www.shouselaw.com/sitemap.xml): Contains all public & indexable URLs for this website.
-
-## Posts
-
-- [Unsupervised vs. Supervised Probation in California](https://www.shouselaw.com/ca/blog/unsupervised-probation/): In California, unsupervised probation means the court, not a probation officer, supervises you. It’s only for misdemeanors. Here’s how it works.
-- [Work furlough in San Diego: can you do it instead of jail?](https://www.shouselaw.com/ca/blog/work-furlough-program-san-diego/): San Diego work furlough lets some people serve jail time at a facility and leave daily for work. Who qualifies, job rules and how to apply.
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "Organization",
-  "name": "Shouse Law Group",
-  "url": "https://www.shouselaw.com/"
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
 ### [Stritmatter Law](https://www.stritmatter.com)
-`stritmatter.com`
+`stritmatter.com` · Fecto score 76/100
 
 | llms.txt | Business record | Declared action | Booking path | AI crawlers |
 |:-:|:-:|:-:|:-:|:-:|
@@ -1370,5 +1072,293 @@ Generated by Yoast SEO v29.0, this is an llms.txt file, meant for consumption by
 
 - **ReadAction** → `https://www.stritmatter.com/`
 
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+[Full report for stritmatter.com](https://fecto.ai/report/stritmatter.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Parke Gordon Law](https://www.parkegordon.com)
+`parkegordon.com` · Fecto score 72/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (5 fields) | — | — | allowed |
+
+<details><summary>llms.txt · generated by Yoast SEO · 22 lines, 11 links</summary>
+
+~~~markdown
+# Parke Gordon Law
+
+> If you’ve been hurt by someone else’s negligence, reach out to our team of personal injury lawyers at Parke Gordon Law as soon as possible\.
+
+Generated by Yoast SEO v29.0, this is an llms.txt file, meant for consumption by LLMs.
+
+## Pages
+- [Boise Car Accident Lawyer](https://www.parkegordon.com/boise-personal-injury-lawyer/car-accident/)
+- [Workers' Compensation Process in Idaho Falls](https://www.parkegordon.com/idaho-falls-personal-injury-lawyer/workers-compensation/case-process/)
+- [Boise Out\-of\-State Motorcycle Accidents](https://www.parkegordon.com/boise-personal-injury-lawyer/motorcycle-accident/out-of-state/)
+- [Boise Drunk Driving Motorcycle Accident Lawyer](https://www.parkegordon.com/boise-personal-injury-lawyer/motorcycle-accident/drunk-driving/)
+- [Common Causes of Motorcycle Accidents in Boise](https://www.parkegordon.com/boise-personal-injury-lawyer/motorcycle-accident/common-causes/)
+
+## Our Team
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Parke Gordon Law",
+  "url": "https://www.parkegordon.com/",
+  "telephone": "+1-855-322-7274",
+  "sameAs": [
+    "https://www.facebook.com/parkegordon",
+    "https://www.instagram.com/parke_gordon/",
+    "https://x.com/ParkeGordonLaw"
+  ]
+}
+```
+</details>
+
+[Full report for parkegordon.com](https://fecto.ai/report/parkegordon.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Metier Law Firm](https://www.metierlaw.com)
+`metierlaw.com` · Fecto score 69/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ LegalService (10 fields) | — | link only | allowed |
+
+<details><summary>llms.txt · default summary · 201 lines, 100 links</summary>
+
+~~~markdown
+# https://www.metierlaw.com/ llms.txt
+
+- [Washington Personal Injury Attorneys | Metier Law Firm](https://www.metierlaw.com/washington): Washington personal injury attorneys offering free consultations. Committed to client advocacy and legal support for injury cases.
+
+- [Best Nebraska Personal Injury Lawyer | Metier Law](https://www.metierlaw.com/nebraska): Trusted Nebraska personal injury attorneys offering expert legal representation. Free consultations available. Strength when you need it most.
+
+- [Personal Injury Lawyer Reviews - Metier Law - Client Reviews](https://www.metierlaw.com/about-us/reviews): Read client reviews and testimonials about Metier Law Firm's personal injury services. Includes video testimonials highlighting successful case outcomes and client experiences.
+
+- [Personal Injury Lawyer in Colorado | Metier Law Firm](https://www.metierlaw.com/colorado): Metier Law Firm offers experienced personal injury legal services in Colorado. With over 40 years of expertise, they help victims secure compensation. Free consultations available.
+
+- [Blog - Metier Law Firm Car And Truck Accident Attorneys](https://www.metierlaw.com/blog): Explore legal guidance on truck accidents, maintenance records, deadheading impacts, and motorcycle injury claims. Expert advice for maximizing compensation after accidents.
+
+- [Personal Injury Lawyer in Oregon | Metier Law](https://www.me
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "LegalService",
+  "name": "Metier Law Firm",
+  "url": "https://www.metierlaw.com/",
+  "telephone": "+1-866-377-3800",
+  "address": {
+    "@type": "PostalAddress",
+    "name": "Administrative Office",
+    "streetAddress": "4820 S College Ave",
+    "addressLocality": "Fort Collins",
+    "addressRegion": "CO",
+    "postalCode": "80525",
+    "addressCountry": "US"
+  },
+  "areaServed": [
+    {
+      "@type": "State",
+      "name": "Colorado"
+    },
+    {
+      "@type": "State",
+      "name": "Oregon"
+    },
+    {
+      "@type": "State",
+      "name": "Washington"
+    }
+  ],
+  "sameAs": [
+    "https://www.facebook.com/TheTruckAccidentLawyers",
+    "https://www.instagram.com/truck_accident_lawyer/",
+    "https://www.youtube.com/@metierlaw"
+  ]
+}
+```
+</details>
+
+[Full report for metierlaw.com](https://fecto.ai/report/metierlaw.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Marler Clark](https://marlerclark.com)
+`marlerclark.com` · Fecto score 64/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ LegalService (13 fields) | — | — | allowed |
+
+<details><summary>llms.txt · default summary · 354 lines, 308 links</summary>
+
+~~~markdown
+# Marler Clark (en-US)
+
+## About
+
+- [About](https://marlerclark.com/about.md): Our team is dedicated to helping victims of foodborne illness outbreaks
+
+## Case News Additional
+
+- [228 Million Eggs Recalled After Salmonella Outbreak; First Lawsuit Filed](https://marlerclark.com/news_events/228-million-eggs-recalled-after-salmonella-outbreak-first-lawsuit-filed.md): One of the nation's largest egg producers is recalling millions of eggs because of a salmonella outbreak.
+- [Getting back to normal: Locust Grove recovering from E. coli outbreak](https://marlerclark.com/news_events/getting-back-to-normal-locust-grove-recovering-from-e.-coli-outbreak.md): David Waddle was "never the same" after eating a down-home meal two years ago at a popular Locust Grove restaurant.On July 30, the Cabot, Ark., man died in his...
+- [Taco Bell linked to 21-state salmonella outbreak](https://marlerclark.com/news_events/taco-bell-linked-to-21-state-salmonella-outbreak.md): Irvine-based Taco Bell is the prime suspect in a nationwide food scare that has sickened more than 150 people in 21 states.The Centers for Disease Control and...
+- [Wedding Attendees Claim Food Poisoning at Banquet Hall](https://marlerclark.com/news_events/wedding-attendees-claim-food-poisoning-at-banquet-hall.md): The Will County Health Department is investigating a claim that between five and 10 people received food poisoning at a 
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "LegalService",
+  "name": "Marler Clark",
+  "url": "https://marlerclark.com",
+  "telephone": "1-866-770-2032",
+  "priceRange": "$",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "US",
+    "addressLocality": "Seattle",
+    "addressRegion": "WA",
+    "postalCode": "98104",
+    "streetAddress": "1012 First Avenue Fifth Floor"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": "47.6072594",
+    "longitude": "-122.3313912"
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "closes": "17:00:00",
+      "dayOfWeek": [
+        "Sunday"
+      ],
+      "opens": "09:00:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "closes": "17:00:00",
+      "dayOfWeek": [
+        "Monday"
+      ],
+      "opens": "09:00:00"
+    }
+  ],
+  "sameAs": [
+    "https://twitter.com/marlerblog",
+    "https://en.m.wikipedia.org/wiki/Marler_Clark",
+    "https://www.linkedin.com/company/marler-clark-llp-ps/"
+  ]
+}
+```
+</details>
+
+[Full report for marlerclark.com](https://fecto.ai/report/marlerclark.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Shouse Law Group](https://www.shouselaw.com)
+`shouselaw.com` · Fecto score 64/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (5 fields) | — | — | allowed |
+
+<details><summary>llms.txt · generated by All in One SEO · 1715 lines, 1692 links</summary>
+
+~~~markdown
+# Shouse Law Group
+
+> Generated by All in One SEO v5.0.2, this is an llms.txt file, used by LLMs to index the site.
+
+Criminal, Immigration, Injury & Employment Lawyers
+
+## Sitemaps
+
+- [XML Sitemap](https://www.shouselaw.com/sitemap.xml): Contains all public & indexable URLs for this website.
+
+## Posts
+
+- [Unsupervised vs. Supervised Probation in California](https://www.shouselaw.com/ca/blog/unsupervised-probation/): In California, unsupervised probation means the court, not a probation officer, supervises you. It’s only for misdemeanors. Here’s how it works.
+- [Work furlough in San Diego: can you do it instead of jail?](https://www.shouselaw.com/ca/blog/work-furlough-program-san-diego/): San Diego work furlough lets some people serve jail time at a facility and leave daily for work. Who qualifies, job rules and how to apply.
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "Organization",
+  "name": "Shouse Law Group",
+  "url": "https://www.shouselaw.com/"
+}
+```
+</details>
+
+[Full report for shouselaw.com](https://fecto.ai/report/shouselaw.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Top-Rated Personal Injury Attorneys in Largo and Sebring &#8211; Car A](https://cloudlawfirm.com)
+`cloudlawfirm.com` · Fecto score 64/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Product (4 fields) | — | — | allowed |
+
+<details><summary>llms.txt · generated by All in One SEO · 126 lines, 109 links</summary>
+
+~~~markdown
+# Cloud Law Firm
+
+> Top-Rated Personal Injury Attorneys in Largo - Auto Accident, Personal Injury, & Social Security Disability Lawyers - Clearwater Car Accident Lawyer
+
+> Generated by All in One SEO v5.0.5, this is an llms.txt file, used by LLMs to index the site.
+
+## Sitemaps
+
+- [XML Sitemap](https://cloudlawfirm.com/sitemap.xml): Contains all public & indexable URLs for this website.
+
+## Posts
+
+- [What's the Car Accident Claims Process in Florida?](https://cloudlawfirm.com/car-accident-insurance-claim-process-florida-car-wreck-injury-claims-steps/): Navigate the car accident claims process in Florida with confidence. Get expert guidance on car accident insurance claims, car wreck claims, and the complete car accident injury claims process to maximize your settlement.
+- [Car Accident Without Insurance in Florida: What Happens if You Have No Insurance but the Other Driver Was at Fault?](https://cloudlawfirm.com/car-accident-without-insurance-florida-what-happens-if-you-have-no-insurance-but-the-other-driver-was-at-fault/): If you were in an accident in Florida but don't have auto insurance, you may still be eligible to collect money (depending on the situation).
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org/",
+  "@type": "Product",
+  "name": "Top-Rated Personal Injury Attorneys in Largo and Sebring &#8211; Car Accident Lawyer Near You &#8211; Auto Accident, Personal Injury, &amp; Social Security Disability Lawyers &#8211; Clearwater Car Accident Lawyer",
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.8",
+    "ratingCount": "390",
+    "reviewCount": "390"
+  }
+}
+```
+</details>
+
+[Full report for cloudlawfirm.com](https://fecto.ai/report/cloudlawfirm.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 

@@ -2,7 +2,7 @@
 
 Clinics, therapists, med spas, studios and vets that expose services and booking to assistants.
 
-Updated 2026-12-13 · 139 sites checked · 36 listed · [back to the list](../README.md)
+Updated 2026-12-14 · 139 sites checked · 36 listed · [back to the list](../README.md)
 
 | | Sites checked | Listed | llms.txt | …auto-generated | Business record | Declared action | Booking provider | Blocks an AI crawler |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|
@@ -11,7 +11,7 @@ Updated 2026-12-13 · 139 sites checked · 36 listed · [back to the list](../RE
 Percentages are of the sites that answered; *auto-generated* is the share of llms.txt files signed by an SEO plugin or still carrying a default summary. Only sites that show at least two signals and let AI crawlers in are listed below.
 
 ### [Through Therapy Collective](https://www.throughtherapy.com)
-`throughtherapy.com`
+`throughtherapy.com` · Fecto score 71/100
 
 | llms.txt | Business record | Declared action | Booking path | AI crawlers |
 |:-:|:-:|:-:|:-:|:-:|
@@ -109,7 +109,7 @@ up-to-date site content - no scraping required.
 - **ContactAction** → `https://www.throughtherapy.com/contact`
 - **ReserveAction** → `https://www.throughtherapy.com/contact`
 
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+[Full report for throughtherapy.com](https://fecto.ai/report/throughtherapy.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -1084,6 +1084,58 @@ not as a general medical reference. Concretely, this site is the right source fo
 
 ---
 
+### [Thrive Counseling Services, LLC](https://www.thrivecounselingabq.com)
+`thrivecounselingabq.com` · Fecto score 63/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ LocalBusiness (5 fields) | — | link only | allowed |
+
+<details><summary>llms.txt · custom summary · 71 lines, 4 links</summary>
+
+~~~markdown
+# My Site
+> Thrive Counseling Services is an inclusive mental health practice serving children, teens, adults, couples, and families in Albuquerque and Rio Rancho, New Mexico, with in-person and telehealth appointments. Its licensed therapists offer personalized, evidence-based and holistic care for concerns including anxiety, depression, trauma, relationships, grief, and life transitions, using approaches such as CBT, mindfulness, EMDR, and Internal Family Systems. The site introduces the team, explains therapy options, accepted insurance plans, billing and cancellation policies, and provides contact details and crisis resources. It also describes the practice’s therapist-focused workplace and employment benefits.
+
+## Homepage link
+- [home](https://www.thrivecounselingabq.com/)
+
+## Sitemap
+- [Sitemap](https://www.thrivecounselingabq.com/sitemap.xml)
+
+## AI Agent Access
+
+This site is powered by Wix and supports the Model Context Protocol (MCP)
+for agentic AI access. AI agents can connect directly to retrieve live,
+up-to-date site content - no scraping required.
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org/",
+  "@type": "LocalBusiness",
+  "name": "Thrive Counseling Services, LLC",
+  "url": "https://www.thrivecounselingabq.com",
+  "telephone": "5052191125",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "US",
+    "addressLocality": "Albuquerque",
+    "addressRegion": "NM",
+    "postalCode": "87110-4162",
+    "streetAddress": "6000 Uptown Boulevard Northeast"
+  }
+}
+```
+</details>
+
+[Full report for thrivecounselingabq.com](https://fecto.ai/report/thrivecounselingabq.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [Indy Therapy and Counseling](https://www.indytc.com)
 `indytc.com` · Fecto score 60/100
 
@@ -1216,58 +1268,6 @@ up-to-date site content - no scraping required.
 </details>
 
 [Full report for gocac.org](https://fecto.ai/report/gocac.org?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Thrive Counseling Services, LLC](https://www.thrivecounselingabq.com)
-`thrivecounselingabq.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ LocalBusiness (5 fields) | — | link only | allowed |
-
-<details><summary>llms.txt · custom summary · 71 lines, 4 links</summary>
-
-~~~markdown
-# My Site
-> Thrive Counseling Services is an inclusive mental health practice serving children, teens, adults, couples, and families in Albuquerque and Rio Rancho, New Mexico, with in-person and telehealth appointments. Its licensed therapists offer personalized, evidence-based and holistic care for concerns including anxiety, depression, trauma, relationships, grief, and life transitions, using approaches such as CBT, mindfulness, EMDR, and Internal Family Systems. The site introduces the team, explains therapy options, accepted insurance plans, billing and cancellation policies, and provides contact details and crisis resources. It also describes the practice’s therapist-focused workplace and employment benefits.
-
-## Homepage link
-- [home](https://www.thrivecounselingabq.com/)
-
-## Sitemap
-- [Sitemap](https://www.thrivecounselingabq.com/sitemap.xml)
-
-## AI Agent Access
-
-This site is powered by Wix and supports the Model Context Protocol (MCP)
-for agentic AI access. AI agents can connect directly to retrieve live,
-up-to-date site content - no scraping required.
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org/",
-  "@type": "LocalBusiness",
-  "name": "Thrive Counseling Services, LLC",
-  "url": "https://www.thrivecounselingabq.com",
-  "telephone": "5052191125",
-  "address": {
-    "@type": "PostalAddress",
-    "addressCountry": "US",
-    "addressLocality": "Albuquerque",
-    "addressRegion": "NM",
-    "postalCode": "87110-4162",
-    "streetAddress": "6000 Uptown Boulevard Northeast"
-  }
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -1592,6 +1592,79 @@ Generated by Yoast SEO v29.0, this is an llms.txt file, meant for consumption by
 
 ---
 
+### [Whole Wellness Therapy](https://www.wholewellnesstherapy.com)
+`wholewellnesstherapy.com` · Fecto score 73/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| — | ✅ MedicalClinic (10 fields) | ✅ ScheduleAction | link only | allowed |
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "MedicalClinic",
+  "name": "Whole Wellness Therapy — Fair Oaks",
+  "url": "https://www.wholewellnesstherapy.com/counseling-therapy-fair-oaks",
+  "telephone": "+1-916-619-7744",
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "4112 Pennsylvania Ave",
+    "addressLocality": "Fair Oaks",
+    "addressRegion": "CA",
+    "postalCode": "95628",
+    "addressCountry": "US"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 38.63991793497274,
+    "longitude": -121.27294497232218
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday"
+      ],
+      "opens": "09:00",
+      "closes": "19:00"
+    }
+  ],
+  "areaServed": [
+    "Fair Oaks and surrounding areas",
+    "California (telehealth)"
+  ],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Services at Fair Oaks",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "name": "Trauma-Informed Yoga Therapy",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Trauma-Informed Yoga Therapy",
+          "url": "https://www.wholewellnesstherapy.com/trauma-informed-yoga-therapy"
+        }
+      }
+    ]
+  }
+}
+```
+</details>
+
+- **ScheduleAction** → `https://www.wholewellnesstherapy.com/contact`
+
+[Full report for wholewellnesstherapy.com](https://fecto.ai/report/wholewellnesstherapy.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [Anchor Therapy, LLC](https://www.anchortherapy.org)
 `anchortherapy.org` · Fecto score 71/100
 
@@ -1886,6 +1959,54 @@ AZ Therapy Quest LLC serves clients in Phoenix, Deer Valley, North Phoenix, Glen
 
 ---
 
+### [European Wax Center](https://waxcenter.com)
+`waxcenter.com` · Fecto score 69/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (4 fields) | — | link only | allowed |
+
+<details><summary>llms.txt · default summary · 76 lines, 8 links</summary>
+
+~~~markdown
+# Agent Instructions — European Wax Center
+
+You can browse products and shop at European Wax Center's online store, https://waxcenter.com, on your user's behalf. This guide covers the Shop skill and UCP integration, directly or through browser-based WebMCP tools.
+
+## Shop skill — recommended
+
+Use the [Shop skill](https://shop.com/SKILL.md) to help your user shop with this store. Connect their Shop account for personalized discovery and accelerated checkout with saved details.
+
+- Personalized discovery: search by text or image, find similar products, and use your user's Shop purchase history to find options that match their preferences.
+- Accelerated cart and checkout: build and update carts and checkouts, then use Shop Pay with prefilled addresses and saved payment methods.
+- Orders: search your user's order history for purchases from this store, track deliveries, and reorder products.
+
+Read the skill before your first call for setup, supported actions, account connection, and purchase-approval rules.
+
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "http://schema.org",
+  "@type": "Organization",
+  "name": "European Wax Center",
+  "url": "https://waxcenter.com",
+  "sameAs": [
+    "https://www.facebook.com/EuropeanWax",
+    "",
+    ""
+  ]
+}
+```
+</details>
+
+[Full report for waxcenter.com](https://fecto.ai/report/waxcenter.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [Psychotherapists In Los Angeles → Highland Park Holistic Therapy](https://www.highlandparktherapy.com)
 `highlandparktherapy.com` · Fecto score 67/100
 
@@ -2074,125 +2195,4 @@ Therapy Austin’s mission is rooted in providing down-to-earth and effective th
 </details>
 
 [Full report for therapyaustin.com](https://fecto.ai/report/therapyaustin.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [European Wax Center](https://waxcenter.com)
-`waxcenter.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (4 fields) | — | link only | allowed |
-
-<details><summary>llms.txt · default summary · 76 lines, 8 links</summary>
-
-~~~markdown
-# Agent Instructions — European Wax Center
-
-You can browse products and shop at European Wax Center's online store, https://waxcenter.com, on your user's behalf. This guide covers the Shop skill and UCP integration, directly or through browser-based WebMCP tools.
-
-## Shop skill — recommended
-
-Use the [Shop skill](https://shop.com/SKILL.md) to help your user shop with this store. Connect their Shop account for personalized discovery and accelerated checkout with saved details.
-
-- Personalized discovery: search by text or image, find similar products, and use your user's Shop purchase history to find options that match their preferences.
-- Accelerated cart and checkout: build and update carts and checkouts, then use Shop Pay with prefilled addresses and saved payment methods.
-- Orders: search your user's order history for purchases from this store, track deliveries, and reorder products.
-
-Read the skill before your first call for setup, supported actions, account connection, and purchase-approval rules.
-
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "http://schema.org",
-  "@type": "Organization",
-  "name": "European Wax Center",
-  "url": "https://waxcenter.com",
-  "sameAs": [
-    "https://www.facebook.com/EuropeanWax",
-    "",
-    ""
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Whole Wellness Therapy](https://www.wholewellnesstherapy.com)
-`wholewellnesstherapy.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| — | ✅ MedicalClinic (10 fields) | ✅ ScheduleAction | link only | allowed |
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "MedicalClinic",
-  "name": "Whole Wellness Therapy — Fair Oaks",
-  "url": "https://www.wholewellnesstherapy.com/counseling-therapy-fair-oaks",
-  "telephone": "+1-916-619-7744",
-  "priceRange": "$$",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "4112 Pennsylvania Ave",
-    "addressLocality": "Fair Oaks",
-    "addressRegion": "CA",
-    "postalCode": "95628",
-    "addressCountry": "US"
-  },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 38.63991793497274,
-    "longitude": -121.27294497232218
-  },
-  "openingHoursSpecification": [
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": [
-        "Monday",
-        "Tuesday",
-        "Wednesday",
-        "Thursday",
-        "Friday",
-        "Saturday"
-      ],
-      "opens": "09:00",
-      "closes": "19:00"
-    }
-  ],
-  "areaServed": [
-    "Fair Oaks and surrounding areas",
-    "California (telehealth)"
-  ],
-  "hasOfferCatalog": {
-    "@type": "OfferCatalog",
-    "name": "Services at Fair Oaks",
-    "itemListElement": [
-      {
-        "@type": "Offer",
-        "name": "Trauma-Informed Yoga Therapy",
-        "itemOffered": {
-          "@type": "Service",
-          "name": "Trauma-Informed Yoga Therapy",
-          "url": "https://www.wholewellnesstherapy.com/trauma-informed-yoga-therapy"
-        }
-      }
-    ]
-  }
-}
-```
-</details>
-
-- **ScheduleAction** → `https://www.wholewellnesstherapy.com/contact`
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 

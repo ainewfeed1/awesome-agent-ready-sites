@@ -2,7 +2,7 @@
 
 Restaurants and hotels with reservations an assistant can see and act on.
 
-Updated 2026-12-13 · 52 sites checked · 15 listed · [back to the list](../README.md)
+Updated 2026-12-14 · 52 sites checked · 15 listed · [back to the list](../README.md)
 
 | | Sites checked | Listed | llms.txt | …auto-generated | Business record | Declared action | Booking provider | Blocks an AI crawler |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|
@@ -11,7 +11,7 @@ Updated 2026-12-13 · 52 sites checked · 15 listed · [back to the list](../REA
 Percentages are of the sites that answered; *auto-generated* is the share of llms.txt files signed by an SEO plugin or still carrying a default summary. Only sites that show at least two signals and let AI crawlers in are listed below.
 
 ### [The Porter Hotel](https://www.theporterhotel.com)
-`theporterhotel.com`
+`theporterhotel.com` · Fecto score 71/100
 
 | llms.txt | Business record | Declared action | Booking path | AI crawlers |
 |:-:|:-:|:-:|:-:|:-:|
@@ -63,7 +63,7 @@ Percentages are of the sites that answered; *auto-generated* is the share of llm
 
 - **ReserveAction** → `https://www.hilton.com/en/book/reservation/rooms/?ctyhocn=PDXCUQQ`
 
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+[Full report for theporterhotel.com](https://fecto.ai/report/theporterhotel.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -464,6 +464,33 @@ sweetgreen's mission is to build healthy communities by connecting people to rea
 
 ---
 
+### [The Chloe](https://thechloenola.com)
+`thechloenola.com` · Fecto score 67/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| — | ✅ Organization (4 fields) | — | ✅ OpenTable, Resy | allowed |
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "http://schema.org",
+  "@type": "Organization",
+  "telephone": "(504) 541-5500 ",
+  "address": "4125 Saint Charles Avenue\nNew Orleans, LA, 70115\nUnited States",
+  "sameAs": [
+    "https://www.instagram.com/thechloenola/",
+    "https://www.facebook.com/TheChloeNOLA/"
+  ]
+}
+```
+</details>
+
+[Full report for thechloenola.com](https://fecto.ai/report/thechloenola.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [COMMUNION Restaurant & Bar](https://www.communionseattle.com)
 `communionseattle.com` · Fecto score 66/100
 
@@ -560,6 +587,30 @@ sweetgreen's mission is to build healthy communities by connecting people to rea
 
 ---
 
+### [Le Pigeon](https://www.lepigeon.com)
+`lepigeon.com` · Fecto score 64/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| — | ✅ LocalBusiness (4 fields) | — | ✅ Square, OpenTable | allowed |
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "http://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Le Pigeon",
+  "address": "738 East Burnside Street\nPortland, OR, 97214\nUnited States",
+  "openingHours": ", , , , , , "
+}
+```
+</details>
+
+[Full report for lepigeon.com](https://fecto.ai/report/lepigeon.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [Beckon](https://www.beckon-denver.com)
 `beckon-denver.com` · Fecto score 63/100
 
@@ -593,32 +644,8 @@ sweetgreen's mission is to build healthy communities by connecting people to rea
 
 ---
 
-### [Le Pigeon](https://www.lepigeon.com)
-`lepigeon.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| — | ✅ LocalBusiness (4 fields) | — | ✅ Square, OpenTable | allowed |
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "http://schema.org",
-  "@type": "LocalBusiness",
-  "name": "Le Pigeon",
-  "address": "738 East Burnside Street\nPortland, OR, 97214\nUnited States",
-  "openingHours": ", , , , , , "
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
 ### [Odd Duck](https://www.oddduckaustin.com)
-`oddduckaustin.com`
+`oddduckaustin.com` · Fecto score 63/100
 
 | llms.txt | Business record | Declared action | Booking path | AI crawlers |
 |:-:|:-:|:-:|:-:|:-:|
@@ -641,32 +668,5 @@ sweetgreen's mission is to build healthy communities by connecting people to rea
 ```
 </details>
 
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [The Chloe](https://thechloenola.com)
-`thechloenola.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| — | ✅ Organization (4 fields) | — | ✅ OpenTable, Resy | allowed |
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "http://schema.org",
-  "@type": "Organization",
-  "telephone": "(504) 541-5500 ",
-  "address": "4125 Saint Charles Avenue\nNew Orleans, LA, 70115\nUnited States",
-  "sameAs": [
-    "https://www.instagram.com/thechloenola/",
-    "https://www.facebook.com/TheChloeNOLA/"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+[Full report for oddduckaustin.com](https://fecto.ai/report/oddduckaustin.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 

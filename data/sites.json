@@ -880,7 +880,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:00:12.582Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 68,
+   "grade": "needs-work",
+   "findings": 5,
+   "scannedAt": "2026-12-14T04:47:47.806Z"
+  }
  },
  "abundancetherapycenter.com": {
   "industry": "health-and-wellness",
@@ -952,7 +957,7 @@
  "acceleratedentalmarketing.com": {
   "industry": "agencies-and-consultants",
   "firstSeen": "2026-12-09T13:58:16.924Z",
-  "lastChecked": "2026-12-09T13:58:16.924Z",
+  "lastChecked": "2026-12-14T04:25:38.882Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -960,7 +965,7 @@
    "businessRecord": true,
    "actionPath": false,
    "declaredAction": false,
-   "aiCrawlersAllowed": true
+   "aiCrawlersAllowed": false
   },
   "site": {
    "domain": "acceleratedentalmarketing.com",
@@ -968,7 +973,7 @@
    "reachable": true,
    "status": 200,
    "title": "Accelerate Dental Marketing | Digital Marketing and SEO for Dentists",
-   "claudeBotStatus": 200,
+   "claudeBotStatus": 429,
    "llms": {
     "present": false
    },
@@ -1047,7 +1052,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:16.924Z"
+   "collectedAt": "2026-12-14T04:25:38.882Z"
   },
   "fecto": null
  },
@@ -1182,7 +1187,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:59:33.621Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 63,
+   "grade": "needs-work",
+   "findings": 5,
+   "scannedAt": "2026-12-14T04:58:19.752Z"
+  }
  },
  "across.to": {
   "industry": "saas-and-dev-tools",
@@ -1332,7 +1342,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:58:34.935Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 66,
+   "grade": "needs-work",
+   "findings": 5,
+   "scannedAt": "2026-12-14T04:58:20.646Z"
+  }
  },
  "adgatemedia.com": {
   "industry": "saas-and-dev-tools",
@@ -1473,7 +1488,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:00:59.756Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 71,
+   "grade": "good",
+   "findings": 3,
+   "scannedAt": "2026-12-14T04:58:23.791Z"
+  }
  },
  "admira.com": {
   "industry": "saas-and-dev-tools",
@@ -7522,7 +7542,7 @@
  "beatrixrestaurants.com": {
   "industry": "restaurants-and-hospitality",
   "firstSeen": "2026-12-09T13:58:18.279Z",
-  "lastChecked": "2026-12-09T13:58:18.279Z",
+  "lastChecked": "2026-12-14T04:25:41.570Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -7582,7 +7602,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:18.279Z"
+   "collectedAt": "2026-12-14T04:25:41.570Z"
   },
   "fecto": null
  },
@@ -14010,7 +14030,7 @@
  "cellinolaw.com": {
   "industry": "legal",
   "firstSeen": "2026-12-09T13:58:16.057Z",
-  "lastChecked": "2026-12-09T13:58:16.057Z",
+  "lastChecked": "2026-12-14T04:25:38.774Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -14068,7 +14088,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:16.057Z"
+   "collectedAt": "2026-12-14T04:25:38.774Z"
   },
   "fecto": null
  },
@@ -20357,7 +20377,7 @@
  "corepoweryoga.com": {
   "industry": "health-and-wellness",
   "firstSeen": "2026-12-09T13:58:19.173Z",
-  "lastChecked": "2026-12-09T13:58:19.173Z",
+  "lastChecked": "2026-12-14T04:25:41.694Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -20429,7 +20449,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:19.173Z"
+   "collectedAt": "2026-12-14T04:25:41.694Z"
   },
   "fecto": null
  },
@@ -21721,7 +21741,7 @@
  "dandalaw.com": {
   "industry": "legal",
   "firstSeen": "2026-12-09T13:58:18.506Z",
-  "lastChecked": "2026-12-09T13:58:18.506Z",
+  "lastChecked": "2026-12-14T04:25:41.104Z",
   "listed": true,
   "listedSince": "2026-12-09T13:58:18.506Z",
   "signals": {
@@ -21811,7 +21831,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:18.506Z"
+   "collectedAt": "2026-12-14T04:25:41.104Z"
   },
   "fecto": {
    "score": 78,
@@ -27590,7 +27610,7 @@
  "dub.co": {
   "industry": "saas-and-dev-tools",
   "firstSeen": "2026-12-09T13:58:18.481Z",
-  "lastChecked": "2026-12-09T13:58:18.481Z",
+  "lastChecked": "2026-12-14T04:25:40.460Z",
   "listed": true,
   "listedSince": "2026-12-09T13:58:18.481Z",
   "signals": {
@@ -27611,15 +27631,23 @@
     "present": true,
     "valid": true,
     "title": "Dub",
-    "summary": null,
-    "links": 281,
+    "summary": "Dub is a link attribution platform that helps teams understand which links, campaigns, and partners drive revenue.",
+    "links": 53,
     "sections": [
-     "OpenAPI Specs"
+     "Start here",
+     "Conversion tracking",
+     "Partner programs",
+     "Partners joining programs",
+     "Links, deep links and analytics",
+     "Dub API",
+     "Dub Partner API",
+     "Webhooks and postbacks",
+     "Optional"
     ],
-    "lines": 289,
-    "generator": "Mintlify",
-    "handwritten": false,
-    "excerpt": "# Dub\n\n- [Introduction](https://dub.co/docs.md)\n- [How attribution works](https://dub.co/docs/concepts/attribution.md): A deep-dive into Dub's attribution infrastructure and how conversion tracking works from click → lead → sale → commission.\n- [Server-side tracking](https://dub.co/docs/quickstart/server.md): Learn how to track conversion events with Dub using server-side tracking.\n- [Client-side tracking](https://dub.co/docs/quickstart/client.md): Learn how to track sales conversion events with Dub on the client-side\n- [Swift](https://dub.co/docs/sdks/client-side-mobile/installation-guides/swift.md): How to add the Dub iOS SDK to your Swift project\n- [React Native](https://dub.co/docs/sdks/client-side-mobile/installation-guides/react-native.md): How to add the Dub React Native SDK to your React Native project\n- [Stripe](https://dub.co/docs/integrations/stripe.md): Learn how to track sale conversion events with Stripe and Dub\n- [Google Tag Manager](https://dub.co/docs/integrations/google-tag-manager.md): Learn how to track sales conversion events with Google Tag Manager and Dub\n- [Shopify](https://dub.co/docs/integrations/shopify.md): Learn how to track sale conversion events with Shopify and Dub\n- [HubSpot](https://dub.co/docs/integrations/hubspot.md): Learn how to track lead conversion events with HubSpot and Dub\n- [Segment](https://dub.co/docs/integrations/segment.md): Learn"
+    "lines": 93,
+    "generator": null,
+    "handwritten": true,
+    "excerpt": "# Dub\n\n> Dub is a link attribution platform that helps teams understand which links, campaigns, and partners drive revenue.\n\n- Dub Links lets teams create branded short links and QR codes, send visitors to different destinations by device or location, and A/B test destinations.\n- Dub Analytics connects link clicks to signups and sales so teams can see which campaigns bring in paying customers.\n- Dub Partners helps teams run affiliate, creator, and customer referral programs, track what each partner earns, and pay commissions.\n\nHow to read this index:\n\n- Append `.md` to any docs or help center URL to get the page as markdown, for example `https://dub.co/docs/quickstart/server.md`. The links below already point to the markdown versions.\n- Each section lists the main entry points. The full list of docs and help pages is at https://dub.co/docs/llms.txt, and all docs in one file are at https://dub.co/docs/llms-full.txt.\n- The Dub API uses workspace API keys. The Dub Partner API is a separate API for partners, with partner API keys. Pick the one that matches who is calling.\n"
    },
    "jsonLd": {
     "blocks": 2,
@@ -27667,7 +27695,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:18.481Z"
+   "collectedAt": "2026-12-14T04:25:40.460Z"
   },
   "fecto": null
  },
@@ -28357,7 +28385,7 @@
  "elchesteakhouse.com": {
   "industry": "restaurants-and-hospitality",
   "firstSeen": "2026-12-09T13:58:17.401Z",
-  "lastChecked": "2026-12-09T13:58:17.401Z",
+  "lastChecked": "2026-12-14T04:25:39.135Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -28399,7 +28427,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": false,
-   "collectedAt": "2026-12-09T13:58:17.401Z"
+   "collectedAt": "2026-12-14T04:25:39.135Z"
   },
   "fecto": null
  },
@@ -29297,7 +29325,7 @@
  "equinox.com": {
   "industry": "health-and-wellness",
   "firstSeen": "2026-12-09T13:58:17.611Z",
-  "lastChecked": "2026-12-09T13:58:17.611Z",
+  "lastChecked": "2026-12-14T04:25:40.435Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -29360,7 +29388,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:17.611Z"
+   "collectedAt": "2026-12-14T04:25:40.435Z"
   },
   "fecto": null
  },
@@ -35795,7 +35823,7 @@
  "gravitydental.com": {
   "industry": "agencies-and-consultants",
   "firstSeen": "2026-12-09T13:58:16.943Z",
-  "lastChecked": "2026-12-09T13:58:16.943Z",
+  "lastChecked": "2026-12-14T04:25:39.481Z",
   "listed": true,
   "listedSince": "2026-12-09T13:58:16.943Z",
   "signals": {
@@ -35896,7 +35924,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:16.943Z"
+   "collectedAt": "2026-12-14T04:25:39.481Z"
   },
   "fecto": {
    "score": 75,
@@ -43152,7 +43180,7 @@
  "jacobyandmeyers.com": {
   "industry": "legal",
   "firstSeen": "2026-12-09T13:58:17.411Z",
-  "lastChecked": "2026-12-09T13:58:17.411Z",
+  "lastChecked": "2026-12-14T04:25:39.909Z",
   "listed": true,
   "listedSince": "2026-12-09T13:58:17.411Z",
   "signals": {
@@ -43206,7 +43234,6 @@
      "ContactPoint",
      "State",
      "Person",
-     "AggregateRating",
      "OfferCatalog",
      "Offer",
      "Service"
@@ -43217,7 +43244,6 @@
       "name",
       "address",
       "sameAs",
-      "aggregateRating",
       "areaServed",
       "url",
       "logo",
@@ -43226,7 +43252,7 @@
       "founder",
       "email"
      ],
-     "excerpt": "{\n  \"@context\": \"https://schema.org/\",\n  \"@type\": \"Organization\",\n  \"name\": \"Jacoby & Meyers Injury Lawyers\",\n  \"url\": \"https://www.jacobyandmeyers.com\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"streetAddress\": \"2000 Ave of the Stars 1150 s\",\n    \"addressLocality\": \"Los Angeles\",\n    \"addressRegion\": \"CA\",\n    \"postalCode\": \"90067\",\n    \"addressCountry\": \"US\"\n  },\n  \"areaServed\": [\n    {\n      \"@type\": \"State\",\n      \"name\": \"California\"\n    }\n  ],\n  \"aggregateRating\": {\n    \"@type\": \"AggregateRating\",\n    \"ratingValue\": \"4.7\",\n    \"reviewCount\": \"1,938\",\n    \"bestRating\": \"5\",\n    \"worstRating\": \"1\",\n    \"itemReviewed\": {\n      \"@id\": \"https://www.jacobyandmeyers.com/#organization\"\n    }\n  },\n  \"sameAs\": [\n    \"https://www.facebook.com/JacobyAndMeyers\",\n    \"https://x.com/JMLawyersCA\",\n    \"https://www.instagram.com/jacobyandmeyers/\"\n  ],\n  \"hasOfferCatalog\": {\n    \"@type\": \"OfferCatalog\",\n    \"name\": \"Personal Injury Legal Services\",\n    \"itemListElement\": [\n      {\n        \"@type\": \"Offer\",\n        \"itemOffered\": {\n          \"@type\": \"Service\",\n          \"name\": \"Car Accident Claims\",\n          \"url\": \"https://www.jacobyandmeyers.com/los-angeles-car-accident-lawyer/\"\n        }\n      },\n      {\n        \"@type\": \"Offer\",\n        \"itemOffered\": {\n          \"@type\": \"Service\",\n          \"name\": \"Truck Accident Claims\",\n          \"url\": \"https://www.jacobyandmeyers.com/los-angeles-truck-accident-lawyer/\"\n        }\n      }\n    ]\n  }\n}"
+     "excerpt": "{\n  \"@context\": \"https://schema.org/\",\n  \"@type\": \"Organization\",\n  \"name\": \"Jacoby & Meyers Injury Lawyers\",\n  \"url\": \"https://www.jacobyandmeyers.com\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"streetAddress\": \"2000 Ave of the Stars 1150 s\",\n    \"addressLocality\": \"Los Angeles\",\n    \"addressRegion\": \"CA\",\n    \"postalCode\": \"90067\",\n    \"addressCountry\": \"US\"\n  },\n  \"areaServed\": [\n    {\n      \"@type\": \"State\",\n      \"name\": \"California\"\n    }\n  ],\n  \"sameAs\": [\n    \"https://www.facebook.com/JacobyAndMeyers\",\n    \"https://x.com/JMLawyersCA\",\n    \"https://www.instagram.com/jacobyandmeyers/\"\n  ],\n  \"hasOfferCatalog\": {\n    \"@type\": \"OfferCatalog\",\n    \"name\": \"Personal Injury Legal Services\",\n    \"itemListElement\": [\n      {\n        \"@type\": \"Offer\",\n        \"itemOffered\": {\n          \"@type\": \"Service\",\n          \"name\": \"Car Accident Claims\",\n          \"url\": \"https://www.jacobyandmeyers.com/los-angeles-car-accident-lawyer/\"\n        }\n      },\n      {\n        \"@type\": \"Offer\",\n        \"itemOffered\": {\n          \"@type\": \"Service\",\n          \"name\": \"Truck Accident Claims\",\n          \"url\": \"https://www.jacobyandmeyers.com/los-angeles-truck-accident-lawyer/\"\n        }\n      }\n    ]\n  }\n}"
     },
     "actions": [
      {
@@ -43254,7 +43280,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:17.411Z"
+   "collectedAt": "2026-12-14T04:25:39.909Z"
   },
   "fecto": {
    "score": 78,
@@ -47999,7 +48025,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-13T05:14:55.172Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 64,
+   "grade": "needs-work",
+   "findings": 5,
+   "scannedAt": "2026-12-14T04:25:43.626Z"
+  }
  },
  "levinperconti.com": {
   "industry": "legal",
@@ -52954,7 +52985,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-13T05:14:55.329Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 64,
+   "grade": "needs-work",
+   "findings": 4,
+   "scannedAt": "2026-12-14T04:25:46.063Z"
+  }
  },
  "marriott.com": {
   "industry": "restaurants-and-hospitality",
@@ -53582,7 +53618,7 @@
  "merrymaids.com": {
   "industry": "home-services",
   "firstSeen": "2026-12-09T13:58:17.565Z",
-  "lastChecked": "2026-12-09T13:58:17.565Z",
+  "lastChecked": "2026-12-14T04:25:39.556Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -53624,7 +53660,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": false,
-   "collectedAt": "2026-12-09T13:58:17.565Z"
+   "collectedAt": "2026-12-14T04:25:39.556Z"
   },
   "fecto": null
  },
@@ -55389,7 +55425,7 @@
  "mollymaid.com": {
   "industry": "home-services",
   "firstSeen": "2026-12-09T13:58:17.244Z",
-  "lastChecked": "2026-12-09T13:58:17.244Z",
+  "lastChecked": "2026-12-14T04:25:39.600Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -55465,7 +55501,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:17.244Z"
+   "collectedAt": "2026-12-14T04:25:39.600Z"
   },
   "fecto": null
  },
@@ -56369,7 +56405,7 @@
  "myavenuedental.com": {
   "industry": "dental",
   "firstSeen": "2026-12-09T13:58:16.558Z",
-  "lastChecked": "2026-12-09T13:58:16.558Z",
+  "lastChecked": "2026-12-14T04:25:40.479Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -56456,7 +56492,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:16.558Z"
+   "collectedAt": "2026-12-14T04:25:40.479Z"
   },
   "fecto": null
  },
@@ -59036,7 +59072,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-13T05:14:54.708Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 76,
+   "grade": "good",
+   "findings": 4,
+   "scannedAt": "2026-12-14T04:25:54.261Z"
+  }
  },
  "nxtgenweb.com": {
   "industry": "agencies-and-consultants",
@@ -59477,7 +59518,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-13T05:14:55.739Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 63,
+   "grade": "needs-work",
+   "findings": 5,
+   "scannedAt": "2026-12-14T04:25:54.916Z"
+  }
  },
  "odysseydesignco.com": {
   "industry": "agencies-and-consultants",
@@ -61784,12 +61830,17 @@
    "sitemap": true,
    "collectedAt": "2026-12-13T05:14:55.290Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 72,
+   "grade": "good",
+   "findings": 3,
+   "scannedAt": "2026-12-14T04:26:00.782Z"
+  }
  },
  "parkerandsons.com": {
   "industry": "home-services",
   "firstSeen": "2026-12-09T13:58:16.114Z",
-  "lastChecked": "2026-12-09T13:58:16.114Z",
+  "lastChecked": "2026-12-14T04:25:38.989Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -61833,7 +61884,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:16.114Z"
+   "collectedAt": "2026-12-14T04:25:38.989Z"
   },
   "fecto": null
  },
@@ -62395,7 +62446,7 @@
  "pds.com": {
   "industry": "dental",
   "firstSeen": "2026-12-09T13:58:17.925Z",
-  "lastChecked": "2026-12-09T13:58:17.925Z",
+  "lastChecked": "2026-12-14T04:25:39.876Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -62437,7 +62488,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": false,
-   "collectedAt": "2026-12-09T13:58:17.925Z"
+   "collectedAt": "2026-12-14T04:25:39.876Z"
   },
   "fecto": null
  },
@@ -62585,7 +62636,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-13T05:14:56.062Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 72,
+   "grade": "good",
+   "findings": 3,
+   "scannedAt": "2026-12-14T04:26:06.318Z"
+  }
  },
  "perfectsmiletulsa.com": {
   "industry": "dental",
@@ -66038,7 +66094,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-13T05:14:55.747Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 84,
+   "grade": "good",
+   "findings": 1,
+   "scannedAt": "2026-12-14T04:26:08.550Z"
+  }
  },
  "rainbowkit.com": {
   "industry": "saas-and-dev-tools",
@@ -67470,7 +67531,7 @@
  "resend.com": {
   "industry": "saas-and-dev-tools",
   "firstSeen": "2026-12-09T13:58:19.154Z",
-  "lastChecked": "2026-12-09T13:58:19.154Z",
+  "lastChecked": "2026-12-14T04:25:40.628Z",
   "listed": true,
   "listedSince": "2026-12-09T13:58:19.154Z",
   "signals": {
@@ -67568,7 +67629,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:19.154Z"
+   "collectedAt": "2026-12-14T04:25:40.628Z"
   },
   "fecto": null
  },
@@ -67809,7 +67870,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-13T05:14:55.588Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 81,
+   "grade": "good",
+   "findings": 4,
+   "scannedAt": "2026-12-14T04:26:09.475Z"
+  }
  },
  "richmondcreativecounseling.com": {
   "industry": "health-and-wellness",
@@ -72419,7 +72485,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-13T05:14:56.990Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 64,
+   "grade": "needs-work",
+   "findings": 5,
+   "scannedAt": "2026-12-14T04:26:12.920Z"
+  }
  },
  "sidespace.app": {
   "industry": "saas-and-dev-tools",
@@ -72703,7 +72774,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-13T05:14:57.334Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 84,
+   "grade": "good",
+   "findings": 1,
+   "scannedAt": "2026-12-14T04:36:48.048Z"
+  }
  },
  "sierrasmiles.com": {
   "industry": "dental",
@@ -73335,7 +73411,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-13T05:14:56.832Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 77,
+   "grade": "good",
+   "findings": 3,
+   "scannedAt": "2026-12-14T04:36:48.448Z"
+  }
  },
  "skyviewfamilydental.com": {
   "industry": "dental",
@@ -73592,63 +73673,36 @@
  "smiledirectclub.com": {
   "industry": "dental",
   "firstSeen": "2026-12-09T13:58:17.130Z",
-  "lastChecked": "2026-12-09T13:58:17.130Z",
+  "lastChecked": "2026-12-14T04:25:38.978Z",
   "listed": false,
   "listedSince": null,
   "signals": {
    "llmsTxt": false,
-   "businessRecord": true,
+   "businessRecord": false,
    "actionPath": false,
    "declaredAction": false,
-   "aiCrawlersAllowed": true
+   "aiCrawlersAllowed": false
   },
   "site": {
    "domain": "smiledirectclub.com",
-   "url": "https://smileset.com",
-   "reachable": true,
-   "status": 200,
-   "title": "What Happened to SmileDirectClub? | SmileSet",
-   "claudeBotStatus": 200,
+   "url": "https://smiledirectclub.com",
+   "reachable": false,
+   "status": 0,
+   "title": null,
+   "claudeBotStatus": 0,
    "llms": {
     "present": false
    },
    "jsonLd": {
-    "blocks": 2,
+    "blocks": 0,
     "parseErrors": 0,
-    "types": [
-     "Organization",
-     "PostalAddress",
-     "ContactPoint",
-     "Offer",
-     "AggregateRating",
-     "FAQPage",
-     "Question",
-     "Answer"
-    ],
-    "business": {
-     "type": "Organization",
-     "fields": [
-      "name",
-      "address",
-      "sameAs",
-      "aggregateRating",
-      "url",
-      "logo",
-      "description",
-      "makesOffer"
-     ],
-     "excerpt": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"Organization\",\n  \"name\": \"SmileSet\",\n  \"url\": \"https://smileset.com\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"streetAddress\": \"1530 Antioch Pike\",\n    \"addressLocality\": \"Antioch\",\n    \"addressRegion\": \"TN\",\n    \"postalCode\": \"37013\",\n    \"addressCountry\": \"US\"\n  },\n  \"aggregateRating\": {\n    \"@type\": \"AggregateRating\",\n    \"ratingValue\": \"4.4\",\n    \"reviewCount\": 49300,\n    \"bestRating\": \"5\"\n  },\n  \"sameAs\": [\n    \"https://www.instagram.com/smileset\",\n    \"https://www.youtube.com/@smileset\",\n    \"https://www.linkedin.com/company/smileset\"\n  ],\n  \"makesOffer\": {\n    \"@type\": \"Offer\",\n    \"name\": \"Aligner Treatment\",\n    \"url\": \"https://smileset.com/products/aligner-treatment\",\n    \"price\": 1395,\n    \"priceCurrency\": \"USD\",\n    \"availability\": \"https://schema.org/InStock\"\n  }\n}"
-    },
+    "types": [],
+    "business": null,
     "actions": []
    },
    "booking": {
     "providers": [],
-    "links": [
-     {
-      "href": "/pages/talk-to-a-smile-expert",
-      "label": "Book Free Consult"
-     }
-    ]
+    "links": []
    },
    "robots": {
     "GPTBot": "allowed",
@@ -73660,8 +73714,8 @@
     "Google-Extended": "allowed",
     "Applebot-Extended": "allowed"
    },
-   "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:17.130Z"
+   "sitemap": false,
+   "collectedAt": "2026-12-14T04:25:38.978Z"
   },
   "fecto": null
  },
@@ -75623,7 +75677,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-13T05:14:59.633Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 76,
+   "grade": "good",
+   "findings": 1,
+   "scannedAt": "2026-12-14T04:36:50.207Z"
+  }
  },
  "studyfetch.com": {
   "industry": "saas-and-dev-tools",
@@ -78881,7 +78940,7 @@
  "the-tlg.com": {
   "industry": "legal",
   "firstSeen": "2026-12-09T13:58:17.978Z",
-  "lastChecked": "2026-12-09T13:58:17.978Z",
+  "lastChecked": "2026-12-14T04:25:39.958Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -78923,7 +78982,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": false,
-   "collectedAt": "2026-12-09T13:58:17.978Z"
+   "collectedAt": "2026-12-14T04:25:39.958Z"
   },
   "fecto": null
  },
@@ -79144,7 +79203,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-13T05:14:59.288Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 67,
+   "grade": "needs-work",
+   "findings": 4,
+   "scannedAt": "2026-12-14T04:36:50.870Z"
+  }
  },
  "theconnective.com": {
   "industry": "health-and-wellness",
@@ -80093,7 +80157,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-13T05:15:01.041Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 71,
+   "grade": "good",
+   "findings": 2,
+   "scannedAt": "2026-12-14T04:36:53.111Z"
+  }
  },
  "therapy-mn.com": {
   "industry": "health-and-wellness",
@@ -81320,7 +81389,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:59:40.441Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 63,
+   "grade": "needs-work",
+   "findings": 4,
+   "scannedAt": "2026-12-14T04:36:53.830Z"
+  }
  },
  "thrivetherapyphx.com": {
   "industry": "health-and-wellness",
@@ -81491,7 +81565,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:59:31.034Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 71,
+   "grade": "good",
+   "findings": 1,
+   "scannedAt": "2026-12-14T04:36:55.386Z"
+  }
  },
  "tidio.com": {
   "industry": "saas-and-dev-tools",
@@ -83316,7 +83395,7 @@
  "turso.tech": {
   "industry": "saas-and-dev-tools",
   "firstSeen": "2026-12-09T13:58:15.530Z",
-  "lastChecked": "2026-12-09T13:58:15.530Z",
+  "lastChecked": "2026-12-14T04:25:33.096Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -83394,7 +83473,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:15.530Z"
+   "collectedAt": "2026-12-14T04:25:33.096Z"
   },
   "fecto": null
  },
@@ -83594,7 +83673,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:58:43.856Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 70,
+   "grade": "good",
+   "findings": 2,
+   "scannedAt": "2026-12-14T04:36:59.891Z"
+  }
  },
  "twoshoes.be": {
   "industry": "saas-and-dev-tools",
@@ -84106,7 +84190,7 @@
  "upstash.com": {
   "industry": "saas-and-dev-tools",
   "firstSeen": "2026-12-09T13:58:16.714Z",
-  "lastChecked": "2026-12-09T13:58:16.714Z",
+  "lastChecked": "2026-12-14T04:25:38.464Z",
   "listed": true,
   "listedSince": "2026-12-09T13:58:16.714Z",
   "signals": {
@@ -84139,7 +84223,7 @@
      "Documentation",
      "Contact"
     ],
-    "lines": 82,
+    "lines": 83,
     "generator": null,
     "handwritten": true,
     "excerpt": "# Upstash\n\n> Serverless data platform — Redis, Vector Search, QStash (message queues), Workflow, Search, Box (compute), and Blob (object storage). Fully managed, pay-per-use, no idle costs.\n\n## When to use Upstash\n\nReach for Upstash when an application needs a managed data or messaging service that works from serverless and edge runtimes (Vercel, Cloudflare Workers, AWS Lambda, Netlify, Deno, Bun) over HTTP, with a free tier and per-request billing instead of provisioned servers. Each product also works from long-running servers over its native protocol.\n\n- Caching, sessions, rate limiting, leaderboards, counters, pub/sub, simple queues → Upstash Redis (`@upstash/redis` over REST, `@upstash/ratelimit`, or any Redis client over TCP)\n- Storing embeddings and running similarity or semantic search for RAG and recommendations → Upstash Vector (`@upstash/vector`, optional built-in embedding models)\n- Full-text and hybrid search over documents → Upstash Search (`@upstash/search`)\n- Reliable HTTP message delivery to webhooks with retries, delays, cron schedules and fan-out → QStash (`@upstash/qstash`)\n- Durable multi-step functions on serverless (retries, waits, parallel steps, long-running jobs) → Upstash Workflow (`@upstash/workflow`)\n- Running AI agents, untrusted code or dev environments in isolated cloud sandboxes → Upstash Box (`@upstash/box`)"
@@ -84189,7 +84273,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:16.714Z"
+   "collectedAt": "2026-12-14T04:25:38.464Z"
   },
   "fecto": null
  },
@@ -85056,7 +85140,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-11T06:38:16.442Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 79,
+   "grade": "good",
+   "findings": 2,
+   "scannedAt": "2026-12-14T04:37:00.503Z"
+  }
  },
  "vaima.com": {
   "industry": "saas-and-dev-tools",
@@ -86818,7 +86907,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-12T06:35:15.941Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 69,
+   "grade": "needs-work",
+   "findings": 3,
+   "scannedAt": "2026-12-14T04:47:32.969Z"
+  }
  },
  "we-in-style.com": {
   "industry": "saas-and-dev-tools",
@@ -87013,7 +87107,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:58:53.926Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 77,
+   "grade": "good",
+   "findings": 2,
+   "scannedAt": "2026-12-14T04:47:36.795Z"
+  }
  },
  "web-design-sacramento.com": {
   "industry": "agencies-and-consultants",
@@ -87346,7 +87445,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:58:52.523Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 74,
+   "grade": "good",
+   "findings": 2,
+   "scannedAt": "2026-12-14T04:47:37.662Z"
+  }
  },
  "webflow.com": {
   "industry": "saas-and-dev-tools",
@@ -87544,7 +87648,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:59:57.438Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 74,
+   "grade": "good",
+   "findings": 2,
+   "scannedAt": "2026-12-14T04:47:38.967Z"
+  }
  },
  "webrecorder.net": {
   "industry": "saas-and-dev-tools",
@@ -87699,7 +87808,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:58:43.785Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 72,
+   "grade": "good",
+   "findings": 1,
+   "scannedAt": "2026-12-14T04:47:39.488Z"
+  }
  },
  "webxdesignstudio.net": {
   "industry": "agencies-and-consultants",
@@ -88193,7 +88307,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-13T05:14:59.054Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 77,
+   "grade": "good",
+   "findings": 2,
+   "scannedAt": "2026-12-14T04:47:43.328Z"
+  }
  },
  "westsidepsychla.com": {
   "industry": "health-and-wellness",
@@ -88872,7 +88991,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:59:43.738Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 73,
+   "grade": "good",
+   "findings": 3,
+   "scannedAt": "2026-12-14T04:47:44.204Z"
+  }
  },
  "wideeye.co": {
   "industry": "agencies-and-consultants",
@@ -89213,7 +89337,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:58:39.119Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 77,
+   "grade": "good",
+   "findings": 3,
+   "scannedAt": "2026-12-14T04:47:46.752Z"
+  }
  },
  "wonderchat.io": {
   "industry": "saas-and-dev-tools",
