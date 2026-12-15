@@ -2,11 +2,11 @@
 
 Marketing agencies, coaches and consultants that make their offer and their intro call readable to assistants.
 
-Updated 2026-12-14 · 127 sites checked · 45 listed · [back to the list](../README.md)
+Updated 2026-12-15 · 127 sites checked · 44 listed · [back to the list](../README.md)
 
 | | Sites checked | Listed | llms.txt | …auto-generated | Business record | Declared action | Booking provider | Blocks an AI crawler |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|
-| Agencies and consultants | 127 | 45 | 46% | 48% | 83% | 0% | 15% | 16% |
+| Agencies and consultants | 127 | 44 | 45% | 49% | 83% | 0% | 15% | 16% |
 
 Percentages are of the sites that answered; *auto-generated* is the share of llms.txt files signed by an SEO plugin or still carrying a default summary. Only sites that show at least two signals and let AI crawlers in are listed below.
 
@@ -1194,93 +1194,6 @@ Prices on these pages are starting points. The exact figure is confirmed on the 
 </details>
 
 [Full report for thevasolutions.com](https://fecto.ai/report/thevasolutions.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [323 Design](https://323design.com)
-`323design.com` · Fecto score 70/100
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ LocalBusiness (14 fields) | — | link only | allowed |
-
-<details><summary>llms.txt · custom summary · 94 lines, 56 links</summary>
-
-~~~markdown
-# 323 Design
-
-> 323 Design is a Nashville, Tennessee web design and digital marketing agency founded in 2003. We help startups, small businesses, and large companies grow online through professional website design, SEO and AI search, branding, graphic design, Google Ads, and ongoing website support — all delivered in-house.
-
-323 Design has served thousands of clients across dozens of industries since 2003. We are based in Franklin, TN and serve the greater Nashville, Brentwood, Franklin, and Murfreesboro markets, as well as clients across the United States. Many of our clients have worked with us for 5 to 10 years.
-
-Our work is creative, our pricing is transparent and affordable, and our team is approachable — no corporate jargon. We measure success by client results and provide top-tier total support across every service.
-
-**Business name:** 323 Design
-**Founded:** 2003
-**Address:** 200 Seaboard Lane, Franklin, TN 37067
-**Phone:** (615) 621-5480
-**Email:** sales@323design.com
-**Service area:** Nashville, Brentwood, Franklin, Murfreesboro, and all of Middle Tennessee (with national clients)
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": [
-    "LocalBusiness",
-    "ProfessionalService",
-    "Organization"
-  ],
-  "name": "323 Design",
-  "url": "https://323design.com",
-  "telephone": "615-621-5480",
-  "priceRange": "$$",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "200 Seaboard Lane",
-    "addressLocality": "Franklin",
-    "addressRegion": "TN",
-    "postalCode": "37067",
-    "addressCountry": "US"
-  },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 35.9489,
-    "longitude": -86.8104
-  },
-  "areaServed": [
-    {
-      "@type": "City",
-      "name": "Nashville",
-      "containedInPlace": {
-        "@type": "State",
-        "name": "Tennessee"
-      }
-    },
-    {
-      "@type": "City",
-      "name": "Brentwood",
-      "containedInPlace": {
-        "@type": "State",
-        "name": "Tennessee"
-      }
-    },
-    {
-      "@type": "City",
-      "name": "Franklin",
-      "containedInPlace": {
-        "@type": "State",
-        "name": "Tennessee"
-      }
-    }
-  ]
-}
-```
-</details>
-
-[Full report for 323design.com](https://fecto.ai/report/323design.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 

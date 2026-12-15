@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "repo": "https://github.com/makloai/awesome-agent-ready-sites",
  "total": {
   "checked": 1113,
-  "reachable": 998,
-  "listed": 409,
+  "reachable": 997,
+  "listed": 408,
   "pct": {
    "businessRecord": 65,
    "declaredAction": 2,
@@ -12,23 +12,23 @@
    "blocksAi": 9,
    "blockedByRobots": 3,
    "blockedByServer": 8,
-   "llmsTxt": 55,
+   "llmsTxt": 54,
    "llmsGenerated": 28,
    "sitemap": 93
   },
   "counts": {
    "checked": 1113,
-   "reachable": 998,
-   "listed": 409,
-   "llmsTxt": 544,
+   "reachable": 997,
+   "listed": 408,
+   "llmsTxt": 543,
    "llmsGenerated": 151,
-   "businessRecord": 652,
+   "businessRecord": 651,
    "declaredAction": 24,
    "bookingProvider": 121,
    "blocksAi": 90,
    "blockedByRobots": 32,
    "blockedByServer": 78,
-   "sitemap": 933
+   "sitemap": 932
   }
  },
  "industries": {
@@ -1080,8 +1080,8 @@
   "agencies-and-consultants": {
    "name": "Agencies and consultants",
    "checked": 127,
-   "reachable": 123,
-   "listed": 45,
+   "reachable": 122,
+   "listed": 44,
    "pct": {
     "businessRecord": 83,
     "declaredAction": 0,
@@ -1089,23 +1089,23 @@
     "blocksAi": 16,
     "blockedByRobots": 6,
     "blockedByServer": 15,
-    "llmsTxt": 46,
-    "llmsGenerated": 48,
+    "llmsTxt": 45,
+    "llmsGenerated": 49,
     "sitemap": 98
    },
    "counts": {
     "checked": 127,
-    "reachable": 123,
-    "listed": 45,
-    "llmsTxt": 56,
+    "reachable": 122,
+    "listed": 44,
+    "llmsTxt": 55,
     "llmsGenerated": 27,
-    "businessRecord": 102,
+    "businessRecord": 101,
     "declaredAction": 0,
     "bookingProvider": 18,
     "blocksAi": 20,
     "blockedByRobots": 7,
     "blockedByServer": 18,
-    "sitemap": 121
+    "sitemap": 120
    },
    "businessTypes": [
     [
@@ -1118,7 +1118,7 @@
     ],
     [
      "LocalBusiness",
-     21
+     20
     ],
     [
      "HomeAndConstructionBusiness",
@@ -1132,7 +1132,7 @@
     ],
     [
      "telephone",
-     65
+     64
     ],
     [
      "openingHours",
@@ -1160,7 +1160,7 @@
     ],
     [
      "description",
-     63
+     62
     ],
     [
      "image",
@@ -1414,7 +1414,7 @@
       "Calendly"
      ],
      "llmsTxt": true,
-     "fectoScore": null,
+     "fectoScore": 80,
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/saas-and-dev-tools.md#anytrack"
     },
     {
@@ -1435,21 +1435,6 @@
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/saas-and-dev-tools.md#formo"
     },
     {
-     "name": "Amplemarket",
-     "domain": "amplemarket.com",
-     "url": "https://www.amplemarket.com",
-     "industry": "saas-and-dev-tools",
-     "businessType": "Organization",
-     "fields": 6,
-     "actions": [
-      "RegisterAction"
-     ],
-     "providers": [],
-     "llmsTxt": true,
-     "fectoScore": null,
-     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/saas-and-dev-tools.md#amplemarket"
-    },
-    {
      "name": "Avo",
      "domain": "avohq.io",
      "url": "https://avohq.io",
@@ -1462,38 +1447,53 @@
       "SavvyCal"
      ],
      "llmsTxt": true,
-     "fectoScore": null,
+     "fectoScore": 78,
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/saas-and-dev-tools.md#avo"
     },
     {
-     "name": "Axiom",
-     "domain": "axiom.co",
-     "url": "https://axiom.co",
+     "name": "Amplemarket",
+     "domain": "amplemarket.com",
+     "url": "https://www.amplemarket.com",
      "industry": "saas-and-dev-tools",
      "businessType": "Organization",
-     "fields": 5,
-     "actions": [],
-     "providers": [
-      "Cal.com"
+     "fields": 6,
+     "actions": [
+      "RegisterAction"
      ],
+     "providers": [],
      "llmsTxt": true,
-     "fectoScore": null,
-     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/saas-and-dev-tools.md#axiom"
+     "fectoScore": 75,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/saas-and-dev-tools.md#amplemarket"
     },
     {
-     "name": "Birdie",
-     "domain": "birdie.so",
-     "url": "https://www.birdie.so",
+     "name": "Brandfetch",
+     "domain": "brandfetch.com",
+     "url": "https://brandfetch.com",
      "industry": "saas-and-dev-tools",
      "businessType": "Organization",
-     "fields": 8,
+     "fields": 4,
      "actions": [],
      "providers": [
       "Calendly"
      ],
      "llmsTxt": true,
-     "fectoScore": null,
-     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/saas-and-dev-tools.md#birdie"
+     "fectoScore": 73,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/saas-and-dev-tools.md#brandfetch"
+    },
+    {
+     "name": "BotTalk",
+     "domain": "bottalk.io",
+     "url": "https://bottalk.io",
+     "industry": "saas-and-dev-tools",
+     "businessType": "Organization",
+     "fields": 6,
+     "actions": [],
+     "providers": [
+      "Cal.com"
+     ],
+     "llmsTxt": true,
+     "fectoScore": 72,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/saas-and-dev-tools.md#bottalk"
     }
    ],
    "sampleJsonLd": {
@@ -1572,23 +1572,8 @@
       "SavvyCal"
      ],
      "llmsTxt": true,
-     "fectoScore": null,
+     "fectoScore": 78,
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/saas-and-dev-tools.md#avo"
-    },
-    {
-     "name": "Axiom",
-     "domain": "axiom.co",
-     "url": "https://axiom.co",
-     "industry": "saas-and-dev-tools",
-     "businessType": "Organization",
-     "fields": 5,
-     "actions": [],
-     "providers": [
-      "Cal.com"
-     ],
-     "llmsTxt": true,
-     "fectoScore": null,
-     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/saas-and-dev-tools.md#axiom"
     },
     {
      "name": "BotTalk",
@@ -1602,8 +1587,23 @@
       "Cal.com"
      ],
      "llmsTxt": true,
-     "fectoScore": null,
+     "fectoScore": 72,
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/saas-and-dev-tools.md#bottalk"
+    },
+    {
+     "name": "Axiom",
+     "domain": "axiom.co",
+     "url": "https://axiom.co",
+     "industry": "saas-and-dev-tools",
+     "businessType": "Organization",
+     "fields": 5,
+     "actions": [],
+     "providers": [
+      "Cal.com"
+     ],
+     "llmsTxt": true,
+     "fectoScore": 65,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/saas-and-dev-tools.md#axiom"
     },
     {
      "name": "Chatbase",
@@ -1670,8 +1670,23 @@
       "Calendly"
      ],
      "llmsTxt": true,
-     "fectoScore": null,
+     "fectoScore": 80,
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/saas-and-dev-tools.md#anytrack"
+    },
+    {
+     "name": "Brandfetch",
+     "domain": "brandfetch.com",
+     "url": "https://brandfetch.com",
+     "industry": "saas-and-dev-tools",
+     "businessType": "Organization",
+     "fields": 4,
+     "actions": [],
+     "providers": [
+      "Calendly"
+     ],
+     "llmsTxt": true,
+     "fectoScore": 73,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/saas-and-dev-tools.md#brandfetch"
     },
     {
      "name": "7 Gold Agency",
@@ -1700,23 +1715,8 @@
       "Calendly"
      ],
      "llmsTxt": true,
-     "fectoScore": null,
+     "fectoScore": 64,
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/saas-and-dev-tools.md#birdie"
-    },
-    {
-     "name": "Brandfetch",
-     "domain": "brandfetch.com",
-     "url": "https://brandfetch.com",
-     "industry": "saas-and-dev-tools",
-     "businessType": "Organization",
-     "fields": 4,
-     "actions": [],
-     "providers": [
-      "Calendly"
-     ],
-     "llmsTxt": true,
-     "fectoScore": null,
-     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/saas-and-dev-tools.md#brandfetch"
     },
     {
      "name": "Cosmic",
@@ -2625,7 +2625,7 @@
       "SavvyCal"
      ],
      "llmsTxt": true,
-     "fectoScore": null,
+     "fectoScore": 78,
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/saas-and-dev-tools.md#avo"
     }
    ]
@@ -3241,6 +3241,95 @@
      "blockedByServer": 15,
      "llmsTxt": 46,
      "llmsGenerated": 48,
+     "sitemap": 98
+    },
+    "saas-and-dev-tools": {
+     "reachable": 508,
+     "businessRecord": 56,
+     "declaredAction": 2,
+     "bookingProvider": 8,
+     "blocksAi": 6,
+     "blockedByRobots": 3,
+     "blockedByServer": 4,
+     "llmsTxt": 71,
+     "llmsGenerated": 19,
+     "sitemap": 90
+    }
+   }
+  },
+  {
+   "date": "2026-12-15",
+   "industries": {
+    "dental": {
+     "reachable": 113,
+     "businessRecord": 80,
+     "declaredAction": 4,
+     "bookingProvider": 14,
+     "blocksAi": 17,
+     "blockedByRobots": 6,
+     "blockedByServer": 17,
+     "llmsTxt": 34,
+     "llmsGenerated": 47,
+     "sitemap": 96
+    },
+    "legal": {
+     "reachable": 45,
+     "businessRecord": 82,
+     "declaredAction": 0,
+     "bookingProvider": 4,
+     "blocksAi": 9,
+     "blockedByRobots": 0,
+     "blockedByServer": 9,
+     "llmsTxt": 47,
+     "llmsGenerated": 52,
+     "sitemap": 100
+    },
+    "home-services": {
+     "reachable": 47,
+     "businessRecord": 72,
+     "declaredAction": 2,
+     "bookingProvider": 38,
+     "blocksAi": 6,
+     "blockedByRobots": 0,
+     "blockedByServer": 6,
+     "llmsTxt": 51,
+     "llmsGenerated": 42,
+     "sitemap": 100
+    },
+    "health-and-wellness": {
+     "reachable": 124,
+     "businessRecord": 70,
+     "declaredAction": 2,
+     "bookingProvider": 6,
+     "blocksAi": 10,
+     "blockedByRobots": 2,
+     "blockedByServer": 10,
+     "llmsTxt": 33,
+     "llmsGenerated": 39,
+     "sitemap": 98
+    },
+    "restaurants-and-hospitality": {
+     "reachable": 38,
+     "businessRecord": 50,
+     "declaredAction": 13,
+     "bookingProvider": 45,
+     "blocksAi": 5,
+     "blockedByRobots": 0,
+     "blockedByServer": 5,
+     "llmsTxt": 11,
+     "llmsGenerated": 0,
+     "sitemap": 89
+    },
+    "agencies-and-consultants": {
+     "reachable": 122,
+     "businessRecord": 83,
+     "declaredAction": 0,
+     "bookingProvider": 15,
+     "blocksAi": 16,
+     "blockedByRobots": 6,
+     "blockedByServer": 15,
+     "llmsTxt": 45,
+     "llmsGenerated": 49,
      "sitemap": 98
     },
     "saas-and-dev-tools": {

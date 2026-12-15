@@ -208,103 +208,36 @@
  "323design.com": {
   "industry": "agencies-and-consultants",
   "firstSeen": "2026-12-09T13:58:21.966Z",
-  "lastChecked": "2026-12-09T13:58:21.966Z",
-  "listed": true,
-  "listedSince": "2026-12-09T13:58:21.966Z",
+  "lastChecked": "2026-12-15T10:51:06.360Z",
+  "listed": false,
+  "listedSince": null,
   "signals": {
-   "llmsTxt": true,
-   "businessRecord": true,
+   "llmsTxt": false,
+   "businessRecord": false,
    "actionPath": false,
    "declaredAction": false,
-   "aiCrawlersAllowed": true
+   "aiCrawlersAllowed": false
   },
   "site": {
    "domain": "323design.com",
    "url": "https://323design.com",
-   "reachable": true,
-   "status": 200,
-   "title": "Nashville Web Design &amp; Marketing | 323 Design Nashville",
-   "claudeBotStatus": 200,
+   "reachable": false,
+   "status": 403,
+   "title": null,
+   "claudeBotStatus": 403,
    "llms": {
-    "present": true,
-    "valid": true,
-    "title": "323 Design",
-    "summary": "323 Design is a Nashville, Tennessee web design and digital marketing agency founded in 2003. We help startups, small businesses, and large companies grow online through professional website design, SEO and AI search, branding, graphic design, Google Ads, and ongoing website support — all delivered in-house.",
-    "links": 56,
-    "sections": [
-     "Core services",
-     "Company",
-     "Blog posts",
-     "Local service pages",
-     "What makes us different",
-     "Optional"
-    ],
-    "lines": 94,
-    "generator": null,
-    "handwritten": true,
-    "excerpt": "# 323 Design\n\n> 323 Design is a Nashville, Tennessee web design and digital marketing agency founded in 2003. We help startups, small businesses, and large companies grow online through professional website design, SEO and AI search, branding, graphic design, Google Ads, and ongoing website support — all delivered in-house.\n\n323 Design has served thousands of clients across dozens of industries since 2003. We are based in Franklin, TN and serve the greater Nashville, Brentwood, Franklin, and Murfreesboro markets, as well as clients across the United States. Many of our clients have worked with us for 5 to 10 years.\n\nOur work is creative, our pricing is transparent and affordable, and our team is approachable — no corporate jargon. We measure success by client results and provide top-tier total support across every service.\n\n**Business name:** 323 Design\n**Founded:** 2003\n**Address:** 200 Seaboard Lane, Franklin, TN 37067\n**Phone:** (615) 621-5480\n**Email:** sales@323design.com\n**Service area:** Nashville, Brentwood, Franklin, Murfreesboro, and all of Middle Tennessee (with national clients)"
+    "present": false
    },
    "jsonLd": {
-    "blocks": 1,
+    "blocks": 0,
     "parseErrors": 0,
-    "types": [
-     "LocalBusiness",
-     "ProfessionalService",
-     "Organization",
-     "ImageObject",
-     "PostalAddress",
-     "GeoCoordinates",
-     "City",
-     "State",
-     "AdministrativeArea",
-     "GeoCircle",
-     "OfferCatalog",
-     "Offer",
-     "Service",
-     "ContactPoint",
-     "WebSite",
-     "WebPage",
-     "BreadcrumbList",
-     "ListItem"
-    ],
-    "business": {
-     "type": "LocalBusiness",
-     "fields": [
-      "name",
-      "address",
-      "telephone",
-      "geo",
-      "priceRange",
-      "sameAs",
-      "areaServed",
-      "url",
-      "logo",
-      "image",
-      "description",
-      "makesOffer",
-      "hasOfferCatalog",
-      "email"
-     ],
-     "excerpt": "{\n  \"@type\": [\n    \"LocalBusiness\",\n    \"ProfessionalService\",\n    \"Organization\"\n  ],\n  \"name\": \"323 Design\",\n  \"url\": \"https://323design.com\",\n  \"telephone\": \"615-621-5480\",\n  \"priceRange\": \"$$\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"streetAddress\": \"200 Seaboard Lane\",\n    \"addressLocality\": \"Franklin\",\n    \"addressRegion\": \"TN\",\n    \"postalCode\": \"37067\",\n    \"addressCountry\": \"US\"\n  },\n  \"geo\": {\n    \"@type\": \"GeoCoordinates\",\n    \"latitude\": 35.9489,\n    \"longitude\": -86.8104\n  },\n  \"areaServed\": [\n    {\n      \"@type\": \"City\",\n      \"name\": \"Nashville\",\n      \"containedInPlace\": {\n        \"@type\": \"State\",\n        \"name\": \"Tennessee\"\n      }\n    },\n    {\n      \"@type\": \"City\",\n      \"name\": \"Brentwood\",\n      \"containedInPlace\": {\n        \"@type\": \"State\",\n        \"name\": \"Tennessee\"\n      }\n    },\n    {\n      \"@type\": \"City\",\n      \"name\": \"Franklin\",\n      \"containedInPlace\": {\n        \"@type\": \"State\",\n        \"name\": \"Tennessee\"\n      }\n    }\n  ]\n}"
-    },
+    "types": [],
+    "business": null,
     "actions": []
    },
    "booking": {
     "providers": [],
-    "links": [
-     {
-      "href": "/contact",
-      "label": "Get a Quote"
-     },
-     {
-      "href": "/contact",
-      "label": "request a quote"
-     },
-     {
-      "href": "/contact",
-      "label": "Request a Quote"
-     }
-    ]
+    "links": []
    },
    "robots": {
     "GPTBot": "allowed",
@@ -316,8 +249,8 @@
     "Google-Extended": "allowed",
     "Applebot-Extended": "allowed"
    },
-   "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:21.966Z"
+   "sitemap": false,
+   "collectedAt": "2026-12-15T10:51:06.360Z"
   },
   "fecto": {
    "score": 70,
@@ -2127,7 +2060,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:01:21.117Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 81,
+   "grade": "good",
+   "findings": 1,
+   "scannedAt": "2026-12-15T10:51:19.889Z"
+  }
  },
  "agentlayer.xyz": {
   "industry": "saas-and-dev-tools",
@@ -2259,7 +2197,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:01:00.202Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 73,
+   "grade": "good",
+   "findings": 2,
+   "scannedAt": "2026-12-15T10:51:20.961Z"
+  }
  },
  "ai.pydantic.dev": {
   "industry": "saas-and-dev-tools",
@@ -2694,7 +2637,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:01:21.647Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 66,
+   "grade": "needs-work",
+   "findings": 3,
+   "scannedAt": "2026-12-15T10:51:21.757Z"
+  }
  },
  "akool.com": {
   "industry": "saas-and-dev-tools",
@@ -2781,7 +2729,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:00:13.117Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 67,
+   "grade": "needs-work",
+   "findings": 5,
+   "scannedAt": "2026-12-15T10:51:22.268Z"
+  }
  },
  "alexop.dev": {
   "industry": "saas-and-dev-tools",
@@ -2858,7 +2811,7 @@
  "alinearestaurant.com": {
   "industry": "restaurants-and-hospitality",
   "firstSeen": "2026-12-09T13:58:23.172Z",
-  "lastChecked": "2026-12-09T13:58:23.172Z",
+  "lastChecked": "2026-12-15T10:51:07.155Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -2904,7 +2857,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:23.172Z"
+   "collectedAt": "2026-12-15T10:51:07.155Z"
   },
   "fecto": null
  },
@@ -3336,7 +3289,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:59:27.665Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 79,
+   "grade": "good",
+   "findings": 1,
+   "scannedAt": "2026-12-15T10:51:26.645Z"
+  }
  },
  "alva.xyz": {
   "industry": "saas-and-dev-tools",
@@ -3630,7 +3588,12 @@
    "sitemap": false,
    "collectedAt": "2026-12-09T14:00:57.303Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 68,
+   "grade": "needs-work",
+   "findings": 3,
+   "scannedAt": "2026-12-15T10:51:34.366Z"
+  }
  },
  "amplemarket.com": {
   "industry": "saas-and-dev-tools",
@@ -3736,7 +3699,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:59:39.788Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 75,
+   "grade": "good",
+   "findings": 2,
+   "scannedAt": "2026-12-15T10:51:35.672Z"
+  }
  },
  "amsdentalcare.com": {
   "industry": "dental",
@@ -4235,7 +4203,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:00:13.631Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 80,
+   "grade": "good",
+   "findings": 2,
+   "scannedAt": "2026-12-15T10:51:36.756Z"
+  }
  },
  "anytype.io": {
   "industry": "saas-and-dev-tools",
@@ -4568,7 +4541,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:59:40.486Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 80,
+   "grade": "good",
+   "findings": 1,
+   "scannedAt": "2026-12-15T10:51:37.625Z"
+  }
  },
  "apollo.io": {
   "industry": "saas-and-dev-tools",
@@ -4671,7 +4649,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:59:06.694Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 69,
+   "grade": "needs-work",
+   "findings": 5,
+   "scannedAt": "2026-12-15T11:02:13.671Z"
+  }
  },
  "applewoodfixit.com": {
   "industry": "home-services",
@@ -5136,7 +5119,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:59:41.656Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 65,
+   "grade": "needs-work",
+   "findings": 5,
+   "scannedAt": "2026-12-15T11:02:15.167Z"
+  }
  },
  "arpeggi.io": {
   "industry": "saas-and-dev-tools",
@@ -5931,7 +5919,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:59:03.542Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 76,
+   "grade": "good",
+   "findings": 5,
+   "scannedAt": "2026-12-15T11:02:16.302Z"
+  }
  },
  "atx.legal": {
   "industry": "legal",
@@ -6210,7 +6203,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:00:14.904Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 71,
+   "grade": "good",
+   "findings": 4,
+   "scannedAt": "2026-12-15T11:02:18.079Z"
+  }
  },
  "austinaccidentlawyer.com": {
   "industry": "legal",
@@ -6807,7 +6805,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:01:12.099Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 78,
+   "grade": "good",
+   "findings": 3,
+   "scannedAt": "2026-12-15T11:02:19.190Z"
+  }
  },
  "awesomeapi.com.br": {
   "industry": "saas-and-dev-tools",
@@ -7010,7 +7013,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:58:36.823Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 65,
+   "grade": "needs-work",
+   "findings": 5,
+   "scannedAt": "2026-12-15T11:02:21.504Z"
+  }
  },
  "aztherapyquest.com": {
   "industry": "health-and-wellness",
@@ -7235,7 +7243,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:01:20.038Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 77,
+   "grade": "good",
+   "findings": 1,
+   "scannedAt": "2026-12-15T11:02:23.174Z"
+  }
  },
  "banfield.com": {
   "industry": "health-and-wellness",
@@ -8665,7 +8678,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:59:45.496Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 70,
+   "grade": "good",
+   "findings": 3,
+   "scannedAt": "2026-12-15T11:02:24.303Z"
+  }
  },
  "beyondyourvalley.com": {
   "industry": "health-and-wellness",
@@ -8860,7 +8878,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:01:16.464Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 64,
+   "grade": "needs-work",
+   "findings": 4,
+   "scannedAt": "2026-12-15T11:02:29.561Z"
+  }
  },
  "bika.ai": {
   "industry": "saas-and-dev-tools",
@@ -8937,7 +8960,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:01:19.010Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 65,
+   "grade": "needs-work",
+   "findings": 5,
+   "scannedAt": "2026-12-15T11:13:09.265Z"
+  }
  },
  "birdie.so": {
   "industry": "saas-and-dev-tools",
@@ -9026,7 +9054,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:59:45.723Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 64,
+   "grade": "needs-work",
+   "findings": 3,
+   "scannedAt": "2026-12-15T11:13:09.888Z"
+  }
  },
  "birdiesaustin.com": {
   "industry": "restaurants-and-hospitality",
@@ -9566,7 +9599,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:01:23.852Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 65,
+   "grade": "needs-work",
+   "findings": 3,
+   "scannedAt": "2026-12-15T11:13:14.384Z"
+  }
  },
  "blacknet.ninja": {
   "industry": "saas-and-dev-tools",
@@ -10589,7 +10627,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:00:10.477Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 77,
+   "grade": "good",
+   "findings": 2,
+   "scannedAt": "2026-12-15T11:13:14.858Z"
+  }
  },
  "bostoneveningtherapy.com": {
   "industry": "health-and-wellness",
@@ -10794,7 +10837,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:59:50.959Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 72,
+   "grade": "good",
+   "findings": 1,
+   "scannedAt": "2026-12-15T11:13:15.931Z"
+  }
  },
  "boundless.com": {
   "industry": "legal",
@@ -11063,7 +11111,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:00:14.367Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 73,
+   "grade": "good",
+   "findings": 5,
+   "scannedAt": "2026-12-15T11:13:16.800Z"
+  }
  },
  "brandtastic1.com": {
   "industry": "agencies-and-consultants",
@@ -12163,7 +12216,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:59:52.861Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 67,
+   "grade": "needs-work",
+   "findings": 3,
+   "scannedAt": "2026-12-15T11:13:17.254Z"
+  }
  },
  "bugsplat.com": {
   "industry": "saas-and-dev-tools",
@@ -12263,7 +12321,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:59:52.491Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 72,
+   "grade": "good",
+   "findings": 2,
+   "scannedAt": "2026-12-15T11:13:17.511Z"
+  }
  },
  "builtwith.com": {
   "industry": "saas-and-dev-tools",
@@ -12426,7 +12489,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:00:43.385Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 63,
+   "grade": "needs-work",
+   "findings": 5,
+   "scannedAt": "2026-12-15T11:13:18.285Z"
+  }
  },
  "bungalowwebdesign.com": {
   "industry": "agencies-and-consultants",
@@ -12801,7 +12869,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:58:53.830Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 82,
+   "grade": "good",
+   "findings": 1,
+   "scannedAt": "2026-12-15T11:23:49.643Z"
+  }
  },
  "caldera.xyz": {
   "industry": "saas-and-dev-tools",
@@ -12934,7 +13007,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:58:54.530Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 71,
+   "grade": "good",
+   "findings": 4,
+   "scannedAt": "2026-12-15T11:23:50.267Z"
+  }
  },
  "calmandsense.org": {
   "industry": "health-and-wellness",
@@ -13285,7 +13363,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:01:13.377Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 65,
+   "grade": "needs-work",
+   "findings": 3,
+   "scannedAt": "2026-12-15T11:23:50.722Z"
+  }
  },
  "carbon.network": {
   "industry": "saas-and-dev-tools",
@@ -17659,7 +17742,7 @@
  "clubpilates.com": {
   "industry": "health-and-wellness",
   "firstSeen": "2026-12-09T13:58:20.036Z",
-  "lastChecked": "2026-12-09T13:58:20.036Z",
+  "lastChecked": "2026-12-15T10:51:06.171Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -17722,7 +17805,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:20.036Z"
+   "collectedAt": "2026-12-15T10:51:06.171Z"
   },
   "fecto": null
  },
@@ -21101,7 +21184,7 @@
  "crewai.com": {
   "industry": "saas-and-dev-tools",
   "firstSeen": "2026-12-09T13:58:22.830Z",
-  "lastChecked": "2026-12-09T13:58:22.830Z",
+  "lastChecked": "2026-12-15T10:51:06.645Z",
   "listed": true,
   "listedSince": "2026-12-09T13:58:22.830Z",
   "signals": {
@@ -21169,7 +21252,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:22.830Z"
+   "collectedAt": "2026-12-15T10:51:06.645Z"
   },
   "fecto": null
  },
@@ -35936,7 +36019,7 @@
  "greatexpressions.com": {
   "industry": "dental",
   "firstSeen": "2026-12-09T13:58:22.870Z",
-  "lastChecked": "2026-12-09T13:58:22.870Z",
+  "lastChecked": "2026-12-15T10:51:07.602Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -36025,7 +36108,7 @@
     "Applebot-Extended": "blocked"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:22.870Z"
+   "collectedAt": "2026-12-15T10:51:07.602Z"
   },
   "fecto": null
  },
@@ -37112,7 +37195,7 @@
  "heartland.com": {
   "industry": "dental",
   "firstSeen": "2026-12-09T13:58:21.700Z",
-  "lastChecked": "2026-12-09T13:58:21.700Z",
+  "lastChecked": "2026-12-15T10:51:06.458Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -37183,7 +37266,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:21.700Z"
+   "collectedAt": "2026-12-15T10:51:06.458Z"
   },
   "fecto": null
  },
@@ -44102,7 +44185,7 @@
  "jlbworks.com": {
   "industry": "agencies-and-consultants",
   "firstSeen": "2026-12-09T13:58:23.198Z",
-  "lastChecked": "2026-12-09T13:58:23.198Z",
+  "lastChecked": "2026-12-15T10:51:07.052Z",
   "listed": true,
   "listedSince": "2026-12-09T13:58:23.198Z",
   "signals": {
@@ -44222,7 +44305,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:23.198Z"
+   "collectedAt": "2026-12-15T10:51:07.052Z"
   },
   "fecto": {
    "score": 74,
@@ -46227,7 +46310,7 @@
  "kosmosdental.com": {
   "industry": "dental",
   "firstSeen": "2026-12-09T13:58:23.892Z",
-  "lastChecked": "2026-12-09T13:58:23.892Z",
+  "lastChecked": "2026-12-15T10:51:07.077Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -46269,7 +46352,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": false,
-   "collectedAt": "2026-12-09T13:58:23.892Z"
+   "collectedAt": "2026-12-15T10:51:07.077Z"
   },
   "fecto": null
  },
@@ -46942,7 +47025,7 @@
  "langfuse.com": {
   "industry": "saas-and-dev-tools",
   "firstSeen": "2026-12-09T13:58:20.899Z",
-  "lastChecked": "2026-12-09T13:58:20.899Z",
+  "lastChecked": "2026-12-15T10:51:05.672Z",
   "listed": true,
   "listedSince": "2026-12-09T13:58:20.899Z",
   "signals": {
@@ -46963,8 +47046,8 @@
     "present": true,
     "valid": true,
     "title": "Langfuse",
-    "summary": "Langfuse is an **open-source AI engineering platform** ([GitHub](https://github.com/langfuse/langfuse)) for agent evals and observability. [Trace](https://langfuse.com/docs/observability/get-started.md) your agent or LLM application, evaluate it [with datasets](https://langfuse.com/docs/evaluation/get-started/offline.md) or [on production traces](https://langfuse.com/docs/evaluation/get-started/online.md), manage prompts, and route model calls through the [AI gateway](https://langfuse.com/docs/gateway/overview.md) (beta). Use [Langfuse Cloud](https://langfuse.com/cloud) (hosted by Langfuse, free tier, no infrastructure to run) or [self-host](https://langfuse.com/self-hosting.md) it.",
-    "links": 83,
+    "summary": "Langfuse is an **open-source AI engineering platform** ([GitHub](https://github.com/langfuse/langfuse)) for agent evals and observability. [Trace](https://langfuse.com/docs/observability/get-started.md) your agent or LLM application, evaluate [production traffic](https://langfuse.com/docs/evaluation/get-started/evaluate-production-traffic.md) or [experiments](https://langfuse.com/docs/evaluation/get-started/evaluate-experiments.md), manage prompts, and route model calls through the [AI gateway](https://langfuse.com/docs/gateway/overview.md). Use [Langfuse Cloud](https://langfuse.com/cloud) (hosted by Langfuse, free tier, no infrastructure to run) or [self-host](https://langfuse.com/self-hosting.md) it.",
+    "links": 84,
     "sections": [
      "When to use Langfuse",
      "Deprecated public API endpoints",
@@ -46981,7 +47064,7 @@
     "lines": 115,
     "generator": null,
     "handwritten": true,
-    "excerpt": "# Langfuse\n\n> Langfuse is an **open-source AI engineering platform** ([GitHub](https://github.com/langfuse/langfuse)) for agent evals and observability. [Trace](https://langfuse.com/docs/observability/get-started.md) your agent or LLM application, evaluate it [with datasets](https://langfuse.com/docs/evaluation/get-started/offline.md) or [on production traces](https://langfuse.com/docs/evaluation/get-started/online.md), manage prompts, and route model calls through the [AI gateway](https://langfuse.com/docs/gateway/overview.md) (beta). Use [Langfuse Cloud](https://langfuse.com/cloud) (hosted by Langfuse, free tier, no infrastructure to run) or [self-host](https://langfuse.com/self-hosting.md) it.\n\n## When to use Langfuse\n\n- [Tracing and observability](https://langfuse.com/docs/observability/overview.md): Trace LLM applications and agents in production, with nested LLM calls, tool calls and retrieval steps, token and cost tracking, sessions, and users. Built on OpenTelemetry, with Python and JS/TS SDKs and integrations for most agent frameworks and model providers.\n- [Evaluation](https://langfuse.com/docs/evaluation/overview.md): Score production traces and experiments with LLM-as-a-judge, code evaluators, human annotation queues, or scores from your own pipelines.\n- [Experiments and datasets](https://langfuse.com/docs/evaluation/experiments/datasets.md): Compare prompts, models"
+    "excerpt": "# Langfuse\n\n> Langfuse is an **open-source AI engineering platform** ([GitHub](https://github.com/langfuse/langfuse)) for agent evals and observability. [Trace](https://langfuse.com/docs/observability/get-started.md) your agent or LLM application, evaluate [production traffic](https://langfuse.com/docs/evaluation/get-started/evaluate-production-traffic.md) or [experiments](https://langfuse.com/docs/evaluation/get-started/evaluate-experiments.md), manage prompts, and route model calls through the [AI gateway](https://langfuse.com/docs/gateway/overview.md). Use [Langfuse Cloud](https://langfuse.com/cloud) (hosted by Langfuse, free tier, no infrastructure to run) or [self-host](https://langfuse.com/self-hosting.md) it.\n\n## When to use Langfuse\n\n- [Tracing and observability](https://langfuse.com/docs/observability/overview.md): Trace LLM applications and agents in production, with nested LLM calls, tool calls and retrieval steps, token and cost tracking, sessions, and users. Built on OpenTelemetry, with Python and JS/TS SDKs and integrations for most agent frameworks and model providers.\n- [Evaluation](https://langfuse.com/docs/evaluation/overview.md): Score production traces and experiments with LLM-as-a-judge, code evaluators, human annotation queues, or scores from your own pipelines.\n- [Experiments and datasets](https://langfuse.com/docs/evaluation/experiments/datasets.md): Com"
    },
    "jsonLd": {
     "blocks": 1,
@@ -47025,7 +47108,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:20.899Z"
+   "collectedAt": "2026-12-15T10:51:05.672Z"
   },
   "fecto": null
  },
@@ -47540,7 +47623,7 @@
  "legalzoom.com": {
   "industry": "legal",
   "firstSeen": "2026-12-09T13:58:22.314Z",
-  "lastChecked": "2026-12-09T13:58:22.314Z",
+  "lastChecked": "2026-12-15T10:51:06.961Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -47617,7 +47700,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:22.314Z"
+   "collectedAt": "2026-12-15T10:51:06.961Z"
   },
   "fecto": null
  },
@@ -55742,7 +55825,7 @@
  "mortensondental.com": {
   "industry": "dental",
   "firstSeen": "2026-12-09T13:58:19.598Z",
-  "lastChecked": "2026-12-09T13:58:19.598Z",
+  "lastChecked": "2026-12-15T10:51:05.385Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -55787,7 +55870,7 @@
       "description",
       "hasOfferCatalog"
      ],
-     "excerpt": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"Dentist\",\n  \"name\": \"Mortenson Family Dental\",\n  \"url\": \"https://mortensondental.com/\",\n  \"telephone\": \"(502) 244-9595\",\n  \"aggregateRating\": {\n    \"@type\": \"AggregateRating\",\n    \"ratingValue\": 4.815217,\n    \"bestRating\": 5,\n    \"reviewCount\": 368\n  }\n}"
+     "excerpt": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"Dentist\",\n  \"name\": \"Mortenson Family Dental\",\n  \"url\": \"https://mortensondental.com/\",\n  \"telephone\": \"(502) 244-9595\",\n  \"aggregateRating\": [\n    {\n      \"@type\": \"AggregateRating\",\n      \"name\": \"Google Reviews\",\n      \"ratingValue\": 4.815217,\n      \"bestRating\": 5,\n      \"reviewCount\": 368\n    },\n    {\n      \"@type\": \"AggregateRating\",\n      \"name\": \"Net Promoter Score (NPS)\",\n      \"ratingValue\": 94.856064181218\n    }\n  ]\n}"
     },
     "actions": []
    },
@@ -55819,7 +55902,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:19.598Z"
+   "collectedAt": "2026-12-15T10:51:05.385Z"
   },
   "fecto": null
  },
@@ -60044,7 +60127,7 @@
  "onemedical.com": {
   "industry": "health-and-wellness",
   "firstSeen": "2026-12-09T13:58:21.762Z",
-  "lastChecked": "2026-12-09T13:58:21.762Z",
+  "lastChecked": "2026-12-15T10:51:06.422Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -60086,7 +60169,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": false,
-   "collectedAt": "2026-12-09T13:58:21.762Z"
+   "collectedAt": "2026-12-15T10:51:06.422Z"
   },
   "fecto": null
  },
@@ -60851,7 +60934,7 @@
  "orkin.com": {
   "industry": "home-services",
   "firstSeen": "2026-12-09T13:58:21.773Z",
-  "lastChecked": "2026-12-09T13:58:21.773Z",
+  "lastChecked": "2026-12-15T10:51:06.827Z",
   "listed": true,
   "listedSince": "2026-12-09T13:58:21.773Z",
   "signals": {
@@ -60940,7 +61023,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:21.773Z"
+   "collectedAt": "2026-12-15T10:51:06.827Z"
   },
   "fecto": {
    "score": 66,
@@ -65477,7 +65560,7 @@
  "purebarre.com": {
   "industry": "health-and-wellness",
   "firstSeen": "2026-12-09T13:58:20.966Z",
-  "lastChecked": "2026-12-09T13:58:20.966Z",
+  "lastChecked": "2026-12-15T10:51:06.414Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -65519,7 +65602,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": false,
-   "collectedAt": "2026-12-09T13:58:20.966Z"
+   "collectedAt": "2026-12-15T10:51:06.414Z"
   },
   "fecto": null
  },
@@ -67178,7 +67261,7 @@
  "renewalbyandersen.com": {
   "industry": "home-services",
   "firstSeen": "2026-12-09T13:58:20.197Z",
-  "lastChecked": "2026-12-09T13:58:20.197Z",
+  "lastChecked": "2026-12-15T10:51:06.327Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -67223,7 +67306,7 @@
     "providers": [],
     "links": [
      {
-      "href": "/schedule-a-consultation",
+      "href": "/en/schedule-a-consultation",
       "label": "Schedule a Consultation"
      }
     ]
@@ -67239,7 +67322,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:20.197Z"
+   "collectedAt": "2026-12-15T10:51:06.327Z"
   },
   "fecto": null
  },
@@ -68459,7 +68542,7 @@
  "rosemarychicago.com": {
   "industry": "restaurants-and-hospitality",
   "firstSeen": "2026-12-09T13:58:22.953Z",
-  "lastChecked": "2026-12-09T13:58:22.953Z",
+  "lastChecked": "2026-12-15T10:51:16.859Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -68501,7 +68584,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": false,
-   "collectedAt": "2026-12-09T13:58:22.953Z"
+   "collectedAt": "2026-12-15T10:51:16.859Z"
   },
   "fecto": null
  },
@@ -78756,7 +78839,7 @@
  "terminix.com": {
   "industry": "home-services",
   "firstSeen": "2026-12-09T13:58:21.430Z",
-  "lastChecked": "2026-12-09T13:58:21.430Z",
+  "lastChecked": "2026-12-15T10:51:06.177Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -78798,7 +78881,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": false,
-   "collectedAt": "2026-12-09T13:58:21.430Z"
+   "collectedAt": "2026-12-15T10:51:06.177Z"
   },
   "fecto": null
  },
@@ -82069,7 +82152,7 @@
  "tntdental.com": {
   "industry": "agencies-and-consultants",
   "firstSeen": "2026-12-09T13:58:19.791Z",
-  "lastChecked": "2026-12-09T13:58:19.791Z",
+  "lastChecked": "2026-12-15T10:51:06.220Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -82157,7 +82240,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:19.791Z"
+   "collectedAt": "2026-12-15T10:51:06.220Z"
   },
   "fecto": null
  },
@@ -82815,7 +82898,7 @@
  "tredita.com": {
   "industry": "restaurants-and-hospitality",
   "firstSeen": "2026-12-09T13:58:19.684Z",
-  "lastChecked": "2026-12-09T13:58:19.684Z",
+  "lastChecked": "2026-12-15T10:51:05.209Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -82857,7 +82940,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": false,
-   "collectedAt": "2026-12-09T13:58:19.684Z"
+   "collectedAt": "2026-12-15T10:51:05.209Z"
   },
   "fecto": null
  },
@@ -83094,7 +83177,7 @@
  "trustandwill.com": {
   "industry": "legal",
   "firstSeen": "2026-12-09T13:58:19.701Z",
-  "lastChecked": "2026-12-09T13:58:19.701Z",
+  "lastChecked": "2026-12-15T10:51:05.355Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -83153,7 +83236,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:19.701Z"
+   "collectedAt": "2026-12-15T10:51:05.355Z"
   },
   "fecto": null
  },

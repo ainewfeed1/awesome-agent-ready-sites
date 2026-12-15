@@ -2,7 +2,7 @@
 
 Practices where a patient's assistant can find hours, insurance, services and a way to book.
 
-Updated 2026-12-14 · 137 sites checked · 37 listed · [back to the list](../README.md)
+Updated 2026-12-15 · 137 sites checked · 37 listed · [back to the list](../README.md)
 
 | | Sites checked | Listed | llms.txt | …auto-generated | Business record | Declared action | Booking provider | Blocks an AI crawler |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|
