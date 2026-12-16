@@ -3,15 +3,15 @@
   "total": {
     "checked": 1113,
     "reachable": 998,
-    "listed": 408,
+    "listed": 407,
     "llmsTxt": 543,
     "llmsGenerated": 151,
     "businessRecord": 652,
     "declaredAction": 24,
     "bookingProvider": 121,
-    "blocksAi": 91,
+    "blocksAi": 92,
     "blockedByRobots": 32,
-    "blockedByServer": 79,
+    "blockedByServer": 80,
     "sitemap": 933
   },
   "industries": {
@@ -32,15 +32,15 @@
     "legal": {
       "checked": 52,
       "reachable": 45,
-      "listed": 20,
+      "listed": 19,
       "llmsTxt": 21,
       "llmsGenerated": 11,
       "businessRecord": 37,
       "declaredAction": 0,
       "bookingProvider": 2,
-      "blocksAi": 4,
+      "blocksAi": 5,
       "blockedByRobots": 0,
-      "blockedByServer": 4,
+      "blockedByServer": 5,
       "sitemap": 45
     },
     "home-services": {

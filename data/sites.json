@@ -5762,7 +5762,7 @@
  "atticus.com": {
   "industry": "legal",
   "firstSeen": "2026-12-09T13:58:28.059Z",
-  "lastChecked": "2026-12-09T13:58:28.059Z",
+  "lastChecked": "2026-12-16T21:46:27.139Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -5832,7 +5832,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:28.059Z"
+   "collectedAt": "2026-12-16T21:46:27.139Z"
   },
   "fecto": null
  },
@@ -7253,7 +7253,7 @@
  "banfield.com": {
   "industry": "health-and-wellness",
   "firstSeen": "2026-12-09T13:58:28.253Z",
-  "lastChecked": "2026-12-09T13:58:28.253Z",
+  "lastChecked": "2026-12-16T21:46:27.719Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -7329,7 +7329,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:28.253Z"
+   "collectedAt": "2026-12-16T21:46:27.719Z"
   },
   "fecto": null
  },
@@ -10346,7 +10346,7 @@
  "bondvet.com": {
   "industry": "health-and-wellness",
   "firstSeen": "2026-12-09T13:58:29.670Z",
-  "lastChecked": "2026-12-09T13:58:29.670Z",
+  "lastChecked": "2026-12-16T21:46:27.412Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -10421,7 +10421,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:29.670Z"
+   "collectedAt": "2026-12-16T21:46:27.412Z"
   },
   "fecto": null
  },
@@ -13700,7 +13700,7 @@
  "carrier.com": {
   "industry": "home-services",
   "firstSeen": "2026-12-09T13:58:30.322Z",
-  "lastChecked": "2026-12-09T13:58:30.322Z",
+  "lastChecked": "2026-12-16T21:46:28.675Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -13751,7 +13751,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:30.322Z"
+   "collectedAt": "2026-12-16T21:46:28.675Z"
   },
   "fecto": null
  },
@@ -20242,7 +20242,7 @@
  "cooley.com": {
   "industry": "legal",
   "firstSeen": "2026-12-09T13:58:31.263Z",
-  "lastChecked": "2026-12-09T13:58:31.263Z",
+  "lastChecked": "2026-12-16T21:46:29.130Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -20299,7 +20299,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:31.263Z"
+   "collectedAt": "2026-12-16T21:46:29.130Z"
   },
   "fecto": null
  },
@@ -22534,7 +22534,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:00:03.874Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 72,
+   "grade": "good",
+   "findings": 5,
+   "scannedAt": "2026-12-16T21:46:38.868Z"
+  }
  },
  "datastax.com": {
   "industry": "saas-and-dev-tools",
@@ -22610,7 +22615,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:00:52.155Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 64,
+   "grade": "needs-work",
+   "findings": 5,
+   "scannedAt": "2026-12-16T21:46:40.207Z"
+  }
  },
  "davidsonfamilydentistry.com": {
   "industry": "dental",
@@ -24697,7 +24707,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:59:27.916Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 83,
+   "grade": "good",
+   "findings": 1,
+   "scannedAt": "2026-12-16T21:46:42.247Z"
+  }
  },
  "desertmountaindental.com": {
   "industry": "dental",
@@ -25435,7 +25450,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:00:57.028Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 61,
+   "grade": "needs-work",
+   "findings": 5,
+   "scannedAt": "2026-12-16T21:46:43.127Z"
+  }
  },
  "digitalrabbitkc.com": {
   "industry": "agencies-and-consultants",
@@ -26318,7 +26338,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:00:40.550Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 73,
+   "grade": "good",
+   "findings": 3,
+   "scannedAt": "2026-12-16T21:46:43.855Z"
+  }
  },
  "docs.pingcap.com": {
   "industry": "saas-and-dev-tools",
@@ -27301,7 +27326,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:01:14.798Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 63,
+   "grade": "needs-work",
+   "findings": 4,
+   "scannedAt": "2026-12-16T21:46:44.430Z"
+  }
  },
  "driftwooddentalclinic.com": {
   "industry": "dental",
@@ -27961,7 +27991,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-14T04:25:40.460Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 77,
+   "grade": "good",
+   "findings": 5,
+   "scannedAt": "2026-12-16T21:46:46.528Z"
+  }
  },
  "dubrink.com": {
   "industry": "saas-and-dev-tools",
@@ -28056,7 +28091,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:00:55.231Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 64,
+   "grade": "needs-work",
+   "findings": 5,
+   "scannedAt": "2026-12-16T21:46:47.169Z"
+  }
  },
  "duckdb.org": {
   "industry": "saas-and-dev-tools",
@@ -28785,7 +28825,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-11T06:38:15.150Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 78,
+   "grade": "good",
+   "findings": 4,
+   "scannedAt": "2026-12-16T21:46:48.116Z"
+  }
  },
  "emailgic.com": {
   "industry": "saas-and-dev-tools",
@@ -28863,7 +28908,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:59:25.025Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 58,
+   "grade": "needs-work",
+   "findings": 5,
+   "scannedAt": "2026-12-16T21:57:20.468Z"
+  }
  },
  "emberlaw.com": {
   "industry": "legal",
@@ -28989,7 +29039,7 @@
  "emeraldwest.net": {
   "industry": "dental",
   "firstSeen": "2026-12-09T13:58:30.040Z",
-  "lastChecked": "2026-12-09T13:58:30.040Z",
+  "lastChecked": "2026-12-16T21:46:27.815Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -29010,7 +29060,7 @@
     "present": false
    },
    "jsonLd": {
-    "blocks": 5,
+    "blocks": 6,
     "parseErrors": 0,
     "types": [
      "WebSite",
@@ -29019,7 +29069,8 @@
      "GeoCoordinates",
      "OpeningHoursSpecification",
      "Person",
-     "EducationalOrganization"
+     "EducationalOrganization",
+     "WebPage"
     ],
     "business": {
      "type": "Dentist",
@@ -29053,7 +29104,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:30.040Z"
+   "collectedAt": "2026-12-16T21:46:27.815Z"
   },
   "fecto": null
  },
@@ -29320,7 +29371,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:00:47.174Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 71,
+   "grade": "good",
+   "findings": 3,
+   "scannedAt": "2026-12-16T21:57:22.771Z"
+  }
  },
  "enlightenedowl.com": {
   "industry": "agencies-and-consultants",
@@ -29902,7 +29958,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:00:51.381Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 64,
+   "grade": "needs-work",
+   "findings": 5,
+   "scannedAt": "2026-12-16T21:57:26.020Z"
+  }
  },
  "etherscan.io": {
   "industry": "saas-and-dev-tools",
@@ -30206,7 +30267,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:01:22.520Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 72,
+   "grade": "good",
+   "findings": 2,
+   "scannedAt": "2026-12-16T21:57:26.933Z"
+  }
  },
  "everbody.com": {
   "industry": "health-and-wellness",
@@ -30347,7 +30413,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:01:11.002Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 68,
+   "grade": "needs-work",
+   "findings": 2,
+   "scannedAt": "2026-12-16T21:57:32.710Z"
+  }
  },
  "excellenceindentistry.com": {
   "industry": "dental",
@@ -30914,7 +30985,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:01:14.710Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 72,
+   "grade": "good",
+   "findings": 2,
+   "scannedAt": "2026-12-16T21:57:33.423Z"
+  }
  },
  "familydentalcenter.org": {
   "industry": "dental",
@@ -31426,7 +31502,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:01:12.353Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 65,
+   "grade": "needs-work",
+   "findings": 5,
+   "scannedAt": "2026-12-16T21:57:35.610Z"
+  }
  },
  "figma.com": {
   "industry": "saas-and-dev-tools",
@@ -31567,7 +31648,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:58:35.398Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 68,
+   "grade": "needs-work",
+   "findings": 5,
+   "scannedAt": "2026-12-16T21:57:37.845Z"
+  }
  },
  "firmly.ai": {
   "industry": "saas-and-dev-tools",
@@ -32039,7 +32125,7 @@
  "flatfile.com": {
   "industry": "saas-and-dev-tools",
   "firstSeen": "2026-12-09T13:58:30.199Z",
-  "lastChecked": "2026-12-09T13:58:30.199Z",
+  "lastChecked": "2026-12-16T21:46:27.800Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -32094,7 +32180,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:30.199Z"
+   "collectedAt": "2026-12-16T21:46:27.800Z"
   },
   "fecto": null
  },
@@ -32380,7 +32466,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:01:08.695Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 65,
+   "grade": "needs-work",
+   "findings": 5,
+   "scannedAt": "2026-12-16T21:57:39.060Z"
+  }
  },
  "formo.so": {
   "industry": "saas-and-dev-tools",
@@ -32485,7 +32576,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:01:01.579Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 77,
+   "grade": "good",
+   "findings": 3,
+   "scannedAt": "2026-12-16T22:08:10.233Z"
+  }
  },
  "formwerk.dev": {
   "industry": "saas-and-dev-tools",
@@ -32711,7 +32807,7 @@
  "forwardhealth.com": {
   "industry": "health-and-wellness",
   "firstSeen": "2026-12-09T13:58:28.052Z",
-  "lastChecked": "2026-12-09T13:58:28.052Z",
+  "lastChecked": "2026-12-16T21:46:26.755Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -32753,7 +32849,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": false,
-   "collectedAt": "2026-12-09T13:58:28.052Z"
+   "collectedAt": "2026-12-16T21:46:26.755Z"
   },
   "fecto": null
  },
@@ -33098,7 +33194,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:00:57.835Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 67,
+   "grade": "needs-work",
+   "findings": 3,
+   "scannedAt": "2026-12-16T22:08:13.705Z"
+  }
  },
  "framer.com": {
   "industry": "saas-and-dev-tools",
@@ -33180,7 +33281,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:58:58.486Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 59,
+   "grade": "needs-work",
+   "findings": 3,
+   "scannedAt": "2026-12-16T22:08:14.239Z"
+  }
  },
  "franklinbbq.com": {
   "industry": "restaurants-and-hospitality",
@@ -33577,7 +33683,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:00:57.831Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 75,
+   "grade": "good",
+   "findings": 1,
+   "scannedAt": "2026-12-16T22:08:15.900Z"
+  }
  },
  "generatedesign.com": {
   "industry": "agencies-and-consultants",
@@ -34191,7 +34302,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:58:41.197Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 81,
+   "grade": "good",
+   "findings": 2,
+   "scannedAt": "2026-12-16T22:08:16.705Z"
+  }
  },
  "getmaxim.ai": {
   "industry": "saas-and-dev-tools",
@@ -34286,7 +34402,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:00:56.145Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 77,
+   "grade": "good",
+   "findings": 4,
+   "scannedAt": "2026-12-16T22:08:19.637Z"
+  }
  },
  "getswipe.in": {
   "industry": "saas-and-dev-tools",
@@ -34372,7 +34493,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:01:08.313Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 61,
+   "grade": "needs-work",
+   "findings": 5,
+   "scannedAt": "2026-12-16T22:08:20.868Z"
+  }
  },
  "getzschman.com": {
   "industry": "home-services",
@@ -34775,7 +34901,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:01:21.965Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 71,
+   "grade": "good",
+   "findings": 3,
+   "scannedAt": "2026-12-16T22:08:21.528Z"
+  }
  },
  "glood.ai": {
   "industry": "saas-and-dev-tools",
@@ -34881,7 +35012,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:00:06.882Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 76,
+   "grade": "good",
+   "findings": 3,
+   "scannedAt": "2026-12-16T22:08:21.944Z"
+  }
  },
  "gnosischain.com": {
   "industry": "saas-and-dev-tools",
@@ -35261,7 +35397,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:00:53.835Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 72,
+   "grade": "good",
+   "findings": 3,
+   "scannedAt": "2026-12-16T22:18:53.868Z"
+  }
  },
  "gomindstorm.com": {
   "industry": "agencies-and-consultants",
@@ -36082,7 +36223,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:00:41.832Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 73,
+   "grade": "good",
+   "findings": 2,
+   "scannedAt": "2026-12-16T22:18:55.382Z"
+  }
  },
  "gravitydental.com": {
   "industry": "agencies-and-consultants",
@@ -36413,7 +36559,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:01:27.197Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 72,
+   "grade": "good",
+   "findings": 1,
+   "scannedAt": "2026-12-16T22:19:00.634Z"
+  }
  },
  "greenvillesmiles.net": {
   "industry": "dental",
@@ -37064,7 +37215,7 @@
  "hardwebdesign.com": {
   "industry": "agencies-and-consultants",
   "firstSeen": "2026-12-09T13:58:28.928Z",
-  "lastChecked": "2026-12-09T13:58:28.928Z",
+  "lastChecked": "2026-12-16T21:46:27.123Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -37106,14 +37257,14 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:28.928Z"
+   "collectedAt": "2026-12-16T21:46:27.123Z"
   },
   "fecto": null
  },
  "harrisondentalboise.com": {
   "industry": "dental",
   "firstSeen": "2026-12-09T13:58:29.682Z",
-  "lastChecked": "2026-12-09T13:58:29.682Z",
+  "lastChecked": "2026-12-16T21:46:27.365Z",
   "listed": true,
   "listedSince": "2026-12-09T13:58:29.682Z",
   "signals": {
@@ -37143,7 +37294,7 @@
     "lines": 37,
     "generator": "All in One SEO",
     "handwritten": false,
-    "excerpt": "# Harrison Dental\n\n> Boise Cosmetic Dentist\n\n> Generated by All in One SEO Pro v5.0.6.2, this is an llms.txt file, used by LLMs to index the site.\n\n## Sitemaps\n\n- [XML Sitemap](https://harrisondentalboise.com/sitemap.xml): Contains all public & indexable URLs for this website.\n\n## Pages\n\n- [Home](https://harrisondentalboise.com/): Smile brighter with expert care at Harrison Dental in Boise ID! Our top-notch services ensure your dental health. Book your appointment today!\n- [Emergency Dentist](https://harrisondentalboise.com/emergency-dentist/): Emergency Dental Care Emergency Dentist in Boise Accidents happen. Biting into something hard, a bump to the face, or a dental infection that flares up overnight can leave you in severe pain and unsure of what to do next.At Harrison Dental, we understand how important it is to receive prompt care when a dental emergency"
+    "excerpt": "# Harrison Dental\n\n> Boise Cosmetic Dentist\n\n> Generated by All in One SEO Pro v5.0.7, this is an llms.txt file, used by LLMs to index the site.\n\n## Sitemaps\n\n- [XML Sitemap](https://harrisondentalboise.com/sitemap.xml): Contains all public & indexable URLs for this website.\n\n## Pages\n\n- [Home](https://harrisondentalboise.com/): Smile brighter with expert care at Harrison Dental in Boise ID! Our top-notch services ensure your dental health. Book your appointment today!\n- [Emergency Dentist](https://harrisondentalboise.com/emergency-dentist/): Emergency Dental Care Emergency Dentist in Boise Accidents happen. Biting into something hard, a bump to the face, or a dental infection that flares up overnight can leave you in severe pain and unsure of what to do next.At Harrison Dental, we understand how important it is to receive prompt care when a dental emergency"
    },
    "jsonLd": {
     "blocks": 2,
@@ -37192,7 +37343,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:29.682Z"
+   "collectedAt": "2026-12-16T21:46:27.365Z"
   },
   "fecto": {
    "score": 28,
@@ -47640,15 +47791,15 @@
  "lawrank.com": {
   "industry": "legal",
   "firstSeen": "2026-12-09T13:58:29.626Z",
-  "lastChecked": "2026-12-09T13:58:29.626Z",
-  "listed": true,
-  "listedSince": "2026-12-09T13:58:29.626Z",
+  "lastChecked": "2026-12-16T21:46:27.585Z",
+  "listed": false,
+  "listedSince": null,
   "signals": {
    "llmsTxt": true,
    "businessRecord": false,
    "actionPath": true,
    "declaredAction": false,
-   "aiCrawlersAllowed": true
+   "aiCrawlersAllowed": false
   },
   "site": {
    "domain": "lawrank.com",
@@ -47656,7 +47807,7 @@
    "reachable": true,
    "status": 200,
    "title": "Law Firm SEO Agency | SEO, PPC, Web Design Services | LawRank",
-   "claudeBotStatus": 200,
+   "claudeBotStatus": 429,
    "llms": {
     "present": true,
     "valid": true,
@@ -47718,7 +47869,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:29.626Z"
+   "collectedAt": "2026-12-16T21:46:27.585Z"
   },
   "fecto": {
    "score": 71,
@@ -48157,7 +48308,7 @@
  "lennox.com": {
   "industry": "home-services",
   "firstSeen": "2026-12-09T13:58:28.154Z",
-  "lastChecked": "2026-12-09T13:58:28.154Z",
+  "lastChecked": "2026-12-16T21:46:27.536Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -48222,7 +48373,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:28.154Z"
+   "collectedAt": "2026-12-16T21:46:27.536Z"
   },
   "fecto": null
  },
@@ -50581,7 +50732,7 @@
  "loops.so": {
   "industry": "saas-and-dev-tools",
   "firstSeen": "2026-12-09T13:58:31.418Z",
-  "lastChecked": "2026-12-09T13:58:31.418Z",
+  "lastChecked": "2026-12-16T21:46:27.984Z",
   "listed": true,
   "listedSince": "2026-12-09T13:58:31.418Z",
   "signals": {
@@ -50603,11 +50754,14 @@
     "valid": true,
     "title": "Loops",
     "summary": "Loops is the email platform for SaaS teams and their agents. Send marketing, product, and transactional email from one contact record. Your team works in the visual editor, and coding agents can set up Loops, migrate email, and draft campaigns through the API, CLI, MCP server, and skills. The free tier doesn't expire.",
-    "links": 198,
+    "links": 203,
     "sections": [
+     "When to use Loops",
+     "How to connect",
+     "Pricing",
      "Email by type",
      "Features",
-     "For AI agents and developers",
+     "For agents and developers",
      "Resources and guides",
      "Examples",
      "Glossary",
@@ -50616,10 +50770,10 @@
      "Customer stories",
      "Company"
     ],
-    "lines": 231,
+    "lines": 254,
     "generator": null,
     "handwritten": true,
-    "excerpt": "# Loops\n\n> Loops is the email platform for SaaS teams and their agents. Send marketing, product, and transactional email from one contact record. Your team works in the visual editor, and coding agents can set up Loops, migrate email, and draft campaigns through the API, CLI, MCP server, and skills. The free tier doesn't expire.\n\n- Website: https://loops.so\n- Docs: https://loops.so/docs\n- API reference: https://loops.so/docs/api-reference\n- OpenAPI specification: https://app.loops.so/openapi.json\n- MCP server: https://mcp.loops.so\n- For AI agents: https://loops.so/agents (skills, CLI, llms.txt, MCP)\n- Product facts for AI assistants: https://loops.so/ai-info\n- Agent skills and plugin source: https://github.com/Loops-so/skills\n- Agent support: report a missing feature, bug, or confusing API with POST /v1/feedback. Show the report to your user and send it only if they agree. https://loops.so/docs/support\n"
+    "excerpt": "# Loops\n\n> Loops is the email platform for SaaS teams and their agents. Send marketing, product, and transactional email from one contact record. Your team works in the visual editor, and coding agents can set up Loops, migrate email, and draft campaigns through the API, CLI, MCP server, and skills. The free tier doesn't expire.\n\n- Website: https://loops.so\n- Docs: https://loops.so/docs\n- API reference: https://loops.so/docs/api-reference\n- OpenAPI specification: https://app.loops.so/openapi.json\n- MCP server: https://mcp.loops.so\n- For agents: https://loops.so/agents (skills, CLI, llms.txt, MCP)\n- Product facts for AI assistants: https://loops.so/ai-info\n- Agent skills and plugin source: https://github.com/Loops-so/skills\n- Agent support: report a missing feature, bug, or confusing API with POST /v1/feedback. Show the report to your user and send it only if they agree. https://loops.so/docs/support\n"
    },
    "jsonLd": {
     "blocks": 1,
@@ -50662,7 +50816,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:31.418Z"
+   "collectedAt": "2026-12-16T21:46:27.984Z"
   },
   "fecto": null
  },
@@ -55354,7 +55508,7 @@
  "modernanimal.com": {
   "industry": "health-and-wellness",
   "firstSeen": "2026-12-09T13:58:30.519Z",
-  "lastChecked": "2026-12-09T13:58:30.519Z",
+  "lastChecked": "2026-12-16T21:46:28.141Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -55438,14 +55592,14 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:30.519Z"
+   "collectedAt": "2026-12-16T21:46:28.141Z"
   },
   "fecto": null
  },
  "moderndent.com": {
   "industry": "dental",
   "firstSeen": "2026-12-09T13:58:31.833Z",
-  "lastChecked": "2026-12-09T13:58:31.833Z",
+  "lastChecked": "2026-12-16T21:46:28.981Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -55477,7 +55631,7 @@
     "lines": 131,
     "generator": "Rank Math",
     "handwritten": false,
-    "excerpt": "Generated by Rank Math SEO, this is an llms.txt file designed to help LLMs better understand and index this website.\n\n# \n\n## Sitemaps\n- [XML Sitemap](https://moderndent.com/sitemap_index.xml): Includes all crawlable and indexable pages.\n\n## Posts\n- [From Emergency Pain Relief to Permanent Treatment: Understanding the Complete Recovery Process After a Dental Crisis](https://moderndent.com/from-emergency-pain-relief-to-permanent-treatment-understanding-the-complete-recovery-process-after-a-dental-crisis/): The pain starts as a dull ache. By midnight, it throbs. Your cheek puffs up, or a tooth cracks and the nerve flares every time air touches it.\n- [A Broken Tooth During Dinner: Protecting the Damaged Area Before Reaching an Emergency Dentist](https://moderndent.com/a-broken-tooth-during-dinner-protecting-the-damaged-area-before-reaching-an-emergency-dentist/): It happens in a second. You bite down on a bone, a hard crust, or a stray olive pit, and something gives. You feel a sharp edge with your tongue, and part of your tooth is on the plate.\n- [Your Dental Implant Feels Fine, but the Crown Moves: Understanding What May Be Happening](https://moderndent.com/your-dental-implant-feels-fine-but-the-crown-moves-understanding-what-may-be-happening/): You might shrug it off. Search results for dental implants boise can feel overwhelming when all you want to know is why one crown moves."
+    "excerpt": "Generated by Rank Math SEO, this is an llms.txt file designed to help LLMs better understand and index this website.\n\n# \n\n## Sitemaps\n- [XML Sitemap](https://moderndent.com/sitemap_index.xml): Includes all crawlable and indexable pages.\n\n## Posts\n- [Sleeping After Implant Surgery: Positions and Tips for Comfort](https://moderndent.com/sleeping-after-implant-surgery-positions-and-tips-for-comfort/): 1. How should I sleep the first night after implant surgery?\n- [From Emergency Pain Relief to Permanent Treatment: Understanding the Complete Recovery Process After a Dental Crisis](https://moderndent.com/from-emergency-pain-relief-to-permanent-treatment-understanding-the-complete-recovery-process-after-a-dental-crisis/): The pain starts as a dull ache. By midnight, it throbs. Your cheek puffs up, or a tooth cracks and the nerve flares every time air touches it.\n- [A Broken Tooth During Dinner: Protecting the Damaged Area Before Reaching an Emergency Dentist](https://moderndent.com/a-broken-tooth-during-dinner-protecting-the-damaged-area-before-reaching-an-emergency-dentist/): It happens in a second. You bite down on a bone, a hard crust, or a stray olive pit, and something gives. You feel a sharp edge with your tongue, and part of your tooth is on the plate.\n- [Your Dental Implant Feels Fine, but the Crown Moves: Understanding What May Be Happening](https://moderndent.com/your-denta"
    },
    "jsonLd": {
     "blocks": 4,
@@ -55533,7 +55687,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:31.833Z"
+   "collectedAt": "2026-12-16T21:46:28.981Z"
   },
   "fecto": null
  },
@@ -63316,7 +63470,7 @@
  "phoenixcreativemedia.com": {
   "industry": "agencies-and-consultants",
   "firstSeen": "2026-12-09T13:58:29.691Z",
-  "lastChecked": "2026-12-09T13:58:29.691Z",
+  "lastChecked": "2026-12-16T21:46:27.596Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -63389,7 +63543,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:29.691Z"
+   "collectedAt": "2026-12-16T21:46:27.596Z"
   },
   "fecto": null
  },
@@ -64093,7 +64247,7 @@
  "plain.com": {
   "industry": "saas-and-dev-tools",
   "firstSeen": "2026-12-09T13:58:28.815Z",
-  "lastChecked": "2026-12-09T13:58:28.815Z",
+  "lastChecked": "2026-12-16T21:46:26.971Z",
   "listed": true,
   "listedSince": "2026-12-09T13:58:28.815Z",
   "signals": {
@@ -64185,7 +64339,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:28.815Z"
+   "collectedAt": "2026-12-16T21:46:26.971Z"
   },
   "fecto": null
  },
@@ -79807,7 +79961,7 @@
  "thehoxton.com": {
   "industry": "restaurants-and-hospitality",
   "firstSeen": "2026-12-09T13:58:31.372Z",
-  "lastChecked": "2026-12-09T13:58:31.372Z",
+  "lastChecked": "2026-12-16T21:46:30.255Z",
   "listed": true,
   "listedSince": "2026-12-09T13:58:31.372Z",
   "signals": {
@@ -79896,7 +80050,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:31.372Z"
+   "collectedAt": "2026-12-16T21:46:30.255Z"
   },
   "fecto": {
    "score": 71,
@@ -82928,7 +83082,7 @@
  "trane.com": {
   "industry": "home-services",
   "firstSeen": "2026-12-09T13:58:28.401Z",
-  "lastChecked": "2026-12-09T13:58:28.401Z",
+  "lastChecked": "2026-12-16T21:46:27.315Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -82970,7 +83124,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:28.401Z"
+   "collectedAt": "2026-12-16T21:46:27.315Z"
   },
   "fecto": null
  },
@@ -88252,7 +88406,7 @@
  "weomedia.com": {
   "industry": "agencies-and-consultants",
   "firstSeen": "2026-12-09T13:58:30.513Z",
-  "lastChecked": "2026-12-09T13:58:30.513Z",
+  "lastChecked": "2026-12-16T21:46:36.803Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -88296,7 +88450,7 @@
     "lines": 283,
     "generator": "Rank Math",
     "handwritten": false,
-    "excerpt": "# WEO Marketly: Dental Marketing Company\n\n## Sitemaps\n[XML Sitemap](https://weomarketly.com/sitemap_index.xml): Includes all crawlable and indexable pages.\n\n## Posts\n- [Google AI Overviews for Dentists: What Google&#8217;s Push Into AI Means for Your Practice](https://weomarketly.com/blog/ai-overviews-local-pack-dentists/): Google is This link opens in a new window.testing a version of its AI answer that lists local practices with no buttons to call, visit the website, or get directions. The test may not stick, but it shows where Google is headed.\n- [The Dental Metric Most Practice Owners Ignore (It’s Worth More Than New Patients)](https://weomarketly.com/blog/dental-metric-most-practice-owners-ignore/): I’ve analyzed the marketing data and revenue of hundreds of dental practices, and one pattern shows up again and again. The practices with the most new patients are not the same ones with the most revenue.\n- [Do Followers Matter on Social Media in 2027?](https://weomarketly.com/blog/do-followers-matter-on-social-media/): Yes, but the number matters less than what your posts say. Here&#039;s why:\n- [How Often Does a Dental Team Need OSHA and HIPAA Training?](https://weomarketly.com/blog/dental-team-osha-hipaa-training/): Every team member who could touch blood or saliva needs infection control training when they start, and again within 12 months of their last session, every year"
+    "excerpt": "# WEO Marketly: Dental Marketing Company\n\n## Sitemaps\n[XML Sitemap](https://weomarketly.com/sitemap_index.xml): Includes all crawlable and indexable pages.\n\n## Posts\n- [Can You Email X-Rays and Patient Information?](https://weomarketly.com/blog/can-you-email-x-rays-patient-information/): Yes. HIPAA lets a dental office email X-rays and patient information, as long as the information is protected, and encrypted email is the simplest way to do that. Plain email to a patient is allowed too, if you check the address and limit what you send.\n- [When Should You Start Planning to Sell Your Dental Practice?](https://weomarketly.com/blog/when-to-start-planning-to-sell-your-dental-practice/): Start planning This link opens in a new window.three to five years before you want to leave, and five to ten if you can. That gives you time to raise the practice&#039;s value. A sale forced in a year or less often brings less than what the practice is worth. This post covers what to do five years out, what to do three years out, and what to do in the last year. If you&#039;d rather not plan it alone, Dr. Michael Njo of This link opens in a new window.Dental Strategies helps dentists buy, sell or step away from a practice, from the first valuation to the handoff after closing.\n- [Google AI Overviews for Dentists: What Google&#8217;s Push Into AI Means for Your Practice](https://weomarketly.com/blog/"
    },
    "jsonLd": {
     "blocks": 3,
@@ -88368,7 +88522,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:30.513Z"
+   "collectedAt": "2026-12-16T21:46:36.803Z"
   },
   "fecto": null
  },

@@ -2,11 +2,11 @@
 
 Law firms and legal services that tell assistants what they handle, where, and how to start a consultation.
 
-Updated 2026-12-16 · 52 sites checked · 20 listed · [back to the list](../README.md)
+Updated 2026-12-16 · 52 sites checked · 19 listed · [back to the list](../README.md)
 
 | | Sites checked | Listed | llms.txt | …auto-generated | Business record | Declared action | Booking provider | Blocks an AI crawler |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|
-| Legal | 52 | 20 | 47% | 52% | 82% | 0% | 4% | 9% |
+| Legal | 52 | 19 | 47% | 52% | 82% | 0% | 4% | 11% |
 
 Percentages are of the sites that answered; *auto-generated* is the share of llms.txt files signed by an SEO plugin or still carrying a default summary. Only sites that show at least two signals and let AI crawlers in are listed below.
 
@@ -631,39 +631,6 @@ Last updated: September 2026
 </details>
 
 [Full report for forthepeople.com](https://fecto.ai/report/forthepeople.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [LawRank](https://lawrank.com)
-`lawrank.com` · Fecto score 71/100
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | — | ✅ ReadAction | ✅ Calendly | allowed |
-
-<details><summary>llms.txt · custom summary · 68 lines, 33 links</summary>
-
-~~~markdown
-# LawRank
-
-> LawRank is a digital marketing agency for law firms, offering SEO, local SEO, AI optimization, PPC, web design, social media, and demand generation. The agency has offices in San Diego and New York and was named to the Inc. 5000 list for three consecutive years.
-
-LawRank works with law firms in practice areas including personal injury, criminal defense, and family law. The team includes JD holders, and SEO content is written and/or developed by attorneys and JDs using an eight-step process to ensure accuracy. 80% of the staff speaks Spanish. LawRank is a certified Google Partner.
-
-## Company Facts
-
-- Company name: LawRank
-- Services: SEO, local SEO, AI optimization (AIO), PPC, law firm web design, social media, and demand generation
-- Practice areas served: Personal injury, criminal defense, and family law, among others
-- Headquarters: 1111 6th Avenue, Suite 300, San Diego, CA 92101
-- New York office: 295 Madison Ave, 12th Floor, New York, NY 10017
-- Phone: (833) 529-7265
-~~~
-</details>
-
-- **ReadAction** → `https://lawrank.com/`
-
-[Full report for lawrank.com](https://fecto.ai/report/lawrank.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 

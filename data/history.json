@@ -553,9 +553,9 @@
     "businessRecord": 82,
     "declaredAction": 0,
     "bookingProvider": 4,
-    "blocksAi": 9,
+    "blocksAi": 11,
     "blockedByRobots": 0,
-    "blockedByServer": 9,
+    "blockedByServer": 11,
     "llmsTxt": 47,
     "llmsGenerated": 52,
     "sitemap": 100
