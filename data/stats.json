@@ -1,33 +1,33 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "total": {
     "checked": 1113,
-    "reachable": 997,
+    "reachable": 998,
     "listed": 408,
     "llmsTxt": 543,
     "llmsGenerated": 151,
-    "businessRecord": 651,
+    "businessRecord": 652,
     "declaredAction": 24,
     "bookingProvider": 121,
-    "blocksAi": 90,
+    "blocksAi": 91,
     "blockedByRobots": 32,
-    "blockedByServer": 78,
-    "sitemap": 932
+    "blockedByServer": 79,
+    "sitemap": 933
   },
   "industries": {
     "dental": {
       "checked": 137,
-      "reachable": 113,
+      "reachable": 114,
       "listed": 37,
       "llmsTxt": 38,
       "llmsGenerated": 18,
-      "businessRecord": 90,
+      "businessRecord": 91,
       "declaredAction": 4,
       "bookingProvider": 16,
-      "blocksAi": 19,
+      "blocksAi": 20,
       "blockedByRobots": 7,
-      "blockedByServer": 19,
-      "sitemap": 108
+      "blockedByServer": 20,
+      "sitemap": 109
     },
     "legal": {
       "checked": 52,

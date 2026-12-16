@@ -51,7 +51,7 @@
  "1bigwebdesign.com": {
   "industry": "agencies-and-consultants",
   "firstSeen": "2026-12-09T13:58:26.152Z",
-  "lastChecked": "2026-12-09T13:58:26.152Z",
+  "lastChecked": "2026-12-16T06:35:13.691Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -122,7 +122,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:26.152Z"
+   "collectedAt": "2026-12-16T06:35:13.691Z"
   },
   "fecto": null
  },
@@ -992,7 +992,7 @@
  "acehotel.com": {
   "industry": "restaurants-and-hospitality",
   "firstSeen": "2026-12-09T13:58:28.050Z",
-  "lastChecked": "2026-12-09T13:58:28.050Z",
+  "lastChecked": "2026-12-16T06:35:14.120Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -1034,7 +1034,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:28.050Z"
+   "collectedAt": "2026-12-16T06:35:14.120Z"
   },
   "fecto": null
  },
@@ -6008,7 +6008,7 @@
  "au-cheval.com": {
   "industry": "restaurants-and-hospitality",
   "firstSeen": "2026-12-09T13:58:26.201Z",
-  "lastChecked": "2026-12-09T13:58:26.201Z",
+  "lastChecked": "2026-12-16T06:35:13.019Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -6050,7 +6050,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": false,
-   "collectedAt": "2026-12-09T13:58:26.201Z"
+   "collectedAt": "2026-12-16T06:35:13.019Z"
   },
   "fecto": null
  },
@@ -7495,7 +7495,7 @@
  "bavettessteakhouse.com": {
   "industry": "restaurants-and-hospitality",
   "firstSeen": "2026-12-09T13:58:26.880Z",
-  "lastChecked": "2026-12-09T13:58:26.880Z",
+  "lastChecked": "2026-12-16T06:35:13.578Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -7548,7 +7548,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:26.880Z"
+   "collectedAt": "2026-12-16T06:35:13.578Z"
   },
   "fecto": null
  },
@@ -9882,7 +9882,7 @@
  "bluefrogplumbing.com": {
   "industry": "home-services",
   "firstSeen": "2026-12-09T13:58:23.938Z",
-  "lastChecked": "2026-12-09T13:58:23.938Z",
+  "lastChecked": "2026-12-16T06:35:11.654Z",
   "listed": true,
   "listedSince": "2026-12-09T13:58:23.938Z",
   "signals": {
@@ -9943,7 +9943,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:23.938Z"
+   "collectedAt": "2026-12-16T06:35:11.654Z"
   },
   "fecto": {
    "score": 64,
@@ -10847,7 +10847,7 @@
  "boundless.com": {
   "industry": "legal",
   "firstSeen": "2026-12-09T13:58:25.613Z",
-  "lastChecked": "2026-12-09T13:58:25.613Z",
+  "lastChecked": "2026-12-16T06:35:12.672Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -10910,7 +10910,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:25.613Z"
+   "collectedAt": "2026-12-16T06:35:12.672Z"
   },
   "fecto": null
  },
@@ -13486,7 +13486,7 @@
  "carbonhealth.com": {
   "industry": "health-and-wellness",
   "firstSeen": "2026-12-09T13:58:25.463Z",
-  "lastChecked": "2026-12-09T13:58:25.463Z",
+  "lastChecked": "2026-12-16T06:35:13.622Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -13551,7 +13551,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:25.463Z"
+   "collectedAt": "2026-12-16T06:35:13.622Z"
   },
   "fecto": null
  },
@@ -13840,7 +13840,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:00:16.122Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 66,
+   "grade": "needs-work",
+   "findings": 4,
+   "scannedAt": "2026-12-16T06:35:18.283Z"
+  }
  },
  "carv.io": {
   "industry": "saas-and-dev-tools",
@@ -14590,7 +14595,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:01:11.013Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 66,
+   "grade": "needs-work",
+   "findings": 3,
+   "scannedAt": "2026-12-16T06:35:20.431Z"
+  }
  },
  "chakra-ui.com": {
   "industry": "saas-and-dev-tools",
@@ -14742,7 +14752,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:00:18.257Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 68,
+   "grade": "needs-work",
+   "findings": 5,
+   "scannedAt": "2026-12-16T06:35:21.394Z"
+  }
  },
  "charlestonscdentists.com": {
   "industry": "dental",
@@ -15018,7 +15033,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:00:34.786Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 78,
+   "grade": "good",
+   "findings": 3,
+   "scannedAt": "2026-12-16T06:35:22.569Z"
+  }
  },
  "chatknow.com": {
   "industry": "saas-and-dev-tools",
@@ -15389,7 +15409,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:59:57.088Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 71,
+   "grade": "good",
+   "findings": 5,
+   "scannedAt": "2026-12-16T06:35:28.167Z"
+  }
  },
  "china2move.com": {
   "industry": "saas-and-dev-tools",
@@ -15973,7 +15998,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:01:06.739Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 61,
+   "grade": "needs-work",
+   "findings": 2,
+   "scannedAt": "2026-12-16T06:35:30.042Z"
+  }
  },
  "cira-chicago.com": {
   "industry": "restaurants-and-hospitality",
@@ -16570,7 +16600,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:00:18.160Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 66,
+   "grade": "needs-work",
+   "findings": 3,
+   "scannedAt": "2026-12-16T06:35:32.452Z"
+  }
  },
  "claude.com": {
   "industry": "saas-and-dev-tools",
@@ -16888,7 +16923,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:01:16.535Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 64,
+   "grade": "needs-work",
+   "findings": 5,
+   "scannedAt": "2026-12-16T06:36:01.686Z"
+  }
  },
  "cleaningservice4u.com": {
   "industry": "saas-and-dev-tools",
@@ -17188,7 +17228,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:58:49.047Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 73,
+   "grade": "good",
+   "findings": 3,
+   "scannedAt": "2026-12-16T06:36:05.330Z"
+  }
  },
  "clever-cloud.com": {
   "industry": "saas-and-dev-tools",
@@ -17283,7 +17328,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:59:17.375Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 72,
+   "grade": "good",
+   "findings": 5,
+   "scannedAt": "2026-12-16T06:46:38.786Z"
+  }
  },
  "clore.ai": {
   "industry": "saas-and-dev-tools",
@@ -17378,7 +17428,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:59:59.144Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 67,
+   "grade": "needs-work",
+   "findings": 5,
+   "scannedAt": "2026-12-16T06:46:39.690Z"
+  }
  },
  "cloud.needle.tools": {
   "industry": "saas-and-dev-tools",
@@ -17469,7 +17524,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:00:46.138Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 75,
+   "grade": "good",
+   "findings": 5,
+   "scannedAt": "2026-12-16T06:46:41.747Z"
+  }
  },
  "cloudfix.com": {
   "industry": "saas-and-dev-tools",
@@ -17557,7 +17617,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:00:45.094Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 72,
+   "grade": "good",
+   "findings": 2,
+   "scannedAt": "2026-12-16T06:46:42.165Z"
+  }
  },
  "cloudflare.com": {
   "industry": "saas-and-dev-tools",
@@ -17648,7 +17713,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-11T06:38:14.531Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 67,
+   "grade": "needs-work",
+   "findings": 4,
+   "scannedAt": "2026-12-16T06:46:42.921Z"
+  }
  },
  "cloudlawfirm.com": {
   "industry": "legal",
@@ -18170,7 +18240,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:01:12.153Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 68,
+   "grade": "needs-work",
+   "findings": 4,
+   "scannedAt": "2026-12-16T06:46:43.596Z"
+  }
  },
  "cobrowse.io": {
   "industry": "saas-and-dev-tools",
@@ -18249,7 +18324,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:00:17.635Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 63,
+   "grade": "needs-work",
+   "findings": 4,
+   "scannedAt": "2026-12-16T06:46:43.963Z"
+  }
  },
  "coddingtondental.com": {
   "industry": "dental",
@@ -19121,7 +19201,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:59:11.770Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 72,
+   "grade": "good",
+   "findings": 5,
+   "scannedAt": "2026-12-16T06:46:45.076Z"
+  }
  },
  "comfy.org": {
   "industry": "saas-and-dev-tools",
@@ -19221,7 +19306,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:00:18.174Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 72,
+   "grade": "good",
+   "findings": 3,
+   "scannedAt": "2026-12-16T06:46:45.682Z"
+  }
  },
  "commercelayer.io": {
   "industry": "saas-and-dev-tools",
@@ -19543,7 +19633,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:00:58.030Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 72,
+   "grade": "good",
+   "findings": 3,
+   "scannedAt": "2026-12-16T06:57:20.610Z"
+  }
  },
  "compassionatecounselingstl.com": {
   "industry": "health-and-wellness",
@@ -19818,7 +19913,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:00:19.445Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 71,
+   "grade": "good",
+   "findings": 3,
+   "scannedAt": "2026-12-16T06:57:26.102Z"
+  }
  },
  "contentsquare.com": {
   "industry": "saas-and-dev-tools",
@@ -19929,7 +20029,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:00:19.117Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 78,
+   "grade": "good",
+   "findings": 0,
+   "scannedAt": "2026-12-16T06:57:29.753Z"
+  }
  },
  "convertcake.com": {
   "industry": "saas-and-dev-tools",
@@ -20037,7 +20142,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:00:45.461Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 79,
+   "grade": "good",
+   "findings": 2,
+   "scannedAt": "2026-12-16T06:57:33.970Z"
+  }
  },
  "convex.dev": {
   "industry": "saas-and-dev-tools",
@@ -20122,7 +20232,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:00:39.529Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 62,
+   "grade": "needs-work",
+   "findings": 5,
+   "scannedAt": "2026-12-16T06:57:34.865Z"
+  }
  },
  "cooley.com": {
   "industry": "legal",
@@ -20859,7 +20974,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:00:52.059Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 73,
+   "grade": "good",
+   "findings": 3,
+   "scannedAt": "2026-12-16T06:57:37.151Z"
+  }
  },
  "couchdrop.io": {
   "industry": "saas-and-dev-tools",
@@ -20935,7 +21055,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:00:03.303Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 76,
+   "grade": "good",
+   "findings": 2,
+   "scannedAt": "2026-12-16T06:57:38.364Z"
+  }
  },
  "count.co": {
   "industry": "saas-and-dev-tools",
@@ -21034,7 +21159,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:01:17.246Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 75,
+   "grade": "good",
+   "findings": 2,
+   "scannedAt": "2026-12-16T06:57:39.762Z"
+  }
  },
  "courier.com": {
   "industry": "saas-and-dev-tools",
@@ -21254,7 +21384,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-15T10:51:06.645Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 66,
+   "grade": "needs-work",
+   "findings": 5,
+   "scannedAt": "2026-12-16T06:57:40.397Z"
+  }
  },
  "cryptlex.com": {
   "industry": "saas-and-dev-tools",
@@ -21336,7 +21471,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:00:19.577Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 57,
+   "grade": "needs-work",
+   "findings": 3,
+   "scannedAt": "2026-12-16T07:08:11.433Z"
+  }
  },
  "curatetapasbar.com": {
   "industry": "restaurants-and-hospitality",
@@ -21514,7 +21654,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-11T06:38:14.643Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 74,
+   "grade": "good",
+   "findings": 4,
+   "scannedAt": "2026-12-16T07:08:11.955Z"
+  }
  },
  "cybernoz.com": {
   "industry": "saas-and-dev-tools",
@@ -21819,7 +21964,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:00:43.851Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 65,
+   "grade": "needs-work",
+   "findings": 4,
+   "scannedAt": "2026-12-16T07:08:16.439Z"
+  }
  },
  "dandalaw.com": {
   "industry": "legal",
@@ -23203,7 +23353,7 @@
  "dentalcarealliance.com": {
   "industry": "dental",
   "firstSeen": "2026-12-09T13:58:24.479Z",
-  "lastChecked": "2026-12-09T13:58:24.479Z",
+  "lastChecked": "2026-12-16T06:35:12.247Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -23258,19 +23408,19 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:24.479Z"
+   "collectedAt": "2026-12-16T06:35:12.247Z"
   },
   "fecto": null
  },
  "dentalcarecenterofboise.com": {
   "industry": "dental",
   "firstSeen": "2026-12-09T13:58:27.032Z",
-  "lastChecked": "2026-12-09T13:58:27.032Z",
+  "lastChecked": "2026-12-16T06:35:17.066Z",
   "listed": false,
   "listedSince": null,
   "signals": {
    "llmsTxt": false,
-   "businessRecord": false,
+   "businessRecord": true,
    "actionPath": false,
    "declaredAction": false,
    "aiCrawlersAllowed": false
@@ -23278,23 +23428,54 @@
   "site": {
    "domain": "dentalcarecenterofboise.com",
    "url": "https://dentalcarecenterofboise.com",
-   "reachable": false,
-   "status": 403,
-   "title": null,
+   "reachable": true,
+   "status": 200,
+   "title": "Boise, ID Dentist",
    "claudeBotStatus": 403,
    "llms": {
     "present": false
    },
    "jsonLd": {
-    "blocks": 0,
+    "blocks": 2,
     "parseErrors": 0,
-    "types": [],
-    "business": null,
+    "types": [
+     "MedicalBusiness",
+     "PostalAddress",
+     "GeoCoordinates",
+     "OpeningHoursSpecification",
+     "WebSite"
+    ],
+    "business": {
+     "type": "MedicalBusiness",
+     "fields": [
+      "name",
+      "address",
+      "telephone",
+      "openingHoursSpecification",
+      "geo",
+      "priceRange",
+      "sameAs",
+      "url",
+      "logo",
+      "description",
+      "email"
+     ],
+     "excerpt": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"MedicalBusiness\",\n  \"name\": \"David Green\",\n  \"url\": \"https://dentalcarecenterofboise.com\",\n  \"telephone\": \"(208) 375-2363\",\n  \"priceRange\": \"Call for pricing options\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"addressLocality\": \"Boise\",\n    \"addressRegion\": \"ID\",\n    \"postalCode\": \"83706\",\n    \"streetAddress\": \"912 North Curtis Road\",\n    \"addressCountry\": \"US\"\n  },\n  \"geo\": {\n    \"@type\": \"GeoCoordinates\",\n    \"latitude\": 43.613109,\n    \"longitude\": -116.253258\n  },\n  \"openingHoursSpecification\": [\n    {\n      \"@type\": \"OpeningHoursSpecification\",\n      \"dayOfWeek\": [\n        \"Monday\"\n      ],\n      \"opens\": \"09:00\",\n      \"closes\": \"17:00\"\n    },\n    {\n      \"@type\": \"OpeningHoursSpecification\",\n      \"dayOfWeek\": [\n        \"Tuesday\",\n        \"Thursday\"\n      ],\n      \"opens\": \"07:00\",\n      \"closes\": \"15:00\"\n    }\n  ],\n  \"sameAs\": [\n    \"https://www.facebook.com/DentalCareCenterBoise/\",\n    \"https://my.officite.com/0034759/blog\",\n    \"https://www.google.com/search?q=Dental+Care+Center+Boise,+ID+83706&ludocid=3295067878263312091&lsig=AB86z5UEB-kyMwFDnV56vLqKm6AR&sa=X&ved=2ahUKEwiWxbK63K3tAhXMGVkFHfH9AbMQoAIwAHoECAcQBQ&biw=1278&bih=983#lrd=0x54ae561fcff9301b:0x2dba6ec6faaf4edb,1,,,\"\n  ]\n}"
+    },
     "actions": []
    },
    "booking": {
     "providers": [],
-    "links": []
+    "links": [
+     {
+      "href": "/appointment",
+      "label": "Request Appointment"
+     },
+     {
+      "href": "https://dentalcarecenterofboise.com/appointment",
+      "label": "Request Appointment"
+     }
+    ]
    },
    "robots": {
     "GPTBot": "allowed",
@@ -23306,8 +23487,8 @@
     "Google-Extended": "allowed",
     "Applebot-Extended": "allowed"
    },
-   "sitemap": false,
-   "collectedAt": "2026-12-09T13:58:27.032Z"
+   "sitemap": true,
+   "collectedAt": "2026-12-16T06:35:17.066Z"
   },
   "fecto": null
  },
@@ -32654,7 +32835,7 @@
  "fourseasonsheatingcooling.com": {
   "industry": "home-services",
   "firstSeen": "2026-12-09T13:58:25.655Z",
-  "lastChecked": "2026-12-09T13:58:25.655Z",
+  "lastChecked": "2026-12-16T06:35:13.139Z",
   "listed": true,
   "listedSince": "2026-12-09T13:58:25.655Z",
   "signals": {
@@ -32748,7 +32929,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:25.655Z"
+   "collectedAt": "2026-12-16T06:35:13.139Z"
   },
   "fecto": {
    "score": 70,
@@ -34408,7 +34589,7 @@
  "girlandthegoat.com": {
   "industry": "restaurants-and-hospitality",
   "firstSeen": "2026-12-09T13:58:24.946Z",
-  "lastChecked": "2026-12-09T13:58:24.946Z",
+  "lastChecked": "2026-12-16T06:35:12.677Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -34450,7 +34631,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": false,
-   "collectedAt": "2026-12-09T13:58:24.946Z"
+   "collectedAt": "2026-12-16T06:35:12.677Z"
   },
   "fecto": null
  },
@@ -37273,7 +37454,7 @@
  "helicone.ai": {
   "industry": "saas-and-dev-tools",
   "firstSeen": "2026-12-09T13:58:24.730Z",
-  "lastChecked": "2026-12-09T13:58:24.730Z",
+  "lastChecked": "2026-12-16T06:35:12.383Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -37328,7 +37509,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:24.730Z"
+   "collectedAt": "2026-12-16T06:35:12.383Z"
   },
   "fecto": null
  },
@@ -37429,7 +37610,7 @@
  "hello-divorce.com": {
   "industry": "legal",
   "firstSeen": "2026-12-09T13:58:27.523Z",
-  "lastChecked": "2026-12-09T13:58:27.523Z",
+  "lastChecked": "2026-12-16T06:35:14.559Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -37471,7 +37652,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": false,
-   "collectedAt": "2026-12-09T13:58:27.523Z"
+   "collectedAt": "2026-12-16T06:35:14.559Z"
   },
   "fecto": null
  },
@@ -62271,7 +62452,7 @@
  "parsleyhealth.com": {
   "industry": "health-and-wellness",
   "firstSeen": "2026-12-09T13:58:25.668Z",
-  "lastChecked": "2026-12-09T13:58:25.668Z",
+  "lastChecked": "2026-12-16T06:35:13.527Z",
   "listed": true,
   "listedSince": "2026-12-09T13:58:25.668Z",
   "signals": {
@@ -62350,7 +62531,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:25.668Z"
+   "collectedAt": "2026-12-16T06:35:13.527Z"
   },
   "fecto": {
    "score": 64,
@@ -68404,7 +68585,7 @@
  "rocketlawyer.com": {
   "industry": "legal",
   "firstSeen": "2026-12-09T13:58:24.794Z",
-  "lastChecked": "2026-12-09T13:58:24.794Z",
+  "lastChecked": "2026-12-16T06:35:12.583Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -68453,16 +68634,7 @@
    },
    "booking": {
     "providers": [],
-    "links": [
-     {
-      "href": "/copilot?intent=legal-pro",
-      "label": "Consult an Attorney Live"
-     },
-     {
-      "href": "/copilot/conversation?intent=legalAdviceSession&amp;packageId=legalAdviceSession30",
-      "label": "Book a Legal Advice Session"
-     }
-    ]
+    "links": []
    },
    "robots": {
     "GPTBot": "allowed",
@@ -68475,7 +68647,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:24.794Z"
+   "collectedAt": "2026-12-16T06:35:12.583Z"
   },
   "fecto": null
  },
@@ -69507,7 +69679,7 @@
  "sagedental.com": {
   "industry": "dental",
   "firstSeen": "2026-12-09T13:58:27.088Z",
-  "lastChecked": "2026-12-09T13:58:27.088Z",
+  "lastChecked": "2026-12-16T06:35:13.762Z",
   "listed": true,
   "listedSince": "2026-12-09T13:58:27.088Z",
   "signals": {
@@ -69607,7 +69779,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:27.088Z"
+   "collectedAt": "2026-12-16T06:35:13.762Z"
   },
   "fecto": {
    "score": 71,
@@ -71650,7 +71822,7 @@
  "sertmedia.com": {
   "industry": "agencies-and-consultants",
   "firstSeen": "2026-12-09T13:58:27.593Z",
-  "lastChecked": "2026-12-09T13:58:27.593Z",
+  "lastChecked": "2026-12-16T06:35:15.157Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -71692,7 +71864,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:27.593Z"
+   "collectedAt": "2026-12-16T06:35:15.157Z"
   },
   "fecto": null
  },
@@ -72940,7 +73112,7 @@
  "simpledesignwebsites.com": {
   "industry": "agencies-and-consultants",
   "firstSeen": "2026-12-09T13:58:26.145Z",
-  "lastChecked": "2026-12-09T13:58:26.145Z",
+  "lastChecked": "2026-12-16T06:35:13.947Z",
   "listed": true,
   "listedSince": "2026-12-09T13:58:26.145Z",
   "signals": {
@@ -72961,7 +73133,7 @@
     "present": true,
     "valid": true,
     "title": "simpledesign2024",
-    "summary": "Simple Design Websites is a veteran-owned web design company founded by Steve, a former healthcare executive, serving small businesses in Nashville, Middle and East Tennessee, and selected areas of Alabama and Florida. It builds and maintains Wix-based websites using customized templates, emphasizing affordability, mobile optimization, security, SEO and AI-search readiness, hosting, and ongoing human support. Packages include a reviewable development site, SEO and analytics setup, maintenance and updates, with payment plans and no upfront costs; the company says it supports more than 45 client websites. The site also showcases client work, explains its design process and SEO approach, provides guidance for choosing a web designer, and describes donations and services provided to animal and wildlife charities.",
+    "summary": "Simple Design Websites is a veteran-owned web design company founded by Steve, a former healthcare executive, serving small businesses in Nashville, Middle and East Tennessee, and other listed areas. It builds and maintains mobile-friendly Wix websites using customized templates, emphasizing affordable pricing, hosting, ongoing support, SEO, and readiness for AI-powered search; packages include a free development site for review and no upfront costs. The site describes its design process, services, package features, privacy and accessibility policies, and client portfolio, while also promoting its Smoky Mountain Websites subsidiary and charitable support for animal and wildlife organizations.",
     "links": 4,
     "sections": [
      "Homepage link",
@@ -72974,7 +73146,7 @@
     "lines": 71,
     "generator": null,
     "handwritten": true,
-    "excerpt": "# simpledesign2024\n> Simple Design Websites is a veteran-owned web design company founded by Steve, a former healthcare executive, serving small businesses in Nashville, Middle and East Tennessee, and selected areas of Alabama and Florida. It builds and maintains Wix-based websites using customized templates, emphasizing affordability, mobile optimization, security, SEO and AI-search readiness, hosting, and ongoing human support. Packages include a reviewable development site, SEO and analytics setup, maintenance and updates, with payment plans and no upfront costs; the company says it supports more than 45 client websites. The site also showcases client work, explains its design process and SEO approach, provides guidance for choosing a web designer, and describes donations and services provided to animal and wildlife charities.\n\n## Homepage link\n- [home](https://www.simpledesignwebsites.com/)\n\n## Sitemap\n- [Sitemap](https://www.simpledesignwebsites.com/sitemap.xml)\n\n## AI Agent Access\n\nThis site is powered by Wix and supports the Model Context Protocol (MCP)\nfor agentic AI access. AI agents can connect directly to retrieve live,\nup-to-date site content - no scraping required."
+    "excerpt": "# simpledesign2024\n> Simple Design Websites is a veteran-owned web design company founded by Steve, a former healthcare executive, serving small businesses in Nashville, Middle and East Tennessee, and other listed areas. It builds and maintains mobile-friendly Wix websites using customized templates, emphasizing affordable pricing, hosting, ongoing support, SEO, and readiness for AI-powered search; packages include a free development site for review and no upfront costs. The site describes its design process, services, package features, privacy and accessibility policies, and client portfolio, while also promoting its Smoky Mountain Websites subsidiary and charitable support for animal and wildlife organizations.\n\n## Homepage link\n- [home](https://www.simpledesignwebsites.com/)\n\n## Sitemap\n- [Sitemap](https://www.simpledesignwebsites.com/sitemap.xml)\n\n## AI Agent Access\n\nThis site is powered by Wix and supports the Model Context Protocol (MCP)\nfor agentic AI access. AI agents can connect directly to retrieve live,\nup-to-date site content - no scraping required."
    },
    "jsonLd": {
     "blocks": 2,
@@ -73012,7 +73184,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:26.145Z"
+   "collectedAt": "2026-12-16T06:35:13.947Z"
   },
   "fecto": {
    "score": 63,
@@ -81930,7 +82102,7 @@
  "tinybird.co": {
   "industry": "saas-and-dev-tools",
   "firstSeen": "2026-12-09T13:58:26.557Z",
-  "lastChecked": "2026-12-09T13:58:26.557Z",
+  "lastChecked": "2026-12-16T06:35:13.705Z",
   "listed": true,
   "listedSince": "2026-12-09T13:58:26.557Z",
   "signals": {
@@ -82016,7 +82188,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:26.557Z"
+   "collectedAt": "2026-12-16T06:35:13.705Z"
   },
   "fecto": null
  },
@@ -84188,7 +84360,7 @@
  "unstructured.io": {
   "industry": "saas-and-dev-tools",
   "firstSeen": "2026-12-09T13:58:27.584Z",
-  "lastChecked": "2026-12-09T13:58:27.584Z",
+  "lastChecked": "2026-12-16T06:35:13.984Z",
   "listed": true,
   "listedSince": "2026-12-09T13:58:27.584Z",
   "signals": {
@@ -84266,7 +84438,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:27.584Z"
+   "collectedAt": "2026-12-16T06:35:13.984Z"
   },
   "fecto": null
  },

@@ -2,7 +2,7 @@
 
 Marketing agencies, coaches and consultants that make their offer and their intro call readable to assistants.
 
-Updated 2026-12-15 · 127 sites checked · 44 listed · [back to the list](../README.md)
+Updated 2026-12-16 · 127 sites checked · 44 listed · [back to the list](../README.md)
 
 | | Sites checked | Listed | llms.txt | …auto-generated | Business record | Declared action | Booking provider | Blocks an AI crawler |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|
@@ -1707,7 +1707,7 @@ Digital Rabbit KC provides custom website design, search engine optimization (SE
 
 ~~~markdown
 # simpledesign2024
-> Simple Design Websites is a veteran-owned web design company founded by Steve, a former healthcare executive, serving small businesses in Nashville, Middle and East Tennessee, and selected areas of Alabama and Florida. It builds and maintains Wix-based websites using customized templates, emphasizing affordability, mobile optimization, security, SEO and AI-search readiness, hosting, and ongoing human support. Packages include a reviewable development site, SEO and analytics setup, maintenance and updates, with payment plans and no upfront costs; the company says it supports more than 45 client websites. The site also showcases client work, explains its design process and SEO approach, provides guidance for choosing a web designer, and describes donations and services provided to animal and wildlife charities.
+> Simple Design Websites is a veteran-owned web design company founded by Steve, a former healthcare executive, serving small businesses in Nashville, Middle and East Tennessee, and other listed areas. It builds and maintains mobile-friendly Wix websites using customized templates, emphasizing affordable pricing, hosting, ongoing support, SEO, and readiness for AI-powered search; packages include a free development site for review and no upfront costs. The site describes its design process, services, package features, privacy and accessibility policies, and client portfolio, while also promoting its Smoky Mountain Websites subsidiary and charitable support for animal and wildlife organizations.
 
 ## Homepage link
 - [home](https://www.simpledesignwebsites.com/)

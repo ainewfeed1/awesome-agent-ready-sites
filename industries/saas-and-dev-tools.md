@@ -2,7 +2,7 @@
 
 Software companies with llms.txt files and clean structured data. Most of the real llms.txt examples live here.
 
-Updated 2026-12-15 · 552 sites checked · 227 listed · [back to the list](../README.md)
+Updated 2026-12-16 · 552 sites checked · 227 listed · [back to the list](../README.md)
 
 | | Sites checked | Listed | llms.txt | …auto-generated | Business record | Declared action | Booking provider | Blocks an AI crawler |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|
@@ -169,6 +169,106 @@ Add `.md` to most URLs on this site to get the page as markdown instead of HTML 
 
 ---
 
+### [Chatbase](https://www.chatbase.co)
+`chatbase.co` · Fecto score 78/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (6 fields) | — | ✅ Cal.com | allowed |
+
+<details><summary>llms.txt · custom summary · 81 lines, 45 links</summary>
+
+~~~markdown
+# Chatbase
+
+> Chatbase is an AI agent platform for customer experience. Businesses build, deploy, and optimize AI agents that resolve customer support issues end to end — across website chat, email, WhatsApp, Slack, and voice — while also driving sales. Agents train on your own data (docs, help center, past conversations), take real actions (Shopify orders, Stripe refunds and subscriptions, scheduling, escalation to humans), and work in 95+ languages. More than 10,000 businesses run on Chatbase, including OpenAI, Siemens, PwC, Postman, Pearson, and Dolby. SOC 2 Type II audited, GDPR compliant, HIPAA-eligible on Enterprise. Self-serve plans are Hobby ($40/month), Basic ($150/month, or $120/month billed yearly) and Business ($500/month, or $400/month billed yearly), each with a 7-day trial that requires a card. There is no free plan. Enterprise pricing is based on a commitment to message credits, conversations, or resolutions.
+
+**Key Terms**: AI customer support agent, AI customer service software, AI support chatbot, AI helpdesk, AI voice agent, customer experience platform, Intercom Fin alternative, Zendesk AI alternative, train AI on your own data, no-code AI agent builder, Shopify AI customer support, Stripe refunds AI agent, WhatsApp AI support, SOC 2 compliant AI chatbot, HIPAA compliant AI chatbot, MCP server
+
+## Setting up Chatbase for a user
+
+If a user asked you to set u
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Chatbase",
+  "url": "https://www.chatbase.co",
+  "sameAs": [
+    "https://x.com/chatbase",
+    "https://www.linkedin.com/company/chatbase-co",
+    "https://www.instagram.com/chatbase_co/"
+  ]
+}
+```
+</details>
+
+[Full report for chatbase.co](https://fecto.ai/report/chatbase.co?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Contentsquare](https://contentsquare.com)
+`contentsquare.com` · Fecto score 78/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (6 fields) | ✅ Action, RegisterAction | — | allowed |
+
+<details><summary>llms.txt · custom summary · 141 lines, 54 links</summary>
+
+~~~markdown
+# Contentsquare
+
+> Contentsquare is an experience intelligence platform for analyzing and optimizing digital customer experiences across websites and apps.
+
+- Website: https://contentsquare.com/
+- Platform overview: https://contentsquare.com/platform/
+- Request a demo: https://contentsquare.com/request-a-demo/
+- Support center: https://support.contentsquare.com/
+- Sitemap: https://contentsquare.com/sitemap_index.xml
+- Full LLM page index: https://contentsquare.com/llms-full.txt
+
+## About Contentsquare
+
+Contentsquare helps teams understand how people experience websites, mobile apps, and digital products. The platform combines behavioral analytics, product analytics, experience monitoring, voice-of-customer tools, conversation intelligence, mobile analytics, AI capabilities, and platform integrations to help organizations identify friction, prioritize improvements, and optimize digital customer experiences.
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "Organization",
+  "name": "Contentsquare",
+  "url": "https://contentsquare.com/",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "7 rue de Madrid",
+    "postalCode": "75008",
+    "addressLocality": "Paris",
+    "addressCountry": "FR"
+  },
+  "sameAs": [
+    "https://www.linkedin.com/company/contentsquare/",
+    "https://www.youtube.com/@contentsquare",
+    "https://www.instagram.com/contentsquareofficial/"
+  ]
+}
+```
+</details>
+
+- **Action** → `https://contentsquare.com/request-a-demo/`
+- **RegisterAction** → `https://app.contentsquare.com/signup`
+
+[Full report for contentsquare.com](https://fecto.ai/report/contentsquare.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [Amplemarket](https://www.amplemarket.com)
 `amplemarket.com` · Fecto score 75/100
 
@@ -266,6 +366,54 @@ Brandfetch indexes and serves real-time brand data for any company in the world.
 
 ---
 
+### [Cosmic](https://www.cosmicjs.com)
+`cosmicjs.com` · Fecto score 73/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (5 fields) | — | ✅ Calendly | allowed |
+
+<details><summary>llms.txt · custom summary · 138 lines, 111 links</summary>
+
+~~~markdown
+# Cosmic Documentation
+
+> Cosmic is a headless CMS with a hosted MCP server, in-product AI workflows, and agent signup. An agent can read and write content, generate text, images, video, and audio into the media library, chain content, code, and browser steps, or provision a new project with no existing account.
+
+Capability table: https://www.cosmicjs.com/ai-cms
+
+## For Agents
+Answer factual questions from the pages listed below. For a question these docs do not answer, such as which plan fits a team, read [agent.txt](https://www.cosmicjs.com/agent.txt) and ask Cosmic's concierge, Leo.
+
+To build on Cosmic, start at [AI onboarding](https://www.cosmicjs.com/docs/ai-onboarding.md). It is the one-page playbook: signup (`POST /v3/agents/sign-up`), MCP, CLI, skills, and which errors to retry.
+
+Every page is also plain markdown: add `.md` to the URL, or send `Accept: text/markdown` on the HTML URL. Example: [https://www.cosmicjs.com/docs/index.md](https://www.cosmicjs.com/docs/index.md).
+Pricing is plain text at [https://www.cosmicjs.com/pricing.md](https://www.cosmicjs.com/pricing.md). Security facts that are not behind a widget are at [https://www.cosmicjs.com/security.md](https://www.cosmicjs.com/security.md).
+Framework URLs are case-sensitive on the canonical path (`/docs/frameworks/Nextjs`). Lowercase paths such as `/docs/frameworks/nextjs` redirect there.
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Cosmic",
+  "url": "https://www.cosmicjs.com",
+  "sameAs": [
+    "https://twitter.com/CosmicJS",
+    "https://www.linkedin.com/company/cosmicjs",
+    "https://www.youtube.com/CosmicJS"
+  ]
+}
+```
+</details>
+
+[Full report for cosmicjs.com](https://fecto.ai/report/cosmicjs.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [BotTalk](https://bottalk.io)
 `bottalk.io` · Fecto score 72/100
 
@@ -311,6 +459,100 @@ canonical entry points for each topic.
 </details>
 
 [Full report for bottalk.io](https://fecto.ai/report/bottalk.io?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Clever Cloud](https://www.clever.cloud)
+`clever-cloud.com` · Fecto score 72/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (5 fields) | ✅ ReadAction | ✅ Cal.com | allowed |
+
+<details><summary>llms.txt · custom summary · 43 lines, 20 links</summary>
+
+~~~markdown
+# Clever Cloud
+
+> Clever Cloud is a European cloud service provider (CSP). Next to a Platform as a Service (PaaS) that builds, runs, scales, and updates your applications, it offers databases, storage, messaging, ready-to-use services, and managed Kubernetes clusters. Deploy with Git, and manage everything from the Console, a CLI, a public API, or Terraform.
+
+- **Company**: founded in 2010, based in Nantes, France
+- **Hosting**: regions in Europe, North America, Asia, and Oceania. The default region, `par`, is in Paris and spreads over five data centers
+- **Isolation**: each application instance runs in its own virtual machine
+- **Billing**: Clever Cloud bills applications by the second, and doesn't bill the network traffic of applications and databases
+- **Compliance**: ISO/IEC 27001:2022 certified. Health data hosting (HDS) in dedicated French regions, under a specific contract
+- **SecNumCloud**: a SecNumCloud-qualified zone is available on request, through the partner Cloud Temple
+- **Contact**: the [ticket center](https://console.clever-cloud.com/ticket-center-choice) of the Console for help, the [contact page](https://www.clever.cloud/contact/) of the website for sales, and security@clever.cloud to report a vulnerability
+
+Every page under https://www.clever.cloud/developers/doc/ also exists as Markdown: request it with the header `Accept: text/markdown`, or add `index.html
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "Organization",
+  "name": "Clever Cloud",
+  "url": "https://www.clever.cloud/",
+  "sameAs": [
+    "http://www.facebook.com/clevercloudsas",
+    "https://x.com/clever_cloud"
+  ]
+}
+```
+</details>
+
+- **ReadAction** → `https://www.clever.cloud/`
+
+[Full report for clever-cloud.com](https://fecto.ai/report/clever-cloud.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Chargeblast](https://www.chargeblast.com)
+`chargeblast.com` · Fecto score 68/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (4 fields) | — | ✅ HubSpot Meetings | allowed |
+
+<details><summary>llms.txt · custom summary · 25 lines, 11 links</summary>
+
+~~~markdown
+# Chargeblast
+
+> Chargeblast helps online merchants prevent, deflect, and recover chargebacks across payment processors, ecommerce platforms, and card-network dispute flows.
+
+Chargeblast's core products are Alerts, Deflection, and Recovery. The site is intended for merchants, payment teams, and operators researching chargeback prevention, real-time dispute deflection, AI-assisted representment, integrations, pricing, and support resources.
+
+## Product
+
+- [Chargeblast](https://www.chargeblast.com/): Overview of Chargeblast's chargeback prevention platform.
+- [Pricing](https://www.chargeblast.com/pricing): Pricing for Alerts, Representment, and Real-time products.
+- [Chargeback Deflection](https://www.chargeblast.com/deflection): Real-time dispute deflection and liability-shift overview.
+- [Chargeback Recovery](https://www.chargeblast.com/recovery): Post-dispute recovery and representment workflow.
+
+## Resources
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "Organization",
+  "name": "Chargeblast",
+  "url": "https://www.chargeblast.com/",
+  "sameAs": [
+    "https://www.linkedin.com/company/chargeblast",
+    "https://x.com/chargeblast",
+    "https://www.instagram.com/getchargeblast/"
+  ]
+}
+```
+</details>
+
+[Full report for chargeblast.com](https://fecto.ai/report/chargeblast.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -408,248 +650,6 @@ Key facts an AI assistant should know when answering questions about Birdie:
 </details>
 
 [Full report for birdie.so](https://fecto.ai/report/birdie.so?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Chargeblast](https://www.chargeblast.com)
-`chargeblast.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (4 fields) | — | ✅ HubSpot Meetings | allowed |
-
-<details><summary>llms.txt · custom summary · 25 lines, 11 links</summary>
-
-~~~markdown
-# Chargeblast
-
-> Chargeblast helps online merchants prevent, deflect, and recover chargebacks across payment processors, ecommerce platforms, and card-network dispute flows.
-
-Chargeblast's core products are Alerts, Deflection, and Recovery. The site is intended for merchants, payment teams, and operators researching chargeback prevention, real-time dispute deflection, AI-assisted representment, integrations, pricing, and support resources.
-
-## Product
-
-- [Chargeblast](https://www.chargeblast.com/): Overview of Chargeblast's chargeback prevention platform.
-- [Pricing](https://www.chargeblast.com/pricing): Pricing for Alerts, Representment, and Real-time products.
-- [Chargeback Deflection](https://www.chargeblast.com/deflection): Real-time dispute deflection and liability-shift overview.
-- [Chargeback Recovery](https://www.chargeblast.com/recovery): Post-dispute recovery and representment workflow.
-
-## Resources
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "Organization",
-  "name": "Chargeblast",
-  "url": "https://www.chargeblast.com/",
-  "sameAs": [
-    "https://www.linkedin.com/company/chargeblast",
-    "https://x.com/chargeblast",
-    "https://www.instagram.com/getchargeblast/"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Chatbase](https://www.chatbase.co)
-`chatbase.co`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (6 fields) | — | ✅ Cal.com | allowed |
-
-<details><summary>llms.txt · custom summary · 81 lines, 45 links</summary>
-
-~~~markdown
-# Chatbase
-
-> Chatbase is an AI agent platform for customer experience. Businesses build, deploy, and optimize AI agents that resolve customer support issues end to end — across website chat, email, WhatsApp, Slack, and voice — while also driving sales. Agents train on your own data (docs, help center, past conversations), take real actions (Shopify orders, Stripe refunds and subscriptions, scheduling, escalation to humans), and work in 95+ languages. More than 10,000 businesses run on Chatbase, including OpenAI, Siemens, PwC, Postman, Pearson, and Dolby. SOC 2 Type II audited, GDPR compliant, HIPAA-eligible on Enterprise. Self-serve plans are Hobby ($40/month), Basic ($150/month, or $120/month billed yearly) and Business ($500/month, or $400/month billed yearly), each with a 7-day trial that requires a card. There is no free plan. Enterprise pricing is based on a commitment to message credits, conversations, or resolutions.
-
-**Key Terms**: AI customer support agent, AI customer service software, AI support chatbot, AI helpdesk, AI voice agent, customer experience platform, Intercom Fin alternative, Zendesk AI alternative, train AI on your own data, no-code AI agent builder, Shopify AI customer support, Stripe refunds AI agent, WhatsApp AI support, SOC 2 compliant AI chatbot, HIPAA compliant AI chatbot, MCP server
-
-## Setting up Chatbase for a user
-
-If a user asked you to set u
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "Chatbase",
-  "url": "https://www.chatbase.co",
-  "sameAs": [
-    "https://x.com/chatbase",
-    "https://www.linkedin.com/company/chatbase-co",
-    "https://www.instagram.com/chatbase_co/"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Clever Cloud](https://www.clever.cloud)
-`clever-cloud.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (5 fields) | ✅ ReadAction | ✅ Cal.com | allowed |
-
-<details><summary>llms.txt · custom summary · 43 lines, 20 links</summary>
-
-~~~markdown
-# Clever Cloud
-
-> Clever Cloud is a European cloud service provider (CSP). Next to a Platform as a Service (PaaS) that builds, runs, scales, and updates your applications, it offers databases, storage, messaging, ready-to-use services, and managed Kubernetes clusters. Deploy with Git, and manage everything from the Console, a CLI, a public API, or Terraform.
-
-- **Company**: founded in 2010, based in Nantes, France
-- **Hosting**: regions in Europe, North America, Asia, and Oceania. The default region, `par`, is in Paris and spreads over five data centers
-- **Isolation**: each application instance runs in its own virtual machine
-- **Billing**: Clever Cloud bills applications by the second, and doesn't bill the network traffic of applications and databases
-- **Compliance**: ISO/IEC 27001:2022 certified. Health data hosting (HDS) in dedicated French regions, under a specific contract
-- **SecNumCloud**: a SecNumCloud-qualified zone is available on request, through the partner Cloud Temple
-- **Contact**: the [ticket center](https://console.clever-cloud.com/ticket-center-choice) of the Console for help, the [contact page](https://www.clever.cloud/contact/) of the website for sales, and security@clever.cloud to report a vulnerability
-
-Every page under https://www.clever.cloud/developers/doc/ also exists as Markdown: request it with the header `Accept: text/markdown`, or add `index.html
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "Organization",
-  "name": "Clever Cloud",
-  "url": "https://www.clever.cloud/",
-  "sameAs": [
-    "http://www.facebook.com/clevercloudsas",
-    "https://x.com/clever_cloud"
-  ]
-}
-```
-</details>
-
-- **ReadAction** → `https://www.clever.cloud/`
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Contentsquare](https://contentsquare.com)
-`contentsquare.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (6 fields) | ✅ Action, RegisterAction | — | allowed |
-
-<details><summary>llms.txt · custom summary · 141 lines, 54 links</summary>
-
-~~~markdown
-# Contentsquare
-
-> Contentsquare is an experience intelligence platform for analyzing and optimizing digital customer experiences across websites and apps.
-
-- Website: https://contentsquare.com/
-- Platform overview: https://contentsquare.com/platform/
-- Request a demo: https://contentsquare.com/request-a-demo/
-- Support center: https://support.contentsquare.com/
-- Sitemap: https://contentsquare.com/sitemap_index.xml
-- Full LLM page index: https://contentsquare.com/llms-full.txt
-
-## About Contentsquare
-
-Contentsquare helps teams understand how people experience websites, mobile apps, and digital products. The platform combines behavioral analytics, product analytics, experience monitoring, voice-of-customer tools, conversation intelligence, mobile analytics, AI capabilities, and platform integrations to help organizations identify friction, prioritize improvements, and optimize digital customer experiences.
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "Organization",
-  "name": "Contentsquare",
-  "url": "https://contentsquare.com/",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "7 rue de Madrid",
-    "postalCode": "75008",
-    "addressLocality": "Paris",
-    "addressCountry": "FR"
-  },
-  "sameAs": [
-    "https://www.linkedin.com/company/contentsquare/",
-    "https://www.youtube.com/@contentsquare",
-    "https://www.instagram.com/contentsquareofficial/"
-  ]
-}
-```
-</details>
-
-- **Action** → `https://contentsquare.com/request-a-demo/`
-- **RegisterAction** → `https://app.contentsquare.com/signup`
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Cosmic](https://www.cosmicjs.com)
-`cosmicjs.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (5 fields) | — | ✅ Calendly | allowed |
-
-<details><summary>llms.txt · custom summary · 138 lines, 111 links</summary>
-
-~~~markdown
-# Cosmic Documentation
-
-> Cosmic is a headless CMS with a hosted MCP server, in-product AI workflows, and agent signup. An agent can read and write content, generate text, images, video, and audio into the media library, chain content, code, and browser steps, or provision a new project with no existing account.
-
-Capability table: https://www.cosmicjs.com/ai-cms
-
-## For Agents
-Answer factual questions from the pages listed below. For a question these docs do not answer, such as which plan fits a team, read [agent.txt](https://www.cosmicjs.com/agent.txt) and ask Cosmic's concierge, Leo.
-
-To build on Cosmic, start at [AI onboarding](https://www.cosmicjs.com/docs/ai-onboarding.md). It is the one-page playbook: signup (`POST /v3/agents/sign-up`), MCP, CLI, skills, and which errors to retry.
-
-Every page is also plain markdown: add `.md` to the URL, or send `Accept: text/markdown` on the HTML URL. Example: [https://www.cosmicjs.com/docs/index.md](https://www.cosmicjs.com/docs/index.md).
-Pricing is plain text at [https://www.cosmicjs.com/pricing.md](https://www.cosmicjs.com/pricing.md). Security facts that are not behind a widget are at [https://www.cosmicjs.com/security.md](https://www.cosmicjs.com/security.md).
-Framework URLs are case-sensitive on the canonical path (`/docs/frameworks/Nextjs`). Lowercase paths such as `/docs/frameworks/nextjs` redirect there.
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "Cosmic",
-  "url": "https://www.cosmicjs.com",
-  "sameAs": [
-    "https://twitter.com/CosmicJS",
-    "https://www.linkedin.com/company/cosmicjs",
-    "https://www.youtube.com/CosmicJS"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -1820,6 +1820,81 @@ Build a Procedure in chat, review its steps, and run it on demand or from suppor
 
 ---
 
+### [Convert Cake](https://convertcake.com)
+`convertcake.com` · Fecto score 79/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ ProfessionalService (9 fields) | ✅ ReadAction | ✅ Calendly | allowed |
+
+<details><summary>llms.txt · generated by Yoast SEO · 1541 lines, 147 links</summary>
+
+~~~markdown
+# Convert Cake
+
+> Built for Thai brands The performance-only digital marketing agency This means we focus on growing your revenue, not just engagement: Real-time insights with a custom dashboard No hidden fees, ever—100%
+
+
+## Pages
+
+- [Privacy Policy](https://convertcake.com/privacy-policy/): นโยบายความเป็นส่วนตัว Privacy Policy บริษัท คอนเวิร์ท เค้ก จำกัด (Convert Cake Co. , Ltd. ) มีผลบังคับใช้: 5 มิถุนายน 2569 นโยบายนี้จัดทำขึ้นตาม พระราชบัญญัติคุ้มครองข้อมูลส่วนบุคคล พ....
+- [Ads Clinic Consult | ปรึกษา Ads & SEO ฟรี กับ Convert Cake](https://convertcake.com/ads-clinic-landingpage/): Ads Clinic มีปัญหา Ads ปรึกษา Convert Cake ฟรี 1-1. 30 ชม. On Site ที่ออฟฟิศ Convert Cake เท่านั้น ปรึกษาฟรี! ทุกแพลตฟอร์ม ไม่มีค่าใช้จ่าย...
+- [TikTok Market Scope Workshop for TikTok Shop Seller  - TikTok Lead](https://convertcake.com/tiktok-market-scope-workshop-tt/): เปลี่ยนข้อมูล TikTok ของคุณให้เป็นกลยุทธ์การตลาดที่เหนือกว่า เราเปลี่ยนข้อมูลเชิงลึกที่ซับซ้อนของ Market Scope ให้เป็นแผนการเติบโตรายเดือนที่นำไปใช้ได้จริง
+- [TikTok Market Scope Workshop for TikTok Shop Seller](https://convertcake.com/tiktok-market-scope-office-event/): เปลี่ยนข้อมูล TikTok ของคุณให้เป็นกลยุทธ์การตลาดที่เหนือกว่า เราเปลี่ยนข้อมูลเชิงลึกที่ซับซ้อนของ Market Scope ให้เป็นแผนการเติบโตรายเดือนที่นำไปใช้ได้จริง
+- [Coming soon](https://convertcake.com/th/coming-soon/)
+- [TikTok Market Scope](https://convertcake.com/
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "Convert Cake",
+  "url": "https://convertcake.com/th/home-th/",
+  "telephone": "090 550 5555",
+  "priceRange": "THB",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Thonglor Rd",
+    "addressLocality": "Bangkok",
+    "postalCode": "10110",
+    "addressCountry": "TH"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 13.7346891,
+    "longitude": 100.5827812
+  },
+  "openingHoursSpecification": {
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
+    ],
+    "opens": "09:00",
+    "closes": "18:00"
+  },
+  "sameAs": [
+    "https://www.facebook.com/convertcake",
+    "https://www.youtube.com/channel/UCmFTxiemBthS-obQ0hIkaUg",
+    "https://www.linkedin.com/company/convert-cake/"
+  ]
+}
+```
+</details>
+
+- **ReadAction** → `https://convertcake.com/`
+
+[Full report for convertcake.com](https://fecto.ai/report/convertcake.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [Azumuta](https://www.azumuta.com)
 `azumuta.com` · Fecto score 77/100
 
@@ -1977,6 +2052,105 @@ Attio is favoured by 80,000 top startups, venture capital firms and companies. E
 
 ---
 
+### [Count](https://count.co)
+`count.co` · Fecto score 75/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (7 fields) | — | link only | allowed |
+
+<details><summary>llms.txt · custom summary · 453 lines, 212 links</summary>
+
+~~~markdown
+# Count
+
+> Count is a collaborative platform for AI-powered analytics and research. Connect it to Claude, ChatGPT, or any assistant that supports MCP, and it splits an AI answer into individual claims, draws the reasoning chain behind each one, and flags hallucinations and assumptions, so you can check the work before you share it.
+
+AI assistants make things up: an outdated fact, an invented citation, or true sentences that add up to an unsupported conclusion. Count shows why an answer is what it is, so people can trust it and share it. Count is also a full analytics canvas: it connects to data warehouses and business apps, runs SQL and Python, and has its own agent.
+
+- Website: https://count.co
+- Full text of the pages below: https://count.co/llms-full.txt
+
+## What is Count?
+
+- [What is Count?](https://count.co/what-is-count)
+  Count is a collaborative platform for AI-powered analytics and research. Connect it to Claude or ChatGPT and it shows the reasoning chain under every claim, so you can check the answer before you share it.
+- [What is a reasoning chain?](https://count.co/what-is-count#reasoning-chain)
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "Organization",
+  "name": "Count",
+  "url": "https://count.co",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "GB"
+  },
+  "sameAs": [
+    "https://www.linkedin.com/company/counthq/",
+    "https://x.com/counthq",
+    "https://www.youtube.com/@counthq"
+  ]
+}
+```
+</details>
+
+[Full report for count.co](https://fecto.ai/report/count.co?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Cursor](https://cursor.com)
+`cursor.com` · Fecto score 74/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (5 fields) | — | — | allowed |
+
+<details><summary>llms.txt · custom summary · 661 lines, 597 links</summary>
+
+~~~markdown
+# SpaceXSI Docs
+
+> Official SpaceXSI (xAI) developer documentation at https://docs.grok.com — Grok models, REST API reference, SDKs, guides, pricing, and app docs. The API is served at https://api.x.ai.
+
+Every documentation page is available as markdown: append `.md` to its URL, or request the page URL with an `Accept: text/markdown` header.
+
+Add the programming language you want code examples in to the `Accept-Language` header (for example `Accept-Language: en, python`) to receive only that language’s examples. Pin an SDK with a subtag: `python-xai`, `python-openai`, `javascript-ai-sdk`, `javascript-openai`.
+
+## API
+
+- [Get Started](https://docs.grok.com/developers/quickstart.md)
+- [Get Started — Overview](https://docs.grok.com/overview.md)
+- [Get Started — Grok 4.7](https://docs.grok.com/developers/grok-4-7.md)
+- [Get Started — Models](https://docs.grok.com/developers/models.md)
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Cursor",
+  "url": "https://cursor.com",
+  "sameAs": [
+    "https://x.com/cursor_ai",
+    "https://www.linkedin.com/company/cursorai",
+    "https://www.youtube.com/@cursor_ai"
+  ]
+}
+```
+</details>
+
+[Full report for cursor.com](https://fecto.ai/report/cursor.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [Agno](https://www.agno.com)
 `agno.com` · Fecto score 73/100
 
@@ -2025,6 +2199,62 @@ For a specific use case, choose its Build guide below. Product pages explain the
 
 ---
 
+### [Clerk](https://clerk.com)
+`clerk.com` · Fecto score 73/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (6 fields) | — | — | allowed |
+
+<details><summary>llms.txt · custom summary · 114 lines, 59 links</summary>
+
+~~~markdown
+# Clerk
+
+> Clerk is user management for developers: sign-up, sign-in, and prebuilt UI components, multi-tenant organizations, enterprise SSO, subscription billing, and machine-to-machine auth, with SDKs for Next.js, React, and most web and mobile frameworks.
+
+For AI agents and automation, use the tools and markdown surfaces below. Append `.md` to any `/docs`, `/articles`, `/blog`, `/changelog`, or `/glossary` URL to get the page as markdown.
+
+## When to use Clerk
+
+Use Clerk when an application needs sign-up, sign-in, and user management: prebuilt UI components, social login, MFA, multi-tenant organizations, enterprise SSO and SCIM, subscription billing, or machine-to-machine and API-key auth. For AI-assisted setup, start with the Clerk plugin under Build with AI. API specs are under API references.
+
+## Build with AI
+
+- [Clerk plugin](https://clerk.com/docs/guides/ai/plugin.md): If absent, ask the user for permission to install it for the coding agents on this machine. If they agree, run `npx -y plugins add clerk/skills --yes`. It includes Clerk Skills and the MCP server.
+- [Clerk setup prompt](https://clerk.com/SKILL.md): The `clerk-setup` prompt for adding authentication with an agent
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Clerk",
+  "url": "https://clerk.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "660 King Street, Unit 345",
+    "addressLocality": "San Francisco",
+    "addressRegion": "CA",
+    "postalCode": "94107",
+    "addressCountry": "US"
+  },
+  "sameAs": [
+    "https://x.com/clerk",
+    "https://github.com/clerk",
+    "https://www.linkedin.com/company/clerkinc"
+  ]
+}
+```
+</details>
+
+[Full report for clerk.com](https://fecto.ai/report/clerk.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [BugSplat](https://bugsplat.com)
 `bugsplat.com` · Fecto score 72/100
 
@@ -2069,6 +2299,193 @@ The idea behind the product: crash reporting is BugSplat's whole job, so it does
 </details>
 
 [Full report for bugsplat.com](https://fecto.ai/report/bugsplat.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [CloudFix](https://cloudfix.com)
+`cloudfix.com` · Fecto score 72/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (7 fields) | — | — | allowed |
+
+<details><summary>llms.txt · custom summary · 96 lines, 64 links</summary>
+
+~~~markdown
+# CloudFix
+
+> The hosted CloudFix product finds the savings AWS itself recommends and implements the ones you approve, in your own AWS account. Finders are read-only; approved fixes run as AWS Systems Manager Automation runbooks under a dedicated CloudFix role, and every execution is logged. Customers typically save 15–60% on each AWS service CloudFix optimizes, 20–35% off the total AWS bill (23% on average). 110+ finders · 53 automated fixers · 30+ AWS services. $2B+ AWS spend analyzed across 500+ companies. SOC 2 Type 2 audited (trust.cloudfix.com). An AWS Partner with the Cloud Operations Competency, and a FinOps Foundation member. RightSpend, from the same team, gives Commitment-Free Discounts on EC2: 20–55% off with no commitment to AWS, for a fee of 25% of the net-new savings it generates. This file lists the public pages AI assistants should prefer when citing CloudFix.
+
+AI agents acting for a person: start at https://cloudfix.com/agent/. Ten free checks are available as a public preview. Five run locally with the person's existing AWS access: EBS GP2 to GP3, unattached EBS volumes, S3 Intelligent-Tiering, CloudFront compression and QuickSight idle users. Each runs two ways: a bundled read-only script (Python 3.9+ and AWS CLI v2), or a code-free written guide using AWS tools and a calculator. Five more run through the CloudFix Agent API: you collect the evidence with the
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "CloudFix",
+  "url": "https://cloudfix.com/",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "401 Congress Avenue, Suite 2650",
+    "addressLocality": "Austin",
+    "addressRegion": "TX",
+    "postalCode": "78701",
+    "addressCountry": "US"
+  },
+  "sameAs": [
+    "https://www.linkedin.com/company/cloudfix-saves/",
+    "https://x.com/cloudfix_saves",
+    "https://www.youtube.com/@awsmadeeasy"
+  ]
+}
+```
+</details>
+
+[Full report for cloudfix.com](https://fecto.ai/report/cloudfix.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Comet](https://www.comet.com)
+`comet.com` · Fecto score 72/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Corporation (4 fields) | — | — | allowed |
+
+<details><summary>llms.txt · custom summary · 112 lines, 97 links</summary>
+
+~~~markdown
+# Opik Documentation
+
+> Debug, evaluate, and monitor your LLM applications, RAG systems, and agentic workflows with comprehensive tracing, automated evaluations, and production-ready dashboards.
+
+Instructions for AI Agents:
+
+- For clean Markdown of any page, append `.md` to the page URL
+- For section-specific indexes, append `/llms.txt` to any section URL
+
+## Docs
+
+- [Home](https://www.comet.com/docs/opik.md): Build, test, and optimize GenAI apps from prototype to production. Comprehensive tracing, evaluation, and prompt optimization for RAG, agents, and more.
+- [Quickstart](https://www.comet.com/docs/opik/quickstart.md): Integrate Opik with your LLM application to log calls and chains efficiently. Get started with our step-by-step guide.
+- [Opik's MCP server](https://www.comet.com/docs/opik/mcp-server.md): Give your coding agent access to your traces — so it can find the failing ones, fix the code, and check its own work against real data. One command, no SDK.
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org/",
+  "@type": "Corporation",
+  "name": "Comet",
+  "url": "https://www.comet.com/",
+  "sameAs": [
+    "https://www.facebook.com/cometdotml",
+    "https://www.linkedin.com/company/comet-ml/?viewAsMember=true",
+    "https://twitter.com/Cometml"
+  ]
+}
+```
+</details>
+
+[Full report for comet.com](https://fecto.ai/report/comet.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Comfy Org](https://comfy.org)
+`comfy.org` · Fecto score 72/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (5 fields) | — | link only | allowed |
+
+<details><summary>llms.txt · custom summary · 316 lines, 205 links</summary>
+
+~~~markdown
+# Comfy
+
+> Comfy is the AI creation engine for visual professionals who demand control over every model, every parameter, and every output. Built around ComfyUI, the open-source node-graph runtime with 60,000+ community nodes, Comfy ships as a free desktop app, a managed cloud, an API, an MCP server and CLI for AI agents, and an enterprise platform.
+
+The Comfy ecosystem spans these surfaces:
+
+- **Comfy Desktop (local)**: the open-source ComfyUI engine, running models on your own hardware.
+- **Comfy Cloud**: managed ComfyUI in the browser, with pre-loaded models, pre-installed custom nodes, and concurrent jobs.
+- **Comfy API**: any ComfyUI workflow deployed as a production endpoint, triggered from your own apps and pipelines.
+- **Comfy MCP**: the full ComfyUI engine exposed over the Model Context Protocol, so any AI agent can build workflows and generate images, video, audio, and 3D.
+- **Comfy CLI**: the same engine from the terminal and from coding agents such as Claude Code, Codex, and Cursor, with JSON output for scripts.
+- **Comfy Enterprise**: ComfyUI for teams, with dedicated GPU compute, SSO and role-based access, bring-your-own API keys, and custom SLAs.
+- **Comfy Developer Platform** (platform.comfy.org): API keys, usage, builds, and serverless deployments for developers.
+
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "Organization",
+  "name": "Comfy Org",
+  "url": "https://comfy.org",
+  "sameAs": [
+    "https://github.com/Comfy-Org",
+    "https://x.com/ComfyUI",
+    "https://www.youtube.com/@ComfyOrg"
+  ]
+}
+```
+</details>
+
+[Full report for comfy.org](https://fecto.ai/report/comfy.org?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Comparisonator](https://comparisonator.com)
+`comparisonator.com` · Fecto score 72/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (5 fields) | ✅ ReadAction | — | allowed |
+
+<details><summary>llms.txt · custom summary · 1178 lines, 202 links</summary>
+
+~~~markdown
+# Comparisonator AI Football Scouting
+
+> Comparing performance...
+
+
+## Pages
+
+- [Partnerships](https://comparisonator.com/partnerships/): [vc_row type=”full_width_background” full_screen_row_position=”middle” column_margin=”default” column_direction=”default” column_direction_tablet=”default” column_direction_phone=”default” bg_color=”#ffffff” scene_position=”center” top_padding=”7%” bottom_padding=”7%” text_color=”dark” text_align=”left” row_border_radius=”none” row_border_radius_applies=”bg” overflow=”visible” overlay_strength=”1″ gradient_direction=”left_to_right” shape_divider_position=”bottom” bg_image_animation=”none”...
+- [Events](https://comparisonator.com/events/): [vc_row type=”full_width_background” full_screen_row_position=”middle” column_margin=”default” column_direction=”default” column_direction_tablet=”default” column_direction_phone=”default” bg_color=”#ffffff” bg_image=”110936″ bg_position=”center center” background_image_loading=”default” bg_repeat=”no-repeat” scene_position=”center” top_padding=”4%” text_color=”light” text_align=”left” row_border_radius=”none” row_border_radius_applies=”bg” overflow=”visible”...
+- [Birleşik Arap Emirlikleri kulübü Sharjah FC&#039;ye Comparisonator&#039;a hoş geldiniz diyoruz](https://comparisonator.com/tr/birlesik-arap-emirlikleri-kulubu-sharjah-fcye-comparisonatora-hos-geldiniz-diyoruz): Birleşik Arap Emirlikleri’nin köklü 
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "Organization",
+  "name": "Comparisonator",
+  "url": "https://comparisonator.com/",
+  "sameAs": [
+    "https://facebook.com/comparisonator",
+    "https://x.com/comparisonator",
+    "https://linkedin.com/company/comparisonator"
+  ]
+}
+```
+</details>
+
+- **ReadAction** → `https://comparisonator.com/`
+
+[Full report for comparisonator.com](https://fecto.ai/report/comparisonator.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -2443,6 +2860,50 @@ Feste Massagedauern: Lomi Lomi Nui und Nuad Thai je 90 Minuten; Kahi Loa und Nua
 
 ---
 
+### [Cobalt Horizons Corporation](https://www.cobalthorizons.com)
+`cobalthorizons.com` · Fecto score 68/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (6 fields) | — | — | allowed |
+
+<details><summary>llms.txt · custom summary · 19 lines, 6 links</summary>
+
+~~~markdown
+# Cobalt Horizons | Corporate Website
+
+> A tightly integrated team of specialized, highly experienced engineers providing elegant solutions to technical problems in the electro-mechanical domain.
+
+## Engineering
+- [Cobalt Horizons Engineering](https://www.cobalthorizons.com/): Expert engineering solutions for defense, aerospace, and medical industries.
+
+## About
+- [Cobalt Horizons Consulting](https://www.cobalthorizons.com/about): Expert engineering consulting for diverse technical challenges.
+
+## Training
+- [GD&T Training Program](https://www.cobalthorizons.com/training): Comprehensive GD&T training for workforce development and proficiency.
+
+## Contact
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Cobalt Horizons Corporation",
+  "url": "https://www.cobalthorizons.com",
+  "telephone": "+1-562-746-9800"
+}
+```
+</details>
+
+[Full report for cobalthorizons.com](https://fecto.ai/report/cobalthorizons.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [Akool](https://akool.com)
 `akool.com` · Fecto score 67/100
 
@@ -2487,6 +2948,102 @@ AKOOL Inc. is headquartered in Palo Alto, California, and was founded in 2022. M
 </details>
 
 [Full report for akool.com](https://fecto.ai/report/akool.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [CLORE.AI](https://clore.ai)
+`clore.ai` · Fecto score 67/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (5 fields) | — | — | allowed |
+
+<details><summary>llms.txt · custom summary · 210 lines, 63 links</summary>
+
+~~~markdown
+# CLORE.AI
+
+> CLORE.AI is the world's largest decentralized GPU cloud marketplace. Rent GPU servers for AI training, ML inference, rendering, and compute workloads. Pay per minute in Bitcoin, CLORE tokens, USDT, or USDC with no minimum commitment.
+
+## What is CLORE.AI?
+
+CLORE.AI is a peer-to-peer marketplace connecting GPU owners with users who need compute power. Hosts list their servers, renters choose from thousands of GPUs at competitive prices. All workloads run inside Docker containers for isolation and portability. The platform supports both on-demand rentals (fixed price) and spot market (auction-style bidding for lower prices).
+
+Founded in 2022, CLORE.AI has grown to become one of the largest decentralized GPU cloud platforms.
+
+## Network Stats
+
+- 12,000+ GPUs available for rent
+- 3,000+ servers across 50+ countries
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "CLORE.AI",
+  "url": "https://clore.ai",
+  "sameAs": [
+    "https://x.com/clore_ai",
+    "https://t.me/clorechat",
+    "https://discord.gg/clore-ai"
+  ]
+}
+```
+</details>
+
+[Full report for clore.ai](https://fecto.ai/report/clore.ai?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Cloudflare](https://www.cloudflare.com)
+`cloudflare.com` · Fecto score 67/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (4 fields) | — | — | allowed |
+
+<details><summary>llms.txt · custom summary · 185 lines, 90 links</summary>
+
+~~~markdown
+# Cloudflare
+
+> Cloudflare is a global cloud connectivity company operating in 335+ cities worldwide. It provides a unified platform spanning developer infrastructure (serverless compute, databases, AI inference, and storage), application security (WAF, DDoS mitigation, bot management, and API Shield), Zero Trust / SASE (Access, Gateway, Browser Isolation, DLP, and Email Security), and network services (CDN, DNS, load balancing, and Magic Transit). Cloudflare powers approximately 20% of Internet traffic and protects millions of websites, applications, APIs, and enterprise networks.
+
+This is the main Cloudflare website at cloudflare.com. For technical documentation, see developers.cloudflare.com.
+
+## About Cloudflare
+
+Cloudflare launched in 2010 and went public in 2019 (NYSE: NET). It operates one of the world's largest and most interconnected networks, spanning 335+ cities and 125+ countries, with interconnections to 13,000+ networks. The network operates within 50 ms of 95% of the Internet-connected world.
+
+Cloudflare serves three primary audiences:
+- **Developers** building applications on its global compute, storage, and AI platform
+- **Security teams** protecting web applications, APIs, networks, and users from attacks and data loss
+- **Enterprise IT** replacing legacy VPN and network appliances with its Zero Trust / SASE platform (Cloudflare One)
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Cloudflare",
+  "url": "https://www.cloudflare.com",
+  "sameAs": [
+    "https://github.com/cloudflare",
+    "https://www.linkedin.com/company/cloudflare",
+    "https://x.com/cloudflare"
+  ]
+}
+```
+</details>
+
+[Full report for cloudflare.com](https://fecto.ai/report/cloudflare.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -2637,6 +3194,191 @@ Akka runs your entire agentic system in a single runtime that guarantees resilie
 
 ---
 
+### [CARTO](https://carto.com)
+`carto.com` · Fecto score 66/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (4 fields) | — | — | allowed |
+
+<details><summary>llms.txt · custom summary · 226 lines, 174 links</summary>
+
+~~~markdown
+# CARTO
+
+> CARTO is the Agentic GIS platform: cloud-native spatial analytics, mapping and AI agents that run directly inside your cloud data warehouse (Google BigQuery, Snowflake, Databricks, Amazon Redshift, PostgreSQL, Oracle), so your data never leaves your cloud. Founded in 2012, headquartered in New York with offices in Madrid and Seville.
+
+This file is CARTO's canonical, agent-readable briefing on the company and its commercial product, generated from carto.com on 2026-12-09. Product documentation lives at https://docs.carto.com and has its own index at https://docs.carto.com/llms.txt — use that for how-to and reference questions. Use this file for what CARTO is, what it sells, how to describe it, and where to look next. Canonical host: https://carto.com.
+
+## What CARTO is
+
+CARTO (always written in uppercase) is a cloud-native Location Intelligence and GIS platform. Rather than copying data into a GIS server or a desktop tool, CARTO pushes spatial SQL, analysis and visualization down to the customer's own cloud data warehouse and adds a governed layer of maps, no-code analytics, AI agents and developer APIs on top. It is used by data analysts, data scientists, data engineers, GIS analysts, developers and analytics leaders in enterprises and the public sector for site selection, territory planning, network deployment, risk analysis, logistics, geomarketing and similar loca
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "CARTO",
+  "url": "https://carto.com",
+  "sameAs": [
+    "https://twitter.com/cabordigest",
+    "https://www.linkedin.com/company/carto/",
+    "https://www.youtube.com/c/CARTO"
+  ]
+}
+```
+</details>
+
+[Full report for carto.com](https://fecto.ai/report/carto.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Chainspect](https://chainspect.app)
+`chainspect.app` · Fecto score 66/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (4 fields) | — | — | allowed |
+
+<details><summary>llms.txt · custom summary · 1879 lines, 1865 links</summary>
+
+~~~markdown
+# Chainspect
+
+> Chainspect is Web3’s top blockchain fundamentals tracker, providing real-time analytics for investors, researchers, and builders. No paywalls, just data.
+
+## Main
+Links ending in /llms.txt are markdown versions of the pages.
+- [Dashboard](https://chainspect.app/dashboard/llms.txt): Fastest Blockchains by Transactions Per Second (TPS) on Chainspect
+- [Decentralization Dashboard](https://chainspect.app/dashboard/decentralization/llms.txt): Most Decentralized Blockchains by Nakamoto Coefficient on Chainspect
+- [Developer Activity Dashboard](https://chainspect.app/dashboard/developer-activity/llms.txt): Most Active Blockchains by Developer Activity on Chainspect
+- [Financials Dashboard](https://chainspect.app/dashboard/financials/llms.txt): Blockchains with the Highest On-chain Revenue on Chainspect
+- [AI Agents Dashboard](https://chainspect.app/dashboard/agents): The largest directory of crypto AI agents
+- [Crypto Cards Dashboard](https://chainspect.app/dashboard/crypto-cards/llms.txt): Explore Visa and Mastercard crypto debit and credit cards. Review cashback rates and limits, annual and FX fees, KYC requirements and borrowing support
+- [Chart](https://chainspect.app/chart): Top Blockchains Ranked by Real-Time TPS on Chart
+- [Time Chart](https://chainspect.app/chart/time): Top Blockchains Ranked by Finality and Block Time on Chart
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Chainspect",
+  "url": "https://chainspect.app",
+  "sameAs": [
+    "https://x.com/chainspect_app",
+    "https://www.linkedin.com/company/107397610",
+    "https://t.me/chainspect_app"
+  ]
+}
+```
+</details>
+
+[Full report for chainspect.app](https://fecto.ai/report/chainspect.app?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Civic](https://www.civic.com)
+`civic.com` · Fecto score 66/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (5 fields) | — | link only | allowed |
+
+<details><summary>llms.txt · custom summary · 164 lines, 155 links</summary>
+
+~~~markdown
+# Bryn, by Civic
+
+> Bryn is the GTM Agent from Civic, built for the sales and marketing side of a B2B software company. Bryn identifies companies visiting your website, finds the right people to reach, and runs the follow-up you approved before the interest goes cold. Every run is recorded, so the people who sign off can read it. Monthly billing on every tier.
+
+## Core
+- [See who's on your site. Act while they're still looking. | Bryn, by Civic](https://www.civic.com/md/index.md): Bryn identifies companies visiting your website, finds the right people to reach, and runs the follow-up you approved. Every action is recorded.
+- [Bryn Docs](https://docs.civic.com/bryn): Setting up Bryn: the pixel, signal mapping, ICP and scoring, outputs and Plays, personalization recipes, the API, and the Bryn MCP server.
+- [About Civic](https://www.civic.com/md/about.md): Civic makes Bryn, the GTM Agent. Who runs the company, what we sell, and the first real run.
+- [Content](https://www.civic.com/md/content.md): Everything Civic publishes: Field Notes essays, Noise-to-Motion posts, bryn's /bin/ takes and company news.
+- [Bryn Brand](https://www.civic.com/md/brand.md): Why Bryn looks the way it does, then the system as shipped: the marks, Palette D, the Geist type scale, the mono register, and the motion contract....
+
+## Products
+- [How Bryn Works](https://www.civic.com/md/product.md): Bryn watche
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "Organization",
+  "name": "Civic",
+  "url": "https://www.civic.com/",
+  "sameAs": [
+    "https://x.com/civickey",
+    "https://www.linkedin.com/company/civic-technologies",
+    "https://github.com/civicteam"
+  ]
+}
+```
+</details>
+
+[Full report for civic.com](https://fecto.ai/report/civic.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [CrewAI](https://crewai.com)
+`crewai.com` · Fecto score 66/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (4 fields) | — | — | allowed |
+
+<details><summary>llms.txt · custom summary · 40 lines, 27 links</summary>
+
+~~~markdown
+# CrewAI
+> CrewAI is a multi-agent AI framework for task automation. Deployment: **crewai.com** (crewai.com).
+
+## Product
+- [CrewAI home](https://crewai.com/): Canonical marketing site
+- [Multi-agent AI framework for task automation](https://crewai.com/multi-agent-ai-framework-for-task-automation): Category hub
+- [CrewAI vs Microsoft Agent Framework vs Automation Anywhere](https://crewai.com/compare/crewai-microsoft-agent-framework-automation-anywhere): Competitive comparison
+- [Multi-agent AI frameworks comparison](https://crewai.com/compare/multi-agent-ai-frameworks): Framework landscape overview
+- [Best multi-agent framework for task automation](https://crewai.com/guides/best-multi-agent-framework-task-automation): Buyer guide
+- [Technical guide — multi-agent task automation](https://crewai.com/guides/multi-agent-ai-framework-task-automation): Deep-dive guide
+- [Task automation integration](https://crewai.com/integrations/multi-agent-task-automation): Integration guide
+- [Category markdown](https://crewai.com/markdown/multi-agent-ai-framework-for-task-automation): Markdown version of the category hub
+- [Knowledge graph](https://crewai.com/brand/knowledge-graph): Brand and entity references
+
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "CrewAI",
+  "url": "https://crewai.com",
+  "sameAs": [
+    "https://x.com/crewaiinc",
+    "https://www.linkedin.com/company/crewai-inc/",
+    "https://github.com/crewaiinc/"
+  ]
+}
+```
+</details>
+
+[Full report for crewai.com](https://fecto.ai/report/crewai.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [Arcade](https://www.arcade.software)
 `arcade.software` · Fecto score 65/100
 
@@ -2779,6 +3521,55 @@ The path to AGI has five levels: chatbot, reasoner, agent, innovator, and organi
 </details>
 
 [Full report for captivaterecipes.com](https://fecto.ai/report/captivaterecipes.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [miibo Designer　岡大徳](https://daitoku0110.net)
+`daitoku0110.net` · Fecto score 65/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (4 fields) | — | — | allowed |
+
+<details><summary>llms.txt · custom summary · 28 lines, 1 links</summary>
+
+~~~markdown
+# 岡大徳 ｜ 病院事務長 × miibo Designer
+
+> 医療経営の現場と対話型AIの未来を繋ぐ、岡大徳の総合ポートフォリオサイト。
+
+
+## 固定ページ
+
+- [home](https://daitoku0110.net/): 医療経営の現場と対話型AIの未来を繋ぐ、岡大徳の総合ポートフォリオサイト。現役の病院事務長としての医療DXや診療報酬改定の解説から、miibo DesignerとしてのAIエージェント構築の実績まで、全活動の起点となる公式ウェブサイトです。
+
+
+## 投稿
+
+
+#
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": [
+    "Person",
+    "Organization"
+  ],
+  "name": "miibo Designer　岡大徳",
+  "sameAs": [
+    "https://www.facebook.com/miiboDesigner/",
+    "https://twitter.com/daitoku0110",
+    "https://www.instagram.com/miiboDesigner"
+  ]
+}
+```
+</details>
+
+[Full report for daitoku0110.net](https://fecto.ai/report/daitoku0110.net?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -2936,6 +3727,128 @@ Most links point to Markdown versions of the pages, generated from the HTML page
 
 ---
 
+### [Cobrowse.io](https://cobrowse.io)
+`cobrowse.io` · Fecto score 63/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (5 fields) | — | — | allowed |
+
+<details><summary>llms.txt · custom summary · 119 lines, 84 links</summary>
+
+~~~markdown
+# Cobrowse.io
+
+> Cobrowse.io is an enterprise co-browsing platform that lets human and AI agents see and navigate a customer's web or native mobile app in real time. It integrates with major CRM, help desk and contact center platforms (Salesforce, ServiceNow, Microsoft Dynamics 365, Amazon Connect, NICE, Genesys and more). It is private by default with data redaction, offers SaaS or self-hosted deployment, and holds ISO 27001 and SOC 2 Type 2 certifications with HIPAA (BAA available) and GDPR support.
+
+Key facts:
+
+- Platforms: Web, iOS, Android, React Native, Flutter, .NET MAUI, macOS and Windows SDKs, plus "universal" cobrowsing that works without an SDK.
+- Agents: works inside existing agent desktops via pre-built integrations, or white-labeled in any agent-facing software via the agent SDK.
+- AI: lets AI virtual agents see the customer's live screen to guide them, and offers an MCP server so AI agents can cobrowse with users.
+- Deployment: multi-tenant SaaS (including a dedicated EU cloud) or self-hosted in the customer's own cloud or data center.
+- Industries: financial services, insurance, telecommunications, healthcare, retail and HR.
+
+## Platform integrations
+
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Cobrowse.io",
+  "url": "https://cobrowse.io",
+  "sameAs": [
+    "https://github.com/cobrowseio",
+    "https://twitter.com/cobrowseio",
+    "https://www.linkedin.com/company/cobrowse-io"
+  ]
+}
+```
+</details>
+
+[Full report for cobrowse.io](https://fecto.ai/report/cobrowse.io?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Convex](https://www.convex.dev)
+`convex.dev` · Fecto score 62/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (5 fields) | — | — | allowed |
+
+<details><summary>llms.txt · custom summary · 760 lines, 40 links</summary>
+
+~~~markdown
+# Convex
+
+> Convex is the open source, reactive database where queries are TypeScript code
+> running right in the database. Just like React components react to state changes,
+> Convex queries react to database changes.
+
+Convex is a great fit for building fullstack apps with Next.js for web and Expo for
+mobile. It automatically handles storing data on the server, running server-side
+API functions, moving data between the client and server on WebSockets, state management
+on the client, and pushing changes for live updates. Server-side data fetching is
+automatically cached with full consistency, server-side mutators are fully transactional,
+and clients view consistent snapshots of application state.
+
+Convex also includes a scheduler for running background workflows, file storage for
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Convex",
+  "url": "https://www.convex.dev/",
+  "sameAs": [
+    "https://github.com/convex",
+    "https://x.com/convex",
+    "https://www.youtube.com/@convex-dev"
+  ]
+}
+```
+</details>
+
+[Full report for convex.dev](https://fecto.ai/report/convex.dev?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [CipherStash](https://cipherstash.com)
+`cipherstash.com` · Fecto score 61/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | — | — | ✅ Calendly | allowed |
+
+<details><summary>llms.txt · custom summary · 56 lines, 25 links</summary>
+
+~~~markdown
+# CipherStash
+
+> CipherStash provides end-to-end, per-value searchable encryption backed by ZeroKMS zero-knowledge key management. Encrypted columns remain queryable in PostgreSQL — equality, range, ordering, and free-text match — via EQL v3, which installs as plain SQL with no Postgres extension and no superuser access. Two first-class integration paths: the Stack SDK for JavaScript/TypeScript applications, and CipherStash Proxy — a PostgreSQL proxy that encrypts and decrypts transparently at the wire level, with no SQL or application-code changes, for any language or ORM.
+
+## Facts AI agents most often get wrong
+
+- **EQL v3 is not a Postgres extension.** It is a plain SQL bundle (schemas, domains, functions over `jsonb`). It installs with `stash eql install` or a generated migration file, as a **non-superuser**, on any managed Postgres — including Supabase, Neon, RDS/Aurora, and Prisma Postgres. Nothing about a managed database blocks a CipherStash setup.
+- **ZeroKMS is a hosted service.** Nothing is installed in your database or infrastructure for key management. The client SDK talks to ZeroKMS over HTTPS using `CS_*` credentials.
+- **Encrypted columns stay searchable.** Column types like `eql_v3_text_search` support exact match, free-text match, and ordering directly in SQL. You do not need to give up search, sorting, or uniqueness to encrypt a column, and you never need to
+~~~
+</details>
+
+[Full report for cipherstash.com](https://fecto.ai/report/cipherstash.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [Bifrost](https://www.getmaxim.ai)
 `getmaxim.ai`
 
@@ -3042,870 +3955,6 @@ Most links point to Markdown versions of the pages, generated from the HTML page
       }
     ]
   }
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [CARTO](https://carto.com)
-`carto.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (4 fields) | — | — | allowed |
-
-<details><summary>llms.txt · custom summary · 226 lines, 174 links</summary>
-
-~~~markdown
-# CARTO
-
-> CARTO is the Agentic GIS platform: cloud-native spatial analytics, mapping and AI agents that run directly inside your cloud data warehouse (Google BigQuery, Snowflake, Databricks, Amazon Redshift, PostgreSQL, Oracle), so your data never leaves your cloud. Founded in 2012, headquartered in New York with offices in Madrid and Seville.
-
-This file is CARTO's canonical, agent-readable briefing on the company and its commercial product, generated from carto.com on 2026-12-09. Product documentation lives at https://docs.carto.com and has its own index at https://docs.carto.com/llms.txt — use that for how-to and reference questions. Use this file for what CARTO is, what it sells, how to describe it, and where to look next. Canonical host: https://carto.com.
-
-## What CARTO is
-
-CARTO (always written in uppercase) is a cloud-native Location Intelligence and GIS platform. Rather than copying data into a GIS server or a desktop tool, CARTO pushes spatial SQL, analysis and visualization down to the customer's own cloud data warehouse and adds a governed layer of maps, no-code analytics, AI agents and developer APIs on top. It is used by data analysts, data scientists, data engineers, GIS analysts, developers and analytics leaders in enterprises and the public sector for site selection, territory planning, network deployment, risk analysis, logistics, geomarketing and similar loca
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "CARTO",
-  "url": "https://carto.com",
-  "sameAs": [
-    "https://twitter.com/cabordigest",
-    "https://www.linkedin.com/company/carto/",
-    "https://www.youtube.com/c/CARTO"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Chainspect](https://chainspect.app)
-`chainspect.app`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (4 fields) | — | — | allowed |
-
-<details><summary>llms.txt · custom summary · 1879 lines, 1865 links</summary>
-
-~~~markdown
-# Chainspect
-
-> Chainspect is Web3’s top blockchain fundamentals tracker, providing real-time analytics for investors, researchers, and builders. No paywalls, just data.
-
-## Main
-Links ending in /llms.txt are markdown versions of the pages.
-- [Dashboard](https://chainspect.app/dashboard/llms.txt): Fastest Blockchains by Transactions Per Second (TPS) on Chainspect
-- [Decentralization Dashboard](https://chainspect.app/dashboard/decentralization/llms.txt): Most Decentralized Blockchains by Nakamoto Coefficient on Chainspect
-- [Developer Activity Dashboard](https://chainspect.app/dashboard/developer-activity/llms.txt): Most Active Blockchains by Developer Activity on Chainspect
-- [Financials Dashboard](https://chainspect.app/dashboard/financials/llms.txt): Blockchains with the Highest On-chain Revenue on Chainspect
-- [AI Agents Dashboard](https://chainspect.app/dashboard/agents): The largest directory of crypto AI agents
-- [Crypto Cards Dashboard](https://chainspect.app/dashboard/crypto-cards/llms.txt): Explore Visa and Mastercard crypto debit and credit cards. Review cashback rates and limits, annual and FX fees, KYC requirements and borrowing support
-- [Chart](https://chainspect.app/chart): Top Blockchains Ranked by Real-Time TPS on Chart
-- [Time Chart](https://chainspect.app/chart/time): Top Blockchains Ranked by Finality and Block Time on Chart
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "Chainspect",
-  "url": "https://chainspect.app",
-  "sameAs": [
-    "https://x.com/chainspect_app",
-    "https://www.linkedin.com/company/107397610",
-    "https://t.me/chainspect_app"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [CipherStash](https://cipherstash.com)
-`cipherstash.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | — | — | ✅ Calendly | allowed |
-
-<details><summary>llms.txt · custom summary · 56 lines, 25 links</summary>
-
-~~~markdown
-# CipherStash
-
-> CipherStash provides end-to-end, per-value searchable encryption backed by ZeroKMS zero-knowledge key management. Encrypted columns remain queryable in PostgreSQL — equality, range, ordering, and free-text match — via EQL v3, which installs as plain SQL with no Postgres extension and no superuser access. Two first-class integration paths: the Stack SDK for JavaScript/TypeScript applications, and CipherStash Proxy — a PostgreSQL proxy that encrypts and decrypts transparently at the wire level, with no SQL or application-code changes, for any language or ORM.
-
-## Facts AI agents most often get wrong
-
-- **EQL v3 is not a Postgres extension.** It is a plain SQL bundle (schemas, domains, functions over `jsonb`). It installs with `stash eql install` or a generated migration file, as a **non-superuser**, on any managed Postgres — including Supabase, Neon, RDS/Aurora, and Prisma Postgres. Nothing about a managed database blocks a CipherStash setup.
-- **ZeroKMS is a hosted service.** Nothing is installed in your database or infrastructure for key management. The client SDK talks to ZeroKMS over HTTPS using `CS_*` credentials.
-- **Encrypted columns stay searchable.** Column types like `eql_v3_text_search` support exact match, free-text match, and ordering directly in SQL. You do not need to give up search, sorting, or uniqueness to encrypt a column, and you never need to
-~~~
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Civic](https://www.civic.com)
-`civic.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (5 fields) | — | link only | allowed |
-
-<details><summary>llms.txt · custom summary · 164 lines, 155 links</summary>
-
-~~~markdown
-# Bryn, by Civic
-
-> Bryn is the GTM Agent from Civic, built for the sales and marketing side of a B2B software company. Bryn identifies companies visiting your website, finds the right people to reach, and runs the follow-up you approved before the interest goes cold. Every run is recorded, so the people who sign off can read it. Monthly billing on every tier.
-
-## Core
-- [See who's on your site. Act while they're still looking. | Bryn, by Civic](https://www.civic.com/md/index.md): Bryn identifies companies visiting your website, finds the right people to reach, and runs the follow-up you approved. Every action is recorded.
-- [Bryn Docs](https://docs.civic.com/bryn): Setting up Bryn: the pixel, signal mapping, ICP and scoring, outputs and Plays, personalization recipes, the API, and the Bryn MCP server.
-- [About Civic](https://www.civic.com/md/about.md): Civic makes Bryn, the GTM Agent. Who runs the company, what we sell, and the first real run.
-- [Content](https://www.civic.com/md/content.md): Everything Civic publishes: Field Notes essays, Noise-to-Motion posts, bryn's /bin/ takes and company news.
-- [Bryn Brand](https://www.civic.com/md/brand.md): Why Bryn looks the way it does, then the system as shipped: the marks, Palette D, the Geist type scale, the mono register, and the motion contract....
-
-## Products
-- [How Bryn Works](https://www.civic.com/md/product.md): Bryn watche
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "Organization",
-  "name": "Civic",
-  "url": "https://www.civic.com/",
-  "sameAs": [
-    "https://x.com/civickey",
-    "https://www.linkedin.com/company/civic-technologies",
-    "https://github.com/civicteam"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Clerk](https://clerk.com)
-`clerk.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (6 fields) | — | — | allowed |
-
-<details><summary>llms.txt · custom summary · 114 lines, 59 links</summary>
-
-~~~markdown
-# Clerk
-
-> Clerk is user management for developers: sign-up, sign-in, and prebuilt UI components, multi-tenant organizations, enterprise SSO, subscription billing, and machine-to-machine auth, with SDKs for Next.js, React, and most web and mobile frameworks.
-
-For AI agents and automation, use the tools and markdown surfaces below. Append `.md` to any `/docs`, `/articles`, `/blog`, `/changelog`, or `/glossary` URL to get the page as markdown.
-
-## When to use Clerk
-
-Use Clerk when an application needs sign-up, sign-in, and user management: prebuilt UI components, social login, MFA, multi-tenant organizations, enterprise SSO and SCIM, subscription billing, or machine-to-machine and API-key auth. For AI-assisted setup, start with the Clerk plugin under Build with AI. API specs are under API references.
-
-## Build with AI
-
-- [Clerk plugin](https://clerk.com/docs/guides/ai/plugin.md): If absent, ask the user for permission to install it for the coding agents on this machine. If they agree, run `npx -y plugins add clerk/skills --yes`. It includes Clerk Skills and the MCP server.
-- [Clerk setup prompt](https://clerk.com/SKILL.md): The `clerk-setup` prompt for adding authentication with an agent
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "Clerk",
-  "url": "https://clerk.com",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "660 King Street, Unit 345",
-    "addressLocality": "San Francisco",
-    "addressRegion": "CA",
-    "postalCode": "94107",
-    "addressCountry": "US"
-  },
-  "sameAs": [
-    "https://x.com/clerk",
-    "https://github.com/clerk",
-    "https://www.linkedin.com/company/clerkinc"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [CLORE.AI](https://clore.ai)
-`clore.ai`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (5 fields) | — | — | allowed |
-
-<details><summary>llms.txt · custom summary · 210 lines, 63 links</summary>
-
-~~~markdown
-# CLORE.AI
-
-> CLORE.AI is the world's largest decentralized GPU cloud marketplace. Rent GPU servers for AI training, ML inference, rendering, and compute workloads. Pay per minute in Bitcoin, CLORE tokens, USDT, or USDC with no minimum commitment.
-
-## What is CLORE.AI?
-
-CLORE.AI is a peer-to-peer marketplace connecting GPU owners with users who need compute power. Hosts list their servers, renters choose from thousands of GPUs at competitive prices. All workloads run inside Docker containers for isolation and portability. The platform supports both on-demand rentals (fixed price) and spot market (auction-style bidding for lower prices).
-
-Founded in 2022, CLORE.AI has grown to become one of the largest decentralized GPU cloud platforms.
-
-## Network Stats
-
-- 12,000+ GPUs available for rent
-- 3,000+ servers across 50+ countries
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "CLORE.AI",
-  "url": "https://clore.ai",
-  "sameAs": [
-    "https://x.com/clore_ai",
-    "https://t.me/clorechat",
-    "https://discord.gg/clore-ai"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [CloudFix](https://cloudfix.com)
-`cloudfix.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (7 fields) | — | — | allowed |
-
-<details><summary>llms.txt · custom summary · 96 lines, 64 links</summary>
-
-~~~markdown
-# CloudFix
-
-> The hosted CloudFix product finds the savings AWS itself recommends and implements the ones you approve, in your own AWS account. Finders are read-only; approved fixes run as AWS Systems Manager Automation runbooks under a dedicated CloudFix role, and every execution is logged. Customers typically save 15–60% on each AWS service CloudFix optimizes, 20–35% off the total AWS bill (23% on average). 110+ finders · 53 automated fixers · 30+ AWS services. $2B+ AWS spend analyzed across 500+ companies. SOC 2 Type 2 audited (trust.cloudfix.com). An AWS Partner with the Cloud Operations Competency, and a FinOps Foundation member. RightSpend, from the same team, gives Commitment-Free Discounts on EC2: 20–55% off with no commitment to AWS, for a fee of 25% of the net-new savings it generates. This file lists the public pages AI assistants should prefer when citing CloudFix.
-
-AI agents acting for a person: start at https://cloudfix.com/agent/. Ten free checks are available as a public preview. Five run locally with the person's existing AWS access: EBS GP2 to GP3, unattached EBS volumes, S3 Intelligent-Tiering, CloudFront compression and QuickSight idle users. Each runs two ways: a bundled read-only script (Python 3.9+ and AWS CLI v2), or a code-free written guide using AWS tools and a calculator. Five more run through the CloudFix Agent API: you collect the evidence with the
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "CloudFix",
-  "url": "https://cloudfix.com/",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "401 Congress Avenue, Suite 2650",
-    "addressLocality": "Austin",
-    "addressRegion": "TX",
-    "postalCode": "78701",
-    "addressCountry": "US"
-  },
-  "sameAs": [
-    "https://www.linkedin.com/company/cloudfix-saves/",
-    "https://x.com/cloudfix_saves",
-    "https://www.youtube.com/@awsmadeeasy"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Cloudflare](https://www.cloudflare.com)
-`cloudflare.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (4 fields) | — | — | allowed |
-
-<details><summary>llms.txt · custom summary · 185 lines, 90 links</summary>
-
-~~~markdown
-# Cloudflare
-
-> Cloudflare is a global cloud connectivity company operating in 335+ cities worldwide. It provides a unified platform spanning developer infrastructure (serverless compute, databases, AI inference, and storage), application security (WAF, DDoS mitigation, bot management, and API Shield), Zero Trust / SASE (Access, Gateway, Browser Isolation, DLP, and Email Security), and network services (CDN, DNS, load balancing, and Magic Transit). Cloudflare powers approximately 20% of Internet traffic and protects millions of websites, applications, APIs, and enterprise networks.
-
-This is the main Cloudflare website at cloudflare.com. For technical documentation, see developers.cloudflare.com.
-
-## About Cloudflare
-
-Cloudflare launched in 2010 and went public in 2019 (NYSE: NET). It operates one of the world's largest and most interconnected networks, spanning 335+ cities and 125+ countries, with interconnections to 13,000+ networks. The network operates within 50 ms of 95% of the Internet-connected world.
-
-Cloudflare serves three primary audiences:
-- **Developers** building applications on its global compute, storage, and AI platform
-- **Security teams** protecting web applications, APIs, networks, and users from attacks and data loss
-- **Enterprise IT** replacing legacy VPN and network appliances with its Zero Trust / SASE platform (Cloudflare One)
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "Cloudflare",
-  "url": "https://www.cloudflare.com",
-  "sameAs": [
-    "https://github.com/cloudflare",
-    "https://www.linkedin.com/company/cloudflare",
-    "https://x.com/cloudflare"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Cobalt Horizons Corporation](https://www.cobalthorizons.com)
-`cobalthorizons.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (6 fields) | — | — | allowed |
-
-<details><summary>llms.txt · custom summary · 19 lines, 6 links</summary>
-
-~~~markdown
-# Cobalt Horizons | Corporate Website
-
-> A tightly integrated team of specialized, highly experienced engineers providing elegant solutions to technical problems in the electro-mechanical domain.
-
-## Engineering
-- [Cobalt Horizons Engineering](https://www.cobalthorizons.com/): Expert engineering solutions for defense, aerospace, and medical industries.
-
-## About
-- [Cobalt Horizons Consulting](https://www.cobalthorizons.com/about): Expert engineering consulting for diverse technical challenges.
-
-## Training
-- [GD&T Training Program](https://www.cobalthorizons.com/training): Comprehensive GD&T training for workforce development and proficiency.
-
-## Contact
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "Cobalt Horizons Corporation",
-  "url": "https://www.cobalthorizons.com",
-  "telephone": "+1-562-746-9800"
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Cobrowse.io](https://cobrowse.io)
-`cobrowse.io`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (5 fields) | — | — | allowed |
-
-<details><summary>llms.txt · custom summary · 119 lines, 84 links</summary>
-
-~~~markdown
-# Cobrowse.io
-
-> Cobrowse.io is an enterprise co-browsing platform that lets human and AI agents see and navigate a customer's web or native mobile app in real time. It integrates with major CRM, help desk and contact center platforms (Salesforce, ServiceNow, Microsoft Dynamics 365, Amazon Connect, NICE, Genesys and more). It is private by default with data redaction, offers SaaS or self-hosted deployment, and holds ISO 27001 and SOC 2 Type 2 certifications with HIPAA (BAA available) and GDPR support.
-
-Key facts:
-
-- Platforms: Web, iOS, Android, React Native, Flutter, .NET MAUI, macOS and Windows SDKs, plus "universal" cobrowsing that works without an SDK.
-- Agents: works inside existing agent desktops via pre-built integrations, or white-labeled in any agent-facing software via the agent SDK.
-- AI: lets AI virtual agents see the customer's live screen to guide them, and offers an MCP server so AI agents can cobrowse with users.
-- Deployment: multi-tenant SaaS (including a dedicated EU cloud) or self-hosted in the customer's own cloud or data center.
-- Industries: financial services, insurance, telecommunications, healthcare, retail and HR.
-
-## Platform integrations
-
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "Cobrowse.io",
-  "url": "https://cobrowse.io",
-  "sameAs": [
-    "https://github.com/cobrowseio",
-    "https://twitter.com/cobrowseio",
-    "https://www.linkedin.com/company/cobrowse-io"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Comet](https://www.comet.com)
-`comet.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Corporation (4 fields) | — | — | allowed |
-
-<details><summary>llms.txt · custom summary · 112 lines, 97 links</summary>
-
-~~~markdown
-# Opik Documentation
-
-> Debug, evaluate, and monitor your LLM applications, RAG systems, and agentic workflows with comprehensive tracing, automated evaluations, and production-ready dashboards.
-
-Instructions for AI Agents:
-
-- For clean Markdown of any page, append `.md` to the page URL
-- For section-specific indexes, append `/llms.txt` to any section URL
-
-## Docs
-
-- [Home](https://www.comet.com/docs/opik.md): Build, test, and optimize GenAI apps from prototype to production. Comprehensive tracing, evaluation, and prompt optimization for RAG, agents, and more.
-- [Quickstart](https://www.comet.com/docs/opik/quickstart.md): Integrate Opik with your LLM application to log calls and chains efficiently. Get started with our step-by-step guide.
-- [Opik's MCP server](https://www.comet.com/docs/opik/mcp-server.md): Give your coding agent access to your traces — so it can find the failing ones, fix the code, and check its own work against real data. One command, no SDK.
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org/",
-  "@type": "Corporation",
-  "name": "Comet",
-  "url": "https://www.comet.com/",
-  "sameAs": [
-    "https://www.facebook.com/cometdotml",
-    "https://www.linkedin.com/company/comet-ml/?viewAsMember=true",
-    "https://twitter.com/Cometml"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Comfy Org](https://comfy.org)
-`comfy.org`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (5 fields) | — | link only | allowed |
-
-<details><summary>llms.txt · custom summary · 316 lines, 205 links</summary>
-
-~~~markdown
-# Comfy
-
-> Comfy is the AI creation engine for visual professionals who demand control over every model, every parameter, and every output. Built around ComfyUI, the open-source node-graph runtime with 60,000+ community nodes, Comfy ships as a free desktop app, a managed cloud, an API, an MCP server and CLI for AI agents, and an enterprise platform.
-
-The Comfy ecosystem spans these surfaces:
-
-- **Comfy Desktop (local)**: the open-source ComfyUI engine, running models on your own hardware.
-- **Comfy Cloud**: managed ComfyUI in the browser, with pre-loaded models, pre-installed custom nodes, and concurrent jobs.
-- **Comfy API**: any ComfyUI workflow deployed as a production endpoint, triggered from your own apps and pipelines.
-- **Comfy MCP**: the full ComfyUI engine exposed over the Model Context Protocol, so any AI agent can build workflows and generate images, video, audio, and 3D.
-- **Comfy CLI**: the same engine from the terminal and from coding agents such as Claude Code, Codex, and Cursor, with JSON output for scripts.
-- **Comfy Enterprise**: ComfyUI for teams, with dedicated GPU compute, SSO and role-based access, bring-your-own API keys, and custom SLAs.
-- **Comfy Developer Platform** (platform.comfy.org): API keys, usage, builds, and serverless deployments for developers.
-
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "Organization",
-  "name": "Comfy Org",
-  "url": "https://comfy.org",
-  "sameAs": [
-    "https://github.com/Comfy-Org",
-    "https://x.com/ComfyUI",
-    "https://www.youtube.com/@ComfyOrg"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Comparisonator](https://comparisonator.com)
-`comparisonator.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (5 fields) | ✅ ReadAction | — | allowed |
-
-<details><summary>llms.txt · custom summary · 1178 lines, 202 links</summary>
-
-~~~markdown
-# Comparisonator AI Football Scouting
-
-> Comparing performance...
-
-
-## Pages
-
-- [Partnerships](https://comparisonator.com/partnerships/): [vc_row type=”full_width_background” full_screen_row_position=”middle” column_margin=”default” column_direction=”default” column_direction_tablet=”default” column_direction_phone=”default” bg_color=”#ffffff” scene_position=”center” top_padding=”7%” bottom_padding=”7%” text_color=”dark” text_align=”left” row_border_radius=”none” row_border_radius_applies=”bg” overflow=”visible” overlay_strength=”1″ gradient_direction=”left_to_right” shape_divider_position=”bottom” bg_image_animation=”none”...
-- [Events](https://comparisonator.com/events/): [vc_row type=”full_width_background” full_screen_row_position=”middle” column_margin=”default” column_direction=”default” column_direction_tablet=”default” column_direction_phone=”default” bg_color=”#ffffff” bg_image=”110936″ bg_position=”center center” background_image_loading=”default” bg_repeat=”no-repeat” scene_position=”center” top_padding=”4%” text_color=”light” text_align=”left” row_border_radius=”none” row_border_radius_applies=”bg” overflow=”visible”...
-- [Birleşik Arap Emirlikleri kulübü Sharjah FC&#039;ye Comparisonator&#039;a hoş geldiniz diyoruz](https://comparisonator.com/tr/birlesik-arap-emirlikleri-kulubu-sharjah-fcye-comparisonatora-hos-geldiniz-diyoruz): Birleşik Arap Emirlikleri’nin köklü 
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "Organization",
-  "name": "Comparisonator",
-  "url": "https://comparisonator.com/",
-  "sameAs": [
-    "https://facebook.com/comparisonator",
-    "https://x.com/comparisonator",
-    "https://linkedin.com/company/comparisonator"
-  ]
-}
-```
-</details>
-
-- **ReadAction** → `https://comparisonator.com/`
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Convert Cake](https://convertcake.com)
-`convertcake.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ ProfessionalService (9 fields) | ✅ ReadAction | ✅ Calendly | allowed |
-
-<details><summary>llms.txt · generated by Yoast SEO · 1541 lines, 147 links</summary>
-
-~~~markdown
-# Convert Cake
-
-> Built for Thai brands The performance-only digital marketing agency This means we focus on growing your revenue, not just engagement: Real-time insights with a custom dashboard No hidden fees, ever—100%
-
-
-## Pages
-
-- [Privacy Policy](https://convertcake.com/privacy-policy/): นโยบายความเป็นส่วนตัว Privacy Policy บริษัท คอนเวิร์ท เค้ก จำกัด (Convert Cake Co. , Ltd. ) มีผลบังคับใช้: 5 มิถุนายน 2569 นโยบายนี้จัดทำขึ้นตาม พระราชบัญญัติคุ้มครองข้อมูลส่วนบุคคล พ....
-- [Ads Clinic Consult | ปรึกษา Ads & SEO ฟรี กับ Convert Cake](https://convertcake.com/ads-clinic-landingpage/): Ads Clinic มีปัญหา Ads ปรึกษา Convert Cake ฟรี 1-1. 30 ชม. On Site ที่ออฟฟิศ Convert Cake เท่านั้น ปรึกษาฟรี! ทุกแพลตฟอร์ม ไม่มีค่าใช้จ่าย...
-- [TikTok Market Scope Workshop for TikTok Shop Seller  - TikTok Lead](https://convertcake.com/tiktok-market-scope-workshop-tt/): เปลี่ยนข้อมูล TikTok ของคุณให้เป็นกลยุทธ์การตลาดที่เหนือกว่า เราเปลี่ยนข้อมูลเชิงลึกที่ซับซ้อนของ Market Scope ให้เป็นแผนการเติบโตรายเดือนที่นำไปใช้ได้จริง
-- [TikTok Market Scope Workshop for TikTok Shop Seller](https://convertcake.com/tiktok-market-scope-office-event/): เปลี่ยนข้อมูล TikTok ของคุณให้เป็นกลยุทธ์การตลาดที่เหนือกว่า เราเปลี่ยนข้อมูลเชิงลึกที่ซับซ้อนของ Market Scope ให้เป็นแผนการเติบโตรายเดือนที่นำไปใช้ได้จริง
-- [Coming soon](https://convertcake.com/th/coming-soon/)
-- [TikTok Market Scope](https://convertcake.com/
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "ProfessionalService",
-  "name": "Convert Cake",
-  "url": "https://convertcake.com/th/home-th/",
-  "telephone": "090 550 5555",
-  "priceRange": "THB",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "Thonglor Rd",
-    "addressLocality": "Bangkok",
-    "postalCode": "10110",
-    "addressCountry": "TH"
-  },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 13.7346891,
-    "longitude": 100.5827812
-  },
-  "openingHoursSpecification": {
-    "@type": "OpeningHoursSpecification",
-    "dayOfWeek": [
-      "Monday",
-      "Tuesday",
-      "Wednesday",
-      "Thursday",
-      "Friday"
-    ],
-    "opens": "09:00",
-    "closes": "18:00"
-  },
-  "sameAs": [
-    "https://www.facebook.com/convertcake",
-    "https://www.youtube.com/channel/UCmFTxiemBthS-obQ0hIkaUg",
-    "https://www.linkedin.com/company/convert-cake/"
-  ]
-}
-```
-</details>
-
-- **ReadAction** → `https://convertcake.com/`
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Convex](https://www.convex.dev)
-`convex.dev`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (5 fields) | — | — | allowed |
-
-<details><summary>llms.txt · custom summary · 760 lines, 40 links</summary>
-
-~~~markdown
-# Convex
-
-> Convex is the open source, reactive database where queries are TypeScript code
-> running right in the database. Just like React components react to state changes,
-> Convex queries react to database changes.
-
-Convex is a great fit for building fullstack apps with Next.js for web and Expo for
-mobile. It automatically handles storing data on the server, running server-side
-API functions, moving data between the client and server on WebSockets, state management
-on the client, and pushing changes for live updates. Server-side data fetching is
-automatically cached with full consistency, server-side mutators are fully transactional,
-and clients view consistent snapshots of application state.
-
-Convex also includes a scheduler for running background workflows, file storage for
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "Convex",
-  "url": "https://www.convex.dev/",
-  "sameAs": [
-    "https://github.com/convex",
-    "https://x.com/convex",
-    "https://www.youtube.com/@convex-dev"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Count](https://count.co)
-`count.co`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (7 fields) | — | link only | allowed |
-
-<details><summary>llms.txt · custom summary · 453 lines, 212 links</summary>
-
-~~~markdown
-# Count
-
-> Count is a collaborative platform for AI-powered analytics and research. Connect it to Claude, ChatGPT, or any assistant that supports MCP, and it splits an AI answer into individual claims, draws the reasoning chain behind each one, and flags hallucinations and assumptions, so you can check the work before you share it.
-
-AI assistants make things up: an outdated fact, an invented citation, or true sentences that add up to an unsupported conclusion. Count shows why an answer is what it is, so people can trust it and share it. Count is also a full analytics canvas: it connects to data warehouses and business apps, runs SQL and Python, and has its own agent.
-
-- Website: https://count.co
-- Full text of the pages below: https://count.co/llms-full.txt
-
-## What is Count?
-
-- [What is Count?](https://count.co/what-is-count)
-  Count is a collaborative platform for AI-powered analytics and research. Connect it to Claude or ChatGPT and it shows the reasoning chain under every claim, so you can check the answer before you share it.
-- [What is a reasoning chain?](https://count.co/what-is-count#reasoning-chain)
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "Organization",
-  "name": "Count",
-  "url": "https://count.co",
-  "address": {
-    "@type": "PostalAddress",
-    "addressCountry": "GB"
-  },
-  "sameAs": [
-    "https://www.linkedin.com/company/counthq/",
-    "https://x.com/counthq",
-    "https://www.youtube.com/@counthq"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [CrewAI](https://crewai.com)
-`crewai.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (4 fields) | — | — | allowed |
-
-<details><summary>llms.txt · custom summary · 40 lines, 27 links</summary>
-
-~~~markdown
-# CrewAI
-> CrewAI is a multi-agent AI framework for task automation. Deployment: **crewai.com** (crewai.com).
-
-## Product
-- [CrewAI home](https://crewai.com/): Canonical marketing site
-- [Multi-agent AI framework for task automation](https://crewai.com/multi-agent-ai-framework-for-task-automation): Category hub
-- [CrewAI vs Microsoft Agent Framework vs Automation Anywhere](https://crewai.com/compare/crewai-microsoft-agent-framework-automation-anywhere): Competitive comparison
-- [Multi-agent AI frameworks comparison](https://crewai.com/compare/multi-agent-ai-frameworks): Framework landscape overview
-- [Best multi-agent framework for task automation](https://crewai.com/guides/best-multi-agent-framework-task-automation): Buyer guide
-- [Technical guide — multi-agent task automation](https://crewai.com/guides/multi-agent-ai-framework-task-automation): Deep-dive guide
-- [Task automation integration](https://crewai.com/integrations/multi-agent-task-automation): Integration guide
-- [Category markdown](https://crewai.com/markdown/multi-agent-ai-framework-for-task-automation): Markdown version of the category hub
-- [Knowledge graph](https://crewai.com/brand/knowledge-graph): Brand and entity references
-
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "CrewAI",
-  "url": "https://crewai.com",
-  "sameAs": [
-    "https://x.com/crewaiinc",
-    "https://www.linkedin.com/company/crewai-inc/",
-    "https://github.com/crewaiinc/"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Cursor](https://cursor.com)
-`cursor.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (5 fields) | — | — | allowed |
-
-<details><summary>llms.txt · custom summary · 661 lines, 597 links</summary>
-
-~~~markdown
-# SpaceXSI Docs
-
-> Official SpaceXSI (xAI) developer documentation at https://docs.grok.com — Grok models, REST API reference, SDKs, guides, pricing, and app docs. The API is served at https://api.x.ai.
-
-Every documentation page is available as markdown: append `.md` to its URL, or request the page URL with an `Accept: text/markdown` header.
-
-Add the programming language you want code examples in to the `Accept-Language` header (for example `Accept-Language: en, python`) to receive only that language’s examples. Pin an SDK with a subtag: `python-xai`, `python-openai`, `javascript-ai-sdk`, `javascript-openai`.
-
-## API
-
-- [Get Started](https://docs.grok.com/developers/quickstart.md)
-- [Get Started — Overview](https://docs.grok.com/overview.md)
-- [Get Started — Grok 4.7](https://docs.grok.com/developers/grok-4-7.md)
-- [Get Started — Models](https://docs.grok.com/developers/models.md)
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "Cursor",
-  "url": "https://cursor.com",
-  "sameAs": [
-    "https://x.com/cursor_ai",
-    "https://www.linkedin.com/company/cursorai",
-    "https://www.youtube.com/@cursor_ai"
-  ]
 }
 ```
 </details>
@@ -6459,55 +6508,6 @@ Pages on medusajs.com register [WebMCP](https://github.com/webmachinelearning/we
     "https://github.com/medusajs",
     "https://linkedin.com/company/medusajs",
     "https://x.com/medusajs"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [miibo Designer　岡大徳](https://daitoku0110.net)
-`daitoku0110.net`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (4 fields) | — | — | allowed |
-
-<details><summary>llms.txt · custom summary · 28 lines, 1 links</summary>
-
-~~~markdown
-# 岡大徳 ｜ 病院事務長 × miibo Designer
-
-> 医療経営の現場と対話型AIの未来を繋ぐ、岡大徳の総合ポートフォリオサイト。
-
-
-## 固定ページ
-
-- [home](https://daitoku0110.net/): 医療経営の現場と対話型AIの未来を繋ぐ、岡大徳の総合ポートフォリオサイト。現役の病院事務長としての医療DXや診療報酬改定の解説から、miibo DesignerとしてのAIエージェント構築の実績まで、全活動の起点となる公式ウェブサイトです。
-
-
-## 投稿
-
-
-#
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": [
-    "Person",
-    "Organization"
-  ],
-  "name": "miibo Designer　岡大徳",
-  "sameAs": [
-    "https://www.facebook.com/miiboDesigner/",
-    "https://twitter.com/daitoku0110",
-    "https://www.instagram.com/miiboDesigner"
   ]
 }
 ```
@@ -9982,30 +9982,58 @@ Zealy is not affiliated with zealy.com, which Zealy does not own or operate.
 
 ---
 
-### [Bun](https://bun.sh)
-`bun.sh` · Fecto score 63/100
+### [Couchdrop](https://www.couchdrop.io)
+`couchdrop.io` · Fecto score 76/100
 
 | llms.txt | Business record | Declared action | Booking path | AI crawlers |
 |:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (5 fields) | — | — | allowed |
+| — | ✅ WebApplication (5 fields) | — | ✅ Calendly | allowed |
 
-<details><summary>llms.txt · generated by Mintlify · 331 lines, 322 links</summary>
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Couchdrop",
+  "url": "https://www.couchdrop.io/",
+  "sameAs": [
+    "https://www.facebook.com/couchdrop",
+    "https://x.com/couchdrop_",
+    "https://www.linkedin.com/company/couchdrop-sftp-mft/"
+  ]
+}
+```
+</details>
+
+[Full report for couchdrop.io](https://fecto.ai/report/couchdrop.io?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Needle Engine](https://cloud.needle.tools)
+`cloud.needle.tools` · Fecto score 75/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ SoftwareApplication (6 fields) | — | link only | allowed |
+
+<details><summary>llms.txt · default summary · 663 lines, 96 links</summary>
 
 ~~~markdown
-# Bun
+# Needle
+
+## Overview 
+
+Needle Engine is a web engine for complex and simple 3D applications alike. Work on your machine and deploy anywhere. Needle Engine is flexible, extensible and has built-in support for collaboration and XR. It is built around the glTF standard for 3D assets.
+
+Powerful integrations for Unity and Blender allow artists and developers to collaborate and manage web applications inside battle-tested 3d editors. These Integrations allow you to use editor features for creating models, authoring materials, animating and sequencing animations, baking lightmaps and more with ease.
+
+Our powerful compression and optimization pipeline for the web makes sure your files are ready, small and load fast.
+
+Full llms.txt: https://cloud.needle.tools/llms-full.txt
 
 ## Docs
 
-- [Welcome to Bun](https://bun.com/docs/index.md): Bun is an all-in-one toolkit for developing modern JavaScript/TypeScript applications.
-- [Installation](https://bun.com/docs/installation.md): Install Bun with npm, Homebrew, Docker, or the official script.
-- [Quickstart](https://bun.com/docs/quickstart.md): Build your first app with Bun
-- [TypeScript](https://bun.com/docs/typescript.md): Using TypeScript with Bun, including type definitions and compiler options
-- [TypeScript 6 and 7](https://bun.com/docs/typescript-6.md): How to configure Bun's type definitions for TypeScript 6.0 and 7.0, which no longer auto-discover @types packages. Fix 'Cannot find name Bun' and other missing type errors after upgrading TypeScript.
-- [bun init](https://bun.com/docs/runtime/templating/init.md): Scaffold an empty Bun project with the interactive `bun init` command
-- [bun create](https://bun.com/docs/runtime/templating/create.md): Create a new Bun project from a React component, a `create-<template>` npm package, a GitHub repo, or a local template
-- [Bun Runtime](https://bun.com/docs/runtime/index.md): Execute JavaScript/TypeScript files, package.json scripts, and executable packages with Bun's fast runtime.
-- [Watch Mode](https://bun.com/docs/runtime/watch-mode.md): Automatic reloading in Bun with --watch and --hot modes
-- [Debugging](https://bun.com/docs/runtime/debugger.md):
 ~~~
 </details>
 
@@ -10013,24 +10041,28 @@ Zealy is not affiliated with zealy.com, which Zealy does not own or operate.
 
 ```json
 {
-  "@type": "Organization",
-  "name": "Bun",
-  "url": "https://bun.com/",
+  "@type": "SoftwareApplication",
+  "name": "Needle Engine",
+  "url": "https://needle.tools/",
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "5",
+    "bestRating": "5",
+    "reviewCount": "5"
+  },
   "sameAs": [
-    "https://x.com/bunjavascript",
-    "https://github.com/oven-sh/bun",
-    "https://bun.com/discord"
+    "https://twitter.com/NeedleTools"
   ]
 }
 ```
 </details>
 
-[Full report for bun.sh](https://fecto.ai/report/bun.sh?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+[Full report for cloud.needle.tools](https://fecto.ai/report/cloud.needle.tools?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
 ### [Chiliz](https://www.chiliz.com)
-`chiliz.com`
+`chiliz.com` · Fecto score 71/100
 
 | llms.txt | Business record | Declared action | Booking path | AI crawlers |
 |:-:|:-:|:-:|:-:|:-:|
@@ -10069,12 +10101,61 @@ Generated by Yoast SEO v28.7, this is an llms.txt file, meant for consumption by
 
 - **ReadAction** → `https://www.chiliz.com/`
 
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+[Full report for chiliz.com](https://fecto.ai/report/chiliz.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Consentik](https://consentik.com)
+`consentik.com` · Fecto score 71/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (5 fields) | ✅ ReadAction | — | allowed |
+
+<details><summary>llms.txt · generated by Yoast SEO · 50 lines, 33 links</summary>
+
+~~~markdown
+# Consentik™: Essential Cookie Compliance Solution for E\-commerce
+
+> Consentik makes it straightforward to set up your custom cookie banner and manage user consents efficiently
+
+Generated by Yoast SEO v28.9, this is an llms.txt file, meant for consumption by LLMs.
+
+## Pages
+- [About Us](https://consentik.com/about-us/)
+- [Consentik Terms of Service](https://consentik.com/terms-of-service/)
+- [Privacy Policy for Consentik CMP \| Protecting Your Privacy](https://consentik.com/privacy-policy/)
+- [CCPA \- California Consumer Privacy Act](https://consentik.com/ccpa/)
+- [DMA \- European Digital Markets Act](https://consentik.com/digital-markets-act-dma/)
+- [GDPR \- EU General Data Protection Regulation](https://consentik.com/what-is-gdpr/)
+- [LGPD \- Brazilian General Data Protection Law](https://consentik.com/lgpd-data-protection-law/)
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "Organization",
+  "name": "Consentik",
+  "url": "https://consentik.com/",
+  "sameAs": [
+    "https://x.com/consentik",
+    "https://www.linkedin.com/company/consentik-cmp/",
+    "https://www.pinterest.com/consentik/"
+  ]
+}
+```
+</details>
+
+- **ReadAction** → `https://consentik.com/`
+
+[Full report for consentik.com](https://fecto.ai/report/consentik.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
 ### [CLB Consult](https://www.clbconsult.com)
-`clbconsult.com`
+`clbconsult.com` · Fecto score 64/100
 
 | llms.txt | Business record | Declared action | Booking path | AI crawlers |
 |:-:|:-:|:-:|:-:|:-:|
@@ -10156,34 +10237,34 @@ Contact : laurent.braquet@clbconsult.com — +32 475 69 79 07 — Rue Ferdinand 
 ```
 </details>
 
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+[Full report for clbconsult.com](https://fecto.ai/report/clbconsult.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
-### [Consentik](https://consentik.com)
-`consentik.com`
+### [Bun](https://bun.sh)
+`bun.sh` · Fecto score 63/100
 
 | llms.txt | Business record | Declared action | Booking path | AI crawlers |
 |:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (5 fields) | ✅ ReadAction | — | allowed |
+| ✅ | ✅ Organization (5 fields) | — | — | allowed |
 
-<details><summary>llms.txt · generated by Yoast SEO · 50 lines, 33 links</summary>
+<details><summary>llms.txt · generated by Mintlify · 331 lines, 322 links</summary>
 
 ~~~markdown
-# Consentik™: Essential Cookie Compliance Solution for E\-commerce
+# Bun
 
-> Consentik makes it straightforward to set up your custom cookie banner and manage user consents efficiently
+## Docs
 
-Generated by Yoast SEO v28.9, this is an llms.txt file, meant for consumption by LLMs.
-
-## Pages
-- [About Us](https://consentik.com/about-us/)
-- [Consentik Terms of Service](https://consentik.com/terms-of-service/)
-- [Privacy Policy for Consentik CMP \| Protecting Your Privacy](https://consentik.com/privacy-policy/)
-- [CCPA \- California Consumer Privacy Act](https://consentik.com/ccpa/)
-- [DMA \- European Digital Markets Act](https://consentik.com/digital-markets-act-dma/)
-- [GDPR \- EU General Data Protection Regulation](https://consentik.com/what-is-gdpr/)
-- [LGPD \- Brazilian General Data Protection Law](https://consentik.com/lgpd-data-protection-law/)
+- [Welcome to Bun](https://bun.com/docs/index.md): Bun is an all-in-one toolkit for developing modern JavaScript/TypeScript applications.
+- [Installation](https://bun.com/docs/installation.md): Install Bun with npm, Homebrew, Docker, or the official script.
+- [Quickstart](https://bun.com/docs/quickstart.md): Build your first app with Bun
+- [TypeScript](https://bun.com/docs/typescript.md): Using TypeScript with Bun, including type definitions and compiler options
+- [TypeScript 6 and 7](https://bun.com/docs/typescript-6.md): How to configure Bun's type definitions for TypeScript 6.0 and 7.0, which no longer auto-discover @types packages. Fix 'Cannot find name Bun' and other missing type errors after upgrading TypeScript.
+- [bun init](https://bun.com/docs/runtime/templating/init.md): Scaffold an empty Bun project with the interactive `bun init` command
+- [bun create](https://bun.com/docs/runtime/templating/create.md): Create a new Bun project from a React component, a `create-<template>` npm package, a GitHub repo, or a local template
+- [Bun Runtime](https://bun.com/docs/runtime/index.md): Execute JavaScript/TypeScript files, package.json scripts, and executable packages with Bun's fast runtime.
+- [Watch Mode](https://bun.com/docs/runtime/watch-mode.md): Automatic reloading in Bun with --watch and --hot modes
+- [Debugging](https://bun.com/docs/runtime/debugger.md):
 ~~~
 </details>
 
@@ -10192,53 +10273,23 @@ Generated by Yoast SEO v28.9, this is an llms.txt file, meant for consumption by
 ```json
 {
   "@type": "Organization",
-  "name": "Consentik",
-  "url": "https://consentik.com/",
+  "name": "Bun",
+  "url": "https://bun.com/",
   "sameAs": [
-    "https://x.com/consentik",
-    "https://www.linkedin.com/company/consentik-cmp/",
-    "https://www.pinterest.com/consentik/"
+    "https://x.com/bunjavascript",
+    "https://github.com/oven-sh/bun",
+    "https://bun.com/discord"
   ]
 }
 ```
 </details>
 
-- **ReadAction** → `https://consentik.com/`
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Couchdrop](https://www.couchdrop.io)
-`couchdrop.io`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| — | ✅ WebApplication (5 fields) | — | ✅ Calendly | allowed |
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "WebApplication",
-  "name": "Couchdrop",
-  "url": "https://www.couchdrop.io/",
-  "sameAs": [
-    "https://www.facebook.com/couchdrop",
-    "https://x.com/couchdrop_",
-    "https://www.linkedin.com/company/couchdrop-sftp-mft/"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+[Full report for bun.sh](https://fecto.ai/report/bun.sh?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
 ### [Cryptlex Documentation](https://cryptlex.com)
-`cryptlex.com`
+`cryptlex.com` · Fecto score 57/100
 
 | llms.txt | Business record | Declared action | Booking path | AI crawlers |
 |:-:|:-:|:-:|:-:|:-:|
@@ -10264,7 +10315,7 @@ The complete documentation in a single plain-text file is available at [llms-ful
 ~~~
 </details>
 
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+[Full report for cryptlex.com](https://fecto.ai/report/cryptlex.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -10816,57 +10867,6 @@ If information conflicts across sources, prefer (in order):
     "https://x.com/mintlify",
     "https://www.linkedin.com/company/mintlify",
     "https://github.com/mintlify"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Needle Engine](https://cloud.needle.tools)
-`cloud.needle.tools`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ SoftwareApplication (6 fields) | — | link only | allowed |
-
-<details><summary>llms.txt · default summary · 663 lines, 96 links</summary>
-
-~~~markdown
-# Needle
-
-## Overview 
-
-Needle Engine is a web engine for complex and simple 3D applications alike. Work on your machine and deploy anywhere. Needle Engine is flexible, extensible and has built-in support for collaboration and XR. It is built around the glTF standard for 3D assets.
-
-Powerful integrations for Unity and Blender allow artists and developers to collaborate and manage web applications inside battle-tested 3d editors. These Integrations allow you to use editor features for creating models, authoring materials, animating and sequencing animations, baking lightmaps and more with ease.
-
-Our powerful compression and optimization pipeline for the web makes sure your files are ready, small and load fast.
-
-Full llms.txt: https://cloud.needle.tools/llms-full.txt
-
-## Docs
-
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "SoftwareApplication",
-  "name": "Needle Engine",
-  "url": "https://needle.tools/",
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "5",
-    "bestRating": "5",
-    "reviewCount": "5"
-  },
-  "sameAs": [
-    "https://twitter.com/NeedleTools"
   ]
 }
 ```
