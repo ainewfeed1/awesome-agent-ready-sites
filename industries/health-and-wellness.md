@@ -2,7 +2,7 @@
 
 Clinics, therapists, med spas, studios and vets that expose services and booking to assistants.
 
-Updated 2026-12-16 · 139 sites checked · 36 listed · [back to the list](../README.md)
+Updated 2026-12-17 · 139 sites checked · 36 listed · [back to the list](../README.md)
 
 | | Sites checked | Listed | llms.txt | …auto-generated | Business record | Declared action | Booking provider | Blocks an AI crawler |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|
@@ -285,7 +285,7 @@ up-to-date site content - no scraping required.
 |:-:|:-:|:-:|:-:|:-:|
 | ✅ | ✅ Organization (8 fields) | — | — | allowed |
 
-<details><summary>llms.txt · custom summary · 3155 lines, 2827 links</summary>
+<details><summary>llms.txt · custom summary · 3154 lines, 2826 links</summary>
 
 ~~~markdown
 # The Joint Chiropractic

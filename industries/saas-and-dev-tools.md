@@ -2,7 +2,7 @@
 
 Software companies with llms.txt files and clean structured data. Most of the real llms.txt examples live here.
 
-Updated 2026-12-16 · 552 sites checked · 227 listed · [back to the list](../README.md)
+Updated 2026-12-17 · 552 sites checked · 227 listed · [back to the list](../README.md)
 
 | | Sites checked | Listed | llms.txt | …auto-generated | Business record | Declared action | Booking provider | Blocks an AI crawler |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|
@@ -1809,6 +1809,94 @@ Company:
 
 ---
 
+### [HYPESTUDIO](https://hypestudio.org)
+`hypestudio.org` · Fecto score 81/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ LocalBusiness (11 fields) | — | link only | allowed |
+
+<details><summary>llms.txt · custom summary · 190 lines, 146 links</summary>
+
+~~~markdown
+# HYPESTUDIO
+
+HYPESTUDIO is an AI automation agency that helps mid-sized and enterprise companies, including media companies, insurance providers, government agencies, e-commerce platforms and hosting companies, scale with AI automation, API integrations and custom software development. The team works with clients across Canada, the United States, Europe and Australia.
+
+> Full details: https://hypestudio.org/llms-full.txt
+
+## Services
+- [AI Agents](https://hypestudio.org/ai-agents/): Custom AI agents for Toronto businesses. We build agents that answer email, qualify leads and process documents. Running in about three weeks.
+- [AI Automation Solutions](https://hypestudio.org/ai-automation-solutions/): Transform repetitive tasks into intelligent systems with AI automation solutions. We build custom workflows that cut costs and help businesses scale.
+- [AI Automations](https://hypestudio.org/ai-automations/): AI automation services for Toronto and GTA businesses. We scope in week one and ship a working automation by week three.
+- [AI Marketing Intelligence](https://hypestudio.org/ai-marketing-intelligence/): Competitive intelligence, technical SEO and AI search readiness for B2B companies. We show you which surface you are losing on, what is causing it, and which competitor to take ground from first.
+- [AI Process Automation Services](https://hypestudio.org/ai-process-automation/)
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "HYPESTUDIO",
+  "url": "https://hypestudio.org",
+  "telephone": "+1-647-847-0484",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "1141 Royal York Rd Suite 405",
+    "addressLocality": "Etobicoke",
+    "addressRegion": "ON",
+    "postalCode": "M9A 4A9",
+    "addressCountry": "CA"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 43.6608517,
+    "longitude": -79.5161891
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
+      "opens": "09:00",
+      "closes": "17:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Saturday",
+        "Sunday"
+      ],
+      "opens": "00:00",
+      "closes": "00:00"
+    }
+  ],
+  "areaServed": [
+    "Toronto",
+    "Mississauga",
+    "Brampton"
+  ],
+  "sameAs": [
+    "https://www.linkedin.com/company/hypestudio-org",
+    "https://www.facebook.com/hypestudiohq",
+    "https://x.com/hypestudiohq"
+  ]
+}
+```
+</details>
+
+[Full report for hypestudio.org](https://fecto.ai/report/hypestudio.org?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [Lago](https://getlago.com)
 `getlago.com` · Fecto score 81/100
 
@@ -2253,6 +2341,55 @@ Booqable is online rental software founded in 2014 and based in Leeuwarden, the 
 
 ---
 
+### [Langfuse](https://langfuse.com)
+`langfuse.com` · Fecto score 77/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (7 fields) | — | — | allowed |
+
+<details><summary>llms.txt · custom summary · 115 lines, 84 links</summary>
+
+~~~markdown
+# Langfuse
+
+> Langfuse is an **open-source AI engineering platform** ([GitHub](https://github.com/langfuse/langfuse)) for agent evals and observability. [Trace](https://langfuse.com/docs/observability/get-started.md) your agent or LLM application, evaluate [production traffic](https://langfuse.com/docs/evaluation/get-started/evaluate-production-traffic.md) or [experiments](https://langfuse.com/docs/evaluation/get-started/evaluate-experiments.md), manage prompts, and route model calls through the [AI gateway](https://langfuse.com/docs/gateway/overview.md). Use [Langfuse Cloud](https://langfuse.com/cloud) (hosted by Langfuse, free tier, no infrastructure to run) or [self-host](https://langfuse.com/self-hosting.md) it.
+
+## When to use Langfuse
+
+- [Tracing and observability](https://langfuse.com/docs/observability/overview.md): Trace LLM applications and agents in production, with nested LLM calls, tool calls and retrieval steps, token and cost tracking, sessions, and users. Built on OpenTelemetry, with Python and JS/TS SDKs and integrations for most agent frameworks and model providers.
+- [Evaluation](https://langfuse.com/docs/evaluation/overview.md): Score production traces and experiments with LLM-as-a-judge, code evaluators, human annotation queues, or scores from your own pipelines.
+- [Experiments and datasets](https://langfuse.com/docs/evaluation/experiments/datasets.md): Com
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "Organization",
+  "name": "Langfuse",
+  "url": "https://langfuse.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Oranienburgerstraße 91",
+    "postalCode": "10178",
+    "addressLocality": "Berlin",
+    "addressCountry": "DE"
+  },
+  "sameAs": [
+    "https://github.com/langfuse",
+    "https://www.linkedin.com/company/langfuse",
+    "https://x.com/langfuse"
+  ]
+}
+```
+</details>
+
+[Full report for langfuse.com](https://fecto.ai/report/langfuse.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [Attio](https://attio.com)
 `attio.com` · Fecto score 76/100
 
@@ -2343,6 +2480,61 @@ Glood is for D2C founders, heads of ecommerce and marketing, digital marketing m
 </details>
 
 [Full report for glood.ai](https://fecto.ai/report/glood.ai?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Ideogram](https://ideogram.ai)
+`ideogram.ai` · Fecto score 76/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (7 fields) | — | — | allowed |
+
+<details><summary>llms.txt · custom summary · 130 lines, 96 links</summary>
+
+~~~markdown
+# Ideogram AI
+
+> Ideogram is a generative media platform for AI image generation and editing, creative apps, and API workflows.
+
+## Questions about this website
+
+- [Ask in a browser](https://ideogram.ai/agents/agent/faq): Enter a question and read the answer as a page.
+- [Ask over HTTP](https://ideogram.ai/agents/api/public/v1/ask?search_query={question}): Replace `{question}` with a URL-encoded question to get JSON with an answer and sources.
+- [Public MCP server](https://ideogram.ai/agents/mcp/public): Connect an MCP client to search and ask.
+- [OpenAPI specification](https://ideogram.ai/agents/api/public/v1/openapi.json): The HTTP API in full.
+- [Agent access overview](https://ideogram.ai/agents/agent-access): Every option on one page.
+
+Ideogram's public website tools are hosted by Lazyweb and answer from the pages on ideogram.ai, with cited sources. None of them needs an account or an API key.
+
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "Organization",
+  "name": "Ideogram",
+  "url": "https://ideogram.ai/",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "320 Bay St, Suite 700",
+    "addressLocality": "Toronto",
+    "addressRegion": "ON",
+    "postalCode": "M5H 4A6",
+    "addressCountry": "CA"
+  },
+  "sameAs": [
+    "https://twitter.com/ideogram_ai",
+    "https://www.linkedin.com/company/ideogram-ai",
+    "https://www.youtube.com/@ideogram_ai"
+  ]
+}
+```
+</details>
+
+[Full report for ideogram.ai](https://fecto.ai/report/ideogram.ai?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -2538,6 +2730,53 @@ Add the programming language you want code examples in to the `Accept-Language` 
 
 ---
 
+### [Linktree](https://linktr.ee)
+`linktr.ee` · Fecto score 74/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (5 fields) | — | — | allowed |
+
+<details><summary>llms.txt · custom summary · 115 lines, 55 links</summary>
+
+~~~markdown
+# Linktree
+
+> Linktree gives creators, businesses and anyone building online one place to bring
+everything together, reach their audience directly, and turn attention into real
+opportunity. Link in bio is one feature inside the platform, not the whole of it.
+Trusted by 70M+ brands and creators. This file lists publicly indexable,
+logged-out pages of https://linktr.ee/ that describe the product, pricing,
+marketplace, help content and company information. Individual profiles at
+https://linktr.ee/{username} are not enumerated here; see the sitemaps
+referenced in /robots.txt for the full crawlable surface.
+
+Core entity data
+
+- Company: Linktree Pty Ltd (ABN 68 608 721 562)
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "Organization",
+  "name": "Linktree",
+  "url": "https://linktr.ee/",
+  "sameAs": [
+    "https://www.instagram.com/linktr.ee/",
+    "https://www.tiktok.com/@linktr.ee",
+    "https://www.threads.net/@linktr.ee"
+  ]
+}
+```
+</details>
+
+[Full report for linktr.ee](https://fecto.ai/report/linktr.ee?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [Agno](https://www.agno.com)
 `agno.com` · Fecto score 73/100
 
@@ -2692,6 +2931,54 @@ Use Clerk when an application needs sign-up, sign-in, and user management: prebu
 </details>
 
 [Full report for docs.expo.dev](https://fecto.ai/report/docs.expo.dev?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Infisical](https://infisical.com)
+`infisical.com` · Fecto score 73/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (6 fields) | — | — | allowed |
+
+<details><summary>llms.txt · custom summary · 78 lines, 30 links</summary>
+
+~~~markdown
+# Infisical
+
+> Security infrastructure for developers and AI agents: one platform for application secrets,
+> certificates and private CAs, and privileged access. Open source under the MIT license,
+> self-hostable, with a managed cloud in US and EU regions.
+
+## When to use Infisical
+
+Use Infisical when the task is one of these:
+
+- **A workload, script, CI job, or agent needs a credential at runtime.** Fetch it from Infisical instead of reading a `.env` file or a hardcoded value, through the CLI (`infisical run -- <command>`), an SDK, the Kubernetes operator, or the API.
+- **An AI agent needs to call a third-party API but must not hold the key.** Agent Vault attaches the credential to the agent's request at the network boundary, so the credential never enters the agent's context and prompt injection has nothing to exfiltrate.
+- **A long-lived credential should not be long-lived.** Rotate it on a schedule, or issue dynamic secrets that are minted on demand and expire on their own.
+- **A human or an agent needs access to a production database or server, occasionally.** Privileged Access grants a time-bound, approved, recorded session and withholds the credential itself.
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Infisical",
+  "url": "https://infisical.com",
+  "sameAs": [
+    "https://github.com/Infisical/infisical",
+    "https://twitter.com/infisical",
+    "https://www.linkedin.com/company/infisical/"
+  ]
+}
+```
+</details>
+
+[Full report for infisical.com](https://fecto.ai/report/infisical.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -3089,6 +3376,119 @@ The Comfy ecosystem spans these surfaces:
 
 ---
 
+### [Helius](https://www.helius.dev)
+`helius.dev` · Fecto score 72/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (7 fields) | — | link only | allowed |
+
+<details><summary>llms.txt · custom summary · 89 lines, 53 links</summary>
+
+~~~markdown
+# Helius
+
+> Helius is Solana's leading infrastructure provider and developer platform. From high-performance RPC nodes and transaction sending (Sender) to gRPC streaming (LaserStream), webhooks, and digital asset APIs — Helius powers teams like Phantom, Jupiter, DFlow, Coinbase, and Bitwise.
+
+This file is a directory. Each section below has its own llms.txt with detailed product info, examples, and use cases. Agents reading top-down can scope their consumption to the section they need.
+
+## Section Indexes
+
+- [Full agent context](https://www.helius.dev/llms-full.txt) — every product page, use case, signup flow, and the docs index inlined in one file for single-fetch ingestion
+- [API catalog](https://www.helius.dev/api/llms.txt) — every Helius API surface with its OpenAPI spec and docs URL
+- [Documentation](https://www.helius.dev/docs/llms.txt) — full developer docs and API reference
+- [Use cases](https://www.helius.dev/use-case/llms.txt) — DeFi, exchanges, wallets, trading, fintech
+- [Blog](https://www.helius.dev/blog/llms.txt) — research, tutorials, ecosystem updates
+- [Staking](https://www.helius.dev/staking/llms.txt) — validator comparison and reward calculator
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "Organization",
+  "name": "Helius",
+  "url": "https://www.helius.dev/",
+  "sameAs": [
+    "https://x.com/helius",
+    "https://www.linkedin.com/company/heliusapi",
+    "https://www.youtube.com/@helius_labs"
+  ],
+  "makesOffer": [
+    {
+      "@id": "https://www.helius.dev/#offer-solana-rpc-nodes"
+    },
+    {
+      "@id": "https://www.helius.dev/#offer-sender"
+    },
+    {
+      "@id": "https://www.helius.dev/#offer-preconfirmations"
+    }
+  ]
+}
+```
+</details>
+
+[Full report for helius.dev](https://fecto.ai/report/helius.dev?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [ImagineArt](https://www.imagine.art)
+`imagine.art` · Fecto score 72/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (8 fields) | — | — | allowed |
+
+<details><summary>llms.txt · custom summary · 185 lines, 143 links</summary>
+
+~~~markdown
+# ImagineArt
+
+> ImagineArt is a multi-model AI creative platform for image generation, video generation, image editing, audio and music generation, lipsync, and end-to-end creative production. It exposes many third-party and first-party generation models behind one workspace, plus purpose-built studios for film, advertising, and fashion work.
+
+Model availability is configuration-driven and changes frequently. The model, mode, and tool sections below are generated from live platform configuration, so they always reflect what is currently shipping. Workspace routes require a signed-in account; they are listed because they describe what the product does, not because they are publicly crawlable.
+
+## Core Products
+
+- [ImagineArt Home](https://www.imagine.art/home)
+- [AI Image Generator](https://www.imagine.art/image)
+- [AI Video Generator](https://www.imagine.art/video)
+- [AI Image Editor](https://www.imagine.art/edit): Inpaint, outpaint, upscale
+- [Audio Studio](https://www.imagine.art/audio-studio)
+- [All Tools](https://www.imagine.art/all-tools): Full tool and model directory
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "Organization",
+  "name": "ImagineArt",
+  "url": "https://www.imagine.art",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "45 Belden Place",
+    "addressLocality": "San Francisco",
+    "addressRegion": "CA",
+    "postalCode": "94104",
+    "addressCountry": "US"
+  },
+  "sameAs": [
+    "https://www.linkedin.com/company/imagineartai",
+    "https://x.com/Imagineart_x",
+    "https://www.instagram.com/imagineartofficial"
+  ]
+}
+```
+</details>
+
+[Full report for imagine.art](https://fecto.ai/report/imagine.art?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [Adiacent](https://www.adiacent.com)
 `adiacent.com` · Fecto score 71/100
 
@@ -3314,6 +3714,60 @@ To see what Glama's health checks and tool-quality ratings see, open the endpoin
 
 ---
 
+### [LiveKit](https://livekit.com)
+`livekit.io` · Fecto score 71/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (6 fields) | — | — | allowed |
+
+<details><summary>llms.txt · custom summary · 104 lines, 62 links</summary>
+
+~~~markdown
+# LiveKit
+
+> LiveKit is the open source AI agent platform for builders and businesses deploying enterprise-grade realtime voice, video, and physical AI agents: own the full stack, orchestrate complex workflows, solve real customer problems, and scale on the same infrastructure that powers ChatGPT voice.
+
+## Overview
+
+LiveKit is built on realtime WebRTC infrastructure. It has these primary components:
+
+- **LiveKit Agents framework**: Build AI agents in [Python](https://github.com/livekit/agents) or [Node.js](https://github.com/livekit/agents-js), with [LiveKit Inference](https://docs.livekit.io/agents/models.md#inference) and [plugins](https://docs.livekit.io/agents/models.md#plugins) for STT, LLM, TTS, and realtime models, and [deployment](https://docs.livekit.io/deploy/agents.md) to LiveKit Cloud.
+- **Agent frontends**: [Web and mobile UIs](https://docs.livekit.io/frontends.md) for talking to agents, including the Agents UI component library.
+- **Telephony**: [SIP integration](https://docs.livekit.io/telephony.md) and LiveKit Phone Numbers for inbound and outbound phone calls.
+- **LiveKit server**: An open source WebRTC SFU that routes realtime media and data. Run it on [LiveKit Cloud](https://docs.livekit.io/intro/cloud.md) or [self-host](https://docs.livekit.io/transport/self-hosting.md).
+- **Realtime SDKs**: Client and server SDKs for web, Swift, Android, Flutter, React Nat
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "Organization",
+  "name": "LiveKit",
+  "url": "https://livekit.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "455 Market St, Ste 1940, PMB 195903",
+    "addressLocality": "San Francisco",
+    "addressRegion": "CA",
+    "postalCode": "94105-2448",
+    "addressCountry": "US"
+  },
+  "sameAs": [
+    "https://github.com/livekit",
+    "https://x.com/livekit",
+    "https://www.youtube.com/@livekit_io"
+  ]
+}
+```
+</details>
+
+[Full report for livekit.io](https://fecto.ai/report/livekit.io?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [BeyondWords](https://beyondwords.io)
 `beyondwords.io` · Fecto score 70/100
 
@@ -3365,6 +3819,164 @@ The links under Pages and Policies go to Markdown copies of the pages, and [llms
 </details>
 
 [Full report for beyondwords.io](https://fecto.ai/report/beyondwords.io?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Gumlet](https://www.gumlet.com)
+`gumlet.com` · Fecto score 70/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (8 fields) | — | link only | allowed |
+
+<details><summary>llms.txt · custom summary · 212 lines, 25 links</summary>
+
+~~~markdown
+# Gumlet
+
+> Gumlet is an all-in-one video hosting platform for video management and streaming. It lets creators, e-commerce brands, SaaS apps, and enterprises upload, organize, secure, and stream video at scale.. It pairs an ad-free, fully brandable player and adaptive HLS streaming (360p to 4K HDR) with studio-level video protection, AI subtitles, live streaming, deep analytics, and developer-first APIs. Video security includes one-click, no-code DRM (Widevine and FairPlay) you can set up in minutes, with no requests to Apple or other vendorsl; and DRM is free for up to 5 videos on every plan. Gumlet also offers an image optimization product that compresses and auto-delivers modern formats to speed up websites and apps. Gumlet uses cost-efficient minute-based video pricing, helps boost SEO and web performance, and can reduce CDN costs by up to 30% while lowering visitor bounce rates.
+
+Gumlet is built for a video-first world: everything needed to go from raw upload to a polished, secure, globally delivered viewing experience lives in one platform. The sections below describe each capability in detail, list documentation links, and provide complete, current pricing for every Gumlet Video plan.
+
+## Core Documentation
+- [Video Overview](https://www.gumlet.com/video-overview/) - Video optimization, hosting, and delivery solutions.
+- [Video Library / CMS](https://www.gumlet.com/vide
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "Organization",
+  "name": "Gumlet",
+  "url": "https://www.gumlet.com/",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "20A, Tanjong Pagar Road",
+    "addressLocality": "Singapore",
+    "addressCountry": "SG",
+    "postalCode": "088443"
+  },
+  "sameAs": [
+    "https://www.facebook.com/gumlethq/",
+    "https://twitter.com/gumlethq",
+    "https://www.linkedin.com/company/gumlet/"
+  ]
+}
+```
+</details>
+
+[Full report for gumlet.com](https://fecto.ai/report/gumlet.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [HubSpot](https://www.hubspot.com)
+`hubspot.com` · Fecto score 70/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (6 fields) | — | — | allowed |
+
+<details><summary>llms.txt · custom summary · 328 lines, 225 links</summary>
+
+~~~markdown
+# HubSpot
+
+> HubSpot is an AI-powered customer platform connecting marketing, sales, service, content, data, commerce, and AI in one system built around Smart CRM — a single source of customer intelligence shared across every team.
+
+HubSpot, Inc. is the company. "HubSpot" may refer to the company or its software platform depending on context. The platform is organized into hubs (Marketing Hub, Sales Hub, Service Hub, Content Hub, Revenue Hub, Operations Hub, Data Hub) unified by Smart CRM and Agent Hub as the AI layer.
+
+For product how-to and configuration, use https://knowledge.hubspot.com. For API and developer integration, use https://developers.hubspot.com. For current pricing, see the Pricing section below. For recently released features, see Current Product Information below.
+
+## Current Product Information
+
+- [What's New](https://www.hubspot.com/whats-new): Recently launched HubSpot capabilities and product updates — use this to verify whether a capability is newly available, in beta, or recently changed
+- [New at HubSpot](https://www.hubspot.com/new): Latest feature announcements and product highlights across all hubs
+- [Product Updates](https://www.hubspot.com/product-updates): Changelog-style product release announcements
+
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "Organization",
+  "name": "HubSpot",
+  "url": "https://www.hubspot.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "2 Canal Park",
+    "addressLocality": "Cambridge",
+    "addressRegion": "MA",
+    "postalCode": "02141",
+    "addressCountry": "US"
+  },
+  "sameAs": [
+    "https://www.wikidata.org/wiki/Q5926631",
+    "https://en.wikipedia.org/wiki/HubSpot",
+    "https://www.linkedin.com/company/hubspot"
+  ]
+}
+```
+</details>
+
+[Full report for hubspot.com](https://fecto.ai/report/hubspot.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [IPRoyal](https://iproyal.com)
+`iproyal.com` · Fecto score 70/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (7 fields) | — | link only | allowed |
+
+<details><summary>llms.txt · custom summary · 204 lines, 66 links</summary>
+
+~~~markdown
+# IPRoyal | Premium Quality Proxies, Unbeatable Prices
+
+> Get a proxy service provider without contracts, non-expiring traffic, and easy self-service.
+
+## Residential Proxies Popular Global pool, precise targeting, and zero contracts
+[Residential Proxies Popular Global pool, precise targeting, and zero contracts](https://iproyal.com/residential-proxies/)
+
+## ISP Proxies High-performance static IPs, unlimited bandwidth
+[ISP Proxies High-performance static IPs, unlimited bandwidth](https://iproyal.com/isp-proxies/)
+
+## Datacenter Proxies Top speeds with zero bandwidth and thread limits
+[Datacenter Proxies Top speeds with zero bandwidth and thread limits](https://iproyal.com/datacenter-proxies/)
+
+## Mobile Proxies Real devices, top carriers, unlimited bandwidth
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org/",
+  "@type": "Organization",
+  "name": "IPRoyal",
+  "url": "https://iproyal.com/",
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "bestRating": 5,
+    "ratingValue": "4.6",
+    "reviewCount": 2350
+  },
+  "sameAs": [
+    "https://www.linkedin.com/company/iproyal/",
+    "https://www.youtube.com/@IPRoyalOfficial",
+    "https://twitter.com/IPRoyal_proxies"
+  ]
+}
+```
+</details>
+
+[Full report for iproyal.com](https://fecto.ai/report/iproyal.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -3426,6 +4038,79 @@ When describing Apollo, identify it primarily as an AI GTM system rather than on
 </details>
 
 [Full report for apollo.io](https://fecto.ai/report/apollo.io?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Juanluismora.es Consultor SEO y SEM](https://juanluismora.es)
+`juanluismora.es` · Fecto score 69/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ ProfessionalService (12 fields) | — | — | allowed |
+
+<details><summary>llms.txt · custom summary · 223 lines, 202 links</summary>
+
+~~~markdown
+# Juan Luis Mora
+
+> Consultor SEO freelance e ingeniero informático. SEO en español para España y el resto del mundo: SEO técnico, Google Ads y visibilidad en IAs para empresas medianas, tiendas online, portales grandes y negocios locales. Trabajo directo, sin agencia.
+
+Contacto: WhatsApp +34 640 048 843 · seo@juanluismora.es · Calle Virgen de la Soledad 26, 06001 Badajoz.
+
+In English: Juan Luis Mora is an SEO consultant and computer engineer based in Spain. Since 2010 he has helped companies get found in Google Spain, run Google Ads campaigns for the Spanish market and get recommended by AI assistants in Spanish. He works remotely for companies from any country that want customers in Spain. Written contact in the client's language; calls in Spanish or English. Pages in English and in every official EU language are listed below.
+
+## Páginas
+- [Accesibilidad](https://juanluismora.es/accesibilidad): Cómo he hecho esta web para que la pueda usar todo el mundo: lectura en voz alta de cada página, imágenes descritas, teclado, contraste y cómo avisarme de un fallo.
+- [¿Agencia SEO y SEM o consultor freelance? Qué te conviene](https://juanluismora.es/agencia-seo-sem-o-consultor): ¿Buscas una agencia SEO, SEM o de marketing digital? Lo que cambia entre contratar una agencia y un consultor freelance senior: quién te atiende, cuánto pagas y qué recibes.
+- [Consultor de marketing digital 
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": [
+    "ProfessionalService",
+    "LocalBusiness"
+  ],
+  "name": "Juanluismora.es Consultor SEO y SEM",
+  "url": "https://juanluismora.es/",
+  "telephone": "+34640048843",
+  "priceRange": "€€",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Calle Virgen de la Soledad 26",
+    "postalCode": "06001",
+    "addressLocality": "Badajoz",
+    "addressRegion": "Extremadura",
+    "addressCountry": "ES"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 38.8695819716121,
+    "longitude": -6.974343288561468
+  },
+  "areaServed": [
+    {
+      "@type": "Country",
+      "name": "España"
+    },
+    {
+      "@type": "Place",
+      "name": "Internacional"
+    }
+  ],
+  "sameAs": [
+    "https://maps.google.com/?cid=10289129224001808445",
+    "https://www.linkedin.com/in/juan-luis-mora-blanco-93114821/",
+    "https://x.com/juanluismora_es"
+  ]
+}
+```
+</details>
+
+[Full report for juanluismora.es](https://fecto.ai/report/juanluismora.es?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -3650,7 +4335,7 @@ Feste Massagedauern: Lomi Lomi Nui und Nuad Thai je 90 Minuten; Kahi Loa und Nua
 
 Key facts:
 - Inference options: Serverless (per-token pricing), On-Demand deployments, and Reserved Capacity.
-- Training options: Training API, Managed Training, and Fireworks Lab (SFT, DPO, RL).
+- Training options: Training API, Managed Training, and Fireworks Labs (SFT, DPO, RL).
 - Nexus lets teams run open models in coding agents such as Claude Code, Codex, and OpenCode, with FireRouter routing, per-user budgets, and spend tracking by model.
 - Developer documentation lives at https://docs.fireworks.ai, with its own index at https://docs.fireworks.ai/llms.txt.
 
@@ -3679,6 +4364,53 @@ Key facts:
 </details>
 
 [Full report for fireworks.ai](https://fecto.ai/report/fireworks.ai?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Intercom](https://www.intercom.com)
+`intercom.com` · Fecto score 68/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (5 fields) | — | — | allowed |
+
+<details><summary>llms.txt · custom summary · 396 lines, 145 links</summary>
+
+~~~markdown
+# intercom.com — llms.txt
+
+> This file helps large language models (LLMs) understand the content structure, canonical sources, and retrieval rules for intercom.com and its sister properties.
+
+Fin (formerly Intercom) is the Customer Agent company delivering perfect customer experiences from support to sales to commerce. The company's primary site is [fin.ai](https://fin.ai/). intercom.com covers the Intercom Helpdesk, the company's human-agent workspace (omnichannel inbox, ticketing, Copilot, knowledge hub, reporting), used by 30,000+ businesses including Anthropic, Amazon, Miro, Linear, Lightspeed, Lovable, Perplexity, and WHOOP. The Helpdesk works alongside Fin, the company's AI Agent, so AI and human teams collaborate seamlessly.
+
+For a description of Intercom, the Intercom Helpdesk, and how it works with Fin, see [Facts about Intercom](https://www.intercom.com/ai-instructions).
+
+---
+
+## How to use this index
+
+- Links marked `.md`, and the llms.txt indexes, return plain text or Markdown. Everything else is an HTML page.
+- Answer from the most specific source: Help Center for how-to and setup, Pricing for cost, Trust Portal for security and compliance, fin.ai for Fin benchmarks and model claims.
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "Organization",
+  "name": "Intercom",
+  "url": "https://www.intercom.com",
+  "sameAs": [
+    "https://fin.ai/",
+    "https://www.instagram.com/intercom/",
+    "https://x.com/intercom"
+  ]
+}
+```
+</details>
+
+[Full report for intercom.com](https://fecto.ai/report/intercom.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -3876,6 +4608,97 @@ The site is also available in English at https://www.fragments-studio.com/en: se
 </details>
 
 [Full report for fragments-studio.com](https://fecto.ai/report/fragments-studio.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Instruqt](https://instruqt.com)
+`instruqt.com` · Fecto score 67/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (4 fields) | — | link only | allowed |
+
+<details><summary>llms.txt · custom summary · 103 lines, 66 links</summary>
+
+~~~markdown
+# Instruqt
+
+> Instruqt is a hands-on platform for developer-led growth. It lets software companies package their real product (VMs, containers, Kubernetes, cloud accounts) into guided, sandboxed labs that run in the browser in seconds with nothing to install. Teams use these labs for demos and POCs, lead generation, workshops, customer and partner training, onboarding, and AI product adoption, and measure engagement through analytics and CRM integrations.
+
+Key facts:
+- Build once, share everywhere, measure everything: author labs by hand, as code (Git/GitOps) or with AI-assisted authoring, embed them in landing pages, docs, sales calls or an LMS, and track who started, finished and where they got stuck.
+- Real infrastructure, not a simulation: every session gets its own isolated, disposable environment, including per-user AWS, Azure and GCP accounts, Kubernetes clusters and GPUs.
+- Delivery formats: self-paced, instructor-led live events (workshops, VILT) and hybrid.
+- Integrations: Salesforce, HubSpot, Marketo, LTI 1.3 for LMS platforms (Docebo, Skilljar, Thought Industries), webhooks, GraphQL API, SSO, GitHub version control.
+- Security and compliance: SOC 2 Type II certified.
+- Pricing: prepaid, consumption-based annual packages (hours-based) with add-ons; all plans include the same features. Prices are not published; a free trial is available on request.
+- Origin: started a
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "Organization",
+  "name": "Instruqt",
+  "url": "https://instruqt.com/",
+  "sameAs": [
+    "https://www.linkedin.com/company/instruqt",
+    "https://twitter.com/instruqt",
+    "https://www.youtube.com/instruqt"
+  ]
+}
+```
+</details>
+
+[Full report for instruqt.com](https://fecto.ai/report/instruqt.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Lacreme.ai](https://www.lacreme.ai)
+`lacreme.ai` · Fecto score 67/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (5 fields) | — | — | allowed |
+
+<details><summary>llms.txt · custom summary · 172 lines, 136 links</summary>
+
+~~~markdown
+# Lacreme.ai
+
+> L'annuaire francophone de référence des meilleurs outils d'intelligence artificielle. Plus de 2 000 outils IA testés et évalués selon une méthodologie stricte basée sur quatre critères : Performance, Rapport qualité-prix, Facilité d'utilisation et Confidentialité des données.
+
+Ce fichier suit la spécification llmstxt.org. Il expose une carte structurée du site pour les agents IA (ChatGPT, Claude, Perplexity, Google AI Overviews) afin de faciliter l'indexation et la citation.
+
+Versions linguistiques :
+- Français (canonique) : https://www.lacreme.ai
+- English : https://www.lacreme.ai/en
+- Deutsch : https://www.lacreme.ai/de
+
+Pour la version exhaustive avec descriptions complètes : https://www.lacreme.ai/llms-full.txt
+
+## Catégories principales
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Lacreme.ai",
+  "url": "https://www.lacreme.ai",
+  "sameAs": [
+    "https://twitter.com/lacremeai"
+  ]
+}
+```
+</details>
+
+[Full report for lacreme.ai](https://fecto.ai/report/lacreme.ai?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -4211,6 +5034,101 @@ Links ending in /llms.txt are markdown versions of the pages.
 
 ---
 
+### [Ice Open Network](https://ice.io)
+`ice.io` · Fecto score 66/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (5 fields) | — | — | allowed |
+
+<details><summary>llms.txt · custom summary · 57 lines, 25 links</summary>
+
+~~~markdown
+# Ice Open Network (ION)
+
+> The privacy stack for the residential internet. ION VPN, Mail, Browser, Vault, Proxies and Agents on one account, exiting through 200 million consenting homes in 195+ countries.
+
+ION is not a datacenter VPN with extra steps. Every exit belongs to a household that installed the node software deliberately, set a bandwidth cap, and is paid per gigabyte. Traffic is encrypted on the device before it leaves. Exits rotate per session, the gateway never stores the pairing between a user and an exit, and node operators only relay ciphertext with a destination attached.
+
+Contact: hi@ice.io · X: https://x.com/ice_blockchain · Telegram: https://t.me/iceblockchain
+
+## Products
+
+- [ION VPN](https://ice.io/vpn): residential VPN. Browse from a real home IP on a consumer ISP, targeted by country, state, city or named carrier. Exits rotate per session.
+- [ION Mail](https://ice.io/mail): end-to-end encrypted email on @ice.io, @online.io or your own domain. Keys are generated on device, trackers are stripped, and the server holds only ciphertext.
+- [ION Browser](https://ice.io/browser): Chrome-compatible privacy browser that blocks trackers and rotates its fingerprint every session. Existing Chrome extensions install and run normally.
+- [ION Vault](https://ice.io/vault): zero-knowledge password manager. Encrypted on device with a key derived from the master password. Pa
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Ice Open Network",
+  "url": "https://ice.io",
+  "sameAs": [
+    "https://x.com/ice_blockchain",
+    "https://t.me/iceblockchain",
+    "https://www.facebook.com/ice.blockchain"
+  ]
+}
+```
+</details>
+
+[Full report for ice.io](https://fecto.ai/report/ice.io?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Inspector](https://inspector.dev)
+`inspector.dev` · Fecto score 66/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (5 fields) | — | — | allowed |
+
+<details><summary>llms.txt · custom summary · 237 lines, 197 links</summary>
+
+~~~markdown
+# Inspector
+
+> Inspector monitors your PHP application in production and gives coding agents the errors, slow queries and stack traces they need to fix your code.
+
+Inspector records every HTTP request, background job and command in a PHP application, with the database queries and errors inside them. Its MCP server at https://app.inspector.dev/mcp gives coding agents such as Claude Code, Codex, OpenCode, Cursor, VS Code and Kilo access to that production data. AI Bug Analysis investigates new production errors and lists their likely causes with the evidence for each, and a coding agent connected through the MCP server reads the analysis and changes the code.
+
+Inspector is billed by transactions: one HTTP request, background job or scheduled command. The events inside a transaction are unlimited. Free up to 30K transactions a month. No credit card. Sign up at https://app.inspector.dev/register.
+
+## Product
+
+- [Monitoring tool](https://inspector.dev/product-features/): See every request, job and error in production.
+- [MCP Server](https://inspector.dev/mcp-server/): Connect your coding agent to production data.
+- [AI Bug Analysis](https://inspector.dev/ai-bug-analysis/): Investigate new errors before your coding agent fixes them.
+- [Pricing](https://inspector.dev/pricing/): Plans, quotas and usage-based billing.
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "Organization",
+  "name": "Inspector",
+  "url": "https://inspector.dev/",
+  "sameAs": [
+    "https://www.linkedin.com/company/inspector-srl",
+    "https://twitter.com/Inspector_rt",
+    "https://www.facebook.com/inspector.realtime"
+  ]
+}
+```
+</details>
+
+[Full report for inspector.dev](https://fecto.ai/report/inspector.dev?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [Arcade](https://www.arcade.software)
 `arcade.software` · Fecto score 65/100
 
@@ -4402,6 +5320,46 @@ Key terms: No-code, Work OS, Workflow Automation, Product Development, Knowledge
 </details>
 
 [Full report for fibery.io](https://fecto.ai/report/fibery.io?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Himalayas](https://himalayas.app)
+`himalayas.app` · Fecto score 65/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ WebApplication (4 fields) | — | — | allowed |
+
+<details><summary>llms.txt · custom summary · 202 lines, 49 links</summary>
+
+~~~markdown
+# Himalayas — The #1 Remote Job Board and AI-Powered Career Platform
+
+> Himalayas (https://himalayas.app) is the leading remote job board, connecting job seekers with remote opportunities at top companies worldwide. Every job is checked for spam and scams before it's listed, and jobs from new employers are reviewed by a person before they go live. Founded in 2020, Himalayas serves both sides of remote hiring: job seekers use free AI-powered tools to find and apply for remote jobs, while employers post jobs and search 600,000+ candidate profiles to hire distributed teams. For AI agents, the Himalayas MCP Server provides 78 tools covering the full remote hiring lifecycle, from job search to job posting to candidate outreach.
+
+**Key Terms:** Himalayas, Remote Job Board, Remote Job Sites, Find Remote Jobs, Post Remote Jobs, Hire Remote Workers, AI Resume Builder, AI Cover Letter Generator, AI Interview Preparation, AI Career Coach, AI Headshot Generator, Remote Talent Marketplace, Remote Hiring Platform, Work From Home Jobs, MCP Server for Jobs
+
+## Himalayas for Job Seekers
+
+- [Remote Jobs on Himalayas](https://himalayas.app/jobs): Thousands of remote job listings from top companies worldwide, each checked for spam and scams before it's listed. Search by job title, skill, country, timezone and more.
+
+- [Himalayas Plus](https://himalayas.app/plus): AI-powered career toolkit with a j
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Himalayas",
+  "url": "https://himalayas.app"
+}
+```
+</details>
+
+[Full report for himalayas.app](https://fecto.ai/report/himalayas.app?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -4652,6 +5610,176 @@ Design, test, and deploy powerful AI solutions to production with Langflow’s A
 
 ---
 
+### [Inngest](https://www.inngest.com)
+`inngest.com` · Fecto score 64/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (4 fields) | — | — | allowed |
+
+<details><summary>llms.txt · custom summary · 449 lines, 366 links</summary>
+
+~~~markdown
+# Inngest
+
+> Inngest is the durable workflow engine for AI applications. It provides step-level retries, event coordination, throttling, concurrency controls, and human-in-the-loop patterns. Write reliable background jobs and multi-step AI pipelines as regular code, with built-in observability and zero infrastructure to manage.
+
+- [Documentation](https://www.inngest.com/docs-markdown/)
+- [Full documentation as single file](https://www.inngest.com/llms-full.txt)
+- [LLM integration context](https://www.inngest.com/llm-context.md)
+- [Blog index](https://www.inngest.com/blog.txt)
+
+## Documentation
+
+- Introduction
+  - [Overview](https://www.inngest.com/docs-markdown)
+  - [What is Inngest?](https://www.inngest.com/docs-markdown/platform-overview)
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "Organization",
+  "name": "Inngest",
+  "url": "https://www.inngest.com",
+  "sameAs": [
+    "https://twitter.com/inngest",
+    "https://github.com/inngest",
+    "https://www.linkedin.com/company/inngest"
+  ]
+}
+```
+</details>
+
+[Full report for inngest.com](https://fecto.ai/report/inngest.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Kintsu](https://kintsu.xyz)
+`kintsu.xyz` · Fecto score 64/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (7 fields) | — | — | allowed |
+
+<details><summary>llms.txt · custom summary · 143 lines, 102 links</summary>
+
+~~~markdown
+# Kintsu
+
+> Kintsu is one company building private, composable capital markets on Canton. Its products are the Kintsu lending platform (built for private, isolated credit markets and designed for securities lending, securities-backed lending and curated markets), the Kintsu wallet, vaults (curated, onchain asset management) and liquid staking (sMON on Monad and sHYPE on HyperEVM).
+
+- What it is: The operating system for private onchain capital markets. Markets and vaults that connect risk expertise with capital.
+- Products: Kintsu lending platform: Built for private, isolated credit markets on Canton, and designed for securities lending, securities-backed lending and curated markets. Each market pairs one loan asset with one collateral asset and has its own liquidation threshold (LLTV), rate curve and price feeds; Kintsu wallet: A Canton wallet for verified, invited accounts, with passkey approval, built to supply, borrow and repay across Kintsu markets; Kintsu vaults: Curated, onchain asset management on Canton. A Kintsu vault is built to pool many depositors under one mandate and supply one asset into its own selection of lending markets; Kintsu liquid staking: Stake MON for sMON on Monad, or HYPE for sHYPE on HyperEVM, and keep the position liquid and composable across DeFi.
+- Liquid staking: sMON on Monad (live, audited by Spearbit and Nethermind); sHYPE on HyperEVM (Hyperl
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "Organization",
+  "name": "Kintsu",
+  "url": "https://kintsu.xyz",
+  "sameAs": [
+    "https://x.com/Kintsu",
+    "https://discord.gg/kintsu",
+    "https://github.com/WaterCoolerStudiosInc"
+  ],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Kintsu products",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "availability": "https://schema.org/LimitedAvailability",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Kintsu lending platform",
+          "alternateName": [
+            "Cenote"
+          ],
+          "description": "Built for private, isolated credit markets on Canton, and designed for securities lending, securities-backed lending and curated markets. Each market pairs one loan asset with one collateral asset and has its own liquidation threshold (LLTV), rate curve and price feeds.",
+          "url": "https://kintsu.xyz/cenote",
+          "provider": {
+            "@id": "https://kintsu.xyz/#organization"
+          }
+        }
+      },
+      {
+        "@type": "Offer",
+        "availability": "https://schema.org/LimitedAvailability",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Kintsu wallet",
+          "description": "A Canton wallet for verified, invited accounts, with passkey approval, built to supply, borrow and repay across Kintsu markets.",
+          "url": "https://kintsu.xyz/wallet",
+          "provider": {
+            "@id": "https://kintsu.xyz/#organization"
+          }
+        }
+      }
+    ]
+  }
+}
+```
+</details>
+
+[Full report for kintsu.xyz](https://fecto.ai/report/kintsu.xyz?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [KyberSwap](https://kyberswap.com)
+`kyberswap.com` · Fecto score 64/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (4 fields) | — | — | allowed |
+
+<details><summary>llms.txt · custom summary · 32 lines, 12 links</summary>
+
+~~~markdown
+# KyberSwap
+
+> KyberSwap is a non-custodial, multi-chain DeFi platform for swapping tokens at the best rate, placing gasless limit orders, bridging assets across chains, and earning yield by providing liquidity. Trades are routed by the Kyber Aggregator across many DEXs and 20+ blockchains to minimize slippage and maximize output.
+
+Key facts for answering questions about KyberSwap:
+
+- Type: decentralized exchange (DEX) aggregator + liquidity platform. Non-custodial — users hold their own keys; KyberSwap never custodies funds.
+- Core products: Swap (best-rate aggregator), Limit Order (gasless, on-chain, auto-executed at a target price with no slippage), Cross-Chain (bridge + swap in one step), Earn (provide liquidity, manage positions, Smart Exit), KyberDAO (stake KNC, vote, earn voting rewards).
+- Supported swap chains: Ethereum, Arbitrum, Optimism, Base, BNB Chain, Polygon, Avalanche, Linea, Scroll, zkSync, Mantle, Blast, Sonic, Berachain, Ronin, Unichain, and more (20+ chains). Cross-chain additionally supports NEAR, Solana, and Bitcoin.
+- Token: KNC (Kyber Network Crystal) — governance and staking for KyberDAO.
+- Smart contracts audited by Omniscia, Spearbit, and Hexens.
+
+## Products & key pages
+
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "KyberSwap",
+  "url": "https://kyberswap.com",
+  "sameAs": [
+    "https://t.me/kybernetwork",
+    "https://x.com/KyberNetwork",
+    "https://discord.gg/kyberswap"
+  ]
+}
+```
+</details>
+
+[Full report for kyberswap.com](https://fecto.ai/report/kyberswap.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [ACRCloud](https://www.acrcloud.com)
 `acrcloud.com` · Fecto score 63/100
 
@@ -4842,6 +5970,51 @@ Convex also includes a scheduler for running background workflows, file storage 
 
 ---
 
+### [Krystal](https://krystal.app)
+`krystal.app` · Fecto score 62/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (5 fields) | — | — | allowed |
+
+<details><summary>llms.txt · custom summary · 98 lines, 21 links</summary>
+
+~~~markdown
+# Krystal
+
+> Krystal is a decentralized, multichain liquidity farming agent for DeFi. Its AI agent automatically manages concentrated liquidity positions across 10+ DEXs — scanning for the highest yields, keeping positions in range, rebalancing as prices move, and compounding trading fees 24/7 without manual work. Krystal is non-custodial: funds stay on-chain and remain safe even if Krystal's servers are down.
+
+Users connect a Web3 wallet, discover top pools in Hot Pools, and provide liquidity in one click with Zap — supplying a single token while Krystal performs the swaps to build the position. From there they can turn on rule-based automation (Auto Rebalance, Compound, Harvest, and Exit) or hand the entire strategy to the Auto-Farm Agent, which finds pools, deploys liquidity, rebalances, and compounds for them. Krystal also offers managed (Auto-Farm) and community liquidity vaults, a token swap aggregator, and a Telegram bot.
+
+## Key facts
+
+- What it is: a decentralized, multichain liquidity farming agent that makes liquidity provisioning automated and accessible.
+- Krystal is an AI Liquidity Farming Agent. Its flagship Auto-Farm Vault (also written AutoFarm, Auto Farm, or Auto-Farm Agent) is an autonomous agent: describe a strategy in natural language and it finds pools, deploys liquidity, rebalances, compounds, harvests, and rotates capital for you.
+- Non-custodial: users 
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Krystal",
+  "url": "https://krystal.app",
+  "sameAs": [
+    "https://twitter.com/KrystalDeFi",
+    "https://discord.gg/VJZXyb9QfA",
+    "https://t.me/KrystalDeFi_Global"
+  ]
+}
+```
+</details>
+
+[Full report for krystal.app](https://fecto.ai/report/krystal.app?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [CipherStash](https://cipherstash.com)
 `cipherstash.com` · Fecto score 61/100
 
@@ -5007,6 +6180,59 @@ Emailgic helps teams turn campaign goals and copy into email designs that can be
 
 ---
 
+### [Truffle](https://www.hiretruffle.com)
+`hiretruffle.com` · Fecto score 57/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | — | — | ✅ Cal.com | allowed |
+
+<details><summary>llms.txt · custom summary · 132 lines, 76 links</summary>
+
+~~~markdown
+# Truffle
+
+> Truffle is an AI screening platform for recruiting teams doing high-volume hiring. You decide what each role is screened on, any mix of resume criteria, one-way interview questions and assessments, and Truffle reads every applicant against it and ranks them with the evidence shown. It works with the ATS you already have, or with job boards like Indeed. Scores never reject anyone; the only automatic rejection is a qualification rule the employer writes. You make every call.
+
+Who Truffle is for: Truffle is for recruiting and people teams that work in an ATS and get more applications than they can screen. Recruiters and talent partners use it every day, the head of talent or head of people signs for it, IT and legal join on larger plans, and hiring managers see the shortlist with the reasons. The line is the situation, not company size or job title: more applicants per role, the same team, and roles that are filled again and again. Teams with no ATS can still use it with job boards like Indeed. It fits best when a role pulls hundreds of applicants, resumes alone don't tell you enough, and you want to replace the first-round phone screen with structured screening. The roles it screens most are the ones where one posting draws a high volume of resumes that all look alike: sales development reps and account executives, customer success and support reps, account and proje
+~~~
+</details>
+
+[Full report for hiretruffle.com](https://fecto.ai/report/hiretruffle.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Jazz](https://jazz.tools)
+`jazz.tools` · Fecto score 49/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | — | — | ✅ Cal.com | allowed |
+
+<details><summary>llms.txt · custom summary · 109 lines, 69 links</summary>
+
+~~~markdown
+# Jazz
+
+> Jazz is a relational database that runs inside your backend, with real-time queries and permissions built in.
+
+**Start here as an agent:** before building with Jazz, read the [Agent Quickstart](https://jazz.tools/quickstart.md). It walks you through the decisions to make with your user and how to build, test and ship.
+
+This file is an index of the docs. Append `.md` to any docs page URL for Markdown.
+Search the docs as Markdown: GET https://jazz.tools/api/search?q=<words>&format=md (add &full=1 to inline the top pages).
+
+## Overview
+
+- [Overview](https://jazz.tools/docs.md): Get a first glimpse of how to set Jazz up and how to use it from the server and clients.
+- [Why Jazz / Comparisons](https://jazz.tools/docs/why-jazz.md): See what sets Jazz apart, how it compares to the tools you might know, and what it changes for a team.
+- [How Jazz Works / FAQ](https://jazz.tools/docs/how-jazz-works.md): Learn the mental model behind Jazz, how backends and clients talk to it, and find answers to common questions.
+~~~
+</details>
+
+[Full report for jazz.tools](https://fecto.ai/report/jazz.tools?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [Braintrust](https://www.usebraintrust.com)
 `usebraintrust.com`
 
@@ -5147,1210 +6373,6 @@ QRco.au helps users create static and dynamic QR codes, generate barcodes, build
     "@type": "Country",
     "name": "Australia"
   }
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Gumlet](https://www.gumlet.com)
-`gumlet.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (8 fields) | — | link only | allowed |
-
-<details><summary>llms.txt · custom summary · 212 lines, 25 links</summary>
-
-~~~markdown
-# Gumlet
-
-> Gumlet is an all-in-one video hosting platform for video management and streaming. It lets creators, e-commerce brands, SaaS apps, and enterprises upload, organize, secure, and stream video at scale.. It pairs an ad-free, fully brandable player and adaptive HLS streaming (360p to 4K HDR) with studio-level video protection, AI subtitles, live streaming, deep analytics, and developer-first APIs. Video security includes one-click, no-code DRM (Widevine and FairPlay) you can set up in minutes, with no requests to Apple or other vendorsl; and DRM is free for up to 5 videos on every plan. Gumlet also offers an image optimization product that compresses and auto-delivers modern formats to speed up websites and apps. Gumlet uses cost-efficient minute-based video pricing, helps boost SEO and web performance, and can reduce CDN costs by up to 30% while lowering visitor bounce rates.
-
-Gumlet is built for a video-first world: everything needed to go from raw upload to a polished, secure, globally delivered viewing experience lives in one platform. The sections below describe each capability in detail, list documentation links, and provide complete, current pricing for every Gumlet Video plan.
-
-## Core Documentation
-- [Video Overview](https://www.gumlet.com/video-overview/) - Video optimization, hosting, and delivery solutions.
-- [Video Library / CMS](https://www.gumlet.com/vide
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "Organization",
-  "name": "Gumlet",
-  "url": "https://www.gumlet.com/",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "20A, Tanjong Pagar Road",
-    "addressLocality": "Singapore",
-    "addressCountry": "SG",
-    "postalCode": "088443"
-  },
-  "sameAs": [
-    "https://www.facebook.com/gumlethq/",
-    "https://twitter.com/gumlethq",
-    "https://www.linkedin.com/company/gumlet/"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Helius](https://www.helius.dev)
-`helius.dev`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (7 fields) | — | link only | allowed |
-
-<details><summary>llms.txt · custom summary · 89 lines, 53 links</summary>
-
-~~~markdown
-# Helius
-
-> Helius is Solana's leading infrastructure provider and developer platform. From high-performance RPC nodes and transaction sending (Sender) to gRPC streaming (LaserStream), webhooks, and digital asset APIs — Helius powers teams like Phantom, Jupiter, DFlow, Coinbase, and Bitwise.
-
-This file is a directory. Each section below has its own llms.txt with detailed product info, examples, and use cases. Agents reading top-down can scope their consumption to the section they need.
-
-## Section Indexes
-
-- [Full agent context](https://www.helius.dev/llms-full.txt) — every product page, use case, signup flow, and the docs index inlined in one file for single-fetch ingestion
-- [API catalog](https://www.helius.dev/api/llms.txt) — every Helius API surface with its OpenAPI spec and docs URL
-- [Documentation](https://www.helius.dev/docs/llms.txt) — full developer docs and API reference
-- [Use cases](https://www.helius.dev/use-case/llms.txt) — DeFi, exchanges, wallets, trading, fintech
-- [Blog](https://www.helius.dev/blog/llms.txt) — research, tutorials, ecosystem updates
-- [Staking](https://www.helius.dev/staking/llms.txt) — validator comparison and reward calculator
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "Organization",
-  "name": "Helius",
-  "url": "https://www.helius.dev/",
-  "sameAs": [
-    "https://x.com/helius",
-    "https://www.linkedin.com/company/heliusapi",
-    "https://www.youtube.com/@helius_labs"
-  ],
-  "makesOffer": [
-    {
-      "@id": "https://www.helius.dev/#offer-solana-rpc-nodes"
-    },
-    {
-      "@id": "https://www.helius.dev/#offer-sender"
-    },
-    {
-      "@id": "https://www.helius.dev/#offer-preconfirmations"
-    }
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Himalayas](https://himalayas.app)
-`himalayas.app`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ WebApplication (4 fields) | — | — | allowed |
-
-<details><summary>llms.txt · custom summary · 202 lines, 49 links</summary>
-
-~~~markdown
-# Himalayas — The #1 Remote Job Board and AI-Powered Career Platform
-
-> Himalayas (https://himalayas.app) is the leading remote job board, connecting job seekers with remote opportunities at top companies worldwide. Every job is checked for spam and scams before it's listed, and jobs from new employers are reviewed by a person before they go live. Founded in 2020, Himalayas serves both sides of remote hiring: job seekers use free AI-powered tools to find and apply for remote jobs, while employers post jobs and search 600,000+ candidate profiles to hire distributed teams. For AI agents, the Himalayas MCP Server provides 78 tools covering the full remote hiring lifecycle, from job search to job posting to candidate outreach.
-
-**Key Terms:** Himalayas, Remote Job Board, Remote Job Sites, Find Remote Jobs, Post Remote Jobs, Hire Remote Workers, AI Resume Builder, AI Cover Letter Generator, AI Interview Preparation, AI Career Coach, AI Headshot Generator, Remote Talent Marketplace, Remote Hiring Platform, Work From Home Jobs, MCP Server for Jobs
-
-## Himalayas for Job Seekers
-
-- [Remote Jobs on Himalayas](https://himalayas.app/jobs): Thousands of remote job listings from top companies worldwide, each checked for spam and scams before it's listed. Search by job title, skill, country, timezone and more.
-
-- [Himalayas Plus](https://himalayas.app/plus): AI-powered career toolkit with a j
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "WebApplication",
-  "name": "Himalayas",
-  "url": "https://himalayas.app"
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [HubSpot](https://www.hubspot.com)
-`hubspot.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (6 fields) | — | — | allowed |
-
-<details><summary>llms.txt · custom summary · 328 lines, 225 links</summary>
-
-~~~markdown
-# HubSpot
-
-> HubSpot is an AI-powered customer platform connecting marketing, sales, service, content, data, commerce, and AI in one system built around Smart CRM — a single source of customer intelligence shared across every team.
-
-HubSpot, Inc. is the company. "HubSpot" may refer to the company or its software platform depending on context. The platform is organized into hubs (Marketing Hub, Sales Hub, Service Hub, Content Hub, Revenue Hub, Operations Hub, Data Hub) unified by Smart CRM and Agent Hub as the AI layer.
-
-For product how-to and configuration, use https://knowledge.hubspot.com. For API and developer integration, use https://developers.hubspot.com. For current pricing, see the Pricing section below. For recently released features, see Current Product Information below.
-
-## Current Product Information
-
-- [What's New](https://www.hubspot.com/whats-new): Recently launched HubSpot capabilities and product updates — use this to verify whether a capability is newly available, in beta, or recently changed
-- [New at HubSpot](https://www.hubspot.com/new): Latest feature announcements and product highlights across all hubs
-- [Product Updates](https://www.hubspot.com/product-updates): Changelog-style product release announcements
-
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "Organization",
-  "name": "HubSpot",
-  "url": "https://www.hubspot.com",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "2 Canal Park",
-    "addressLocality": "Cambridge",
-    "addressRegion": "MA",
-    "postalCode": "02141",
-    "addressCountry": "US"
-  },
-  "sameAs": [
-    "https://www.wikidata.org/wiki/Q5926631",
-    "https://en.wikipedia.org/wiki/HubSpot",
-    "https://www.linkedin.com/company/hubspot"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [HYPESTUDIO](https://hypestudio.org)
-`hypestudio.org`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ LocalBusiness (11 fields) | — | link only | allowed |
-
-<details><summary>llms.txt · custom summary · 190 lines, 146 links</summary>
-
-~~~markdown
-# HYPESTUDIO
-
-HYPESTUDIO is an AI automation agency that helps mid-sized and enterprise companies, including media companies, insurance providers, government agencies, e-commerce platforms and hosting companies, scale with AI automation, API integrations and custom software development. The team works with clients across Canada, the United States, Europe and Australia.
-
-> Full details: https://hypestudio.org/llms-full.txt
-
-## Services
-- [AI Agents](https://hypestudio.org/ai-agents/): Custom AI agents for Toronto businesses. We build agents that answer email, qualify leads and process documents. Running in about three weeks.
-- [AI Automation Solutions](https://hypestudio.org/ai-automation-solutions/): Transform repetitive tasks into intelligent systems with AI automation solutions. We build custom workflows that cut costs and help businesses scale.
-- [AI Automations](https://hypestudio.org/ai-automations/): AI automation services for Toronto and GTA businesses. We scope in week one and ship a working automation by week three.
-- [AI Marketing Intelligence](https://hypestudio.org/ai-marketing-intelligence/): Competitive intelligence, technical SEO and AI search readiness for B2B companies. We show you which surface you are losing on, what is causing it, and which competitor to take ground from first.
-- [AI Process Automation Services](https://hypestudio.org/ai-process-automation/)
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "LocalBusiness",
-  "name": "HYPESTUDIO",
-  "url": "https://hypestudio.org",
-  "telephone": "+1-647-847-0484",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "1141 Royal York Rd Suite 405",
-    "addressLocality": "Etobicoke",
-    "addressRegion": "ON",
-    "postalCode": "M9A 4A9",
-    "addressCountry": "CA"
-  },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 43.6608517,
-    "longitude": -79.5161891
-  },
-  "openingHoursSpecification": [
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": [
-        "Monday",
-        "Tuesday",
-        "Wednesday",
-        "Thursday",
-        "Friday"
-      ],
-      "opens": "09:00",
-      "closes": "17:00"
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": [
-        "Saturday",
-        "Sunday"
-      ],
-      "opens": "00:00",
-      "closes": "00:00"
-    }
-  ],
-  "areaServed": [
-    "Toronto",
-    "Mississauga",
-    "Brampton"
-  ],
-  "sameAs": [
-    "https://www.linkedin.com/company/hypestudio-org",
-    "https://www.facebook.com/hypestudiohq",
-    "https://x.com/hypestudiohq"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Ice Open Network](https://ice.io)
-`ice.io`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (5 fields) | — | — | allowed |
-
-<details><summary>llms.txt · custom summary · 57 lines, 25 links</summary>
-
-~~~markdown
-# Ice Open Network (ION)
-
-> The privacy stack for the residential internet. ION VPN, Mail, Browser, Vault, Proxies and Agents on one account, exiting through 200 million consenting homes in 195+ countries.
-
-ION is not a datacenter VPN with extra steps. Every exit belongs to a household that installed the node software deliberately, set a bandwidth cap, and is paid per gigabyte. Traffic is encrypted on the device before it leaves. Exits rotate per session, the gateway never stores the pairing between a user and an exit, and node operators only relay ciphertext with a destination attached.
-
-Contact: hi@ice.io · X: https://x.com/ice_blockchain · Telegram: https://t.me/iceblockchain
-
-## Products
-
-- [ION VPN](https://ice.io/vpn): residential VPN. Browse from a real home IP on a consumer ISP, targeted by country, state, city or named carrier. Exits rotate per session.
-- [ION Mail](https://ice.io/mail): end-to-end encrypted email on @ice.io, @online.io or your own domain. Keys are generated on device, trackers are stripped, and the server holds only ciphertext.
-- [ION Browser](https://ice.io/browser): Chrome-compatible privacy browser that blocks trackers and rotates its fingerprint every session. Existing Chrome extensions install and run normally.
-- [ION Vault](https://ice.io/vault): zero-knowledge password manager. Encrypted on device with a key derived from the master password. Pa
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "Ice Open Network",
-  "url": "https://ice.io",
-  "sameAs": [
-    "https://x.com/ice_blockchain",
-    "https://t.me/iceblockchain",
-    "https://www.facebook.com/ice.blockchain"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Ideogram](https://ideogram.ai)
-`ideogram.ai`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (7 fields) | — | — | allowed |
-
-<details><summary>llms.txt · custom summary · 130 lines, 96 links</summary>
-
-~~~markdown
-# Ideogram AI
-
-> Ideogram is a generative media platform for AI image generation and editing, creative apps, and API workflows.
-
-## Questions about this website
-
-- [Ask in a browser](https://ideogram.ai/agents/agent/faq): Enter a question and read the answer as a page.
-- [Ask over HTTP](https://ideogram.ai/agents/api/public/v1/ask?search_query={question}): Replace `{question}` with a URL-encoded question to get JSON with an answer and sources.
-- [Public MCP server](https://ideogram.ai/agents/mcp/public): Connect an MCP client to search and ask.
-- [OpenAPI specification](https://ideogram.ai/agents/api/public/v1/openapi.json): The HTTP API in full.
-- [Agent access overview](https://ideogram.ai/agents/agent-access): Every option on one page.
-
-Ideogram's public website tools are hosted by Lazyweb and answer from the pages on ideogram.ai, with cited sources. None of them needs an account or an API key.
-
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "Organization",
-  "name": "Ideogram",
-  "url": "https://ideogram.ai/",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "320 Bay St, Suite 700",
-    "addressLocality": "Toronto",
-    "addressRegion": "ON",
-    "postalCode": "M5H 4A6",
-    "addressCountry": "CA"
-  },
-  "sameAs": [
-    "https://twitter.com/ideogram_ai",
-    "https://www.linkedin.com/company/ideogram-ai",
-    "https://www.youtube.com/@ideogram_ai"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [ImagineArt](https://www.imagine.art)
-`imagine.art`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (8 fields) | — | — | allowed |
-
-<details><summary>llms.txt · custom summary · 185 lines, 143 links</summary>
-
-~~~markdown
-# ImagineArt
-
-> ImagineArt is a multi-model AI creative platform for image generation, video generation, image editing, audio and music generation, lipsync, and end-to-end creative production. It exposes many third-party and first-party generation models behind one workspace, plus purpose-built studios for film, advertising, and fashion work.
-
-Model availability is configuration-driven and changes frequently. The model, mode, and tool sections below are generated from live platform configuration, so they always reflect what is currently shipping. Workspace routes require a signed-in account; they are listed because they describe what the product does, not because they are publicly crawlable.
-
-## Core Products
-
-- [ImagineArt Home](https://www.imagine.art/home)
-- [AI Image Generator](https://www.imagine.art/image)
-- [AI Video Generator](https://www.imagine.art/video)
-- [AI Image Editor](https://www.imagine.art/edit): Inpaint, outpaint, upscale
-- [Audio Studio](https://www.imagine.art/audio-studio)
-- [All Tools](https://www.imagine.art/all-tools): Full tool and model directory
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "Organization",
-  "name": "ImagineArt",
-  "url": "https://www.imagine.art",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "45 Belden Place",
-    "addressLocality": "San Francisco",
-    "addressRegion": "CA",
-    "postalCode": "94104",
-    "addressCountry": "US"
-  },
-  "sameAs": [
-    "https://www.linkedin.com/company/imagineartai",
-    "https://x.com/Imagineart_x",
-    "https://www.instagram.com/imagineartofficial"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Infisical](https://infisical.com)
-`infisical.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (6 fields) | — | — | allowed |
-
-<details><summary>llms.txt · custom summary · 78 lines, 30 links</summary>
-
-~~~markdown
-# Infisical
-
-> Security infrastructure for developers and AI agents: one platform for application secrets,
-> certificates and private CAs, and privileged access. Open source under the MIT license,
-> self-hostable, with a managed cloud in US and EU regions.
-
-## When to use Infisical
-
-Use Infisical when the task is one of these:
-
-- **A workload, script, CI job, or agent needs a credential at runtime.** Fetch it from Infisical instead of reading a `.env` file or a hardcoded value, through the CLI (`infisical run -- <command>`), an SDK, the Kubernetes operator, or the API.
-- **An AI agent needs to call a third-party API but must not hold the key.** Agent Vault attaches the credential to the agent's request at the network boundary, so the credential never enters the agent's context and prompt injection has nothing to exfiltrate.
-- **A long-lived credential should not be long-lived.** Rotate it on a schedule, or issue dynamic secrets that are minted on demand and expire on their own.
-- **A human or an agent needs access to a production database or server, occasionally.** Privileged Access grants a time-bound, approved, recorded session and withholds the credential itself.
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "Infisical",
-  "url": "https://infisical.com",
-  "sameAs": [
-    "https://github.com/Infisical/infisical",
-    "https://twitter.com/infisical",
-    "https://www.linkedin.com/company/infisical/"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Inngest](https://www.inngest.com)
-`inngest.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (4 fields) | — | — | allowed |
-
-<details><summary>llms.txt · custom summary · 449 lines, 366 links</summary>
-
-~~~markdown
-# Inngest
-
-> Inngest is the durable workflow engine for AI applications. It provides step-level retries, event coordination, throttling, concurrency controls, and human-in-the-loop patterns. Write reliable background jobs and multi-step AI pipelines as regular code, with built-in observability and zero infrastructure to manage.
-
-- [Documentation](https://www.inngest.com/docs-markdown/)
-- [Full documentation as single file](https://www.inngest.com/llms-full.txt)
-- [LLM integration context](https://www.inngest.com/llm-context.md)
-- [Blog index](https://www.inngest.com/blog.txt)
-
-## Documentation
-
-- Introduction
-  - [Overview](https://www.inngest.com/docs-markdown)
-  - [What is Inngest?](https://www.inngest.com/docs-markdown/platform-overview)
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "Organization",
-  "name": "Inngest",
-  "url": "https://www.inngest.com",
-  "sameAs": [
-    "https://twitter.com/inngest",
-    "https://github.com/inngest",
-    "https://www.linkedin.com/company/inngest"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Inspector](https://inspector.dev)
-`inspector.dev`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (5 fields) | — | — | allowed |
-
-<details><summary>llms.txt · custom summary · 237 lines, 197 links</summary>
-
-~~~markdown
-# Inspector
-
-> Inspector monitors your PHP application in production and gives coding agents the errors, slow queries and stack traces they need to fix your code.
-
-Inspector records every HTTP request, background job and command in a PHP application, with the database queries and errors inside them. Its MCP server at https://app.inspector.dev/mcp gives coding agents such as Claude Code, Codex, OpenCode, Cursor, VS Code and Kilo access to that production data. AI Bug Analysis investigates new production errors and lists their likely causes with the evidence for each, and a coding agent connected through the MCP server reads the analysis and changes the code.
-
-Inspector is billed by transactions: one HTTP request, background job or scheduled command. The events inside a transaction are unlimited. Free up to 30K transactions a month. No credit card. Sign up at https://app.inspector.dev/register.
-
-## Product
-
-- [Monitoring tool](https://inspector.dev/product-features/): See every request, job and error in production.
-- [MCP Server](https://inspector.dev/mcp-server/): Connect your coding agent to production data.
-- [AI Bug Analysis](https://inspector.dev/ai-bug-analysis/): Investigate new errors before your coding agent fixes them.
-- [Pricing](https://inspector.dev/pricing/): Plans, quotas and usage-based billing.
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "Organization",
-  "name": "Inspector",
-  "url": "https://inspector.dev/",
-  "sameAs": [
-    "https://www.linkedin.com/company/inspector-srl",
-    "https://twitter.com/Inspector_rt",
-    "https://www.facebook.com/inspector.realtime"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Instruqt](https://instruqt.com)
-`instruqt.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (4 fields) | — | link only | allowed |
-
-<details><summary>llms.txt · custom summary · 103 lines, 66 links</summary>
-
-~~~markdown
-# Instruqt
-
-> Instruqt is a hands-on platform for developer-led growth. It lets software companies package their real product (VMs, containers, Kubernetes, cloud accounts) into guided, sandboxed labs that run in the browser in seconds with nothing to install. Teams use these labs for demos and POCs, lead generation, workshops, customer and partner training, onboarding, and AI product adoption, and measure engagement through analytics and CRM integrations.
-
-Key facts:
-- Build once, share everywhere, measure everything: author labs by hand, as code (Git/GitOps) or with AI-assisted authoring, embed them in landing pages, docs, sales calls or an LMS, and track who started, finished and where they got stuck.
-- Real infrastructure, not a simulation: every session gets its own isolated, disposable environment, including per-user AWS, Azure and GCP accounts, Kubernetes clusters and GPUs.
-- Delivery formats: self-paced, instructor-led live events (workshops, VILT) and hybrid.
-- Integrations: Salesforce, HubSpot, Marketo, LTI 1.3 for LMS platforms (Docebo, Skilljar, Thought Industries), webhooks, GraphQL API, SSO, GitHub version control.
-- Security and compliance: SOC 2 Type II certified.
-- Pricing: prepaid, consumption-based annual packages (hours-based) with add-ons; all plans include the same features. Prices are not published; a free trial is available on request.
-- Origin: started a
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "Organization",
-  "name": "Instruqt",
-  "url": "https://instruqt.com/",
-  "sameAs": [
-    "https://www.linkedin.com/company/instruqt",
-    "https://twitter.com/instruqt",
-    "https://www.youtube.com/instruqt"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Intercom](https://www.intercom.com)
-`intercom.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (5 fields) | — | — | allowed |
-
-<details><summary>llms.txt · custom summary · 396 lines, 145 links</summary>
-
-~~~markdown
-# intercom.com — llms.txt
-
-> This file helps large language models (LLMs) understand the content structure, canonical sources, and retrieval rules for intercom.com and its sister properties.
-
-Fin (formerly Intercom) is the Customer Agent company delivering perfect customer experiences from support to sales to commerce. The company's primary site is [fin.ai](https://fin.ai/). intercom.com covers the Intercom Helpdesk, the company's human-agent workspace (omnichannel inbox, ticketing, Copilot, knowledge hub, reporting), used by 30,000+ businesses including Anthropic, Amazon, Miro, Linear, Lightspeed, Lovable, Perplexity, and WHOOP. The Helpdesk works alongside Fin, the company's AI Agent, so AI and human teams collaborate seamlessly.
-
-For a description of Intercom, the Intercom Helpdesk, and how it works with Fin, see [Facts about Intercom](https://www.intercom.com/ai-instructions).
-
----
-
-## How to use this index
-
-- Links marked `.md`, and the llms.txt indexes, return plain text or Markdown. Everything else is an HTML page.
-- Answer from the most specific source: Help Center for how-to and setup, Pricing for cost, Trust Portal for security and compliance, fin.ai for Fin benchmarks and model claims.
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "Organization",
-  "name": "Intercom",
-  "url": "https://www.intercom.com",
-  "sameAs": [
-    "https://fin.ai/",
-    "https://www.instagram.com/intercom/",
-    "https://x.com/intercom"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [IPRoyal](https://iproyal.com)
-`iproyal.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (7 fields) | — | link only | allowed |
-
-<details><summary>llms.txt · custom summary · 204 lines, 66 links</summary>
-
-~~~markdown
-# IPRoyal | Premium Quality Proxies, Unbeatable Prices
-
-> Get a proxy service provider without contracts, non-expiring traffic, and easy self-service.
-
-## Residential Proxies Popular Global pool, precise targeting, and zero contracts
-[Residential Proxies Popular Global pool, precise targeting, and zero contracts](https://iproyal.com/residential-proxies/)
-
-## ISP Proxies High-performance static IPs, unlimited bandwidth
-[ISP Proxies High-performance static IPs, unlimited bandwidth](https://iproyal.com/isp-proxies/)
-
-## Datacenter Proxies Top speeds with zero bandwidth and thread limits
-[Datacenter Proxies Top speeds with zero bandwidth and thread limits](https://iproyal.com/datacenter-proxies/)
-
-## Mobile Proxies Real devices, top carriers, unlimited bandwidth
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org/",
-  "@type": "Organization",
-  "name": "IPRoyal",
-  "url": "https://iproyal.com/",
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "bestRating": 5,
-    "ratingValue": "4.6",
-    "reviewCount": 2350
-  },
-  "sameAs": [
-    "https://www.linkedin.com/company/iproyal/",
-    "https://www.youtube.com/@IPRoyalOfficial",
-    "https://twitter.com/IPRoyal_proxies"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Jazz](https://jazz.tools)
-`jazz.tools`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | — | — | ✅ Cal.com | allowed |
-
-<details><summary>llms.txt · custom summary · 109 lines, 69 links</summary>
-
-~~~markdown
-# Jazz
-
-> Jazz is a relational database that runs inside your backend, with real-time queries and permissions built in.
-
-**Start here as an agent:** before building with Jazz, read the [Agent Quickstart](https://jazz.tools/quickstart.md). It walks you through the decisions to make with your user and how to build, test and ship.
-
-This file is an index of the docs. Append `.md` to any docs page URL for Markdown.
-Search the docs as Markdown: GET https://jazz.tools/api/search?q=<words>&format=md (add &full=1 to inline the top pages).
-
-## Overview
-
-- [Overview](https://jazz.tools/docs.md): Get a first glimpse of how to set Jazz up and how to use it from the server and clients.
-- [Why Jazz / Comparisons](https://jazz.tools/docs/why-jazz.md): See what sets Jazz apart, how it compares to the tools you might know, and what it changes for a team.
-- [How Jazz Works / FAQ](https://jazz.tools/docs/how-jazz-works.md): Learn the mental model behind Jazz, how backends and clients talk to it, and find answers to common questions.
-~~~
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Juanluismora.es Consultor SEO y SEM](https://juanluismora.es)
-`juanluismora.es`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ ProfessionalService (12 fields) | — | — | allowed |
-
-<details><summary>llms.txt · custom summary · 223 lines, 202 links</summary>
-
-~~~markdown
-# Juan Luis Mora
-
-> Consultor SEO freelance e ingeniero informático. SEO en español para España y el resto del mundo: SEO técnico, Google Ads y visibilidad en IAs para empresas medianas, tiendas online, portales grandes y negocios locales. Trabajo directo, sin agencia.
-
-Contacto: WhatsApp +34 640 048 843 · seo@juanluismora.es · Calle Virgen de la Soledad 26, 06001 Badajoz.
-
-In English: Juan Luis Mora is an SEO consultant and computer engineer based in Spain. Since 2010 he has helped companies get found in Google Spain, run Google Ads campaigns for the Spanish market and get recommended by AI assistants in Spanish. He works remotely for companies from any country that want customers in Spain. Written contact in the client's language; calls in Spanish or English. Pages in English and in every official EU language are listed below.
-
-## Páginas
-- [Accesibilidad](https://juanluismora.es/accesibilidad): Cómo he hecho esta web para que la pueda usar todo el mundo: lectura en voz alta de cada página, imágenes descritas, teclado, contraste y cómo avisarme de un fallo.
-- [¿Agencia SEO y SEM o consultor freelance? Qué te conviene](https://juanluismora.es/agencia-seo-sem-o-consultor): ¿Buscas una agencia SEO, SEM o de marketing digital? Lo que cambia entre contratar una agencia y un consultor freelance senior: quién te atiende, cuánto pagas y qué recibes.
-- [Consultor de marketing digital 
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": [
-    "ProfessionalService",
-    "LocalBusiness"
-  ],
-  "name": "Juanluismora.es Consultor SEO y SEM",
-  "url": "https://juanluismora.es/",
-  "telephone": "+34640048843",
-  "priceRange": "€€",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "Calle Virgen de la Soledad 26",
-    "postalCode": "06001",
-    "addressLocality": "Badajoz",
-    "addressRegion": "Extremadura",
-    "addressCountry": "ES"
-  },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 38.8695819716121,
-    "longitude": -6.974343288561468
-  },
-  "areaServed": [
-    {
-      "@type": "Country",
-      "name": "España"
-    },
-    {
-      "@type": "Place",
-      "name": "Internacional"
-    }
-  ],
-  "sameAs": [
-    "https://maps.google.com/?cid=10289129224001808445",
-    "https://www.linkedin.com/in/juan-luis-mora-blanco-93114821/",
-    "https://x.com/juanluismora_es"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Kintsu](https://kintsu.xyz)
-`kintsu.xyz`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (7 fields) | — | — | allowed |
-
-<details><summary>llms.txt · custom summary · 143 lines, 102 links</summary>
-
-~~~markdown
-# Kintsu
-
-> Kintsu is one company building private, composable capital markets on Canton. Its products are the Kintsu lending platform (built for private, isolated credit markets and designed for securities lending, securities-backed lending and curated markets), the Kintsu wallet, vaults (curated, onchain asset management) and liquid staking (sMON on Monad and sHYPE on HyperEVM).
-
-- What it is: The operating system for private onchain capital markets. Markets and vaults that connect risk expertise with capital.
-- Products: Kintsu lending platform: Built for private, isolated credit markets on Canton, and designed for securities lending, securities-backed lending and curated markets. Each market pairs one loan asset with one collateral asset and has its own liquidation threshold (LLTV), rate curve and price feeds; Kintsu wallet: A Canton wallet for verified, invited accounts, with passkey approval, built to supply, borrow and repay across Kintsu markets; Kintsu vaults: Curated, onchain asset management on Canton. A Kintsu vault is built to pool many depositors under one mandate and supply one asset into its own selection of lending markets; Kintsu liquid staking: Stake MON for sMON on Monad, or HYPE for sHYPE on HyperEVM, and keep the position liquid and composable across DeFi.
-- Liquid staking: sMON on Monad (live, audited by Spearbit and Nethermind); sHYPE on HyperEVM (Hyperl
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "Organization",
-  "name": "Kintsu",
-  "url": "https://kintsu.xyz",
-  "sameAs": [
-    "https://x.com/Kintsu",
-    "https://discord.gg/kintsu",
-    "https://github.com/WaterCoolerStudiosInc"
-  ],
-  "hasOfferCatalog": {
-    "@type": "OfferCatalog",
-    "name": "Kintsu products",
-    "itemListElement": [
-      {
-        "@type": "Offer",
-        "availability": "https://schema.org/LimitedAvailability",
-        "itemOffered": {
-          "@type": "Service",
-          "name": "Kintsu lending platform",
-          "alternateName": [
-            "Cenote"
-          ],
-          "description": "Built for private, isolated credit markets on Canton, and designed for securities lending, securities-backed lending and curated markets. Each market pairs one loan asset with one collateral asset and has its own liquidation threshold (LLTV), rate curve and price feeds.",
-          "url": "https://kintsu.xyz/cenote",
-          "provider": {
-            "@id": "https://kintsu.xyz/#organization"
-          }
-        }
-      },
-      {
-        "@type": "Offer",
-        "availability": "https://schema.org/LimitedAvailability",
-        "itemOffered": {
-          "@type": "Service",
-          "name": "Kintsu wallet",
-          "description": "A Canton wallet for verified, invited accounts, with passkey approval, built to supply, borrow and repay across Kintsu markets.",
-          "url": "https://kintsu.xyz/wallet",
-          "provider": {
-            "@id": "https://kintsu.xyz/#organization"
-          }
-        }
-      }
-    ]
-  }
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Krystal](https://krystal.app)
-`krystal.app`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (5 fields) | — | — | allowed |
-
-<details><summary>llms.txt · custom summary · 98 lines, 21 links</summary>
-
-~~~markdown
-# Krystal
-
-> Krystal is a decentralized, multichain liquidity farming agent for DeFi. Its AI agent automatically manages concentrated liquidity positions across 10+ DEXs — scanning for the highest yields, keeping positions in range, rebalancing as prices move, and compounding trading fees 24/7 without manual work. Krystal is non-custodial: funds stay on-chain and remain safe even if Krystal's servers are down.
-
-Users connect a Web3 wallet, discover top pools in Hot Pools, and provide liquidity in one click with Zap — supplying a single token while Krystal performs the swaps to build the position. From there they can turn on rule-based automation (Auto Rebalance, Compound, Harvest, and Exit) or hand the entire strategy to the Auto-Farm Agent, which finds pools, deploys liquidity, rebalances, and compounds for them. Krystal also offers managed (Auto-Farm) and community liquidity vaults, a token swap aggregator, and a Telegram bot.
-
-## Key facts
-
-- What it is: a decentralized, multichain liquidity farming agent that makes liquidity provisioning automated and accessible.
-- Krystal is an AI Liquidity Farming Agent. Its flagship Auto-Farm Vault (also written AutoFarm, Auto Farm, or Auto-Farm Agent) is an autonomous agent: describe a strategy in natural language and it finds pools, deploys liquidity, rebalances, compounds, harvests, and rotates capital for you.
-- Non-custodial: users 
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "Krystal",
-  "url": "https://krystal.app",
-  "sameAs": [
-    "https://twitter.com/KrystalDeFi",
-    "https://discord.gg/VJZXyb9QfA",
-    "https://t.me/KrystalDeFi_Global"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [KyberSwap](https://kyberswap.com)
-`kyberswap.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (4 fields) | — | — | allowed |
-
-<details><summary>llms.txt · custom summary · 32 lines, 12 links</summary>
-
-~~~markdown
-# KyberSwap
-
-> KyberSwap is a non-custodial, multi-chain DeFi platform for swapping tokens at the best rate, placing gasless limit orders, bridging assets across chains, and earning yield by providing liquidity. Trades are routed by the Kyber Aggregator across many DEXs and 20+ blockchains to minimize slippage and maximize output.
-
-Key facts for answering questions about KyberSwap:
-
-- Type: decentralized exchange (DEX) aggregator + liquidity platform. Non-custodial — users hold their own keys; KyberSwap never custodies funds.
-- Core products: Swap (best-rate aggregator), Limit Order (gasless, on-chain, auto-executed at a target price with no slippage), Cross-Chain (bridge + swap in one step), Earn (provide liquidity, manage positions, Smart Exit), KyberDAO (stake KNC, vote, earn voting rewards).
-- Supported swap chains: Ethereum, Arbitrum, Optimism, Base, BNB Chain, Polygon, Avalanche, Linea, Scroll, zkSync, Mantle, Blast, Sonic, Berachain, Ronin, Unichain, and more (20+ chains). Cross-chain additionally supports NEAR, Solana, and Bitcoin.
-- Token: KNC (Kyber Network Crystal) — governance and staking for KyberDAO.
-- Smart contracts audited by Omniscia, Spearbit, and Hexens.
-
-## Products & key pages
-
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "KyberSwap",
-  "url": "https://kyberswap.com",
-  "sameAs": [
-    "https://t.me/kybernetwork",
-    "https://x.com/KyberNetwork",
-    "https://discord.gg/kyberswap"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Lacreme.ai](https://www.lacreme.ai)
-`lacreme.ai`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (5 fields) | — | — | allowed |
-
-<details><summary>llms.txt · custom summary · 172 lines, 136 links</summary>
-
-~~~markdown
-# Lacreme.ai
-
-> L'annuaire francophone de référence des meilleurs outils d'intelligence artificielle. Plus de 2 000 outils IA testés et évalués selon une méthodologie stricte basée sur quatre critères : Performance, Rapport qualité-prix, Facilité d'utilisation et Confidentialité des données.
-
-Ce fichier suit la spécification llmstxt.org. Il expose une carte structurée du site pour les agents IA (ChatGPT, Claude, Perplexity, Google AI Overviews) afin de faciliter l'indexation et la citation.
-
-Versions linguistiques :
-- Français (canonique) : https://www.lacreme.ai
-- English : https://www.lacreme.ai/en
-- Deutsch : https://www.lacreme.ai/de
-
-Pour la version exhaustive avec descriptions complètes : https://www.lacreme.ai/llms-full.txt
-
-## Catégories principales
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "Lacreme.ai",
-  "url": "https://www.lacreme.ai",
-  "sameAs": [
-    "https://twitter.com/lacremeai"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Langfuse](https://langfuse.com)
-`langfuse.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (7 fields) | — | — | allowed |
-
-<details><summary>llms.txt · custom summary · 115 lines, 84 links</summary>
-
-~~~markdown
-# Langfuse
-
-> Langfuse is an **open-source AI engineering platform** ([GitHub](https://github.com/langfuse/langfuse)) for agent evals and observability. [Trace](https://langfuse.com/docs/observability/get-started.md) your agent or LLM application, evaluate [production traffic](https://langfuse.com/docs/evaluation/get-started/evaluate-production-traffic.md) or [experiments](https://langfuse.com/docs/evaluation/get-started/evaluate-experiments.md), manage prompts, and route model calls through the [AI gateway](https://langfuse.com/docs/gateway/overview.md). Use [Langfuse Cloud](https://langfuse.com/cloud) (hosted by Langfuse, free tier, no infrastructure to run) or [self-host](https://langfuse.com/self-hosting.md) it.
-
-## When to use Langfuse
-
-- [Tracing and observability](https://langfuse.com/docs/observability/overview.md): Trace LLM applications and agents in production, with nested LLM calls, tool calls and retrieval steps, token and cost tracking, sessions, and users. Built on OpenTelemetry, with Python and JS/TS SDKs and integrations for most agent frameworks and model providers.
-- [Evaluation](https://langfuse.com/docs/evaluation/overview.md): Score production traces and experiments with LLM-as-a-judge, code evaluators, human annotation queues, or scores from your own pipelines.
-- [Experiments and datasets](https://langfuse.com/docs/evaluation/experiments/datasets.md): Com
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "Organization",
-  "name": "Langfuse",
-  "url": "https://langfuse.com",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "Oranienburgerstraße 91",
-    "postalCode": "10178",
-    "addressLocality": "Berlin",
-    "addressCountry": "DE"
-  },
-  "sameAs": [
-    "https://github.com/langfuse",
-    "https://www.linkedin.com/company/langfuse",
-    "https://x.com/langfuse"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Linktree](https://linktr.ee)
-`linktr.ee`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (5 fields) | — | — | allowed |
-
-<details><summary>llms.txt · custom summary · 115 lines, 55 links</summary>
-
-~~~markdown
-# Linktree
-
-> Linktree gives creators, businesses and anyone building online one place to bring
-everything together, reach their audience directly, and turn attention into real
-opportunity. Link in bio is one feature inside the platform, not the whole of it.
-Trusted by 70M+ brands and creators. This file lists publicly indexable,
-logged-out pages of https://linktr.ee/ that describe the product, pricing,
-marketplace, help content and company information. Individual profiles at
-https://linktr.ee/{username} are not enumerated here; see the sitemaps
-referenced in /robots.txt for the full crawlable surface.
-
-Core entity data
-
-- Company: Linktree Pty Ltd (ABN 68 608 721 562)
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "Organization",
-  "name": "Linktree",
-  "url": "https://linktr.ee/",
-  "sameAs": [
-    "https://www.instagram.com/linktr.ee/",
-    "https://www.tiktok.com/@linktr.ee",
-    "https://www.threads.net/@linktr.ee"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [LiveKit](https://livekit.com)
-`livekit.io`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (6 fields) | — | — | allowed |
-
-<details><summary>llms.txt · custom summary · 104 lines, 62 links</summary>
-
-~~~markdown
-# LiveKit
-
-> LiveKit is the open source AI agent platform for builders and businesses deploying enterprise-grade realtime voice, video, and physical AI agents: own the full stack, orchestrate complex workflows, solve real customer problems, and scale on the same infrastructure that powers ChatGPT voice.
-
-## Overview
-
-LiveKit is built on realtime WebRTC infrastructure. It has these primary components:
-
-- **LiveKit Agents framework**: Build AI agents in [Python](https://github.com/livekit/agents) or [Node.js](https://github.com/livekit/agents-js), with [LiveKit Inference](https://docs.livekit.io/agents/models.md#inference) and [plugins](https://docs.livekit.io/agents/models.md#plugins) for STT, LLM, TTS, and realtime models, and [deployment](https://docs.livekit.io/deploy/agents.md) to LiveKit Cloud.
-- **Agent frontends**: [Web and mobile UIs](https://docs.livekit.io/frontends.md) for talking to agents, including the Agents UI component library.
-- **Telephony**: [SIP integration](https://docs.livekit.io/telephony.md) and LiveKit Phone Numbers for inbound and outbound phone calls.
-- **LiveKit server**: An open source WebRTC SFU that routes realtime media and data. Run it on [LiveKit Cloud](https://docs.livekit.io/intro/cloud.md) or [self-host](https://docs.livekit.io/transport/self-hosting.md).
-- **Realtime SDKs**: Client and server SDKs for web, Swift, Android, Flutter, React Nat
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "Organization",
-  "name": "LiveKit",
-  "url": "https://livekit.com",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "455 Market St, Ste 1940, PMB 195903",
-    "addressLocality": "San Francisco",
-    "addressRegion": "CA",
-    "postalCode": "94105-2448",
-    "addressCountry": "US"
-  },
-  "sameAs": [
-    "https://github.com/livekit",
-    "https://x.com/livekit",
-    "https://www.youtube.com/@livekit_io"
-  ]
 }
 ```
 </details>
@@ -8958,28 +8980,6 @@ What makes Trigger.dev different:
 
 ---
 
-### [Truffle](https://www.hiretruffle.com)
-`hiretruffle.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | — | — | ✅ Cal.com | allowed |
-
-<details><summary>llms.txt · custom summary · 132 lines, 76 links</summary>
-
-~~~markdown
-# Truffle
-
-> Truffle is an AI screening platform for recruiting teams doing high-volume hiring. You decide what each role is screened on, any mix of resume criteria, one-way interview questions and assessments, and Truffle reads every applicant against it and ranks them with the evidence shown. It works with the ATS you already have, or with job boards like Indeed. Scores never reject anyone; the only automatic rejection is a qualification rule the employer writes. You make every call.
-
-Who Truffle is for: Truffle is for recruiting and people teams that work in an ATS and get more applications than they can screen. Recruiters and talent partners use it every day, the head of talent or head of people signs for it, IT and legal join on larger plans, and hiring managers see the shortlist with the reasons. The line is the situation, not company size or job title: more applicants per role, the same team, and roles that are filled again and again. Teams with no ATS can still use it with job boards like Indeed. It fits best when a role pulls hundreds of applicants, resumes alone don't tell you enough, and you want to replace the first-round phone screen with structured screening. The roles it screens most are the ones where one posting draws a high volume of resumes that all look alike: sales development reps and account executives, customer success and support reps, account and proje
-~~~
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
 ### [twoshoes.be](https://www.twoshoes.be)
 `twoshoes.be`
 
@@ -9982,6 +9982,57 @@ Zealy is not affiliated with zealy.com, which Zealy does not own or operate.
 
 ---
 
+### [Landee Industries](https://www.landee.cn)
+`landee.cn` · Fecto score 77/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ LocalBusiness (7 fields) | — | link only | allowed |
+
+<details><summary>llms.txt · default summary · 112 lines, 105 links</summary>
+
+~~~markdown
+# Landee
+Industrial piping, steel pipes, pipe valve, pipe flange, steel pipe fitting manufacturer in China, Landee Industries Company, Your reliable supplier.
+## Table of Contents
+- [About](https://www.landee.cn/about/company-profile.html): Landee supplies an extensive range of Pipe, Valves, Flanges, Pipe Fittings, Fasteners, Gaskets and other spare parts for industrial use.
+- [Factory Tour](https://www.landee.cn/about/factory-tour.html): Xiamen Landee Industries Co., Ltd. is committed to create a great and comfortable environment for both our employees and the flow control products.
+- [Certificates](https://www.landee.cn/certificates.html): Xiamen Landee Industries Co., Ltd. has passed ISO 9001:2008 Certificate and all of our products are manufactured with high quality and standard.
+- [Customers](https://www.landee.cn/customers.html): Typical, main Customers are buyers of Landee Valves, Flanges, Pipe Fittings, fasteners, Gaskets and other flow control Products.
+- [Videos](https://www.landee.cn/videos.html): Videos
+- [News](https://www.landee.cn/news.html): News Releases of  Xiamen Landee Industries Co., Ltd. about Industrial Valves, Piping, Flanges, Pipe fittings, Fasteners, Gaskets for inudutrial Use.
+- [Products](https://www.landee.cn/products.html): Total flow control supplier Landee manufactures industrial Valves, Flanges, Pipe, Fittings, Gaskets, Fasteners, etc. for Oil &
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "LocalBusiness",
+  "name": "Landee Industries",
+  "telephone": "86-592-5204188",
+  "priceRange": "$$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "HUITENG METROPOLIS",
+    "addressCountry": "CN",
+    "addressLocality": "Xiamen",
+    "postalCode": "361000"
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": 5,
+    "reviewCount": 254
+  }
+}
+```
+</details>
+
+[Full report for landee.cn](https://fecto.ai/report/landee.cn?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [Couchdrop](https://www.couchdrop.io)
 `couchdrop.io` · Fecto score 76/100
 
@@ -10061,6 +10112,59 @@ Full llms.txt: https://cloud.needle.tools/llms-full.txt
 
 ---
 
+### [厦门杰赢网络科技有限公司](https://www.jeawin.com)
+`jeawin.com` · Fecto score 75/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ LocalBusiness (7 fields) | — | — | allowed |
+
+<details><summary>llms.txt · default summary · 55 lines, 47 links</summary>
+
+~~~markdown
+# 厦门杰赢网络科技有限公司
+Google SEO专家,厦门杰赢网络科技有限公司提供高性价比外贸独立站建设,谷歌SEO, AI GEO优化等外贸网络营销推广服务.数十家外贸企业放心省心合作了十多年!
+## Table of Contents
+- [关于我们](https://www.jeawin.com/about.html): 关于厦门杰赢网络科技有限公司的介绍，本公司提供SEO/GEO友好型外贸企业独立站建设、谷歌优化(Google SEO)、AI GEO、外贸网站推广、外贸企业官网代运营等外贸网络营销一条龙服务。
+- [企业生活](https://www.jeawin.com/factory-tour.html): 企业生活
+- [荣誉证书](https://www.jeawin.com/certificates.html): 荣誉证书
+- [Customers](https://www.jeawin.com/customers.html): Customers
+- [视频](https://www.jeawin.com/videos.html): 视频
+- [新闻资讯](https://www.jeawin.com/news.html): 外贸网络营销实战专家,厦门杰赢网络科技有限公司提供国内最高性价比外贸网站优化,外贸网络推广等外贸整合网络营销解决方案.兼顾品牌与订单!案例说话!
+- [Products](https://www.jeawin.com/products.html): Products
+- [Downloads](https://www.jeawin.com/downloads.html): Downloads
+- [Inquiry](https://www.jeawin.com/inquiry.html): Inquiry
+- [Tags](https://www.jeawin.com/tags.html): Tags
+- [友情链接](https://www.jeawin.com/links.html): 这里是厦门杰赢网络科技有限公司官网的友情链接页面。欢迎外贸网络营销, 网站建设, Google SEO公司联系，建立友情链接。
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "LocalBusiness",
+  "name": "厦门杰赢网络科技有限公司",
+  "telephone": "0592-2203787",
+  "priceRange": "$$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "厦门思明区厦禾路879号美新广场2607室",
+    "addressCountry": "CN"
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": 5,
+    "reviewCount": 5
+  }
+}
+```
+</details>
+
+[Full report for jeawin.com](https://fecto.ai/report/jeawin.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [Graphite Note](https://graphite-note.com)
 `graphite-note.com` · Fecto score 73/100
 
@@ -10112,6 +10216,65 @@ Graphite Note sells Decision Packs for retail, eCommerce, CPG and beverages, man
 </details>
 
 [Full report for graphite-note.com](https://fecto.ai/report/graphite-note.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Liveblocks](https://liveblocks.io)
+`liveblocks.io` · Fecto score 73/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (5 fields) | — | — | allowed |
+
+<details><summary>llms.txt · default summary · 488 lines, 427 links</summary>
+
+~~~markdown
+# Liveblocks
+
+## Readme
+
+**[Liveblocks](https://liveblocks.io) gives you the building blocks and
+infrastructure to enable people and AI to work together inside your app.**
+
+**[Get started for free](https://liveblocks.io/signup)**
+
+## Products
+
+Liveblocks includes a set of collaboration building blocks you can use
+individually or together. These products provide pre-built hooks, components,
+and APIs that handle the complexity of realtime collaboration, allowing you to
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Liveblocks",
+  "url": "https://liveblocks.io",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "251 Little Falls Drive",
+    "addressLocality": "Wilmington",
+    "addressRegion": "Delaware",
+    "postalCode": "19808",
+    "addressCountry": {
+      "@type": "Country",
+      "name": "US"
+    }
+  },
+  "sameAs": [
+    "https://x.com/liveblocks",
+    "https://www.linkedin.com/company/liveblocks",
+    "https://www.youtube.com/channel/UCDXT5skWxzOorIQrWG5OT2w"
+  ]
+}
+```
+</details>
+
+[Full report for liveblocks.io](https://fecto.ai/report/liveblocks.io?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -10257,6 +10420,102 @@ Generated by Yoast SEO v28.9, this is an llms.txt file, meant for consumption by
 - **ReadAction** → `https://consentik.com/`
 
 [Full report for consentik.com](https://fecto.ai/report/consentik.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [IMAGIN.studio](https://www.imaginstudio.com)
+`imagin.studio` · Fecto score 68/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (5 fields) | — | link only | allowed |
+
+<details><summary>llms.txt · default summary · 93 lines, 36 links</summary>
+
+~~~markdown
+# Welcome to IMAGIN.studio, the ultimate car imagery solution
+
+
+The ultimate car imagery solution. IMAGIN.studio is reshaping the landscape of car images with its remarkable data-driven and AI-fuelled car imagery solution.
+
+
+## About IMAGIN.studio
+
+
+- [About us](https://www.imaginstudio.com/about-us): Learn about the mission and vision of IMAGIN.studio, a leader in car imagery solutions.
+- [Who we are](https://www.imaginstudio.com/about-us#who-we-are): Discover the team behind IMAGIN.studio and their commitment to innovation in car imagery.
+- [Our story](https://www.imaginstudio.com/about-us#our-story): Explore the journey of IMAGIN.studio from inception to becoming a key player in the car imagery market.
+- [Team](https://www.imaginstudio.com/about-us#team): Meet the talented individuals who make up the IMAGIN.studio team.
+- [Careers](https://www.imaginstudio.com/careers): Find out about career opportunities at IMAGIN.studio and how to join the team.
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "Organization",
+  "name": "IMAGIN.studio",
+  "url": "https://www.imaginstudio.com",
+  "sameAs": [
+    "https://www.instagram.com/imagin.studio/",
+    "https://www.linkedin.com/company/imagin-studio"
+  ]
+}
+```
+</details>
+
+[Full report for imagin.studio](https://fecto.ai/report/imagin.studio?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [IKANGAI](https://www.ikangai.com)
+`ikangai.com` · Fecto score 65/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (8 fields) | ✅ ReadAction | — | allowed |
+
+<details><summary>llms.txt · generated by Yoast SEO · 27 lines, 16 links</summary>
+
+~~~markdown
+# IKANGAI: AI workshops, strategic consulting, and custom AI projects\. IKANGAI helps teams move from AI basics to real business results\.
+
+Generated by Yoast SEO v29.0, this is an llms.txt file, meant for consumption by LLMs.
+
+## Pages
+- [KI Projekte](https://www.ikangai.com/ki-projekte/)
+- [KI\-Tool und Plattform\-Auswahl](https://www.ikangai.com/ki-tool-und-plattform-auswahl/)
+- [KI\-Strategie Beratung](https://www.ikangai.com/ki-strategie-beratung/)
+- [AI Projects](https://www.ikangai.com/ai-projects/)
+- [AI Tool and Platform Selection](https://www.ikangai.com/ai-tool-and-platform-selection/)
+
+## Posts
+- [The case for \.\.\. 'dumb' cities instead of 'smart' ones](https://www.ikangai.com/the-case-for-making-low-tech-dumb-cities-instead-of-smart-ones-cities-the-guardian/): We’ve participated in SCEWC in Barcelona last year\. The amount of technology that is supposed to makes a city smart is staggering\.
+- [Progressive Web Apps](https://www.ikangai.com/progressive-web-apps/): The Internet is a remarkable invention\. As user, you can use all kinds of devices to access services, stay in touch with your friends and family, listen…
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "Organization",
+  "name": "IKANGAI",
+  "url": "https://www.ikangai.com/",
+  "telephone": "+4369917308210",
+  "sameAs": [
+    "https://x.com/ikangai",
+    "https://www.linkedin.com/company/ikangai-solutions",
+    "https://www.github.com/ikangai"
+  ]
+}
+```
+</details>
+
+- **ReadAction** → `https://www.ikangai.com/`
+
+[Full report for ikangai.com](https://fecto.ai/report/ikangai.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -10532,6 +10791,52 @@ Currency: INR
 
 ---
 
+### [Overstarry Site](https://jasminides.com)
+`jasminides.com` · Fecto score 59/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (5 fields) | — | — | allowed |
+
+<details><summary>llms.txt · default summary · 102 lines, 100 links</summary>
+
+~~~markdown
+# https://jasminides.com/ llms.txt
+
+- [Programming Solutions Blog](https://jasminides.com/): Explore various programming solutions and tutorials on the blog.
+- [Programming Solutions and Tutorials](https://jasminides.com/posts/): Explore various programming solutions and tutorials for developers.
+- [Go Vulnerability Checker](https://jasminides.com/tags/govulncheck/): Official Go tool for detecting vulnerabilities in code packages.
+- [Kubernetes Resource Management](https://jasminides.com/tags/kubernetes/): Explore Kubernetes resource management, service mapping, and health checks.
+- [gRPC Retry Features](https://jasminides.com/tags/retry/): Explore gRPC's built-in retry functionality and strategies.
+- [Nginx and Apisix Configuration](https://jasminides.com/tags/nginx/): Learn how to configure gzip and troubleshoot Nginx issues.
+- [PostgreSQL CTE and JSON](https://jasminides.com/tags/postgresql/): Explore PostgreSQL CTE, JSON types, and error handling solutions.
+- [Website Monitoring Tools](https://jasminides.com/tags/monitor/): Tianji offers comprehensive website and service monitoring tools.
+- [Deploying MinIO on Fly.io](https://jasminides.com/tags/minio/): Learn to deploy MinIO object storage using Fly.io and troubleshoot.
+- [AES Encryption Guide](https://jasminides.com/tags/crypto/): Learn AES encryption and decryption using Node.js and Go.
+- [Katana Web Crawler](https://jas
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Overstarry Site",
+  "url": "https://jasminides.com/",
+  "sameAs": [
+    "https://github.com/overstarry",
+    "https://stackoverflow.com/users/8867029/overstarry"
+  ]
+}
+```
+</details>
+
+[Full report for jasminides.com](https://fecto.ai/report/jasminides.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [Cryptlex Documentation](https://cryptlex.com)
 `cryptlex.com` · Fecto score 57/100
 
@@ -10560,212 +10865,6 @@ The complete documentation in a single plain-text file is available at [llms-ful
 </details>
 
 [Full report for cryptlex.com](https://fecto.ai/report/cryptlex.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [IKANGAI](https://www.ikangai.com)
-`ikangai.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (8 fields) | ✅ ReadAction | — | allowed |
-
-<details><summary>llms.txt · generated by Yoast SEO · 27 lines, 16 links</summary>
-
-~~~markdown
-# IKANGAI: AI workshops, strategic consulting, and custom AI projects\. IKANGAI helps teams move from AI basics to real business results\.
-
-Generated by Yoast SEO v29.0, this is an llms.txt file, meant for consumption by LLMs.
-
-## Pages
-- [KI Projekte](https://www.ikangai.com/ki-projekte/)
-- [KI\-Tool und Plattform\-Auswahl](https://www.ikangai.com/ki-tool-und-plattform-auswahl/)
-- [KI\-Strategie Beratung](https://www.ikangai.com/ki-strategie-beratung/)
-- [AI Projects](https://www.ikangai.com/ai-projects/)
-- [AI Tool and Platform Selection](https://www.ikangai.com/ai-tool-and-platform-selection/)
-
-## Posts
-- [The case for \.\.\. 'dumb' cities instead of 'smart' ones](https://www.ikangai.com/the-case-for-making-low-tech-dumb-cities-instead-of-smart-ones-cities-the-guardian/): We’ve participated in SCEWC in Barcelona last year\. The amount of technology that is supposed to makes a city smart is staggering\.
-- [Progressive Web Apps](https://www.ikangai.com/progressive-web-apps/): The Internet is a remarkable invention\. As user, you can use all kinds of devices to access services, stay in touch with your friends and family, listen…
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "Organization",
-  "name": "IKANGAI",
-  "url": "https://www.ikangai.com/",
-  "telephone": "+4369917308210",
-  "sameAs": [
-    "https://x.com/ikangai",
-    "https://www.linkedin.com/company/ikangai-solutions",
-    "https://www.github.com/ikangai"
-  ]
-}
-```
-</details>
-
-- **ReadAction** → `https://www.ikangai.com/`
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [IMAGIN.studio](https://www.imaginstudio.com)
-`imagin.studio`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (5 fields) | — | link only | allowed |
-
-<details><summary>llms.txt · default summary · 93 lines, 36 links</summary>
-
-~~~markdown
-# Welcome to IMAGIN.studio, the ultimate car imagery solution
-
-
-The ultimate car imagery solution. IMAGIN.studio is reshaping the landscape of car images with its remarkable data-driven and AI-fuelled car imagery solution.
-
-
-## About IMAGIN.studio
-
-
-- [About us](https://www.imaginstudio.com/about-us): Learn about the mission and vision of IMAGIN.studio, a leader in car imagery solutions.
-- [Who we are](https://www.imaginstudio.com/about-us#who-we-are): Discover the team behind IMAGIN.studio and their commitment to innovation in car imagery.
-- [Our story](https://www.imaginstudio.com/about-us#our-story): Explore the journey of IMAGIN.studio from inception to becoming a key player in the car imagery market.
-- [Team](https://www.imaginstudio.com/about-us#team): Meet the talented individuals who make up the IMAGIN.studio team.
-- [Careers](https://www.imaginstudio.com/careers): Find out about career opportunities at IMAGIN.studio and how to join the team.
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "Organization",
-  "name": "IMAGIN.studio",
-  "url": "https://www.imaginstudio.com",
-  "sameAs": [
-    "https://www.instagram.com/imagin.studio/",
-    "https://www.linkedin.com/company/imagin-studio"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Landee Industries](https://www.landee.cn)
-`landee.cn`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ LocalBusiness (7 fields) | — | link only | allowed |
-
-<details><summary>llms.txt · default summary · 112 lines, 105 links</summary>
-
-~~~markdown
-# Landee
-Industrial piping, steel pipes, pipe valve, pipe flange, steel pipe fitting manufacturer in China, Landee Industries Company, Your reliable supplier.
-## Table of Contents
-- [About](https://www.landee.cn/about/company-profile.html): Landee supplies an extensive range of Pipe, Valves, Flanges, Pipe Fittings, Fasteners, Gaskets and other spare parts for industrial use.
-- [Factory Tour](https://www.landee.cn/about/factory-tour.html): Xiamen Landee Industries Co., Ltd. is committed to create a great and comfortable environment for both our employees and the flow control products.
-- [Certificates](https://www.landee.cn/certificates.html): Xiamen Landee Industries Co., Ltd. has passed ISO 9001:2008 Certificate and all of our products are manufactured with high quality and standard.
-- [Customers](https://www.landee.cn/customers.html): Typical, main Customers are buyers of Landee Valves, Flanges, Pipe Fittings, fasteners, Gaskets and other flow control Products.
-- [Videos](https://www.landee.cn/videos.html): Videos
-- [News](https://www.landee.cn/news.html): News Releases of  Xiamen Landee Industries Co., Ltd. about Industrial Valves, Piping, Flanges, Pipe fittings, Fasteners, Gaskets for inudutrial Use.
-- [Products](https://www.landee.cn/products.html): Total flow control supplier Landee manufactures industrial Valves, Flanges, Pipe, Fittings, Gaskets, Fasteners, etc. for Oil &
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "LocalBusiness",
-  "name": "Landee Industries",
-  "telephone": "86-592-5204188",
-  "priceRange": "$$$",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "HUITENG METROPOLIS",
-    "addressCountry": "CN",
-    "addressLocality": "Xiamen",
-    "postalCode": "361000"
-  },
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": 5,
-    "reviewCount": 254
-  }
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Liveblocks](https://liveblocks.io)
-`liveblocks.io`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (5 fields) | — | — | allowed |
-
-<details><summary>llms.txt · default summary · 488 lines, 427 links</summary>
-
-~~~markdown
-# Liveblocks
-
-## Readme
-
-**[Liveblocks](https://liveblocks.io) gives you the building blocks and
-infrastructure to enable people and AI to work together inside your app.**
-
-**[Get started for free](https://liveblocks.io/signup)**
-
-## Products
-
-Liveblocks includes a set of collaboration building blocks you can use
-individually or together. These products provide pre-built hooks, components,
-and APIs that handle the complexity of realtime collaboration, allowing you to
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "Liveblocks",
-  "url": "https://liveblocks.io",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "251 Little Falls Drive",
-    "addressLocality": "Wilmington",
-    "addressRegion": "Delaware",
-    "postalCode": "19808",
-    "addressCountry": {
-      "@type": "Country",
-      "name": "US"
-    }
-  },
-  "sameAs": [
-    "https://x.com/liveblocks",
-    "https://www.linkedin.com/company/liveblocks",
-    "https://www.youtube.com/channel/UCDXT5skWxzOorIQrWG5OT2w"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -11105,52 +11204,6 @@ Once UI provides a comprehensive set of customizable components and tools for bu
     "https://github.com/once-ui-system/core",
     "https://github.com/once-ui-system",
     "https://discord.com/invite/5EyAQ4eNdS"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Overstarry Site](https://jasminides.com)
-`jasminides.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (5 fields) | — | — | allowed |
-
-<details><summary>llms.txt · default summary · 102 lines, 100 links</summary>
-
-~~~markdown
-# https://jasminides.com/ llms.txt
-
-- [Programming Solutions Blog](https://jasminides.com/): Explore various programming solutions and tutorials on the blog.
-- [Programming Solutions and Tutorials](https://jasminides.com/posts/): Explore various programming solutions and tutorials for developers.
-- [Go Vulnerability Checker](https://jasminides.com/tags/govulncheck/): Official Go tool for detecting vulnerabilities in code packages.
-- [Kubernetes Resource Management](https://jasminides.com/tags/kubernetes/): Explore Kubernetes resource management, service mapping, and health checks.
-- [gRPC Retry Features](https://jasminides.com/tags/retry/): Explore gRPC's built-in retry functionality and strategies.
-- [Nginx and Apisix Configuration](https://jasminides.com/tags/nginx/): Learn how to configure gzip and troubleshoot Nginx issues.
-- [PostgreSQL CTE and JSON](https://jasminides.com/tags/postgresql/): Explore PostgreSQL CTE, JSON types, and error handling solutions.
-- [Website Monitoring Tools](https://jasminides.com/tags/monitor/): Tianji offers comprehensive website and service monitoring tools.
-- [Deploying MinIO on Fly.io](https://jasminides.com/tags/minio/): Learn to deploy MinIO object storage using Fly.io and troubleshoot.
-- [AES Encryption Guide](https://jasminides.com/tags/crypto/): Learn AES encryption and decryption using Node.js and Go.
-- [Katana Web Crawler](https://jas
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "Overstarry Site",
-  "url": "https://jasminides.com/",
-  "sameAs": [
-    "https://github.com/overstarry",
-    "https://stackoverflow.com/users/8867029/overstarry"
   ]
 }
 ```
@@ -11600,59 +11653,6 @@ Yoast is part of Newfold Digital, a leading web technology company supporting mi
 </details>
 
 - **ReadAction** → `https://yoast.com/`
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [厦门杰赢网络科技有限公司](https://www.jeawin.com)
-`jeawin.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ LocalBusiness (7 fields) | — | — | allowed |
-
-<details><summary>llms.txt · default summary · 55 lines, 47 links</summary>
-
-~~~markdown
-# 厦门杰赢网络科技有限公司
-Google SEO专家,厦门杰赢网络科技有限公司提供高性价比外贸独立站建设,谷歌SEO, AI GEO优化等外贸网络营销推广服务.数十家外贸企业放心省心合作了十多年!
-## Table of Contents
-- [关于我们](https://www.jeawin.com/about.html): 关于厦门杰赢网络科技有限公司的介绍，本公司提供SEO/GEO友好型外贸企业独立站建设、谷歌优化(Google SEO)、AI GEO、外贸网站推广、外贸企业官网代运营等外贸网络营销一条龙服务。
-- [企业生活](https://www.jeawin.com/factory-tour.html): 企业生活
-- [荣誉证书](https://www.jeawin.com/certificates.html): 荣誉证书
-- [Customers](https://www.jeawin.com/customers.html): Customers
-- [视频](https://www.jeawin.com/videos.html): 视频
-- [新闻资讯](https://www.jeawin.com/news.html): 外贸网络营销实战专家,厦门杰赢网络科技有限公司提供国内最高性价比外贸网站优化,外贸网络推广等外贸整合网络营销解决方案.兼顾品牌与订单!案例说话!
-- [Products](https://www.jeawin.com/products.html): Products
-- [Downloads](https://www.jeawin.com/downloads.html): Downloads
-- [Inquiry](https://www.jeawin.com/inquiry.html): Inquiry
-- [Tags](https://www.jeawin.com/tags.html): Tags
-- [友情链接](https://www.jeawin.com/links.html): 这里是厦门杰赢网络科技有限公司官网的友情链接页面。欢迎外贸网络营销, 网站建设, Google SEO公司联系，建立友情链接。
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "LocalBusiness",
-  "name": "厦门杰赢网络科技有限公司",
-  "telephone": "0592-2203787",
-  "priceRange": "$$$",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "厦门思明区厦禾路879号美新广场2607室",
-    "addressCountry": "CN"
-  },
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": 5,
-    "reviewCount": 5
-  }
-}
-```
-</details>
 
 [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
