@@ -2,7 +2,7 @@
 
 Restaurants and hotels with reservations an assistant can see and act on.
 
-Updated 2026-12-17 · 52 sites checked · 15 listed · [back to the list](../README.md)
+Updated 2026-12-18 · 52 sites checked · 15 listed · [back to the list](../README.md)
 
 | | Sites checked | Listed | llms.txt | …auto-generated | Business record | Declared action | Booking provider | Blocks an AI crawler |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|

@@ -2,11 +2,11 @@
 
 Law firms and legal services that tell assistants what they handle, where, and how to start a consultation.
 
-Updated 2026-12-17 · 52 sites checked · 19 listed · [back to the list](../README.md)
+Updated 2026-12-18 · 52 sites checked · 19 listed · [back to the list](../README.md)
 
 | | Sites checked | Listed | llms.txt | …auto-generated | Business record | Declared action | Booking provider | Blocks an AI crawler |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|
-| Legal | 52 | 19 | 47% | 52% | 82% | 0% | 4% | 11% |
+| Legal | 52 | 19 | 48% | 52% | 84% | 0% | 5% | 9% |
 
 Percentages are of the sites that answered; *auto-generated* is the share of llms.txt files signed by an SEO plugin or still carrying a default summary. Only sites that show at least two signals and let AI crawlers in are listed below.
 

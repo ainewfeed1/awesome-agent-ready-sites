@@ -4,7 +4,7 @@ Real websites that AI assistants can read, understand and act on, sorted by indu
 
 A bot re-checks the list every day, so entries come and go as sites change.
 
-**Updated 2026-12-17 · 1113 sites checked · 407 listed**
+**Updated 2026-12-18 · 1113 sites checked · 404 listed**
 
 People now ask ChatGPT, Claude, Gemini and Perplexity to find a dentist, a lawyer or a plumber, and more and more often to book one. The assistant can only recommend what it can read, and can only book what it can find a way to book. Most advice on this is abstract. This list is the concrete version: what the sites that get it right actually publish.
 
@@ -26,14 +26,14 @@ A site is listed when it lets AI crawlers in and shows at least two of the first
 
 | | Sites checked | Listed | llms.txt | …auto-generated | Business record | Declared action | Booking provider | Blocks an AI crawler |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|
-| [Dental](industries/dental.md) | 137 | 37 | 33% | 47% | 80% | 4% | 14% | 18% |
-| [Legal](industries/legal.md) | 52 | 19 | 47% | 52% | 82% | 0% | 4% | 11% |
+| [Dental](industries/dental.md) | 137 | 37 | 33% | 47% | 79% | 3% | 14% | 18% |
+| [Legal](industries/legal.md) | 52 | 19 | 48% | 52% | 84% | 0% | 5% | 9% |
 | [Home services](industries/home-services.md) | 54 | 29 | 51% | 42% | 72% | 2% | 38% | 6% |
 | [Health and wellness](industries/health-and-wellness.md) | 139 | 36 | 33% | 39% | 70% | 2% | 6% | 10% |
 | [Restaurants and hospitality](industries/restaurants-and-hospitality.md) | 52 | 15 | 11% | 0% | 50% | 13% | 45% | 5% |
-| [Agencies and consultants](industries/agencies-and-consultants.md) | 127 | 44 | 45% | 49% | 83% | 0% | 15% | 16% |
-| [SaaS and developer tools](industries/saas-and-dev-tools.md) | 552 | 227 | 71% | 19% | 56% | 2% | 8% | 6% |
-| **All** | 1113 | 407 | 54% | 28% | 65% | 2% | 12% | 9% |
+| [Agencies and consultants](industries/agencies-and-consultants.md) | 127 | 43 | 45% | 49% | 83% | 0% | 14% | 17% |
+| [SaaS and developer tools](industries/saas-and-dev-tools.md) | 552 | 225 | 71% | 19% | 56% | 2% | 8% | 6% |
+| **All** | 1113 | 404 | 54% | 28% | 65% | 2% | 12% | 9% |
 
 These are the sites in [`data/candidates`](data/candidates), not a random sample. Dental and agency sites are mostly independent businesses in mid-size US cities; SaaS sites come largely from an llms.txt directory, so their llms.txt share runs high. *Auto-generated* is the share of llms.txt files signed by an SEO plugin (Rank Math, Yoast, AIOSEO) or still carrying a default summary.
 

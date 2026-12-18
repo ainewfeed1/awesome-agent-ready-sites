@@ -3377,7 +3377,7 @@
  "amana-hvac.com": {
   "industry": "home-services",
   "firstSeen": "2026-12-09T13:58:38.971Z",
-  "lastChecked": "2026-12-09T13:58:38.971Z",
+  "lastChecked": "2026-12-18T18:09:07.459Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -3419,7 +3419,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": false,
-   "collectedAt": "2026-12-09T13:58:38.971Z"
+   "collectedAt": "2026-12-18T18:09:07.459Z"
   },
   "fecto": null
  },
@@ -6934,7 +6934,7 @@
  "axiom.co": {
   "industry": "saas-and-dev-tools",
   "firstSeen": "2026-12-09T13:58:36.823Z",
-  "lastChecked": "2026-12-09T13:58:36.823Z",
+  "lastChecked": "2026-12-18T18:08:56.508Z",
   "listed": true,
   "listedSince": "2026-12-09T13:58:36.823Z",
   "signals": {
@@ -7011,7 +7011,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:36.823Z"
+   "collectedAt": "2026-12-18T18:08:56.508Z"
   },
   "fecto": {
    "score": 65,
@@ -7415,7 +7415,7 @@
  "bathfitter.com": {
   "industry": "home-services",
   "firstSeen": "2026-12-09T13:58:38.419Z",
-  "lastChecked": "2026-12-09T13:58:38.419Z",
+  "lastChecked": "2026-12-18T18:08:57.388Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -7488,7 +7488,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:38.419Z"
+   "collectedAt": "2026-12-18T18:08:57.388Z"
   },
   "fecto": null
  },
@@ -7884,7 +7884,7 @@
  "bellaworksweb.com": {
   "industry": "agencies-and-consultants",
   "firstSeen": "2026-12-09T13:58:37.525Z",
-  "lastChecked": "2026-12-09T13:58:37.525Z",
+  "lastChecked": "2026-12-18T18:08:57.868Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -7960,7 +7960,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:37.525Z"
+   "collectedAt": "2026-12-18T18:08:57.868Z"
   },
   "fecto": null
  },
@@ -27727,7 +27727,7 @@
  "drweigand.com": {
   "industry": "dental",
   "firstSeen": "2026-12-09T13:58:39.807Z",
-  "lastChecked": "2026-12-09T13:58:39.807Z",
+  "lastChecked": "2026-12-18T18:09:08.459Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -27769,7 +27769,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": false,
-   "collectedAt": "2026-12-09T13:58:39.807Z"
+   "collectedAt": "2026-12-18T18:09:08.459Z"
   },
   "fecto": null
  },
@@ -35716,7 +35716,7 @@
  "goodwinlaw.com": {
   "industry": "legal",
   "firstSeen": "2026-12-09T13:58:38.884Z",
-  "lastChecked": "2026-12-09T13:58:38.884Z",
+  "lastChecked": "2026-12-18T18:08:57.454Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -35771,7 +35771,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:38.884Z"
+   "collectedAt": "2026-12-18T18:08:57.454Z"
   },
   "fecto": null
  },
@@ -37054,7 +37054,7 @@
  "gunder.com": {
   "industry": "legal",
   "firstSeen": "2026-12-09T13:58:38.894Z",
-  "lastChecked": "2026-12-09T13:58:38.894Z",
+  "lastChecked": "2026-12-18T18:08:58.873Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -37109,7 +37109,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:38.894Z"
+   "collectedAt": "2026-12-18T18:08:58.873Z"
   },
   "fecto": null
  },
@@ -37946,7 +37946,7 @@
  "hers.com": {
   "industry": "health-and-wellness",
   "firstSeen": "2026-12-09T13:58:36.603Z",
-  "lastChecked": "2026-12-09T13:58:36.603Z",
+  "lastChecked": "2026-12-18T18:08:56.293Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -37988,7 +37988,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": false,
-   "collectedAt": "2026-12-09T13:58:36.603Z"
+   "collectedAt": "2026-12-18T18:08:56.293Z"
   },
   "fecto": null
  },
@@ -38402,7 +38402,7 @@
  "hilton.com": {
   "industry": "restaurants-and-hospitality",
   "firstSeen": "2026-12-09T13:58:37.836Z",
-  "lastChecked": "2026-12-09T13:58:37.836Z",
+  "lastChecked": "2026-12-18T18:08:57.113Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -38444,7 +38444,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:37.836Z"
+   "collectedAt": "2026-12-18T18:08:57.113Z"
   },
   "fecto": null
  },
@@ -38541,7 +38541,7 @@
  "hims.com": {
   "industry": "health-and-wellness",
   "firstSeen": "2026-12-09T13:58:37.028Z",
-  "lastChecked": "2026-12-09T13:58:37.028Z",
+  "lastChecked": "2026-12-18T18:08:56.646Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -38583,7 +38583,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:37.028Z"
+   "collectedAt": "2026-12-18T18:08:56.646Z"
   },
   "fecto": null
  },
@@ -39851,7 +39851,7 @@
  "hyatt.com": {
   "industry": "restaurants-and-hospitality",
   "firstSeen": "2026-12-09T13:58:38.682Z",
-  "lastChecked": "2026-12-09T13:58:38.682Z",
+  "lastChecked": "2026-12-18T18:08:57.025Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -39893,7 +39893,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": false,
-   "collectedAt": "2026-12-09T13:58:38.682Z"
+   "collectedAt": "2026-12-18T18:08:57.025Z"
   },
   "fecto": null
  },
@@ -40483,7 +40483,7 @@
  "idahofamilydental.com": {
   "industry": "dental",
   "firstSeen": "2026-12-09T13:58:36.163Z",
-  "lastChecked": "2026-12-09T13:58:36.163Z",
+  "lastChecked": "2026-12-18T18:08:58.296Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -40491,7 +40491,7 @@
    "businessRecord": false,
    "actionPath": false,
    "declaredAction": false,
-   "aiCrawlersAllowed": true
+   "aiCrawlersAllowed": false
   },
   "site": {
    "domain": "idahofamilydental.com",
@@ -40499,7 +40499,7 @@
    "reachable": true,
    "status": 200,
    "title": "Boise Dentist - Idaho Family Dental - Dentist Boise, ID",
-   "claudeBotStatus": 200,
+   "claudeBotStatus": 429,
    "llms": {
     "present": false
    },
@@ -40542,7 +40542,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:36.163Z"
+   "collectedAt": "2026-12-18T18:08:58.296Z"
   },
   "fecto": null
  },
@@ -41380,66 +41380,31 @@
  "infisical.com": {
   "industry": "saas-and-dev-tools",
   "firstSeen": "2026-12-09T13:58:39.838Z",
-  "lastChecked": "2026-12-09T13:58:39.838Z",
-  "listed": true,
-  "listedSince": "2026-12-09T13:58:39.838Z",
+  "lastChecked": "2026-12-18T18:09:08.959Z",
+  "listed": false,
+  "listedSince": null,
   "signals": {
-   "llmsTxt": true,
-   "businessRecord": true,
+   "llmsTxt": false,
+   "businessRecord": false,
    "actionPath": false,
    "declaredAction": false,
-   "aiCrawlersAllowed": true
+   "aiCrawlersAllowed": false
   },
   "site": {
    "domain": "infisical.com",
    "url": "https://infisical.com",
-   "reachable": true,
-   "status": 200,
-   "title": "Infisical | The modern security platform for developers and agents",
-   "claudeBotStatus": 200,
+   "reachable": false,
+   "status": 0,
+   "title": null,
+   "claudeBotStatus": 0,
    "llms": {
-    "present": true,
-    "valid": true,
-    "title": "Infisical",
-    "summary": "Security infrastructure for developers and AI agents: one platform for application secrets,",
-    "links": 30,
-    "sections": [
-     "When to use Infisical",
-     "Start here",
-     "Products",
-     "Pricing",
-     "Comparisons",
-     "How an agent can act on Infisical",
-     "How to read this site as markdown",
-     "Full documentation"
-    ],
-    "lines": 78,
-    "generator": null,
-    "handwritten": true,
-    "excerpt": "# Infisical\n\n> Security infrastructure for developers and AI agents: one platform for application secrets,\n> certificates and private CAs, and privileged access. Open source under the MIT license,\n> self-hostable, with a managed cloud in US and EU regions.\n\n## When to use Infisical\n\nUse Infisical when the task is one of these:\n\n- **A workload, script, CI job, or agent needs a credential at runtime.** Fetch it from Infisical instead of reading a `.env` file or a hardcoded value, through the CLI (`infisical run -- <command>`), an SDK, the Kubernetes operator, or the API.\n- **An AI agent needs to call a third-party API but must not hold the key.** Agent Vault attaches the credential to the agent's request at the network boundary, so the credential never enters the agent's context and prompt injection has nothing to exfiltrate.\n- **A long-lived credential should not be long-lived.** Rotate it on a schedule, or issue dynamic secrets that are minted on demand and expire on their own.\n- **A human or an agent needs access to a production database or server, occasionally.** Privileged Access grants a time-bound, approved, recorded session and withholds the credential itself."
+    "present": false
    },
    "jsonLd": {
-    "blocks": 6,
+    "blocks": 0,
     "parseErrors": 0,
-    "types": [
-     "Organization",
-     "ImageObject",
-     "ContactPoint",
-     "WebSite",
-     "SoftwareApplication"
-    ],
-    "business": {
-     "type": "Organization",
-     "fields": [
-      "name",
-      "sameAs",
-      "url",
-      "logo",
-      "description",
-      "email"
-     ],
-     "excerpt": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"Organization\",\n  \"name\": \"Infisical\",\n  \"url\": \"https://infisical.com\",\n  \"sameAs\": [\n    \"https://github.com/Infisical/infisical\",\n    \"https://twitter.com/infisical\",\n    \"https://www.linkedin.com/company/infisical/\"\n  ]\n}"
-    },
+    "types": [],
+    "business": null,
     "actions": []
    },
    "booking": {
@@ -41456,8 +41421,8 @@
     "Google-Extended": "allowed",
     "Applebot-Extended": "allowed"
    },
-   "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:39.838Z"
+   "sitemap": false,
+   "collectedAt": "2026-12-18T18:09:08.959Z"
   },
   "fecto": {
    "score": 73,
@@ -50982,7 +50947,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-16T21:46:27.984Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 78,
+   "grade": "good",
+   "findings": 2,
+   "scannedAt": "2026-12-18T18:09:19.814Z"
+  }
  },
  "losthighwaymedia.com": {
   "industry": "agencies-and-consultants",
@@ -52304,7 +52274,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:01:09.199Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 73,
+   "grade": "good",
+   "findings": 3,
+   "scannedAt": "2026-12-18T18:09:24.429Z"
+  }
  },
  "majidiandental.com": {
   "industry": "dental",
@@ -52528,7 +52503,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:00:37.235Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 68,
+   "grade": "needs-work",
+   "findings": 5,
+   "scannedAt": "2026-12-18T18:09:25.334Z"
+  }
  },
  "mankatowebdesign.com": {
   "industry": "agencies-and-consultants",
@@ -53032,7 +53012,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:00:41.821Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 76,
+   "grade": "good",
+   "findings": 1,
+   "scannedAt": "2026-12-18T18:09:28.887Z"
+  }
  },
  "mantrachain.io": {
   "industry": "saas-and-dev-tools",
@@ -53384,7 +53369,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:01:01.536Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 69,
+   "grade": "needs-work",
+   "findings": 2,
+   "scannedAt": "2026-12-18T18:09:35.275Z"
+  }
  },
  "marimo.io": {
   "industry": "saas-and-dev-tools",
@@ -53464,7 +53454,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:59:08.502Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 74,
+   "grade": "good",
+   "findings": 2,
+   "scannedAt": "2026-12-18T18:09:35.867Z"
+  }
  },
  "marlerclark.com": {
   "industry": "legal",
@@ -53577,7 +53572,7 @@
  "marriott.com": {
   "industry": "restaurants-and-hospitality",
   "firstSeen": "2026-12-09T13:58:35.768Z",
-  "lastChecked": "2026-12-09T13:58:35.768Z",
+  "lastChecked": "2026-12-18T18:08:56.752Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -53619,7 +53614,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": false,
-   "collectedAt": "2026-12-09T13:58:35.768Z"
+   "collectedAt": "2026-12-18T18:08:56.752Z"
   },
   "fecto": null
  },
@@ -53861,7 +53856,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:59:11.591Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 76,
+   "grade": "good",
+   "findings": 1,
+   "scannedAt": "2026-12-18T18:09:36.879Z"
+  }
  },
  "medscanada.com": {
   "industry": "saas-and-dev-tools",
@@ -54024,7 +54024,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:01:03.975Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 68,
+   "grade": "needs-work",
+   "findings": 3,
+   "scannedAt": "2026-12-18T18:09:42.207Z"
+  }
  },
  "meilisearch.com": {
   "industry": "saas-and-dev-tools",
@@ -54115,7 +54120,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:00:40.017Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 72,
+   "grade": "good",
+   "findings": 2,
+   "scannedAt": "2026-12-18T18:09:43.699Z"
+  }
  },
  "mentalhealth.vegas": {
   "industry": "health-and-wellness",
@@ -55109,7 +55119,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:01:25.632Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 63,
+   "grade": "needs-work",
+   "findings": 5,
+   "scannedAt": "2026-12-18T18:20:15.109Z"
+  }
  },
  "mindtreeholisticcounseling.com": {
   "industry": "health-and-wellness",
@@ -55510,7 +55525,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-12T06:35:16.593Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 68,
+   "grade": "needs-work",
+   "findings": 3,
+   "scannedAt": "2026-12-18T18:20:16.051Z"
+  }
  },
  "moccu.com": {
   "industry": "saas-and-dev-tools",
@@ -55592,7 +55612,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:01:02.062Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 67,
+   "grade": "needs-work",
+   "findings": 4,
+   "scannedAt": "2026-12-18T18:20:17.903Z"
+  }
  },
  "modelcontextprotocol.io": {
   "industry": "saas-and-dev-tools",
@@ -56002,7 +56027,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:01:08.317Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 80,
+   "grade": "good",
+   "findings": 4,
+   "scannedAt": "2026-12-18T18:20:23.852Z"
+  }
  },
  "mollymaid.com": {
   "industry": "home-services",
@@ -56982,7 +57012,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:00:56.973Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 63,
+   "grade": "needs-work",
+   "findings": 5,
+   "scannedAt": "2026-12-18T18:20:26.178Z"
+  }
  },
  "myavenuedental.com": {
   "industry": "dental",
@@ -57996,7 +58031,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:58:48.157Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 72,
+   "grade": "good",
+   "findings": 2,
+   "scannedAt": "2026-12-18T18:20:27.276Z"
+  }
  },
  "nerdywebdesigns.com": {
   "industry": "agencies-and-consultants",
@@ -58170,7 +58210,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:00:29.304Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 77,
+   "grade": "good",
+   "findings": 1,
+   "scannedAt": "2026-12-18T18:20:28.320Z"
+  }
  },
  "newprospectscounseling.com": {
   "industry": "health-and-wellness",
@@ -58836,7 +58881,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:01:23.057Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 70,
+   "grade": "good",
+   "findings": 3,
+   "scannedAt": "2026-12-18T18:20:29.409Z"
+  }
  },
  "noomoagency.com": {
   "industry": "agencies-and-consultants",
@@ -59518,12 +59568,17 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:00:52.847Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 74,
+   "grade": "good",
+   "findings": 4,
+   "scannedAt": "2026-12-18T18:20:30.354Z"
+  }
  },
  "nwdentalcenter.com": {
   "industry": "dental",
   "firstSeen": "2026-12-09T13:58:37.026Z",
-  "lastChecked": "2026-12-09T13:58:37.026Z",
+  "lastChecked": "2026-12-18T18:08:56.840Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -59531,15 +59586,15 @@
    "businessRecord": false,
    "actionPath": false,
    "declaredAction": false,
-   "aiCrawlersAllowed": false
+   "aiCrawlersAllowed": true
   },
   "site": {
    "domain": "nwdentalcenter.com",
    "url": "https://nwdentalcenter.com",
-   "reachable": false,
-   "status": 0,
-   "title": null,
-   "claudeBotStatus": 0,
+   "reachable": true,
+   "status": 200,
+   "title": "One moment, please...",
+   "claudeBotStatus": 200,
    "llms": {
     "present": false
    },
@@ -59565,7 +59620,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": false,
-   "collectedAt": "2026-12-09T13:58:37.026Z"
+   "collectedAt": "2026-12-18T18:08:56.840Z"
   },
   "fecto": null
  },
@@ -60330,7 +60385,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:01:03.330Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 71,
+   "grade": "good",
+   "findings": 2,
+   "scannedAt": "2026-12-18T18:31:02.869Z"
+  }
  },
  "omahahealthysmiles.com": {
   "industry": "dental",
@@ -60519,7 +60579,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:01:06.219Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 70,
+   "grade": "good",
+   "findings": 3,
+   "scannedAt": "2026-12-18T18:31:03.988Z"
+  }
  },
  "onehourheatandair.com": {
   "industry": "home-services",
@@ -61090,78 +61155,41 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:00:39.551Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 76,
+   "grade": "good",
+   "findings": 2,
+   "scannedAt": "2026-12-18T18:31:04.719Z"
+  }
  },
  "openphone.com": {
   "industry": "saas-and-dev-tools",
   "firstSeen": "2026-12-09T13:58:39.491Z",
-  "lastChecked": "2026-12-09T13:58:39.491Z",
-  "listed": true,
-  "listedSince": "2026-12-09T13:58:39.491Z",
+  "lastChecked": "2026-12-18T18:09:07.958Z",
+  "listed": false,
+  "listedSince": null,
   "signals": {
-   "llmsTxt": true,
-   "businessRecord": true,
+   "llmsTxt": false,
+   "businessRecord": false,
    "actionPath": false,
    "declaredAction": false,
-   "aiCrawlersAllowed": true
+   "aiCrawlersAllowed": false
   },
   "site": {
    "domain": "openphone.com",
-   "url": "https://www.quo.com",
-   "reachable": true,
-   "status": 200,
-   "title": "Quo (formerly OpenPhone) | Shared Phone System for Small Businesses",
-   "claudeBotStatus": 200,
+   "url": "https://openphone.com",
+   "reachable": false,
+   "status": 0,
+   "title": null,
+   "claudeBotStatus": 0,
    "llms": {
-    "present": true,
-    "valid": true,
-    "title": "Quo",
-    "summary": "Quo (formerly OpenPhone) is a business phone and communications platform built for SMBs: calling, texting, AI-powered answering, and shared numbers for teams.",
-    "links": 38,
-    "sections": [
-     "Pricing",
-     "Comparisons",
-     "AI Answering Service",
-     "Product",
-     "Optional"
-    ],
-    "lines": 56,
-    "generator": null,
-    "handwritten": true,
-    "excerpt": "# Quo\n\n> Quo (formerly OpenPhone) is a business phone and communications platform built for SMBs: calling, texting, AI-powered answering, and shared numbers for teams.\n\n## Pricing\n\n- [Pricing](https://www.quo.com/pricing.md): Quo plans and pricing for teams and small businesses.\n\n## Comparisons\n\n- [Compare Quo vs competitors](https://www.quo.com/compare.md): Index of Quo vs other business phone and VoIP providers.\n- [Quo vs Google Voice](https://www.quo.com/compare/quo-vs-google-voice.md): How Quo compares to Google Voice for business phone service.\n- [Quo vs Allo](https://www.quo.com/compare/quo-vs-allo.md): How Quo compares to Allo on pricing, texting, and HIPAA.\n- [Quo vs RingCentral](https://www.quo.com/compare/quo-vs-ringcentral.md): How Quo compares to RingCentral."
+    "present": false
    },
    "jsonLd": {
-    "blocks": 2,
+    "blocks": 0,
     "parseErrors": 0,
-    "types": [
-     "Organization",
-     "Brand",
-     "ImageObject",
-     "ContactPoint",
-     "Person",
-     "Service",
-     "Thing",
-     "WebPage",
-     "Product",
-     "Audience",
-     "Offer",
-     "PriceSpecification"
-    ],
-    "business": {
-     "type": "Organization",
-     "fields": [
-      "name",
-      "telephone",
-      "sameAs",
-      "url",
-      "logo",
-      "image",
-      "description",
-      "founder",
-      "email"
-     ],
-     "excerpt": "{\n  \"@type\": \"Organization\",\n  \"name\": \"Quo\",\n  \"url\": \"https://www.quo.com\",\n  \"telephone\": \"(855) 746-6304\",\n  \"sameAs\": [\n    \"https://www.quo.com\",\n    \"https://www.linkedin.com/company/gowithquo/\",\n    \"https://www.linkedin.com/company/openphone/\"\n  ]\n}"
-    },
+    "types": [],
+    "business": null,
     "actions": []
    },
    "booking": {
@@ -61178,8 +61206,8 @@
     "Google-Extended": "allowed",
     "Applebot-Extended": "allowed"
    },
-   "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:39.491Z"
+   "sitemap": false,
+   "collectedAt": "2026-12-18T18:09:07.958Z"
   },
   "fecto": null
  },
@@ -61265,7 +61293,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:00:35.645Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 72,
+   "grade": "good",
+   "findings": 5,
+   "scannedAt": "2026-12-18T18:31:06.248Z"
+  }
  },
  "openscan.ai": {
   "industry": "saas-and-dev-tools",
@@ -61683,12 +61716,17 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:00:36.373Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 54,
+   "grade": "needs-work",
+   "findings": 5,
+   "scannedAt": "2026-12-18T18:31:07.435Z"
+  }
  },
  "orrick.com": {
   "industry": "legal",
   "firstSeen": "2026-12-09T13:58:39.063Z",
-  "lastChecked": "2026-12-09T13:58:39.063Z",
+  "lastChecked": "2026-12-18T18:09:07.958Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -61700,11 +61738,11 @@
   },
   "site": {
    "domain": "orrick.com",
-   "url": "https://www.orrick.com",
-   "reachable": true,
-   "status": 200,
-   "title": "Orrick | A Global Law Firm",
-   "claudeBotStatus": 429,
+   "url": "https://orrick.com",
+   "reachable": false,
+   "status": 0,
+   "title": null,
+   "claudeBotStatus": 0,
    "llms": {
     "present": false
    },
@@ -61729,8 +61767,8 @@
     "Google-Extended": "allowed",
     "Applebot-Extended": "allowed"
    },
-   "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:39.063Z"
+   "sitemap": false,
+   "collectedAt": "2026-12-18T18:09:07.958Z"
   },
   "fecto": null
  },
@@ -62151,7 +62189,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:01:17.550Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 73,
+   "grade": "good",
+   "findings": 4,
+   "scannedAt": "2026-12-18T18:31:08.670Z"
+  }
  },
  "paramountfamilydental.com": {
   "industry": "dental",
@@ -62765,7 +62808,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:00:51.778Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 69,
+   "grade": "needs-work",
+   "findings": 3,
+   "scannedAt": "2026-12-18T18:31:10.260Z"
+  }
  },
  "parsleyhealth.com": {
   "industry": "health-and-wellness",
@@ -63568,7 +63616,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:01:04.863Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 77,
+   "grade": "good",
+   "findings": 3,
+   "scannedAt": "2026-12-18T18:31:12.912Z"
+  }
  },
  "pgflow.dev": {
   "industry": "saas-and-dev-tools",
@@ -63845,7 +63898,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:00:43.174Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 69,
+   "grade": "needs-work",
+   "findings": 4,
+   "scannedAt": "2026-12-18T18:31:13.294Z"
+  }
  },
  "pinecone.io": {
   "industry": "saas-and-dev-tools",
@@ -63935,7 +63993,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-13T05:15:01.411Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 78,
+   "grade": "good",
+   "findings": 2,
+   "scannedAt": "2026-12-18T18:41:46.158Z"
+  }
  },
  "pineforestdental.com": {
   "industry": "dental",
@@ -64505,7 +64568,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-16T21:46:26.971Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 69,
+   "grade": "needs-work",
+   "findings": 4,
+   "scannedAt": "2026-12-18T18:41:47.361Z"
+  }
  },
  "platform.sh": {
   "industry": "saas-and-dev-tools",
@@ -64695,7 +64763,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:01:12.866Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 77,
+   "grade": "good",
+   "findings": 1,
+   "scannedAt": "2026-12-18T18:41:48.097Z"
+  }
  },
  "postfa.st": {
   "industry": "saas-and-dev-tools",
@@ -68301,7 +68374,7 @@
  "rewiringamerica.org": {
   "industry": "home-services",
   "firstSeen": "2026-12-09T13:58:38.956Z",
-  "lastChecked": "2026-12-09T13:58:38.956Z",
+  "lastChecked": "2026-12-18T18:08:57.706Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -68343,7 +68416,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:38.956Z"
+   "collectedAt": "2026-12-18T18:08:57.706Z"
   },
   "fecto": null
  },
@@ -68740,7 +68813,7 @@
  "ro.co": {
   "industry": "health-and-wellness",
   "firstSeen": "2026-12-09T13:58:38.969Z",
-  "lastChecked": "2026-12-09T13:58:38.969Z",
+  "lastChecked": "2026-12-18T18:08:57.761Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -68792,7 +68865,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:38.969Z"
+   "collectedAt": "2026-12-18T18:08:57.761Z"
   },
   "fecto": null
  },
@@ -89821,81 +89894,36 @@
  "wolandweb.com": {
   "industry": "agencies-and-consultants",
   "firstSeen": "2026-12-09T13:58:39.119Z",
-  "lastChecked": "2026-12-09T13:58:39.119Z",
-  "listed": true,
-  "listedSince": "2026-12-09T13:58:39.119Z",
+  "lastChecked": "2026-12-18T18:09:07.958Z",
+  "listed": false,
+  "listedSince": null,
   "signals": {
    "llmsTxt": false,
-   "businessRecord": true,
-   "actionPath": true,
+   "businessRecord": false,
+   "actionPath": false,
    "declaredAction": false,
-   "aiCrawlersAllowed": true
+   "aiCrawlersAllowed": false
   },
   "site": {
    "domain": "wolandweb.com",
    "url": "https://wolandweb.com",
-   "reachable": true,
-   "status": 200,
-   "title": "Web Design and Development Company in Charlotte, NC that Delivers Results",
-   "claudeBotStatus": 200,
+   "reachable": false,
+   "status": 0,
+   "title": null,
+   "claudeBotStatus": 0,
    "llms": {
     "present": false
    },
    "jsonLd": {
-    "blocks": 1,
+    "blocks": 0,
     "parseErrors": 0,
-    "types": [
-     "WebPage",
-     "ReadAction",
-     "BreadcrumbList",
-     "ListItem",
-     "WebSite",
-     "SearchAction",
-     "EntryPoint",
-     "PropertyValueSpecification",
-     "Organization",
-     "ImageObject",
-     "ProfessionalService",
-     "PostalAddress",
-     "Place",
-     "ContactPoint"
-    ],
-    "business": {
-     "type": "ProfessionalService",
-     "fields": [
-      "name",
-      "address",
-      "telephone",
-      "sameAs",
-      "areaServed",
-      "url",
-      "logo",
-      "image",
-      "description"
-     ],
-     "excerpt": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": [\n    \"ProfessionalService\",\n    \"Organization\"\n  ],\n  \"name\": \"Woland Web\",\n  \"url\": \"https://wolandweb.com/\",\n  \"telephone\": \"+1-704-850-6774\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"addressLocality\": \"Charlotte\",\n    \"addressRegion\": \"NC\",\n    \"addressCountry\": \"US\"\n  },\n  \"areaServed\": [\n    {\n      \"@type\": \"Place\",\n      \"name\": \"United States\"\n    },\n    {\n      \"@type\": \"Place\",\n      \"name\": \"Worldwide\"\n    }\n  ],\n  \"sameAs\": [\n    \"https://www.linkedin.com/company/woland-web\"\n  ]\n}"
-    },
-    "actions": [
-     {
-      "type": "ReadAction",
-      "target": "https://wolandweb.com/"
-     },
-     {
-      "type": "SearchAction",
-      "target": "https://wolandweb.com/?s={search_term_string}"
-     }
-    ]
+    "types": [],
+    "business": null,
+    "actions": []
    },
    "booking": {
-    "providers": [
-     "Calendly"
-    ],
-    "links": [
-     {
-      "href": "https://calendly.com/lena-wolandweb",
-      "label": "Schedule A Meeting"
-     }
-    ]
+    "providers": [],
+    "links": []
    },
    "robots": {
     "GPTBot": "allowed",
@@ -89907,8 +89935,8 @@
     "Google-Extended": "allowed",
     "Applebot-Extended": "allowed"
    },
-   "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:39.119Z"
+   "sitemap": false,
+   "collectedAt": "2026-12-18T18:09:07.958Z"
   },
   "fecto": {
    "score": 77,

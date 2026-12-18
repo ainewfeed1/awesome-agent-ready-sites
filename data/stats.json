@@ -1,47 +1,47 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "total": {
     "checked": 1113,
-    "reachable": 998,
-    "listed": 407,
-    "llmsTxt": 543,
+    "reachable": 995,
+    "listed": 404,
+    "llmsTxt": 541,
     "llmsGenerated": 151,
-    "businessRecord": 652,
+    "businessRecord": 649,
     "declaredAction": 24,
-    "bookingProvider": 121,
+    "bookingProvider": 120,
     "blocksAi": 92,
     "blockedByRobots": 32,
     "blockedByServer": 80,
-    "sitemap": 933
+    "sitemap": 929
   },
   "industries": {
     "dental": {
       "checked": 137,
-      "reachable": 114,
+      "reachable": 115,
       "listed": 37,
       "llmsTxt": 38,
       "llmsGenerated": 18,
       "businessRecord": 91,
       "declaredAction": 4,
       "bookingProvider": 16,
-      "blocksAi": 20,
+      "blocksAi": 21,
       "blockedByRobots": 7,
-      "blockedByServer": 20,
+      "blockedByServer": 21,
       "sitemap": 109
     },
     "legal": {
       "checked": 52,
-      "reachable": 45,
+      "reachable": 44,
       "listed": 19,
       "llmsTxt": 21,
       "llmsGenerated": 11,
       "businessRecord": 37,
       "declaredAction": 0,
       "bookingProvider": 2,
-      "blocksAi": 5,
+      "blocksAi": 4,
       "blockedByRobots": 0,
-      "blockedByServer": 5,
-      "sitemap": 45
+      "blockedByServer": 4,
+      "sitemap": 44
     },
     "home-services": {
       "checked": 54,
@@ -87,31 +87,31 @@
     },
     "agencies-and-consultants": {
       "checked": 127,
-      "reachable": 122,
-      "listed": 44,
+      "reachable": 121,
+      "listed": 43,
       "llmsTxt": 55,
       "llmsGenerated": 27,
-      "businessRecord": 101,
+      "businessRecord": 100,
       "declaredAction": 0,
-      "bookingProvider": 18,
+      "bookingProvider": 17,
       "blocksAi": 20,
       "blockedByRobots": 7,
       "blockedByServer": 18,
-      "sitemap": 120
+      "sitemap": 119
     },
     "saas-and-dev-tools": {
       "checked": 552,
-      "reachable": 508,
-      "listed": 227,
-      "llmsTxt": 360,
+      "reachable": 506,
+      "listed": 225,
+      "llmsTxt": 358,
       "llmsGenerated": 69,
-      "businessRecord": 283,
+      "businessRecord": 281,
       "declaredAction": 11,
       "bookingProvider": 43,
       "blocksAi": 29,
       "blockedByRobots": 16,
       "blockedByServer": 20,
-      "sitemap": 456
+      "sitemap": 454
     }
   }
 }
