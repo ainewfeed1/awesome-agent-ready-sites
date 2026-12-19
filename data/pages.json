@@ -1,34 +1,34 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "repo": "https://github.com/makloai/awesome-agent-ready-sites",
  "total": {
-  "checked": 1113,
-  "reachable": 995,
-  "listed": 404,
+  "checked": 1153,
+  "reachable": 1033,
+  "listed": 419,
   "pct": {
    "businessRecord": 65,
-   "declaredAction": 2,
-   "bookingProvider": 12,
+   "declaredAction": 3,
+   "bookingProvider": 13,
    "blocksAi": 9,
    "blockedByRobots": 3,
    "blockedByServer": 8,
-   "llmsTxt": 54,
-   "llmsGenerated": 28,
-   "sitemap": 93
+   "llmsTxt": 53,
+   "llmsGenerated": 29,
+   "sitemap": 94
   },
   "counts": {
-   "checked": 1113,
-   "reachable": 995,
-   "listed": 404,
-   "llmsTxt": 541,
-   "llmsGenerated": 151,
-   "businessRecord": 649,
-   "declaredAction": 24,
-   "bookingProvider": 120,
-   "blocksAi": 92,
-   "blockedByRobots": 32,
-   "blockedByServer": 80,
-   "sitemap": 929
+   "checked": 1153,
+   "reachable": 1033,
+   "listed": 419,
+   "llmsTxt": 552,
+   "llmsGenerated": 158,
+   "businessRecord": 673,
+   "declaredAction": 26,
+   "bookingProvider": 136,
+   "blocksAi": 98,
+   "blockedByRobots": 33,
+   "blockedByServer": 86,
+   "sitemap": 966
   }
  },
  "industries": {
@@ -262,60 +262,64 @@
   },
   "legal": {
    "name": "Legal",
-   "checked": 52,
-   "reachable": 44,
-   "listed": 19,
+   "checked": 65,
+   "reachable": 57,
+   "listed": 22,
    "pct": {
-    "businessRecord": 84,
-    "declaredAction": 0,
-    "bookingProvider": 5,
-    "blocksAi": 9,
-    "blockedByRobots": 0,
-    "blockedByServer": 9,
-    "llmsTxt": 48,
-    "llmsGenerated": 52,
+    "businessRecord": 82,
+    "declaredAction": 2,
+    "bookingProvider": 7,
+    "blocksAi": 16,
+    "blockedByRobots": 2,
+    "blockedByServer": 16,
+    "llmsTxt": 44,
+    "llmsGenerated": 60,
     "sitemap": 100
    },
    "counts": {
-    "checked": 52,
-    "reachable": 44,
-    "listed": 19,
-    "llmsTxt": 21,
-    "llmsGenerated": 11,
-    "businessRecord": 37,
-    "declaredAction": 0,
-    "bookingProvider": 2,
-    "blocksAi": 4,
-    "blockedByRobots": 0,
-    "blockedByServer": 4,
-    "sitemap": 44
+    "checked": 65,
+    "reachable": 57,
+    "listed": 22,
+    "llmsTxt": 25,
+    "llmsGenerated": 15,
+    "businessRecord": 47,
+    "declaredAction": 1,
+    "bookingProvider": 4,
+    "blocksAi": 9,
+    "blockedByRobots": 1,
+    "blockedByServer": 9,
+    "sitemap": 57
    },
    "businessTypes": [
     [
      "LegalService",
-     19
+     23
     ],
     [
      "Organization",
-     16
+     19
+    ],
+    [
+     "LocalBusiness",
+     3
+    ],
+    [
+     "Corporation",
+     2
     ],
     [
      "Product",
      1
     ],
     [
-     "LocalBusiness",
-     1
-    ],
-    [
-     "Corporation",
+     "Attorney",
      1
     ]
    ],
    "fieldCoverage": [
     [
      "address",
-     66
+     65
     ],
     [
      "telephone",
@@ -323,31 +327,31 @@
     ],
     [
      "openingHours",
-     34
+     37
     ],
     [
      "geo",
-     16
+     20
     ],
     [
      "priceRange",
-     32
+     33
     ],
     [
      "areaServed",
-     42
+     41
     ],
     [
      "aggregateRating",
-     29
+     24
     ],
     [
      "sameAs",
-     82
+     78
     ],
     [
      "description",
-     55
+     53
     ],
     [
      "image",
@@ -356,11 +360,15 @@
    ],
    "providers": [
     [
+     "Clio",
+     3
+    ],
+    [
      "Calendly",
      1
     ],
     [
-     "Clio",
+     "Lawmatics",
      1
     ]
    ],
@@ -452,42 +460,46 @@
   },
   "home-services": {
    "name": "Home services",
-   "checked": 54,
-   "reachable": 47,
-   "listed": 29,
+   "checked": 68,
+   "reachable": 60,
+   "listed": 37,
    "pct": {
     "businessRecord": 72,
     "declaredAction": 2,
-    "bookingProvider": 38,
-    "blocksAi": 6,
+    "bookingProvider": 45,
+    "blocksAi": 5,
     "blockedByRobots": 0,
-    "blockedByServer": 6,
-    "llmsTxt": 51,
-    "llmsGenerated": 42,
+    "blockedByServer": 5,
+    "llmsTxt": 48,
+    "llmsGenerated": 41,
     "sitemap": 100
    },
    "counts": {
-    "checked": 54,
-    "reachable": 47,
-    "listed": 29,
-    "llmsTxt": 24,
-    "llmsGenerated": 10,
-    "businessRecord": 34,
+    "checked": 68,
+    "reachable": 60,
+    "listed": 37,
+    "llmsTxt": 29,
+    "llmsGenerated": 12,
+    "businessRecord": 43,
     "declaredAction": 1,
-    "bookingProvider": 18,
+    "bookingProvider": 27,
     "blocksAi": 3,
     "blockedByRobots": 0,
     "blockedByServer": 3,
-    "sitemap": 47
+    "sitemap": 60
    },
    "businessTypes": [
     [
      "Organization",
-     24
+     28
     ],
     [
      "LocalBusiness",
-     8
+     11
+    ],
+    [
+     "HVACBusiness",
+     5
     ],
     [
      "Plumber",
@@ -498,10 +510,6 @@
      2
     ],
     [
-     "HVACBusiness",
-     2
-    ],
-    [
      "Corporation",
      1
     ]
@@ -509,7 +517,7 @@
    "fieldCoverage": [
     [
      "address",
-     54
+     55
     ],
     [
      "telephone",
@@ -517,23 +525,23 @@
     ],
     [
      "openingHours",
-     32
+     35
     ],
     [
      "geo",
-     24
+     29
     ],
     [
      "priceRange",
-     24
+     25
     ],
     [
      "areaServed",
-     27
+     29
     ],
     [
      "aggregateRating",
-     10
+     12
     ],
     [
      "sameAs",
@@ -541,21 +549,21 @@
     ],
     [
      "description",
-     46
+     43
     ],
     [
      "image",
-     44
+     49
     ]
    ],
    "providers": [
     [
      "ServiceTitan",
-     15
+     23
     ],
     [
      "ServiceTitan Scheduler",
-     3
+     6
     ],
     [
      "Cal.com",
@@ -563,6 +571,21 @@
     ]
    ],
    "examples": [
+    {
+     "name": "Automatic Climate",
+     "domain": "automaticclimate.com",
+     "url": "https://automaticclimate.com",
+     "industry": "home-services",
+     "businessType": "HVACBusiness",
+     "fields": 12,
+     "actions": [],
+     "providers": [
+      "ServiceTitan"
+     ],
+     "llmsTxt": true,
+     "fectoScore": 78,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/home-services.md#automatic-climate"
+    },
     {
      "name": "Sky Heating, AC, Plumbing & Electrical",
      "domain": "skyheating.com",
@@ -594,6 +617,21 @@
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/home-services.md#horizon"
     },
     {
+     "name": "Cundiff Heating and Air Conditioning",
+     "domain": "cundiffheating.com",
+     "url": "https://www.cundiffheating.com",
+     "industry": "home-services",
+     "businessType": "LocalBusiness",
+     "fields": 4,
+     "actions": [],
+     "providers": [
+      "ServiceTitan"
+     ],
+     "llmsTxt": true,
+     "fectoScore": 61,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/home-services.md#cundiff-heating-and-air-conditioning"
+    },
+    {
      "name": "Brothers Plumbing, Heating, &amp; Electric",
      "domain": "brothersplumbing.com",
      "url": "https://www.brothersplumbing.com",
@@ -622,40 +660,12 @@
      "llmsTxt": true,
      "fectoScore": 80,
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/home-services.md#befort-plumbing--heating"
-    },
-    {
-     "name": "Applewood Plumbing Heating & Electric",
-     "domain": "applewoodfixit.com",
-     "url": "https://www.applewoodfixit.com",
-     "industry": "home-services",
-     "businessType": "HomeAndConstructionBusiness",
-     "fields": 12,
-     "actions": [],
-     "providers": [
-      "ServiceTitan"
-     ],
-     "llmsTxt": true,
-     "fectoScore": 75,
-     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/home-services.md#applewood-plumbing-heating--electric"
-    },
-    {
-     "name": "Day &amp; Nite Heating and Plumbing",
-     "domain": "dayandnite.net",
-     "url": "https://dayandnite.net",
-     "industry": "home-services",
-     "businessType": "Organization",
-     "fields": 4,
-     "actions": [],
-     "providers": [],
-     "llmsTxt": true,
-     "fectoScore": 74,
-     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/home-services.md#day-amp-nite-heating-and-plumbing"
     }
    ],
    "sampleJsonLd": {
-    "from": "Sky Heating, AC, Plumbing & Electrical",
-    "domain": "skyheating.com",
-    "json": "{\n  \"@type\": [\n    \"LocalBusiness\",\n    \"HVACBusiness\"\n  ],\n  \"name\": \"Sky Heating, AC, Plumbing & Electrical\",\n  \"url\": \"https://skyheating.com\",\n  \"telephone\": \"+18446598611\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"streetAddress\": \"19305 SW Teton Ave\",\n    \"addressLocality\": \"Tualatin\",\n    \"addressRegion\": \"OR\",\n    \"postalCode\": \"97062\",\n    \"addressCountry\": \"US\"\n  },\n  \"openingHours\": \"Mo-Su 00:00-24:00\",\n  \"areaServed\": \"Portland, OR & surrounding areas\",\n  \"aggregateRating\": {\n    \"@type\": \"AggregateRating\",\n    \"ratingValue\": 4.9,\n    \"reviewCount\": 5300,\n    \"bestRating\": 5,\n    \"worstRating\": 1\n  },\n  \"sameAs\": [\n    \"https://www.google.com/maps/place/Sky+Heating,+AC,+Plumbing+%26+Electrical/@45.3807068,-122.7835651,17z/data=!3m1!4b1!4m6!3m5!1s0x54956d6398ada5c9:0x743af30fda3f6ee6!8m2!3d45.3807068!4d-122.7835651!16s%2Fg%2F11c44f0_5c\"\n  ]\n}"
+    "from": "Automatic Climate",
+    "domain": "automaticclimate.com",
+    "json": "{\n  \"@type\": [\n    \"HVACBusiness\",\n    \"Organization\"\n  ],\n  \"name\": \"Automatic Climate\",\n  \"url\": \"https://automaticclimate.com\",\n  \"telephone\": \"804-803-1983\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"streetAddress\": \"5601 Biggs Rd\",\n    \"addressLocality\": \"Richmond\",\n    \"addressRegion\": \"VA\",\n    \"postalCode\": \"23224\",\n    \"addressCountry\": \"US\"\n  },\n  \"geo\": {\n    \"@type\": \"GeoCoordinates\",\n    \"latitude\": \"37.500923989079\",\n    \"longitude\": \"-77.500721455819\"\n  },\n  \"openingHoursSpecification\": [\n    {\n      \"@type\": \"OpeningHoursSpecification\",\n      \"dayOfWeek\": [\n        \"Monday\",\n        \"Tuesday\",\n        \"Wednesday\",\n        \"Thursday\",\n        \"Friday\"\n      ],\n      \"opens\": \"08:00\",\n      \"closes\": \"16:30\"\n    }\n  ],\n  \"areaServed\": [\n    {\n      \"@type\": \"Place\",\n      \"name\": \"Richmond, Virginia\"\n    },\n    {\n      \"@type\": \"Place\",\n      \"name\": \"Henrico County, Virginia\"\n    },\n    {\n      \"@type\": \"Place\",\n      \"name\": \"Short Pump, Virginia\"\n    }\n  ],\n  \"sameAs\": [\n    \"https://www.facebook.com/AutomaticClimate\",\n    \"https://www.instagram.com/automaticclimate_/\",\n    \"https://www.linkedin.com/company/automatic-climate\"\n  ]\n}"
    }
   },
   "health-and-wellness": {
@@ -670,15 +680,15 @@
     "blocksAi": 10,
     "blockedByRobots": 2,
     "blockedByServer": 10,
-    "llmsTxt": 33,
-    "llmsGenerated": 39,
+    "llmsTxt": 32,
+    "llmsGenerated": 40,
     "sitemap": 98
    },
    "counts": {
     "checked": 139,
     "reachable": 124,
     "listed": 36,
-    "llmsTxt": 41,
+    "llmsTxt": 40,
     "llmsGenerated": 16,
     "businessRecord": 87,
     "declaredAction": 3,
@@ -686,12 +696,12 @@
     "blocksAi": 13,
     "blockedByRobots": 2,
     "blockedByServer": 12,
-    "sitemap": 122
+    "sitemap": 121
    },
    "businessTypes": [
     [
      "Organization",
-     48
+     49
     ],
     [
      "LocalBusiness",
@@ -703,7 +713,7 @@
     ],
     [
      "MedicalOrganization",
-     7
+     6
     ],
     [
      "ProfessionalService",
@@ -717,7 +727,7 @@
    "fieldCoverage": [
     [
      "address",
-     66
+     65
     ],
     [
      "telephone",
@@ -865,53 +875,53 @@
   },
   "restaurants-and-hospitality": {
    "name": "Restaurants and hospitality",
-   "checked": 52,
-   "reachable": 38,
-   "listed": 15,
+   "checked": 65,
+   "reachable": 50,
+   "listed": 18,
    "pct": {
-    "businessRecord": 50,
-    "declaredAction": 13,
-    "bookingProvider": 45,
-    "blocksAi": 5,
+    "businessRecord": 48,
+    "declaredAction": 12,
+    "bookingProvider": 44,
+    "blocksAi": 6,
     "blockedByRobots": 0,
-    "blockedByServer": 5,
-    "llmsTxt": 11,
+    "blockedByServer": 6,
+    "llmsTxt": 12,
     "llmsGenerated": 0,
-    "sitemap": 89
+    "sitemap": 92
    },
    "counts": {
-    "checked": 52,
-    "reachable": 38,
-    "listed": 15,
-    "llmsTxt": 4,
+    "checked": 65,
+    "reachable": 50,
+    "listed": 18,
+    "llmsTxt": 6,
     "llmsGenerated": 0,
-    "businessRecord": 19,
-    "declaredAction": 5,
-    "bookingProvider": 17,
-    "blocksAi": 2,
+    "businessRecord": 24,
+    "declaredAction": 6,
+    "bookingProvider": 22,
+    "blocksAi": 3,
     "blockedByRobots": 0,
-    "blockedByServer": 2,
-    "sitemap": 34
+    "blockedByServer": 3,
+    "sitemap": 46
    },
    "businessTypes": [
     [
      "Organization",
-     12
+     16
     ],
     [
      "LocalBusiness",
-     6
+     8
     ],
     [
      "Restaurant",
+     4
+    ],
+    [
+     "Hotel",
      3
     ],
     [
      "FoodEstablishment",
-     2
-    ],
-    [
-     "Hotel",
      2
     ]
    ],
@@ -922,35 +932,35 @@
     ],
     [
      "telephone",
-     44
+     45
     ],
     [
      "openingHours",
-     20
+     18
     ],
     [
      "geo",
-     8
+     9
     ],
     [
      "priceRange",
-     16
+     15
     ],
     [
      "areaServed",
-     0
+     3
     ],
     [
      "aggregateRating",
-     4
+     3
     ],
     [
      "sameAs",
-     56
+     52
     ],
     [
      "description",
-     36
+     30
     ],
     [
      "image",
@@ -960,11 +970,11 @@
    "providers": [
     [
      "OpenTable",
-     10
+     11
     ],
     [
      "Resy",
-     7
+     11
     ],
     [
      "Tock",
@@ -980,6 +990,23 @@
     ]
    ],
    "examples": [
+    {
+     "name": "Chaval",
+     "domain": "chavalmaine.com",
+     "url": "https://www.chavalmaine.com",
+     "industry": "restaurants-and-hospitality",
+     "businessType": "Restaurant",
+     "fields": 14,
+     "actions": [
+      "ReserveAction"
+     ],
+     "providers": [
+      "Resy"
+     ],
+     "llmsTxt": true,
+     "fectoScore": 75,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/restaurants-and-hospitality.md#chaval"
+    },
     {
      "name": "The Porter Hotel",
      "domain": "theporterhotel.com",
@@ -1054,34 +1081,19 @@
      "llmsTxt": true,
      "fectoScore": 63,
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/restaurants-and-hospitality.md#hotel-max"
-    },
-    {
-     "name": "Birdie's",
-     "domain": "birdiesaustin.com",
-     "url": "https://www.birdiesaustin.com",
-     "industry": "restaurants-and-hospitality",
-     "businessType": "Organization",
-     "fields": 6,
-     "actions": [
-      "OrderAction"
-     ],
-     "providers": [],
-     "llmsTxt": false,
-     "fectoScore": 74,
-     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/restaurants-and-hospitality.md#birdies"
     }
    ],
    "sampleJsonLd": {
-    "from": "The Porter Hotel",
-    "domain": "theporterhotel.com",
-    "json": "{\n  \"@type\": \"Hotel\",\n  \"name\": \"The Porter Hotel\",\n  \"url\": \"https://www.theporterhotel.com/\",\n  \"telephone\": \"+1-503-306-4800\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"streetAddress\": \"1355 SW 2nd Ave\",\n    \"addressLocality\": \"Portland\",\n    \"addressRegion\": \"OR\",\n    \"postalCode\": \"97201\",\n    \"addressCountry\": \"US\"\n  },\n  \"potentialAction\": {\n    \"@type\": \"ReserveAction\",\n    \"target\": \"https://www.hilton.com/en/book/reservation/rooms/?ctyhocn=PDXCUQQ\"\n  }\n}"
+    "from": "Chaval",
+    "domain": "chavalmaine.com",
+    "json": "{\n  \"@type\": \"Restaurant\",\n  \"name\": \"Chaval\",\n  \"url\": \"https://www.chavalmaine.com/\",\n  \"telephone\": \"+1-207-772-1110\",\n  \"priceRange\": \"$$$\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"streetAddress\": \"58 Pine Street\",\n    \"addressLocality\": \"Portland\",\n    \"addressRegion\": \"ME\",\n    \"postalCode\": \"04102\",\n    \"addressCountry\": \"US\"\n  },\n  \"geo\": {\n    \"@type\": \"GeoCoordinates\",\n    \"latitude\": 43.6551,\n    \"longitude\": -70.2644\n  },\n  \"openingHoursSpecification\": [\n    {\n      \"@type\": \"OpeningHoursSpecification\",\n      \"dayOfWeek\": [\n        \"Monday\",\n        \"Tuesday\",\n        \"Wednesday\",\n        \"Thursday\",\n        \"Friday\",\n        \"Saturday\"\n      ],\n      \"opens\": \"16:30\",\n      \"closes\": \"21:00\"\n    }\n  ],\n  \"areaServed\": {\n    \"@type\": \"City\",\n    \"name\": \"Portland\",\n    \"containedInPlace\": {\n      \"@type\": \"State\",\n      \"name\": \"Maine\"\n    }\n  },\n  \"sameAs\": [\n    \"https://www.instagram.com/chavalmaine/\",\n    \"https://www.facebook.com/chavalmaine/\",\n    \"https://www.yelp.com/biz/chaval-portland\"\n  ],\n  \"potentialAction\": {\n    \"@type\": \"ReserveAction\",\n    \"target\": {\n      \"@type\": \"EntryPoint\",\n      \"urlTemplate\": \"https://resy.com/cities/portland-me/venues/chaval\",\n      \"inLanguage\": \"en-US\",\n      \"actionPlatform\": [\n        \"https://schema.org/DesktopWebPlatform\",\n        \"https://schema.org/MobileWebPlatform\"\n      ]\n    },\n    \"result\": {\n      \"@type\": \"FoodEstablishmentReservation\",\n      \"name\": \"Chaval table reservation\"\n    }\n  },\n  \"makesOffer\": [\n    {\n      \"@type\": \"Offer\",\n      \"name\": \"Private Dining\",\n      \"url\": \"https://www.chavalmaine.com/private-dining\",\n      \"description\": \"Private dining experiences, celebrations, rehearsal dinners, corporate gatherings, and special events at Chaval.\"\n    },\n    {\n      \"@type\": \"Offer\",\n      \"name\": \"Custom Cakes\",\n      \"url\": \"https://www.chavalmaine.com/custom-cakes\",\n      \"description\": \"Custom cakes and desserts created for birthdays, anniversaries, weddings, and other special occasions.\"\n    }\n  ]\n}"
    }
   },
   "agencies-and-consultants": {
    "name": "Agencies and consultants",
    "checked": 127,
    "reachable": 121,
-   "listed": 43,
+   "listed": 44,
    "pct": {
     "businessRecord": 83,
     "declaredAction": 0,
@@ -1089,16 +1101,16 @@
     "blocksAi": 17,
     "blockedByRobots": 6,
     "blockedByServer": 15,
-    "llmsTxt": 45,
-    "llmsGenerated": 49,
+    "llmsTxt": 46,
+    "llmsGenerated": 50,
     "sitemap": 98
    },
    "counts": {
     "checked": 127,
     "reachable": 121,
-    "listed": 43,
-    "llmsTxt": 55,
-    "llmsGenerated": 27,
+    "listed": 44,
+    "llmsTxt": 56,
+    "llmsGenerated": 28,
     "businessRecord": 100,
     "declaredAction": 0,
     "bookingProvider": 17,
@@ -1606,19 +1618,19 @@
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/saas-and-dev-tools.md#dub"
     },
     {
-     "name": "BotTalk",
-     "domain": "bottalk.io",
-     "url": "https://bottalk.io",
+     "name": "Prisma",
+     "domain": "prisma.io",
+     "url": "https://www.prisma.io",
      "industry": "saas-and-dev-tools",
      "businessType": "Organization",
-     "fields": 6,
+     "fields": 5,
      "actions": [],
      "providers": [
       "Cal.com"
      ],
      "llmsTxt": true,
-     "fectoScore": 72,
-     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/saas-and-dev-tools.md#bottalk"
+     "fectoScore": 76,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/saas-and-dev-tools.md#prisma"
     }
    ]
   },
@@ -1737,26 +1749,41 @@
   },
   "servicetitan": {
    "name": "ServiceTitan",
-   "sites": 15,
+   "sites": 23,
    "counts": {
-    "businessRecord": 14,
+    "businessRecord": 21,
     "declaredAction": 0,
-    "aiAllowed": 14,
-    "llmsTxt": 7
+    "aiAllowed": 22,
+    "llmsTxt": 10
    },
    "industries": [
     [
      "home-services",
-     15
+     23
     ]
    ],
    "pct": {
-    "businessRecord": 93,
+    "businessRecord": 91,
     "declaredAction": 0,
-    "aiAllowed": 93,
-    "llmsTxt": 47
+    "aiAllowed": 96,
+    "llmsTxt": 43
    },
    "examples": [
+    {
+     "name": "Automatic Climate",
+     "domain": "automaticclimate.com",
+     "url": "https://automaticclimate.com",
+     "industry": "home-services",
+     "businessType": "HVACBusiness",
+     "fields": 12,
+     "actions": [],
+     "providers": [
+      "ServiceTitan"
+     ],
+     "llmsTxt": true,
+     "fectoScore": 78,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/home-services.md#automatic-climate"
+    },
     {
      "name": "Sky Heating, AC, Plumbing & Electrical",
      "domain": "skyheating.com",
@@ -1788,6 +1815,21 @@
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/home-services.md#horizon"
     },
     {
+     "name": "Cundiff Heating and Air Conditioning",
+     "domain": "cundiffheating.com",
+     "url": "https://www.cundiffheating.com",
+     "industry": "home-services",
+     "businessType": "LocalBusiness",
+     "fields": 4,
+     "actions": [],
+     "providers": [
+      "ServiceTitan"
+     ],
+     "llmsTxt": true,
+     "fectoScore": 61,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/home-services.md#cundiff-heating-and-air-conditioning"
+    },
+    {
      "name": "Brothers Plumbing, Heating, &amp; Electric",
      "domain": "brothersplumbing.com",
      "url": "https://www.brothersplumbing.com",
@@ -1801,57 +1843,27 @@
      "llmsTxt": true,
      "fectoScore": 83,
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/home-services.md#brothers-plumbing-heating-amp-electric"
-    },
-    {
-     "name": "Befort Plumbing & Heating",
-     "domain": "befortplumbingandheating.com",
-     "url": "https://befortplumbingandheating.com",
-     "industry": "home-services",
-     "businessType": "Plumber",
-     "fields": 14,
-     "actions": [],
-     "providers": [
-      "ServiceTitan"
-     ],
-     "llmsTxt": true,
-     "fectoScore": 80,
-     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/home-services.md#befort-plumbing--heating"
-    },
-    {
-     "name": "Applewood Plumbing Heating & Electric",
-     "domain": "applewoodfixit.com",
-     "url": "https://www.applewoodfixit.com",
-     "industry": "home-services",
-     "businessType": "HomeAndConstructionBusiness",
-     "fields": 12,
-     "actions": [],
-     "providers": [
-      "ServiceTitan"
-     ],
-     "llmsTxt": true,
-     "fectoScore": 75,
-     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/home-services.md#applewood-plumbing-heating--electric"
     }
    ]
   },
   "opentable": {
    "name": "OpenTable",
-   "sites": 10,
+   "sites": 11,
    "counts": {
     "businessRecord": 7,
     "declaredAction": 1,
-    "aiAllowed": 10,
+    "aiAllowed": 11,
     "llmsTxt": 0
    },
    "industries": [
     [
      "restaurants-and-hospitality",
-     10
+     11
     ]
    ],
    "pct": {
-    "businessRecord": 70,
-    "declaredAction": 10,
+    "businessRecord": 64,
+    "declaredAction": 9,
     "aiAllowed": 100,
     "llmsTxt": 0
    },
@@ -1941,26 +1953,43 @@
   },
   "resy": {
    "name": "Resy",
-   "sites": 7,
+   "sites": 11,
    "counts": {
-    "businessRecord": 5,
-    "declaredAction": 1,
-    "aiAllowed": 7,
-    "llmsTxt": 0
+    "businessRecord": 7,
+    "declaredAction": 2,
+    "aiAllowed": 10,
+    "llmsTxt": 1
    },
    "industries": [
     [
      "restaurants-and-hospitality",
-     7
+     11
     ]
    ],
    "pct": {
-    "businessRecord": 71,
-    "declaredAction": 14,
-    "aiAllowed": 100,
-    "llmsTxt": 0
+    "businessRecord": 64,
+    "declaredAction": 18,
+    "aiAllowed": 91,
+    "llmsTxt": 9
    },
    "examples": [
+    {
+     "name": "Chaval",
+     "domain": "chavalmaine.com",
+     "url": "https://www.chavalmaine.com",
+     "industry": "restaurants-and-hospitality",
+     "businessType": "Restaurant",
+     "fields": 14,
+     "actions": [
+      "ReserveAction"
+     ],
+     "providers": [
+      "Resy"
+     ],
+     "llmsTxt": true,
+     "fectoScore": 75,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/restaurants-and-hospitality.md#chaval"
+    },
     {
      "name": "Claud",
      "domain": "claudnyc.com",
@@ -1996,6 +2025,21 @@
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/restaurants-and-hospitality.md#the-hoxton"
     },
     {
+     "name": "Chestnut Asheville Restaurant",
+     "domain": "chestnutasheville.com",
+     "url": "https://www.chestnutasheville.com",
+     "industry": "restaurants-and-hospitality",
+     "businessType": "Organization",
+     "fields": 4,
+     "actions": [],
+     "providers": [
+      "Resy"
+     ],
+     "llmsTxt": false,
+     "fectoScore": 70,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/restaurants-and-hospitality.md#chestnut-asheville-restaurant"
+    },
+    {
      "name": "The Chloe",
      "domain": "thechloenola.com",
      "url": "https://thechloenola.com",
@@ -2010,36 +2054,6 @@
      "llmsTxt": false,
      "fectoScore": 67,
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/restaurants-and-hospitality.md#the-chloe"
-    },
-    {
-     "name": "Jacqueline",
-     "domain": "jacquelinepdx.com",
-     "url": "https://jacquelinepdx.com",
-     "industry": "restaurants-and-hospitality",
-     "businessType": "Organization",
-     "fields": 4,
-     "actions": [],
-     "providers": [
-      "Resy"
-     ],
-     "llmsTxt": false,
-     "fectoScore": 66,
-     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/restaurants-and-hospitality.md#jacqueline"
-    },
-    {
-     "name": "Odd Duck",
-     "domain": "oddduckaustin.com",
-     "url": "https://www.oddduckaustin.com",
-     "industry": "restaurants-and-hospitality",
-     "businessType": "Organization",
-     "fields": 4,
-     "actions": [],
-     "providers": [
-      "Resy"
-     ],
-     "llmsTxt": false,
-     "fectoScore": 63,
-     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/restaurants-and-hospitality.md#odd-duck"
     }
    ]
   },
@@ -2141,6 +2155,76 @@
      "llmsTxt": false,
      "fectoScore": 69,
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/dental.md#desert-ridge-dental"
+    }
+   ]
+  },
+  "servicetitan-scheduler": {
+   "name": "ServiceTitan Scheduler",
+   "sites": 6,
+   "counts": {
+    "businessRecord": 4,
+    "declaredAction": 0,
+    "aiAllowed": 4,
+    "llmsTxt": 2
+   },
+   "industries": [
+    [
+     "home-services",
+     6
+    ]
+   ],
+   "pct": {
+    "businessRecord": 67,
+    "declaredAction": 0,
+    "aiAllowed": 67,
+    "llmsTxt": 33
+   },
+   "examples": [
+    {
+     "name": "Bradley Mechanical",
+     "domain": "bradleymechanical.com",
+     "url": "https://www.bradleymechanical.com",
+     "industry": "home-services",
+     "businessType": null,
+     "fields": 0,
+     "actions": [],
+     "providers": [
+      "ServiceTitan Scheduler"
+     ],
+     "llmsTxt": true,
+     "fectoScore": 53,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/home-services.md#bradley-mechanical"
+    },
+    {
+     "name": "Getzschman Heating",
+     "domain": "getzschman.com",
+     "url": "https://getzschman.com",
+     "industry": "home-services",
+     "businessType": "LocalBusiness",
+     "fields": 9,
+     "actions": [],
+     "providers": [
+      "ServiceTitan Scheduler"
+     ],
+     "llmsTxt": false,
+     "fectoScore": 77,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/home-services.md#getzschman-heating"
+    },
+    {
+     "name": "Burkhardt Heating, Cooling, Plumbing & Electric",
+     "domain": "burkhardtheating.com",
+     "url": "https://www.burkhardtheating.com",
+     "industry": "home-services",
+     "businessType": "LocalBusiness",
+     "fields": 11,
+     "actions": [],
+     "providers": [
+      "ServiceTitan",
+      "ServiceTitan Scheduler"
+     ],
+     "llmsTxt": false,
+     "fectoScore": 72,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/home-services.md#burkhardt-heating-cooling-plumbing--electric"
     }
    ]
   },
@@ -2264,45 +2348,6 @@
     }
    ]
   },
-  "servicetitan-scheduler": {
-   "name": "ServiceTitan Scheduler",
-   "sites": 3,
-   "counts": {
-    "businessRecord": 3,
-    "declaredAction": 0,
-    "aiAllowed": 1,
-    "llmsTxt": 1
-   },
-   "industries": [
-    [
-     "home-services",
-     3
-    ]
-   ],
-   "pct": {
-    "businessRecord": 100,
-    "declaredAction": 0,
-    "aiAllowed": 33,
-    "llmsTxt": 33
-   },
-   "examples": [
-    {
-     "name": "Getzschman Heating",
-     "domain": "getzschman.com",
-     "url": "https://getzschman.com",
-     "industry": "home-services",
-     "businessType": "LocalBusiness",
-     "fields": 9,
-     "actions": [],
-     "providers": [
-      "ServiceTitan Scheduler"
-     ],
-     "llmsTxt": false,
-     "fectoScore": 77,
-     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/home-services.md#getzschman-heating"
-    }
-   ]
-  },
   "jane": {
    "name": "Jane",
    "sites": 3,
@@ -2354,6 +2399,61 @@
      "llmsTxt": false,
      "fectoScore": 67,
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/health-and-wellness.md#psychotherapists-in-los-angeles--highland-park-holistic-therapy"
+    }
+   ]
+  },
+  "clio": {
+   "name": "Clio",
+   "sites": 3,
+   "counts": {
+    "businessRecord": 3,
+    "declaredAction": 1,
+    "aiAllowed": 2,
+    "llmsTxt": 0
+   },
+   "industries": [
+    [
+     "legal",
+     3
+    ]
+   ],
+   "pct": {
+    "businessRecord": 100,
+    "declaredAction": 33,
+    "aiAllowed": 67,
+    "llmsTxt": 0
+   },
+   "examples": [
+    {
+     "name": "Lobo Law",
+     "domain": "lvcriminallawfirm.com",
+     "url": "https://www.lvcriminallawfirm.com",
+     "industry": "legal",
+     "businessType": "LegalService",
+     "fields": 8,
+     "actions": [],
+     "providers": [
+      "Clio"
+     ],
+     "llmsTxt": false,
+     "fectoScore": 24,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/legal.md#lobo-law"
+    },
+    {
+     "name": "the Trusts and Estates Law Group",
+     "domain": "ncestateplanning.com",
+     "url": "https://ncestateplanning.com",
+     "industry": "legal",
+     "businessType": "Corporation",
+     "fields": 4,
+     "actions": [],
+     "providers": [
+      "Clio",
+      "Lawmatics"
+     ],
+     "llmsTxt": false,
+     "fectoScore": 65,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/legal.md#the-trusts-and-estates-law-group"
     }
    ]
   },
@@ -2732,45 +2832,6 @@
     }
    ]
   },
-  "clio": {
-   "name": "Clio",
-   "sites": 1,
-   "counts": {
-    "businessRecord": 1,
-    "declaredAction": 0,
-    "aiAllowed": 1,
-    "llmsTxt": 0
-   },
-   "industries": [
-    [
-     "legal",
-     1
-    ]
-   ],
-   "pct": {
-    "businessRecord": 100,
-    "declaredAction": 0,
-    "aiAllowed": 100,
-    "llmsTxt": 0
-   },
-   "examples": [
-    {
-     "name": "Lobo Law",
-     "domain": "lvcriminallawfirm.com",
-     "url": "https://www.lvcriminallawfirm.com",
-     "industry": "legal",
-     "businessType": "LegalService",
-     "fields": 8,
-     "actions": [],
-     "providers": [
-      "Clio"
-     ],
-     "llmsTxt": false,
-     "fectoScore": 24,
-     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/legal.md#lobo-law"
-    }
-   ]
-  },
   "zocdoc": {
    "name": "Zocdoc",
    "sites": 1,
@@ -2807,6 +2868,46 @@
      "llmsTxt": false,
      "fectoScore": 70,
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/dental.md#osuna-dental-care"
+    }
+   ]
+  },
+  "lawmatics": {
+   "name": "Lawmatics",
+   "sites": 1,
+   "counts": {
+    "businessRecord": 1,
+    "declaredAction": 0,
+    "aiAllowed": 1,
+    "llmsTxt": 0
+   },
+   "industries": [
+    [
+     "legal",
+     1
+    ]
+   ],
+   "pct": {
+    "businessRecord": 100,
+    "declaredAction": 0,
+    "aiAllowed": 100,
+    "llmsTxt": 0
+   },
+   "examples": [
+    {
+     "name": "the Trusts and Estates Law Group",
+     "domain": "ncestateplanning.com",
+     "url": "https://ncestateplanning.com",
+     "industry": "legal",
+     "businessType": "Corporation",
+     "fields": 4,
+     "actions": [],
+     "providers": [
+      "Clio",
+      "Lawmatics"
+     ],
+     "llmsTxt": false,
+     "fectoScore": 65,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/legal.md#the-trusts-and-estates-law-group"
     }
    ]
   }
@@ -3597,6 +3698,95 @@
      "blockedByServer": 15,
      "llmsTxt": 45,
      "llmsGenerated": 49,
+     "sitemap": 98
+    },
+    "saas-and-dev-tools": {
+     "reachable": 506,
+     "businessRecord": 56,
+     "declaredAction": 2,
+     "bookingProvider": 8,
+     "blocksAi": 6,
+     "blockedByRobots": 3,
+     "blockedByServer": 4,
+     "llmsTxt": 71,
+     "llmsGenerated": 19,
+     "sitemap": 90
+    }
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "industries": {
+    "dental": {
+     "reachable": 115,
+     "businessRecord": 79,
+     "declaredAction": 3,
+     "bookingProvider": 14,
+     "blocksAi": 18,
+     "blockedByRobots": 6,
+     "blockedByServer": 18,
+     "llmsTxt": 33,
+     "llmsGenerated": 47,
+     "sitemap": 95
+    },
+    "legal": {
+     "reachable": 57,
+     "businessRecord": 82,
+     "declaredAction": 2,
+     "bookingProvider": 7,
+     "blocksAi": 16,
+     "blockedByRobots": 2,
+     "blockedByServer": 16,
+     "llmsTxt": 44,
+     "llmsGenerated": 60,
+     "sitemap": 100
+    },
+    "home-services": {
+     "reachable": 60,
+     "businessRecord": 72,
+     "declaredAction": 2,
+     "bookingProvider": 45,
+     "blocksAi": 5,
+     "blockedByRobots": 0,
+     "blockedByServer": 5,
+     "llmsTxt": 48,
+     "llmsGenerated": 41,
+     "sitemap": 100
+    },
+    "health-and-wellness": {
+     "reachable": 124,
+     "businessRecord": 70,
+     "declaredAction": 2,
+     "bookingProvider": 6,
+     "blocksAi": 10,
+     "blockedByRobots": 2,
+     "blockedByServer": 10,
+     "llmsTxt": 32,
+     "llmsGenerated": 40,
+     "sitemap": 98
+    },
+    "restaurants-and-hospitality": {
+     "reachable": 50,
+     "businessRecord": 48,
+     "declaredAction": 12,
+     "bookingProvider": 44,
+     "blocksAi": 6,
+     "blockedByRobots": 0,
+     "blockedByServer": 6,
+     "llmsTxt": 12,
+     "llmsGenerated": 0,
+     "sitemap": 92
+    },
+    "agencies-and-consultants": {
+     "reachable": 121,
+     "businessRecord": 83,
+     "declaredAction": 0,
+     "bookingProvider": 14,
+     "blocksAi": 17,
+     "blockedByRobots": 6,
+     "blockedByServer": 15,
+     "llmsTxt": 46,
+     "llmsGenerated": 50,
      "sitemap": 98
     },
     "saas-and-dev-tools": {

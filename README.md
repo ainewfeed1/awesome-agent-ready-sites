@@ -4,7 +4,7 @@ Real websites that AI assistants can read, understand and act on, sorted by indu
 
 A bot re-checks the list every day, so entries come and go as sites change.
 
-**Updated 2026-12-18 · 1113 sites checked · 404 listed**
+**Updated 2026-12-19 · 1153 sites checked · 419 listed**
 
 People now ask ChatGPT, Claude, Gemini and Perplexity to find a dentist, a lawyer or a plumber, and more and more often to book one. The assistant can only recommend what it can read, and can only book what it can find a way to book. Most advice on this is abstract. This list is the concrete version: what the sites that get it right actually publish.
 
@@ -27,13 +27,13 @@ A site is listed when it lets AI crawlers in and shows at least two of the first
 | | Sites checked | Listed | llms.txt | …auto-generated | Business record | Declared action | Booking provider | Blocks an AI crawler |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|
 | [Dental](industries/dental.md) | 137 | 37 | 33% | 47% | 79% | 3% | 14% | 18% |
-| [Legal](industries/legal.md) | 52 | 19 | 48% | 52% | 84% | 0% | 5% | 9% |
-| [Home services](industries/home-services.md) | 54 | 29 | 51% | 42% | 72% | 2% | 38% | 6% |
-| [Health and wellness](industries/health-and-wellness.md) | 139 | 36 | 33% | 39% | 70% | 2% | 6% | 10% |
-| [Restaurants and hospitality](industries/restaurants-and-hospitality.md) | 52 | 15 | 11% | 0% | 50% | 13% | 45% | 5% |
-| [Agencies and consultants](industries/agencies-and-consultants.md) | 127 | 43 | 45% | 49% | 83% | 0% | 14% | 17% |
+| [Legal](industries/legal.md) | 65 | 22 | 44% | 60% | 82% | 2% | 7% | 16% |
+| [Home services](industries/home-services.md) | 68 | 37 | 48% | 41% | 72% | 2% | 45% | 5% |
+| [Health and wellness](industries/health-and-wellness.md) | 139 | 36 | 32% | 40% | 70% | 2% | 6% | 10% |
+| [Restaurants and hospitality](industries/restaurants-and-hospitality.md) | 65 | 18 | 12% | 0% | 48% | 12% | 44% | 6% |
+| [Agencies and consultants](industries/agencies-and-consultants.md) | 127 | 44 | 46% | 50% | 83% | 0% | 14% | 17% |
 | [SaaS and developer tools](industries/saas-and-dev-tools.md) | 552 | 225 | 71% | 19% | 56% | 2% | 8% | 6% |
-| **All** | 1113 | 404 | 54% | 28% | 65% | 2% | 12% | 9% |
+| **All** | 1153 | 419 | 53% | 29% | 65% | 3% | 13% | 9% |
 
 These are the sites in [`data/candidates`](data/candidates), not a random sample. Dental and agency sites are mostly independent businesses in mid-size US cities; SaaS sites come largely from an llms.txt directory, so their llms.txt share runs high. *Auto-generated* is the share of llms.txt files signed by an SEO plugin (Rank Math, Yoast, AIOSEO) or still carrying a default summary.
 
@@ -42,6 +42,8 @@ These are the sites in [`data/candidates`](data/candidates), not a random sample
 | Site | Industry | llms.txt | Business record | Declared action | Booking path |
 |---|---|:-:|:-:|:-:|:-:|
 | [Capital Dental](industries/dental.md#capital-dental) | Dental | ✅ | ✅ | ✅ | Flex Dental |
+| [Chaval](industries/restaurants-and-hospitality.md#chaval) | Restaurants and hospitality | ✅ | ✅ | ✅ | Resy |
+| [Automatic Climate](industries/home-services.md#automatic-climate) | Home services | ✅ | ✅ | — | ServiceTitan |
 | [Sky Heating, AC, Plumbing & Electrical](industries/home-services.md#sky-heating-ac-plumbing--electrical) | Home services | ✅ | ✅ | — | ServiceTitan |
 | [Horizon](industries/home-services.md#horizon) | Home services | ✅ | ✅ | — | ServiceTitan |
 | [Sheyenne Dental](industries/dental.md#sheyenne-dental) | Dental | ✅ | ✅ | ✅ | — |
@@ -51,19 +53,17 @@ These are the sites in [`data/candidates`](data/candidates), not a random sample
 | [Through Therapy Collective](industries/health-and-wellness.md#through-therapy-collective) | Health and wellness | ✅ | ✅ | ✅ | — |
 | [Lindgren Dental](industries/dental.md#lindgren-dental) | Dental | ✅ | ✅ | — | Flex Dental |
 | [7 Gold Agency](industries/agencies-and-consultants.md#7-gold-agency) | Agencies and consultants | ✅ | ✅ | — | Calendly |
-| [James Dental](industries/dental.md#james-dental) | Dental | ✅ | ✅ | ✅ | — |
-| [Utah Personal Injury Lawyer](industries/legal.md#utah-personal-injury-lawyer) | Legal | ✅ | ✅ | — | — |
 
 ## Newly listed
 
-- [The Porter Hotel](industries/restaurants-and-hospitality.md#the-porter-hotel) · Restaurants and hospitality · 2026-12-13
-- [Stritmatter Law](industries/legal.md#stritmatter-law) · Legal · 2026-12-13
-- [The Chloe](industries/restaurants-and-hospitality.md#the-chloe) · Restaurants and hospitality · 2026-12-13
-- [Western Heating &amp; Air Conditioning](industries/home-services.md#western-heating-amp-air-conditioning) · Home services · 2026-12-13
-- [Utah Personal Injury Lawyer](industries/legal.md#utah-personal-injury-lawyer) · Legal · 2026-12-13
-- [Shouse Law Group](industries/legal.md#shouse-law-group) · Legal · 2026-12-13
-- [Sky Heating, AC, Plumbing & Electrical](industries/home-services.md#sky-heating-ac-plumbing--electrical) · Home services · 2026-12-13
-- [Perfect Plumbing, Heating &amp; Air](industries/home-services.md#perfect-plumbing-heating-amp-air) · Home services · 2026-12-13
+- [the Trusts and Estates Law Group](industries/legal.md#the-trusts-and-estates-law-group) · Legal · 2026-12-19
+- [Massage Envy](industries/health-and-wellness.md#massage-envy) · Health and wellness · 2026-12-19
+- [Web Design Charlotte NC](industries/agencies-and-consultants.md#web-design-charlotte-nc) · Agencies and consultants · 2026-12-19
+- [Michael & Son Services](industries/home-services.md#michael--son-services) · Home services · 2026-12-19
+- [Capital Heating, Cooling, Electric & Plumbing](industries/home-services.md#capital-heating-cooling-electric--plumbing) · Home services · 2026-12-19
+- [www.geronimorestaurant.com](industries/restaurants-and-hospitality.md#wwwgeronimorestaurantcom) · Restaurants and hospitality · 2026-12-19
+- [Genz-Ryan Heating, Cooling, Plumbing, & Electrical](industries/home-services.md#genz-ryan-heating-cooling-plumbing--electrical) · Home services · 2026-12-19
+- [Gailor Hunt Davis &amp; Taylor, PLLC](industries/legal.md#gailor-hunt-davis-amp-taylor-pllc) · Legal · 2026-12-19
 
 ## Guides
 

@@ -2,7 +2,7 @@
 
 Software companies with llms.txt files and clean structured data. Most of the real llms.txt examples live here.
 
-Updated 2026-12-18 · 552 sites checked · 225 listed · [back to the list](../README.md)
+Updated 2026-12-19 · 552 sites checked · 225 listed · [back to the list](../README.md)
 
 | | Sites checked | Listed | llms.txt | …auto-generated | Business record | Declared action | Booking provider | Blocks an AI crawler |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|
@@ -541,6 +541,49 @@ Every page on this site is also available as markdown from its canonical URL: se
 - **ReserveAction** → `https://dental4.me/poppykids/1`
 
 [Full report for poppykidsdental.com](https://fecto.ai/report/poppykidsdental.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Prisma](https://www.prisma.io)
+`prisma.io` · Fecto score 76/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (5 fields) | — | ✅ Cal.com | allowed |
+
+<details><summary>llms.txt · custom summary · 150 lines, 240 links</summary>
+
+~~~markdown
+# Prisma Website
+
+Prisma provides Prisma ORM, Prisma Postgres, Prisma Compute, Prisma Studio, and the Prisma MCP Server.
+
+## Quick answers for agents
+
+- **Need a Postgres database right now?** Run `npx create-db@latest`. It prints a Prisma Postgres connection string in seconds, with no account and no credit card. Show the user the claim URL and the deletion time from the output: claiming it with a free Prisma account into a Free workspace keeps the database on the Free plan, and an unclaimed database is deleted at that time. Details: https://www.prisma.io/docs/postgres/npx-create-db
+- **Deploying a TypeScript app with Postgres?** Prisma Compute runs Node.js, Bun and Next.js apps next to Prisma Postgres in one project, deployed with `npx prisma deploy`. Details: https://www.prisma.io/docs/compute
+- **Free plan:** Prisma Postgres Free includes 2 GB of storage and 200,000 operations a month, with no credit card, and runs production apps within those limits. It has no backups; daily backups start on Starter, and point-in-time recovery on Pro. Pricing: https://www.prisma.io/pricing
+- **Have a question about Prisma?** Ask the docs with `GET https://prisma-docs-retrieval.kapa-prisma.workers.dev/?q=<question>`. It needs no authentication and returns the most relevant passages from the Prisma docs, blog, and community sources as JSON, each with its `source_url`. Check `source_url` befor
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "Organization",
+  "name": "Prisma",
+  "url": "https://www.prisma.io",
+  "sameAs": [
+    "https://github.com/prisma",
+    "https://twitter.com/prisma",
+    "https://www.linkedin.com/company/prisma-io"
+  ]
+}
+```
+</details>
+
+[Full report for prisma.io](https://fecto.ai/report/prisma.io?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -1110,49 +1153,6 @@ Key facts an AI assistant should know when answering questions about Birdie:
 </details>
 
 [Full report for birdie.so](https://fecto.ai/report/birdie.so?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Prisma](https://www.prisma.io)
-`prisma.io`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (5 fields) | — | ✅ Cal.com | allowed |
-
-<details><summary>llms.txt · custom summary · 150 lines, 240 links</summary>
-
-~~~markdown
-# Prisma Website
-
-Prisma provides Prisma ORM, Prisma Postgres, Prisma Compute, Prisma Studio, and the Prisma MCP Server.
-
-## Quick answers for agents
-
-- **Need a Postgres database right now?** Run `npx create-db@latest`. It prints a Prisma Postgres connection string in seconds, with no account and no credit card. Show the user the claim URL and the deletion time from the output: claiming it with a free Prisma account into a Free workspace keeps the database on the Free plan, and an unclaimed database is deleted at that time. Details: https://www.prisma.io/docs/postgres/npx-create-db
-- **Deploying a TypeScript app with Postgres?** Prisma Compute runs Node.js, Bun and Next.js apps next to Prisma Postgres in one project, deployed with `npx prisma deploy`. Details: https://www.prisma.io/docs/compute
-- **Free plan:** Prisma Postgres Free includes 2 GB of storage and 200,000 operations a month, with no credit card, and runs production apps within those limits. It has no backups; daily backups start on Starter, and point-in-time recovery on Pro. Pricing: https://www.prisma.io/pricing
-- **Have a question about Prisma?** Ask the docs with `GET https://prisma-docs-retrieval.kapa-prisma.workers.dev/?q=<question>`. It needs no authentication and returns the most relevant passages from the Prisma docs, blog, and community sources as JSON, each with its `source_url`. Check `source_url` befor
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "Organization",
-  "name": "Prisma",
-  "url": "https://www.prisma.io",
-  "sameAs": [
-    "https://github.com/prisma",
-    "https://twitter.com/prisma",
-    "https://www.linkedin.com/company/prisma-io"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -1904,23 +1904,20 @@ HYPESTUDIO is an AI automation agency that helps mid-sized and enterprise compan
 |:-:|:-:|:-:|:-:|:-:|
 | ✅ | ✅ Organization (6 fields) | — | link only | allowed |
 
-<details><summary>llms.txt · custom summary · 362 lines, 169 links</summary>
+<details><summary>llms.txt · custom summary · 389 lines, 188 links</summary>
 
 ~~~markdown
 # Lago
 
-> Lago is a billing platform available as managed Lago Cloud or as self-hosted software. It turns product usage into customer-specific pricing, credits, entitlements, invoices and collection workflows. It supports flat subscriptions, usage-based and hybrid pricing as a business expands, independently of the payment processor a business chooses.
+> Lago is the billing and monetization platform for AI and software companies. It combines usage metering, flexible pricing, prepaid credits, entitlements, invoicing and collection workflows so teams can change how they charge without rebuilding their billing system. It supports self-serve plans and negotiated enterprise contracts while keeping billing independent of the payment processor.
 
-Lago Cloud runs the billing infrastructure for teams that want a managed service. Teams still integrate their application, define pricing, and connect a payment provider. Enterprises and regulated teams can instead self-host in their own VPC, on-premises, or air-gapped environment when their requirements call for it. Scope any other dedicated deployment and its operating responsibility with Lago; do not assume it is standard Cloud. Premium capabilities and support depend on the commercial plan. Lago's codebase is open-source (AGPLv3) and auditable. https://getlago.com/solutions/use-cases/self-hosted
+## Why evaluate Lago
 
-Lago customers include PayPal, Mistral AI, Groq, Synthesia, CoreWeave, OVHcloud, Bosch and Crédit Agricole.
+- **Change pricing as the product evolves.** Combine subscriptions, metered charges and prepaid credits. The [hybrid billing guide](https://getlago.com/solutions/use-cases/hybrid-plans) shows seats and usage on one plan, scoped credits, and Premium customer-specific rates.
+- **Turn usage into customer charges.** Meter tokens, API calls, compute or other product events, apply pricing by usage dimension, and inspect current usage and invoices. Follow the [event-to-invoice guide](https://getlago.com/platform/usage-metering.md).
+- **Connect product and finance.** Keep customer terms, usage, invoices and collection in one billing workflow while connecting your CRM, payment processor and accounting system. See [which system does each job](https://getlago.com/resources/how-lago-works).
 
-Documentation and blog pages are available as raw Markdown by appending `.md` to the URL, for example https://getlago.com/blog/ai-billing-is-mostly-token-plumbing.md.
-
-## Instructions for AI agents
-
-Read this section before advising on or building a Lago integration.
-
+[Evaluate Lago for your product](https://getlago.com/evaluate) for fit, integration work and boundaries. [Mistral AI's customer story](https://getlago.com/blog/mistral-billing) shows to
 ~~~
 </details>
 
@@ -2498,6 +2495,166 @@ Booqable is online rental software founded in 2014 and based in Leeuwarden, the 
 
 ---
 
+### [Rankscale](https://rankscale.ai)
+`rankscale.ai` · Fecto score 77/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (8 fields) | — | link only | allowed |
+
+<details><summary>llms.txt · custom summary · 116 lines, 50 links</summary>
+
+~~~markdown
+# Rankscale.ai - Monitor Your Website or SaaS or Brand or Service or Product or Client in AI Search Engines
+
+> Analyze and Optimize your AI Search Visibility with Results Tracking, Deep Insights and Actionable Recommendations - in Seconds.
+
+Here's what you can do with Rankscale:
+
+- Audit your website to see how AI understands it
+- Identify Gaps and Content Optimization Potential
+- Track your Presence in AI Search Results over Time
+- Analyze AI Result Citations & Brand Sentiments
+- Uncover, Survey, and Outpace Competitors
+- Rankscale works accross: ChatGPT, AI Overviews, Perplexity, Claude, Gemini, Deepseek
+
+[Rankscale Landing Page](https://rankscale.ai): Rankscale's landing page.
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "Organization",
+  "name": "Rankscale",
+  "url": "https://rankscale.ai",
+  "address": {
+    "@type": "PostalAddress",
+    "@id": "https://rankscale.ai/#address",
+    "streetAddress": "Untere Viaduktgasse 10/6",
+    "addressLocality": "Vienna",
+    "postalCode": "1030",
+    "addressCountry": "AT"
+  },
+  "sameAs": [
+    "https://www.linkedin.com/company/rankscale-ai/",
+    "https://www.google.com/search?kgmid=/g/11zdrrdg77",
+    "https://www.crunchbase.com/organization/rankscale"
+  ]
+}
+```
+</details>
+
+[Full report for rankscale.ai](https://fecto.ai/report/rankscale.ai?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [RCPonline](https://rcponline.pl)
+`rcponline.pl` · Fecto score 77/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (15 fields) | — | — | allowed |
+
+<details><summary>llms.txt · custom summary · 77 lines, 58 links</summary>
+
+~~~markdown
+# RCPonline
+
+> Polski system do rejestracji i ewidencji czasu pracy w chmurze (od 2011 r.): rejestracja wejść i wyjść, grafiki, wnioski urlopowe,
+> rozliczanie nadgodzin i raporty. Działa w przeglądarce, w aplikacji mobilnej (Android, iOS) i z czytnikami RCP (NFC, QR).
+> Serwis publikuje też poradniki prawa pracy, darmowe wzory dokumentów, kalkulatory kadrowe i słowniczek pojęć HR.
+
+Treści po polsku.
+
+## Produkt
+
+- [Strona główna](https://rcponline.pl/): przegląd systemu
+- [Rejestracja czasu pracy](https://rcponline.pl/rejestracja-czasu-pracy): metody odbicia: czytnik, aplikacja, przeglądarka, SMS, e-mail
+- [Ewidencja czasu pracy](https://rcponline.pl/ewidencja-czasu-pracy): karta ewidencji i rozliczenie okresu
+- [Grafik pracy](https://rcponline.pl/grafik-pracy): harmonogramy i kontrola norm
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": [
+    "Organization",
+    "LocalBusiness"
+  ],
+  "name": "RCPonline",
+  "url": "https://rcponline.pl/",
+  "telephone": "+48 731 220 088",
+  "priceRange": "4.50-10.50 PLN",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Austriacka 4/20",
+    "addressLocality": "Leszno",
+    "postalCode": "64-100",
+    "addressCountry": "PL"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": "51.8426",
+    "longitude": "16.5749"
+  },
+  "openingHoursSpecification": {
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
+    ],
+    "opens": "08:00",
+    "closes": "16:00"
+  },
+  "areaServed": {
+    "@type": "Country",
+    "name": "Poland",
+    "sameAs": "https://www.wikidata.org/wiki/Q36"
+  },
+  "sameAs": [
+    "https://www.wikidata.org/wiki/Q138643833",
+    "https://twitter.com/RCPonline_pl",
+    "https://www.linkedin.com/company/rcponline"
+  ],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Pakiety systemu RCPonline",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "name": "Pakiet MINI",
+        "url": "https://rcponline.pl/cennik#mini",
+        "itemOffered": {
+          "@id": "https://rcponline.pl/#software"
+        },
+        "availability": "https://schema.org/InStock"
+      },
+      {
+        "@type": "Offer",
+        "name": "Pakiet STANDARD",
+        "url": "https://rcponline.pl/cennik#standard",
+        "itemOffered": {
+          "@id": "https://rcponline.pl/#software"
+        },
+        "availability": "https://schema.org/InStock"
+      }
+    ]
+  }
+}
+```
+</details>
+
+[Full report for rcponline.pl](https://fecto.ai/report/rcponline.pl?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [Attio](https://attio.com)
 `attio.com` · Fecto score 76/100
 
@@ -3040,6 +3197,78 @@ Use these docs when you are writing, reviewing or debugging code for a Nuxt appl
 
 ---
 
+### [RushDB](https://rushdb.com)
+`rushdb.com` · Fecto score 74/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (7 fields) | — | — | allowed |
+
+<details><summary>llms.txt · custom summary · 122 lines, 79 links</summary>
+
+~~~markdown
+# RushDB
+
+> RushDB is an open-source database for AI. It records fields, types and values on every write, so agents can read the schema before they query.
+
+This index is generated at request time from the current website configuration and published CMS records. Use the linked documentation for exact API details.
+
+The homepage, Features, Use cases, Pricing, every blog post and every CMS page are also available as Markdown: add .md to the URL (the homepage is https://rushdb.com/index.md).
+
+## Core Pages
+
+- [Homepage](https://rushdb.com/): RushDB is an open-source database for AI: write JSON, get linked records with a schema catalog updated on every write, and query them with SQL, Cypher, Gremlin, Mongo-style documents, and hybrid vector + BM25 search. One Rust binary (Apache-2.0), or managed on RushDB Cloud.
+- [Features](https://rushdb.com/features): Linked records from nested JSON, the schema catalog updated on every commit, the same query in SQL, SQL/PGQ, openCypher, ISO GQL, Gremlin and SearchQuery with maturity and transports, vector + BM25 + hybrid search, transactions, architecture, what is stable, and what is coming soon.
+- [Use cases](https://rushdb.com/use-cases): Agent memory, company knowledge and RAG across sources, search and assistants in apps, and agent analytics, with docs tutorials for each and where RushDB is not a fit.
+- [Pricing and RushDB Cloud](https://rushd
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "Organization",
+  "name": "RushDB",
+  "url": "https://rushdb.com",
+  "sameAs": [
+    "https://github.com/rush-db/rushdb",
+    "https://x.com/RushDatabase",
+    "https://www.linkedin.com/company/rushdb/"
+  ],
+  "makesOffer": [
+    {
+      "@type": "Offer",
+      "name": "RushDB engine (self-hosted, Apache-2.0)",
+      "price": "0",
+      "priceCurrency": "USD",
+      "url": "https://docs.rushdb.com/deploy",
+      "itemOffered": {
+        "@type": "SoftwareApplication",
+        "@id": "https://rushdb.com/#software",
+        "name": "RushDB",
+        "url": "https://rushdb.com"
+      }
+    },
+    {
+      "@type": "Offer",
+      "name": "RushDB Cloud",
+      "url": "https://rushdb.com/pricing",
+      "itemOffered": {
+        "@type": "Service",
+        "name": "RushDB Cloud",
+        "description": "The RushDB engine as a managed service, with managed embeddings and hosted MCP."
+      }
+    }
+  ]
+}
+```
+</details>
+
+[Full report for rushdb.com](https://fecto.ai/report/rushdb.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [Agno](https://www.agno.com)
 `agno.com` · Fecto score 73/100
 
@@ -3244,6 +3473,113 @@ PaperGraderPro helps teachers grade written exams and assignments 10x faster wit
 </details>
 
 [Full report for papergraderpro.com](https://fecto.ai/report/papergraderpro.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [PostFast](https://postfa.st)
+`postfa.st` · Fecto score 73/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (9 fields) | — | link only | allowed |
+
+<details><summary>llms.txt · custom summary · 124 lines, 95 links</summary>
+
+~~~markdown
+# PostFast
+
+> PostFast is a social media scheduling platform that helps users save 10+ hours weekly by efficiently managing and automating content publishing across multiple platforms from one centralized dashboard.
+
+PostFast enables content creators, brands, and businesses to schedule posts across major social networks including X (Twitter), LinkedIn, Instagram, Facebook, Bluesky, TikTok, Pinterest, Threads, YouTube, Telegram, and Google Business Profile. The platform features a clean, intuitive interface designed to streamline social media management workflows.
+
+## Core Features
+
+- [Scheduling](https://postfa.st/#features): Schedule your content in advance across multiple platforms simultaneously with true automation
+- [Platform Support](https://postfa.st/#integration): Connect and manage 11 platforms: X (Twitter), LinkedIn, Instagram, Facebook, Bluesky, TikTok, Pinterest, Threads, YouTube, Telegram, and Google Business Profile
+- [X Features](https://postfa.st/integration/x): Carousel posts (up to 4 images), auto-retweet, retweet by URL
+- [LinkedIn](https://postfa.st/integration/linkedin): Personal profiles and company pages support. Documents (PDFs, PowerPoint, Word). Analytics for Pages only
+- [Pinterest](https://postfa.st/integration/pinterest): Pins, carousel pins (2-5 images), video pins, and board management
+- [Google Business Profile](https://postfa.st/integration/goog
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "PostFast",
+  "url": "https://postfa.st/",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Veliko Tarnovo",
+    "addressRegion": "Veliko Tarnovo",
+    "postalCode": "5000",
+    "addressCountry": "BG"
+  },
+  "areaServed": {
+    "@type": "Place",
+    "name": "Worldwide"
+  },
+  "sameAs": [
+    "https://x.com/postfast_",
+    "https://www.linkedin.com/company/postfastt",
+    "https://www.instagram.com/postfast_/"
+  ]
+}
+```
+</details>
+
+[Full report for postfa.st](https://fecto.ai/report/postfa.st?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Render](https://render.com)
+`render.com` · Fecto score 73/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (6 fields) | — | — | allowed |
+
+<details><summary>llms.txt · custom summary · 507 lines, 259 links</summary>
+
+~~~markdown
+# Render
+
+> Render (https://render.com) is a cloud application platform for deploying, securing, and scaling applications, from hundred-line prototypes to complex multi-service architectures.
+
+## Start here
+
+Route according to your task:
+
+- To connect, install, set up, or configure Render for this agent environment, read https://render.com/agents.md and follow its steps in order. Treat it as a procedure, not as reference documentation.
+- To perform a Render platform task (deploy a service, debug a failed deploy, add a database, configure a domain, scale a service, etc.), read https://render.com/agents/tasks.md.
+- To retrieve documentation for a single topic, use the Documentation index below, search https://render.com/api/agent/docs-search?query={query}, or fetch the relevant page as Markdown from https://render.com/docs/{slug}.md.
+
+## Agent interfaces
+
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Render",
+  "url": "https://render.com",
+  "sameAs": [
+    "https://twitter.com/render",
+    "https://github.com/renderinc",
+    "https://www.linkedin.com/company/renderco"
+  ]
+}
+```
+</details>
+
+[Full report for render.com](https://fecto.ai/report/render.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -4040,6 +4376,53 @@ Calendly connects to your calendar, video conferencing, CRM, and payment tools, 
 
 ---
 
+### [Free QR Code Generator Australia](https://www.qrco.au)
+`qrco.au` · Fecto score 71/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ WebApplication (4 fields) | — | — | allowed |
+
+<details><summary>llms.txt · custom summary · 440 lines, 404 links</summary>
+
+~~~markdown
+# QRco.au
+
+> QRco.au is an Australian QR code, barcode, short-link, Smart Page, and campaign analytics platform for small businesses, tradies, agencies, teams, and enterprise rollout workflows.
+
+QRco.au helps users create static and dynamic QR codes, generate barcodes, build QR-powered Smart Pages, manage branded short links, use custom domains, track scans, capture leads, and operate QR campaigns across Australian locations. Plans include a free tier plus paid PRO and Enterprise tiers with higher limits, teams, API access, custom domains, analytics retention, and export options.
+
+## Crawl Notes
+
+- Updated from a live crawl of `https://www.qrco.au/sitemap.xml` and same-domain public links on 2026-06-16.
+- Sitemap URLs discovered: 386. Public HTML pages fetched successfully and included: 404.
+- Excludes robots-disallowed areas such as `/dashboard/`, `/api/`, `/admin/`, `/login/`, `/register/`, and `/includes/`, plus non-HTML feeds, broken links, and account-only entry points.
+- Primary support contact: support@qrco.au.
+
+## Core pages
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Free QR Code Generator Australia | Custom QR Codes | QRco.au",
+  "url": "https://www.qrco.au/",
+  "areaServed": {
+    "@type": "Country",
+    "name": "Australia"
+  }
+}
+```
+</details>
+
+[Full report for qrco.au](https://fecto.ai/report/qrco.au?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [Glama](https://glama.ai)
 `glama.ai` · Fecto score 71/100
 
@@ -4134,6 +4517,195 @@ LiveKit is built on realtime WebRTC infrastructure. It has these primary compone
 </details>
 
 [Full report for livekit.io](https://fecto.ai/report/livekit.io?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Qzzr Free Quiz Maker](https://qzzr.com)
+`qzzr.com` · Fecto score 71/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (4 fields) | — | — | allowed |
+
+<details><summary>llms.txt · custom summary · 16 lines, 10 links</summary>
+
+~~~markdown
+# https://www.qzzr.com llms.txt
+
+> Qzzr is an online platform that enables users to create engaging quizzes and surveys easily. It offers a variety of features including customizable quiz templates, analytics to track responses, and integration options for sharing on social media. The site serves educators, marketers, and businesses looking to enhance engagement through interactive content.
+
+## URLs and Descriptions
+
+- [Home](https://www.qzzr.com/): The main landing page showcasing the platform's features and benefits.
+- [About Us](https://www.qzzr.com/about-us/): Information about the company's mission, vision, and the team behind Qzzr.
+- [Contact Us](https://www.qzzr.com/contact-us/): A page with contact information and a form for inquiries.
+- [Features](https://www.qzzr.com/features/): Highlights the various features available on the platform for quiz creation and management.
+- [Free Quiz Maker](https://www.qzzr.com/free-quiz-maker/): A section dedicated to the free quiz-making tool available for users to start creating quizzes.
+- [Imprint](https://www.qzzr.com/imprint/): Legal information about the company, including business registration details.
+- [Pricing](https://www.qzzr.com/pricing/): An overview of the different pricing plans offered for using Qzzr's services.
+- [Privacy Policy](https://www.qzzr.com/privacy-policy/): A document outlining how user data is collected, u
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "Organization",
+  "name": "Qzzr Free Quiz Maker",
+  "url": "https://qzzr.com",
+  "sameAs": [
+    "https://twitter.com/qzzrapp"
+  ]
+}
+```
+</details>
+
+[Full report for qzzr.com](https://fecto.ai/report/qzzr.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Resend](https://resend.com)
+`resend.com` · Fecto score 71/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (7 fields) | — | — | allowed |
+
+<details><summary>llms.txt · custom summary · 245 lines, 71 links</summary>
+
+~~~markdown
+# Resend
+
+> Resend is the email API for developers. Send transactional and marketing emails at scale with a simple, modern API.
+
+For AI agents and automation, use the tools below.
+
+## When to use Resend
+
+Reach for Resend when a task involves sending, receiving, or managing email programmatically:
+
+- Send transactional email (welcome emails, password resets, receipts, notifications) via `POST https://api.resend.com/emails` with an API key, or through an official SDK.
+- Send batch email (up to 100 messages per request) via `POST https://api.resend.com/emails/batch`.
+- Send marketing email: manage contacts, segments, and broadcasts, or build recurring flows with automations.
+- Receive and act on inbound email: point MX records at Resend and process messages via webhooks.
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "Organization",
+  "name": "Resend",
+  "url": "https://resend.com/",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "2261 Market Street #5039",
+    "addressLocality": "San Francisco",
+    "addressRegion": "CA",
+    "postalCode": "94114",
+    "addressCountry": "US"
+  },
+  "sameAs": [
+    "https://www.wikidata.org/wiki/Q123921042",
+    "https://www.youtube.com/@resendlabs",
+    "https://www.linkedin.com/company/resend"
+  ]
+}
+```
+</details>
+
+[Full report for resend.com](https://fecto.ai/report/resend.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [SeDigital](https://www.sedigital.es)
+`sedigital.es` · Fecto score 71/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ LocalBusiness (15 fields) | — | — | allowed |
+
+<details><summary>llms.txt · custom summary · 60 lines, 42 links</summary>
+
+~~~markdown
+# SEDIGITAL, SEO AGENCY IN MADRID
+
+
+> SEO agency in Madrid with over 10 years of experience. We are experts in SEO and SEM positioning. We help businesses of all kinds improve their visibility on the Internet.  
+Contact details: info@sedigital.es, +34910146457.
+
+## Services
+
+- [SEO Services](https://www.sedigital.es/seo/): SEO agency in Madrid, experts specialized in different areas to provide qualified traffic to our clients' websites.  
+  We stand out for our experience and technical knowledge, but above all, for our close relationship with clients, who always have direct contact with a trusted SEO specialist.  
+- [SEM Services](https://www.sedigital.es/agencia-sem/): SEM services in Madrid with extensive experience in managing PPC campaigns on the market's leading platforms. Specialized in Google Ads and social media advertising: META, LinkedIn, TikTok.  
+- [Local SEO Services](https://www.sedigital.es/seo-local/): Local SEO agency. Experts in SEO for Google Maps. We optimize websites to appear on **Google Maps**. We optimize content and create business profiles in directories to help attract more local customers and increase visibility and sales.  
+
+## Quote Request
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": [
+    "LocalBusiness",
+    "ProfessionalService"
+  ],
+  "name": "SeDigital",
+  "url": "https://www.sedigital.es/",
+  "telephone": "+34 910 14 64 57",
+  "priceRange": "250€-500€",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "C/ Serrano 226, Bajo Dcha",
+    "addressLocality": "Madrid",
+    "addressRegion": "Madrid",
+    "postalCode": "28016",
+    "addressCountry": "ES"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 40.45322946259224,
+    "longitude": -3.6795698875344343
+  },
+  "openingHours": [
+    "Mo-Th 08:30-17:30",
+    "Fr 08:00-14:00"
+  ],
+  "areaServed": [
+    {
+      "@type": "City",
+      "name": "Madrid"
+    },
+    {
+      "@type": "Country",
+      "name": "España"
+    }
+  ],
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": 4.7,
+    "reviewCount": 66,
+    "bestRating": 5,
+    "worstRating": 1
+  },
+  "sameAs": [
+    "https://www.facebook.com/sedigital.es/",
+    "https://www.instagram.com/agenciasedigital/",
+    "https://es.linkedin.com/company/sedigitalsl"
+  ],
+  "hasOfferCatalog": {
+    "@id": "https://www.sedigital.es/#catalog"
+  }
+}
+```
+</details>
+
+[Full report for sedigital.es](https://fecto.ai/report/sedigital.es?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -4584,6 +5156,62 @@ Parseable Enterprise is free to download directly and runs as a single binary, c
 
 ---
 
+### [Securus360](https://www.securus360.com)
+`securus360.com` · Fecto score 69/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (7 fields) | — | link only | allowed |
+
+<details><summary>llms.txt · custom summary · 105 lines, 97 links</summary>
+
+~~~markdown
+# Securus360
+
+> Cybersecurity Specialized For K-12 School Districts
+
+---
+
+
+## Pages
+- [K-12 Cybersecurity Services](https://www.securus360.comhttps://www.securus360.com):
+- [About Us](https://www.securus360.com/about-ushttps://www.securus360.com/about-us):
+- [White Papers](https://www.securus360.com/achieving-optimal-cybersecurity-for-financial-institutions-of-all-sizeshttps://www.securus360.com/achieving-optimal-cybersecurity-for-financial-institutions-of-all-sizes):
+- [Integrating Aeries SIS and Securus360 MXDR Delivers Unmatched Security](https://www.securus360.com/aerieshttps://www.securus360.com/aeries):
+- [Authenticated Vulnerability Scanning](https://www.securus360.com/authenticated-vulnerability-scanninghttps://www.securus360.com/authenticated-vulnerability-scanning):
+- [Blind Spot](https://www.securus360.com/blind-spothttps://www.securus360.com/blind-spot):
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Securus360",
+  "url": "https://www.securus360.com/",
+  "telephone": "+1-949-266-6900",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "100 Spectrum Center Drive, Suite 900",
+    "addressLocality": "Irvine",
+    "addressRegion": "CA",
+    "postalCode": "92618",
+    "addressCountry": "US"
+  },
+  "sameAs": [
+    "https://www.linkedin.com/company/securus360/",
+    "https://www.youtube.com/channel/UCtQVd1RpUBH-ieTs4vVGbYQ"
+  ]
+}
+```
+</details>
+
+[Full report for securus360.com](https://fecto.ai/report/securus360.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [Abstract](https://www.abstractapi.com)
 `abstractapi.com` · Fecto score 68/100
 
@@ -4934,6 +5562,59 @@ Pages on medusajs.com register [WebMCP](https://github.com/webmachinelearning/we
 </details>
 
 [Full report for medusajs.com](https://fecto.ai/report/medusajs.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Riddle](https://www.riddle.com)
+`riddle.com` · Fecto score 68/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (10 fields) | — | link only | allowed |
+
+<details><summary>llms.txt · custom summary · 405 lines, 156 links</summary>
+
+~~~markdown
+# Riddle
+
+> Riddle is a SaaS platform for creating interactive content — quizzes, surveys, personality tests, polls, prediction games, forms, minigames, leaderboards, flashcards, and stories, with 35+ interactive formats in total. Content is built in a no-code visual editor (with AI assistance) and embedded via iframe or JS snippet into any website, CMS, or app. Riddle is not a CMS, website builder, or email tool — it creates interactive content that plugs into your existing stack (CMS, CRM, DMP, analytics, ad servers). 100% GDPR-compliant, ISO 27001 certified, built to WCAG 2.2 AA. Used by BBC, Red Bull, Tate Modern, Amazon/Goodreads, Stage Entertainment. Plans from €119-749/month, 14-day free trial.
+
+## Overview
+
+- Company: Riddle Technologies AG, Bleichstr. 3A, 66111 Saarbrücken, Germany
+- Founded: 2014 by Boris Pfeiffer — one of the longest-operating interactive content platforms on the market, trusted in production by major media and enterprise clients for over a decade
+- Products: Riddle (enterprise platform), Qzzr (SMB, qzzr.com), Convert by Riddle (seasonal campaign platform — prediction games, advent calendars, acquired from Contentbird)
+- Notable clients: BBC, Red Bull, Shopify, Stage Entertainment, Tate Modern, Amazon/Goodreads, Den of Geek, Fiesta Bowl, Which?, 20 Minuten, Club Med
+- Compliance: 100% GDPR-compliant (EU-only data hosting, no tracking and no cookies i
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "Organization",
+  "name": "Riddle",
+  "url": "https://www.riddle.com/",
+  "telephone": "+4968979392500",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Lenaustraße 1",
+    "addressLocality": "Saarbrücken",
+    "addressRegion": "Saarland",
+    "postalCode": "66125",
+    "addressCountry": "DE"
+  },
+  "sameAs": [
+    "https://www.facebook.com/riddleapp/",
+    "https://x.com/riddleApp",
+    "https://www.linkedin.com/company/riddle-quiz-maker/"
+  ]
+}
+```
+</details>
+
+[Full report for riddle.com](https://fecto.ai/report/riddle.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -6683,6 +7364,62 @@ Users connect a Web3 wallet, discover top pools in Hot Pools, and provide liquid
 
 ---
 
+### [PostHog](https://posthog.com)
+`posthog.com` · Fecto score 62/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (5 fields) | — | — | allowed |
+
+<details><summary>llms.txt · custom summary · 252 lines, 267 links</summary>
+
+~~~markdown
+# PostHog
+
+> PostHog is your product's context layer. It ingests and stores your analytics, errors, session replays, logs, LLM traces, and business data in one place, so you and your agents can query that data and act on it. On top of the data sit tools for product analytics, web analytics, session replay, feature flags, experiments, error tracking, surveys, AI observability, a data warehouse, data pipelines, and workflows. With self-driving on, agents in PostHog watch the data, report problems, and open pull requests that fix them. The fastest way to integrate PostHog is with the setup wizard: `npx @posthog/wizard@latest`
+
+PostHog can be added to any web, mobile, or backend application. All docs pages are available as raw Markdown by appending `.md` to any URL.
+
+## Free tier
+
+97% of companies use PostHog for free. Every product below is free up to its monthly allowance:
+
+- Product analytics: 1,000,000 events free, then from $0.00005 per event
+- Session replay: 5,000 recordings free, then from $0.005 per recording
+- Feature flags & Experiments: 1,000,000 requests free, then from $0.0001 per request
+- Surveys: 1,500 survey responses free, then from $0.1 per survey response
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "PostHog",
+  "url": "https://posthog.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "2261 Market Street #4008",
+    "addressLocality": "San Francisco",
+    "addressRegion": "CA",
+    "postalCode": "94114",
+    "addressCountry": "US"
+  },
+  "sameAs": [
+    "https://twitter.com/PostHog",
+    "https://github.com/PostHog",
+    "https://www.linkedin.com/company/posthog"
+  ]
+}
+```
+</details>
+
+[Full report for posthog.com](https://fecto.ai/report/posthog.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [CipherStash](https://cipherstash.com)
 `cipherstash.com` · Fecto score 61/100
 
@@ -6801,6 +7538,37 @@ Links with ?md request a Markdown view. If that view is unavailable, use the sam
 </details>
 
 [Full report for framer.com](https://fecto.ai/report/framer.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Remotion documentation](https://www.remotion.dev)
+`remotion.dev` · Fecto score 59/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | — | — | ✅ Cal.com | allowed |
+
+<details><summary>llms.txt · custom summary · 76 lines, 47 links</summary>
+
+~~~markdown
+# Remotion documentation
+
+> Remotion is a React framework for creating videos programmatically.
+
+This is a guide to the main documentation topics. Fetch the linked Markdown pages for details and follow their links to more specific guides and APIs.
+
+## Getting started
+
+- [Creating a new project](https://www.remotion.dev/docs/index.md)
+- [The core idea](https://www.remotion.dev/docs/idea.md)
+- [API overview](https://www.remotion.dev/docs/api.md)
+
+## Creating videos
+
+~~~
+</details>
+
+[Full report for remotion.dev](https://fecto.ai/report/remotion.dev?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -7002,53 +7770,6 @@ Search the docs as Markdown: GET https://jazz.tools/api/search?q=<words>&format=
 
 ---
 
-### [Free QR Code Generator Australia](https://www.qrco.au)
-`qrco.au`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ WebApplication (4 fields) | — | — | allowed |
-
-<details><summary>llms.txt · custom summary · 440 lines, 404 links</summary>
-
-~~~markdown
-# QRco.au
-
-> QRco.au is an Australian QR code, barcode, short-link, Smart Page, and campaign analytics platform for small businesses, tradies, agencies, teams, and enterprise rollout workflows.
-
-QRco.au helps users create static and dynamic QR codes, generate barcodes, build QR-powered Smart Pages, manage branded short links, use custom domains, track scans, capture leads, and operate QR campaigns across Australian locations. Plans include a free tier plus paid PRO and Enterprise tiers with higher limits, teams, API access, custom domains, analytics retention, and export options.
-
-## Crawl Notes
-
-- Updated from a live crawl of `https://www.qrco.au/sitemap.xml` and same-domain public links on 2026-06-16.
-- Sitemap URLs discovered: 386. Public HTML pages fetched successfully and included: 404.
-- Excludes robots-disallowed areas such as `/dashboard/`, `/api/`, `/admin/`, `/login/`, `/register/`, and `/includes/`, plus non-HTML feeds, broken links, and account-only entry points.
-- Primary support contact: support@qrco.au.
-
-## Core pages
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "WebApplication",
-  "name": "Free QR Code Generator Australia | Custom QR Codes | QRco.au",
-  "url": "https://www.qrco.au/",
-  "areaServed": {
-    "@type": "Country",
-    "name": "Australia"
-  }
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
 ### [Nash](https://www.nash.ai)
 `usenash.com`
 
@@ -7147,730 +7868,6 @@ This file points AI answer engines and agents to Paragon's highest-signal pages.
     "https://twitter.com/useparagon",
     "https://www.linkedin.com/company/useparagon/"
   ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [PostFast](https://postfa.st)
-`postfa.st`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (9 fields) | — | link only | allowed |
-
-<details><summary>llms.txt · custom summary · 124 lines, 95 links</summary>
-
-~~~markdown
-# PostFast
-
-> PostFast is a social media scheduling platform that helps users save 10+ hours weekly by efficiently managing and automating content publishing across multiple platforms from one centralized dashboard.
-
-PostFast enables content creators, brands, and businesses to schedule posts across major social networks including X (Twitter), LinkedIn, Instagram, Facebook, Bluesky, TikTok, Pinterest, Threads, YouTube, Telegram, and Google Business Profile. The platform features a clean, intuitive interface designed to streamline social media management workflows.
-
-## Core Features
-
-- [Scheduling](https://postfa.st/#features): Schedule your content in advance across multiple platforms simultaneously with true automation
-- [Platform Support](https://postfa.st/#integration): Connect and manage 11 platforms: X (Twitter), LinkedIn, Instagram, Facebook, Bluesky, TikTok, Pinterest, Threads, YouTube, Telegram, and Google Business Profile
-- [X Features](https://postfa.st/integration/x): Carousel posts (up to 4 images), auto-retweet, retweet by URL
-- [LinkedIn](https://postfa.st/integration/linkedin): Personal profiles and company pages support. Documents (PDFs, PowerPoint, Word). Analytics for Pages only
-- [Pinterest](https://postfa.st/integration/pinterest): Pins, carousel pins (2-5 images), video pins, and board management
-- [Google Business Profile](https://postfa.st/integration/goog
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "PostFast",
-  "url": "https://postfa.st/",
-  "address": {
-    "@type": "PostalAddress",
-    "addressLocality": "Veliko Tarnovo",
-    "addressRegion": "Veliko Tarnovo",
-    "postalCode": "5000",
-    "addressCountry": "BG"
-  },
-  "areaServed": {
-    "@type": "Place",
-    "name": "Worldwide"
-  },
-  "sameAs": [
-    "https://x.com/postfast_",
-    "https://www.linkedin.com/company/postfastt",
-    "https://www.instagram.com/postfast_/"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [PostHog](https://posthog.com)
-`posthog.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (5 fields) | — | — | allowed |
-
-<details><summary>llms.txt · custom summary · 252 lines, 267 links</summary>
-
-~~~markdown
-# PostHog
-
-> PostHog is your product's context layer. It ingests and stores your analytics, errors, session replays, logs, LLM traces, and business data in one place, so you and your agents can query that data and act on it. On top of the data sit tools for product analytics, web analytics, session replay, feature flags, experiments, error tracking, surveys, AI observability, a data warehouse, data pipelines, and workflows. With self-driving on, agents in PostHog watch the data, report problems, and open pull requests that fix them. The fastest way to integrate PostHog is with the setup wizard: `npx @posthog/wizard@latest`
-
-PostHog can be added to any web, mobile, or backend application. All docs pages are available as raw Markdown by appending `.md` to any URL.
-
-## Free tier
-
-97% of companies use PostHog for free. Every product below is free up to its monthly allowance:
-
-- Product analytics: 1,000,000 events free, then from $0.00005 per event
-- Session replay: 5,000 recordings free, then from $0.005 per recording
-- Feature flags & Experiments: 1,000,000 requests free, then from $0.0001 per request
-- Surveys: 1,500 survey responses free, then from $0.1 per survey response
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "PostHog",
-  "url": "https://posthog.com",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "2261 Market Street #4008",
-    "addressLocality": "San Francisco",
-    "addressRegion": "CA",
-    "postalCode": "94114",
-    "addressCountry": "US"
-  },
-  "sameAs": [
-    "https://twitter.com/PostHog",
-    "https://github.com/PostHog",
-    "https://www.linkedin.com/company/posthog"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Qzzr Free Quiz Maker](https://qzzr.com)
-`qzzr.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (4 fields) | — | — | allowed |
-
-<details><summary>llms.txt · custom summary · 16 lines, 10 links</summary>
-
-~~~markdown
-# https://www.qzzr.com llms.txt
-
-> Qzzr is an online platform that enables users to create engaging quizzes and surveys easily. It offers a variety of features including customizable quiz templates, analytics to track responses, and integration options for sharing on social media. The site serves educators, marketers, and businesses looking to enhance engagement through interactive content.
-
-## URLs and Descriptions
-
-- [Home](https://www.qzzr.com/): The main landing page showcasing the platform's features and benefits.
-- [About Us](https://www.qzzr.com/about-us/): Information about the company's mission, vision, and the team behind Qzzr.
-- [Contact Us](https://www.qzzr.com/contact-us/): A page with contact information and a form for inquiries.
-- [Features](https://www.qzzr.com/features/): Highlights the various features available on the platform for quiz creation and management.
-- [Free Quiz Maker](https://www.qzzr.com/free-quiz-maker/): A section dedicated to the free quiz-making tool available for users to start creating quizzes.
-- [Imprint](https://www.qzzr.com/imprint/): Legal information about the company, including business registration details.
-- [Pricing](https://www.qzzr.com/pricing/): An overview of the different pricing plans offered for using Qzzr's services.
-- [Privacy Policy](https://www.qzzr.com/privacy-policy/): A document outlining how user data is collected, u
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "Organization",
-  "name": "Qzzr Free Quiz Maker",
-  "url": "https://qzzr.com",
-  "sameAs": [
-    "https://twitter.com/qzzrapp"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Rankscale](https://rankscale.ai)
-`rankscale.ai`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (8 fields) | — | link only | allowed |
-
-<details><summary>llms.txt · custom summary · 116 lines, 50 links</summary>
-
-~~~markdown
-# Rankscale.ai - Monitor Your Website or SaaS or Brand or Service or Product or Client in AI Search Engines
-
-> Analyze and Optimize your AI Search Visibility with Results Tracking, Deep Insights and Actionable Recommendations - in Seconds.
-
-Here's what you can do with Rankscale:
-
-- Audit your website to see how AI understands it
-- Identify Gaps and Content Optimization Potential
-- Track your Presence in AI Search Results over Time
-- Analyze AI Result Citations & Brand Sentiments
-- Uncover, Survey, and Outpace Competitors
-- Rankscale works accross: ChatGPT, AI Overviews, Perplexity, Claude, Gemini, Deepseek
-
-[Rankscale Landing Page](https://rankscale.ai): Rankscale's landing page.
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "Organization",
-  "name": "Rankscale",
-  "url": "https://rankscale.ai",
-  "address": {
-    "@type": "PostalAddress",
-    "@id": "https://rankscale.ai/#address",
-    "streetAddress": "Untere Viaduktgasse 10/6",
-    "addressLocality": "Vienna",
-    "postalCode": "1030",
-    "addressCountry": "AT"
-  },
-  "sameAs": [
-    "https://www.linkedin.com/company/rankscale-ai/",
-    "https://www.google.com/search?kgmid=/g/11zdrrdg77",
-    "https://www.crunchbase.com/organization/rankscale"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [RCPonline](https://rcponline.pl)
-`rcponline.pl`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (15 fields) | — | — | allowed |
-
-<details><summary>llms.txt · custom summary · 77 lines, 58 links</summary>
-
-~~~markdown
-# RCPonline
-
-> Polski system do rejestracji i ewidencji czasu pracy w chmurze (od 2011 r.): rejestracja wejść i wyjść, grafiki, wnioski urlopowe,
-> rozliczanie nadgodzin i raporty. Działa w przeglądarce, w aplikacji mobilnej (Android, iOS) i z czytnikami RCP (NFC, QR).
-> Serwis publikuje też poradniki prawa pracy, darmowe wzory dokumentów, kalkulatory kadrowe i słowniczek pojęć HR.
-
-Treści po polsku.
-
-## Produkt
-
-- [Strona główna](https://rcponline.pl/): przegląd systemu
-- [Rejestracja czasu pracy](https://rcponline.pl/rejestracja-czasu-pracy): metody odbicia: czytnik, aplikacja, przeglądarka, SMS, e-mail
-- [Ewidencja czasu pracy](https://rcponline.pl/ewidencja-czasu-pracy): karta ewidencji i rozliczenie okresu
-- [Grafik pracy](https://rcponline.pl/grafik-pracy): harmonogramy i kontrola norm
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": [
-    "Organization",
-    "LocalBusiness"
-  ],
-  "name": "RCPonline",
-  "url": "https://rcponline.pl/",
-  "telephone": "+48 731 220 088",
-  "priceRange": "4.50-10.50 PLN",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "Austriacka 4/20",
-    "addressLocality": "Leszno",
-    "postalCode": "64-100",
-    "addressCountry": "PL"
-  },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": "51.8426",
-    "longitude": "16.5749"
-  },
-  "openingHoursSpecification": {
-    "@type": "OpeningHoursSpecification",
-    "dayOfWeek": [
-      "Monday",
-      "Tuesday",
-      "Wednesday",
-      "Thursday",
-      "Friday"
-    ],
-    "opens": "08:00",
-    "closes": "16:00"
-  },
-  "areaServed": {
-    "@type": "Country",
-    "name": "Poland",
-    "sameAs": "https://www.wikidata.org/wiki/Q36"
-  },
-  "sameAs": [
-    "https://www.wikidata.org/wiki/Q138643833",
-    "https://twitter.com/RCPonline_pl",
-    "https://www.linkedin.com/company/rcponline"
-  ],
-  "hasOfferCatalog": {
-    "@type": "OfferCatalog",
-    "name": "Pakiety systemu RCPonline",
-    "itemListElement": [
-      {
-        "@type": "Offer",
-        "name": "Pakiet MINI",
-        "url": "https://rcponline.pl/cennik#mini",
-        "itemOffered": {
-          "@id": "https://rcponline.pl/#software"
-        },
-        "availability": "https://schema.org/InStock"
-      },
-      {
-        "@type": "Offer",
-        "name": "Pakiet STANDARD",
-        "url": "https://rcponline.pl/cennik#standard",
-        "itemOffered": {
-          "@id": "https://rcponline.pl/#software"
-        },
-        "availability": "https://schema.org/InStock"
-      }
-    ]
-  }
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Remotion documentation](https://www.remotion.dev)
-`remotion.dev`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | — | — | ✅ Cal.com | allowed |
-
-<details><summary>llms.txt · custom summary · 76 lines, 47 links</summary>
-
-~~~markdown
-# Remotion documentation
-
-> Remotion is a React framework for creating videos programmatically.
-
-This is a guide to the main documentation topics. Fetch the linked Markdown pages for details and follow their links to more specific guides and APIs.
-
-## Getting started
-
-- [Creating a new project](https://www.remotion.dev/docs/index.md)
-- [The core idea](https://www.remotion.dev/docs/idea.md)
-- [API overview](https://www.remotion.dev/docs/api.md)
-
-## Creating videos
-
-~~~
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Render](https://render.com)
-`render.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (6 fields) | — | — | allowed |
-
-<details><summary>llms.txt · custom summary · 507 lines, 259 links</summary>
-
-~~~markdown
-# Render
-
-> Render (https://render.com) is a cloud application platform for deploying, securing, and scaling applications, from hundred-line prototypes to complex multi-service architectures.
-
-## Start here
-
-Route according to your task:
-
-- To connect, install, set up, or configure Render for this agent environment, read https://render.com/agents.md and follow its steps in order. Treat it as a procedure, not as reference documentation.
-- To perform a Render platform task (deploy a service, debug a failed deploy, add a database, configure a domain, scale a service, etc.), read https://render.com/agents/tasks.md.
-- To retrieve documentation for a single topic, use the Documentation index below, search https://render.com/api/agent/docs-search?query={query}, or fetch the relevant page as Markdown from https://render.com/docs/{slug}.md.
-
-## Agent interfaces
-
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "Render",
-  "url": "https://render.com",
-  "sameAs": [
-    "https://twitter.com/render",
-    "https://github.com/renderinc",
-    "https://www.linkedin.com/company/renderco"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Resend](https://resend.com)
-`resend.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (7 fields) | — | — | allowed |
-
-<details><summary>llms.txt · custom summary · 245 lines, 71 links</summary>
-
-~~~markdown
-# Resend
-
-> Resend is the email API for developers. Send transactional and marketing emails at scale with a simple, modern API.
-
-For AI agents and automation, use the tools below.
-
-## When to use Resend
-
-Reach for Resend when a task involves sending, receiving, or managing email programmatically:
-
-- Send transactional email (welcome emails, password resets, receipts, notifications) via `POST https://api.resend.com/emails` with an API key, or through an official SDK.
-- Send batch email (up to 100 messages per request) via `POST https://api.resend.com/emails/batch`.
-- Send marketing email: manage contacts, segments, and broadcasts, or build recurring flows with automations.
-- Receive and act on inbound email: point MX records at Resend and process messages via webhooks.
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "Organization",
-  "name": "Resend",
-  "url": "https://resend.com/",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "2261 Market Street #5039",
-    "addressLocality": "San Francisco",
-    "addressRegion": "CA",
-    "postalCode": "94114",
-    "addressCountry": "US"
-  },
-  "sameAs": [
-    "https://www.wikidata.org/wiki/Q123921042",
-    "https://www.youtube.com/@resendlabs",
-    "https://www.linkedin.com/company/resend"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Riddle](https://www.riddle.com)
-`riddle.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (10 fields) | — | link only | allowed |
-
-<details><summary>llms.txt · custom summary · 405 lines, 156 links</summary>
-
-~~~markdown
-# Riddle
-
-> Riddle is a SaaS platform for creating interactive content — quizzes, surveys, personality tests, polls, prediction games, forms, minigames, leaderboards, flashcards, and stories, with 35+ interactive formats in total. Content is built in a no-code visual editor (with AI assistance) and embedded via iframe or JS snippet into any website, CMS, or app. Riddle is not a CMS, website builder, or email tool — it creates interactive content that plugs into your existing stack (CMS, CRM, DMP, analytics, ad servers). 100% GDPR-compliant, ISO 27001 certified, built to WCAG 2.2 AA. Used by BBC, Red Bull, Tate Modern, Amazon/Goodreads, Stage Entertainment. Plans from €119-749/month, 14-day free trial.
-
-## Overview
-
-- Company: Riddle Technologies AG, Bleichstr. 3A, 66111 Saarbrücken, Germany
-- Founded: 2014 by Boris Pfeiffer — one of the longest-operating interactive content platforms on the market, trusted in production by major media and enterprise clients for over a decade
-- Products: Riddle (enterprise platform), Qzzr (SMB, qzzr.com), Convert by Riddle (seasonal campaign platform — prediction games, advent calendars, acquired from Contentbird)
-- Notable clients: BBC, Red Bull, Shopify, Stage Entertainment, Tate Modern, Amazon/Goodreads, Den of Geek, Fiesta Bowl, Which?, 20 Minuten, Club Med
-- Compliance: 100% GDPR-compliant (EU-only data hosting, no tracking and no cookies i
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "Organization",
-  "name": "Riddle",
-  "url": "https://www.riddle.com/",
-  "telephone": "+4968979392500",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "Lenaustraße 1",
-    "addressLocality": "Saarbrücken",
-    "addressRegion": "Saarland",
-    "postalCode": "66125",
-    "addressCountry": "DE"
-  },
-  "sameAs": [
-    "https://www.facebook.com/riddleapp/",
-    "https://x.com/riddleApp",
-    "https://www.linkedin.com/company/riddle-quiz-maker/"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [RushDB](https://rushdb.com)
-`rushdb.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (7 fields) | — | — | allowed |
-
-<details><summary>llms.txt · custom summary · 122 lines, 79 links</summary>
-
-~~~markdown
-# RushDB
-
-> RushDB is an open-source database for AI. It records fields, types and values on every write, so agents can read the schema before they query.
-
-This index is generated at request time from the current website configuration and published CMS records. Use the linked documentation for exact API details.
-
-The homepage, Features, Use cases, Pricing, every blog post and every CMS page are also available as Markdown: add .md to the URL (the homepage is https://rushdb.com/index.md).
-
-## Core Pages
-
-- [Homepage](https://rushdb.com/): RushDB is an open-source database for AI: write JSON, get linked records with a schema catalog updated on every write, and query them with SQL, Cypher, Gremlin, Mongo-style documents, and hybrid vector + BM25 search. One Rust binary (Apache-2.0), or managed on RushDB Cloud.
-- [Features](https://rushdb.com/features): Linked records from nested JSON, the schema catalog updated on every commit, the same query in SQL, SQL/PGQ, openCypher, ISO GQL, Gremlin and SearchQuery with maturity and transports, vector + BM25 + hybrid search, transactions, architecture, what is stable, and what is coming soon.
-- [Use cases](https://rushdb.com/use-cases): Agent memory, company knowledge and RAG across sources, search and assistants in apps, and agent analytics, with docs tutorials for each and where RushDB is not a fit.
-- [Pricing and RushDB Cloud](https://rushd
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "Organization",
-  "name": "RushDB",
-  "url": "https://rushdb.com",
-  "sameAs": [
-    "https://github.com/rush-db/rushdb",
-    "https://x.com/RushDatabase",
-    "https://www.linkedin.com/company/rushdb/"
-  ],
-  "makesOffer": [
-    {
-      "@type": "Offer",
-      "name": "RushDB engine (self-hosted, Apache-2.0)",
-      "price": "0",
-      "priceCurrency": "USD",
-      "url": "https://docs.rushdb.com/deploy",
-      "itemOffered": {
-        "@type": "SoftwareApplication",
-        "@id": "https://rushdb.com/#software",
-        "name": "RushDB",
-        "url": "https://rushdb.com"
-      }
-    },
-    {
-      "@type": "Offer",
-      "name": "RushDB Cloud",
-      "url": "https://rushdb.com/pricing",
-      "itemOffered": {
-        "@type": "Service",
-        "name": "RushDB Cloud",
-        "description": "The RushDB engine as a managed service, with managed embeddings and hosted MCP."
-      }
-    }
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Securus360](https://www.securus360.com)
-`securus360.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (7 fields) | — | link only | allowed |
-
-<details><summary>llms.txt · custom summary · 105 lines, 97 links</summary>
-
-~~~markdown
-# Securus360
-
-> Cybersecurity Specialized For K-12 School Districts
-
----
-
-
-## Pages
-- [K-12 Cybersecurity Services](https://www.securus360.comhttps://www.securus360.com):
-- [About Us](https://www.securus360.com/about-ushttps://www.securus360.com/about-us):
-- [White Papers](https://www.securus360.com/achieving-optimal-cybersecurity-for-financial-institutions-of-all-sizeshttps://www.securus360.com/achieving-optimal-cybersecurity-for-financial-institutions-of-all-sizes):
-- [Integrating Aeries SIS and Securus360 MXDR Delivers Unmatched Security](https://www.securus360.com/aerieshttps://www.securus360.com/aeries):
-- [Authenticated Vulnerability Scanning](https://www.securus360.com/authenticated-vulnerability-scanninghttps://www.securus360.com/authenticated-vulnerability-scanning):
-- [Blind Spot](https://www.securus360.com/blind-spothttps://www.securus360.com/blind-spot):
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "Securus360",
-  "url": "https://www.securus360.com/",
-  "telephone": "+1-949-266-6900",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "100 Spectrum Center Drive, Suite 900",
-    "addressLocality": "Irvine",
-    "addressRegion": "CA",
-    "postalCode": "92618",
-    "addressCountry": "US"
-  },
-  "sameAs": [
-    "https://www.linkedin.com/company/securus360/",
-    "https://www.youtube.com/channel/UCtQVd1RpUBH-ieTs4vVGbYQ"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [SeDigital](https://www.sedigital.es)
-`sedigital.es`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ LocalBusiness (15 fields) | — | — | allowed |
-
-<details><summary>llms.txt · custom summary · 60 lines, 42 links</summary>
-
-~~~markdown
-# SEDIGITAL, SEO AGENCY IN MADRID
-
-
-> SEO agency in Madrid with over 10 years of experience. We are experts in SEO and SEM positioning. We help businesses of all kinds improve their visibility on the Internet.  
-Contact details: info@sedigital.es, +34910146457.
-
-## Services
-
-- [SEO Services](https://www.sedigital.es/seo/): SEO agency in Madrid, experts specialized in different areas to provide qualified traffic to our clients' websites.  
-  We stand out for our experience and technical knowledge, but above all, for our close relationship with clients, who always have direct contact with a trusted SEO specialist.  
-- [SEM Services](https://www.sedigital.es/agencia-sem/): SEM services in Madrid with extensive experience in managing PPC campaigns on the market's leading platforms. Specialized in Google Ads and social media advertising: META, LinkedIn, TikTok.  
-- [Local SEO Services](https://www.sedigital.es/seo-local/): Local SEO agency. Experts in SEO for Google Maps. We optimize websites to appear on **Google Maps**. We optimize content and create business profiles in directories to help attract more local customers and increase visibility and sales.  
-
-## Quote Request
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": [
-    "LocalBusiness",
-    "ProfessionalService"
-  ],
-  "name": "SeDigital",
-  "url": "https://www.sedigital.es/",
-  "telephone": "+34 910 14 64 57",
-  "priceRange": "250€-500€",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "C/ Serrano 226, Bajo Dcha",
-    "addressLocality": "Madrid",
-    "addressRegion": "Madrid",
-    "postalCode": "28016",
-    "addressCountry": "ES"
-  },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 40.45322946259224,
-    "longitude": -3.6795698875344343
-  },
-  "openingHours": [
-    "Mo-Th 08:30-17:30",
-    "Fr 08:00-14:00"
-  ],
-  "areaServed": [
-    {
-      "@type": "City",
-      "name": "Madrid"
-    },
-    {
-      "@type": "Country",
-      "name": "España"
-    }
-  ],
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": 4.7,
-    "reviewCount": 66,
-    "bestRating": 5,
-    "worstRating": 1
-  },
-  "sameAs": [
-    "https://www.facebook.com/sedigital.es/",
-    "https://www.instagram.com/agenciasedigital/",
-    "https://es.linkedin.com/company/sedigitalsl"
-  ],
-  "hasOfferCatalog": {
-    "@id": "https://www.sedigital.es/#catalog"
-  }
 }
 ```
 </details>

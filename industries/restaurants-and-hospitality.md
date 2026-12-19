@@ -2,13 +2,130 @@
 
 Restaurants and hotels with reservations an assistant can see and act on.
 
-Updated 2026-12-18 · 52 sites checked · 15 listed · [back to the list](../README.md)
+Updated 2026-12-19 · 65 sites checked · 18 listed · [back to the list](../README.md)
 
 | | Sites checked | Listed | llms.txt | …auto-generated | Business record | Declared action | Booking provider | Blocks an AI crawler |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|
-| Restaurants and hospitality | 52 | 15 | 11% | 0% | 50% | 13% | 45% | 5% |
+| Restaurants and hospitality | 65 | 18 | 12% | 0% | 48% | 12% | 44% | 6% |
 
 Percentages are of the sites that answered; *auto-generated* is the share of llms.txt files signed by an SEO plugin or still carrying a default summary. Only sites that show at least two signals and let AI crawlers in are listed below.
+
+### [Chaval](https://www.chavalmaine.com)
+`chavalmaine.com` · Fecto score 75/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Restaurant (14 fields) | ✅ ReserveAction | ✅ Resy | allowed |
+
+<details><summary>llms.txt · custom summary · 142 lines, 49 links</summary>
+
+~~~markdown
+# www.chavalmaine.com
+
+> Chaval is a refined West End restaurant in Portland, Maine, serving Spanish-French cuisine, seasonal ingredients, cocktails, wine, and warm hospitality.
+
+## Home
+
+[Chaval | Spanish & French Restaurant in Portland, Maine](https://www.chavalmaine.com/home): Chaval is a refined West End restaurant in Portland, Maine, serving Spanish-French cuisine, seasonal ingredients, cocktails, wine, and warm hospitality.
+
+## Blog
+
+[Chaval Restaurant Blog | Portland Maine Dining Stories](https://www.chavalmaine.com/blog): Read stories from Chaval’s West End kitchen about Spanish and French cuisine, seasonal Maine flavors, culinary traditions, events, and Portland dining.
+
+## Create press
+
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "Restaurant",
+  "name": "Chaval",
+  "url": "https://www.chavalmaine.com/",
+  "telephone": "+1-207-772-1110",
+  "priceRange": "$$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "58 Pine Street",
+    "addressLocality": "Portland",
+    "addressRegion": "ME",
+    "postalCode": "04102",
+    "addressCountry": "US"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 43.6551,
+    "longitude": -70.2644
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday"
+      ],
+      "opens": "16:30",
+      "closes": "21:00"
+    }
+  ],
+  "areaServed": {
+    "@type": "City",
+    "name": "Portland",
+    "containedInPlace": {
+      "@type": "State",
+      "name": "Maine"
+    }
+  },
+  "sameAs": [
+    "https://www.instagram.com/chavalmaine/",
+    "https://www.facebook.com/chavalmaine/",
+    "https://www.yelp.com/biz/chaval-portland"
+  ],
+  "potentialAction": {
+    "@type": "ReserveAction",
+    "target": {
+      "@type": "EntryPoint",
+      "urlTemplate": "https://resy.com/cities/portland-me/venues/chaval",
+      "inLanguage": "en-US",
+      "actionPlatform": [
+        "https://schema.org/DesktopWebPlatform",
+        "https://schema.org/MobileWebPlatform"
+      ]
+    },
+    "result": {
+      "@type": "FoodEstablishmentReservation",
+      "name": "Chaval table reservation"
+    }
+  },
+  "makesOffer": [
+    {
+      "@type": "Offer",
+      "name": "Private Dining",
+      "url": "https://www.chavalmaine.com/private-dining",
+      "description": "Private dining experiences, celebrations, rehearsal dinners, corporate gatherings, and special events at Chaval."
+    },
+    {
+      "@type": "Offer",
+      "name": "Custom Cakes",
+      "url": "https://www.chavalmaine.com/custom-cakes",
+      "description": "Custom cakes and desserts created for birthdays, anniversaries, weddings, and other special occasions."
+    }
+  ]
+}
+```
+</details>
+
+- **ReserveAction** → `https://resy.com/cities/portland-me/venues/chaval`
+
+[Full report for chavalmaine.com](https://fecto.ai/report/chavalmaine.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
 
 ### [The Porter Hotel](https://www.theporterhotel.com)
 `theporterhotel.com` · Fecto score 71/100
@@ -323,6 +440,58 @@ sweetgreen's mission is to build healthy communities by connecting people to rea
 
 ---
 
+### [www.geronimorestaurant.com](https://www.geronimorestaurant.com)
+`geronimorestaurant.com` · Fecto score 55/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ LocalBusiness (4 fields) | — | — | allowed |
+
+<details><summary>llms.txt · custom summary · 71 lines, 4 links</summary>
+
+~~~markdown
+# geronimo
+> Geronimo is a fine dining establishment located in a historic 1756 adobe home, offering a "Global Eclectic" seasonal menu. The site provides contact information, operating hours, and booking policies, including a dress code and restrictions on children under 8. It highlights the restaurant's numerous awards and mentions private dining facilities for groups up to 100. Information regarding physical and electronic gift card orders, as well as current employment opportunities, is also detailed.
+
+## Homepage link
+- [home](https://www.geronimorestaurant.com/)
+
+## Sitemap
+- [Sitemap](https://www.geronimorestaurant.com/sitemap.xml)
+
+## AI Agent Access
+
+This site is powered by Wix and supports the Model Context Protocol (MCP)
+for agentic AI access. AI agents can connect directly to retrieve live,
+up-to-date site content - no scraping required.
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org/",
+  "@type": "LocalBusiness",
+  "name": "www.geronimorestaurant.com",
+  "url": "https://www.geronimorestaurant.com",
+  "telephone": "505-982-1500",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "US",
+    "addressLocality": "Santa Fe",
+    "addressRegion": "NM",
+    "postalCode": "87501",
+    "streetAddress": "724 Canyon Road"
+  }
+}
+```
+</details>
+
+[Full report for geronimorestaurant.com](https://fecto.ai/report/geronimorestaurant.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [Birdie's](https://www.birdiesaustin.com)
 `birdiesaustin.com` · Fecto score 74/100
 
@@ -421,6 +590,30 @@ sweetgreen's mission is to build healthy communities by connecting people to rea
 - **ReadAction** → `https://thehoxton.com/`
 
 [Full report for thehoxton.com](https://fecto.ai/report/thehoxton.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Chestnut Asheville Restaurant](https://www.chestnutasheville.com)
+`chestnutasheville.com` · Fecto score 70/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| — | ✅ Organization (4 fields) | ✅ ReadAction | ✅ Resy | allowed |
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "Organization",
+  "name": "Chestnut Asheville Restaurant",
+  "url": "https://www.chestnutasheville.com/"
+}
+```
+</details>
+
+- **ReadAction** → `https://www.chestnutasheville.com/`
+
+[Full report for chestnutasheville.com](https://fecto.ai/report/chestnutasheville.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 

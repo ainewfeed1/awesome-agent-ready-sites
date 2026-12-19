@@ -2,11 +2,11 @@
 
 Clinics, therapists, med spas, studios and vets that expose services and booking to assistants.
 
-Updated 2026-12-18 · 139 sites checked · 36 listed · [back to the list](../README.md)
+Updated 2026-12-19 · 139 sites checked · 36 listed · [back to the list](../README.md)
 
 | | Sites checked | Listed | llms.txt | …auto-generated | Business record | Declared action | Booking provider | Blocks an AI crawler |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|
-| Health and wellness | 139 | 36 | 33% | 39% | 70% | 2% | 6% | 10% |
+| Health and wellness | 139 | 36 | 32% | 40% | 70% | 2% | 6% | 10% |
 
 Percentages are of the sites that answered; *auto-generated* is the share of llms.txt files signed by an SEO plugin or still carrying a default summary. Only sites that show at least two signals and let AI crawlers in are listed below.
 
@@ -604,64 +604,6 @@ up-to-date site content - no scraping required.
 </details>
 
 [Full report for talkspace.com](https://fecto.ai/report/talkspace.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [BetterHelp](https://www.betterhelp.com)
-`betterhelp.com` · Fecto score 67/100
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ MedicalOrganization (5 fields) | — | — | allowed |
-
-<details><summary>llms.txt · custom summary · 49 lines, 25 links</summary>
-
-~~~markdown
-# BetterHelp
-
-> Get matched easily with a licensed, board-accredited therapist. More than 32000 therapists with 477 million+ counseling sessions are ready to help you!
-
-## Platform & Service Information
-
-- [BetterHelp | Professional Therapy With A Licensed Therapist](https://www.betterhelp.com/): Get matched easily with a licensed, board-accredited therapist. More than 32000 therapists with 477 million+ counseling sessions are ready to help you!
-- [FAQ - Get Answers To Common Questions About Therapy | BetterHelp](https://www.betterhelp.com/faq/): Review our frequently asked questions section to learn about our services, how we help our customers, and your available options to get help with life's issues.
-- [BetterHelp | How Does BetterHelp Work?](https://www.betterhelp.com/how-does-betterhelp-work/): How does BetterHelp work? Explore features like journaling, worksheets, and progress tracking. Learn how we match you to the right therapist for you.
-- [BetterHelp Pricing: What Does It Cost? | BetterHelp](https://www.betterhelp.com/advice/general/how-much-does-betterhelp-cost/): How much does BetterHelp cost? Sessions with a licensed therapist on the BetterHelp platform can range from $70 to $100 per week.
-- [How To Change Therapists on BetterHelp | BetterHelp](https://www.betterhelp.com/advice/therapy/switching-mental-health-providers-how-to-change-therapists-on-betterhelp/): Lea
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "http://schema.org",
-  "@type": "MedicalOrganization",
-  "name": "BetterHelp",
-  "url": "https://www.betterhelp.com",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "3155 Olsen Dr.",
-    "addressLocality": "San Jose",
-    "addressRegion": "CA",
-    "postalCode": "95117",
-    "addressCountry": "USA"
-  },
-  "sameAs": [
-    "https://www.facebook.com/BetterHelp/",
-    "https://twitter.com/betterhelp",
-    "https://www.instagram.com/betterhelp/?hl=en"
-  ],
-  "potentialAction": {
-    "@type": "SearchAction",
-    "target": "https://www.betterhelp.com/advice_search/?search={search_term}",
-    "query-input": "required name=search_term"
-  }
-}
-```
-</details>
-
-[Full report for betterhelp.com](https://fecto.ai/report/betterhelp.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -1268,6 +1210,54 @@ up-to-date site content - no scraping required.
 </details>
 
 [Full report for gocac.org](https://fecto.ai/report/gocac.org?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Massage Envy](https://www.massageenvy.com)
+`massageenvy.com` · Fecto score 43/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (4 fields) | — | link only | allowed |
+
+<details><summary>llms.txt · custom summary · 107 lines, 49 links</summary>
+
+~~~markdown
+# Massage Envy
+> Official website of Massage Envy, offering massage therapy, skincare services, stretch services, and wellness memberships.
+
+- [Massage Envy](https://www.massageenvy.com/)
+
+## About
+
+- [Massage Envy About Us](https://www.massageenvy.com/about-us): Massage Envy helps people prioritize self-care through professional massage therapy, customized facials, total body stretch services, and wellness programs offered at independently owned and operated franchised locations throughout the United States. 
+
+
+## Service Categories
+
+- [Massage Therapy](https://www.massageenvy.com/massage)
+- [Body Care](https://www.massageenvy.com/body-care)
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Massage Envy",
+  "url": "https://www.massageenvy.com/",
+  "sameAs": [
+    "https://www.facebook.com/MassageEnvy",
+    "https://twitter.com/MassageEnvy",
+    "https://www.instagram.com/massageenvy/"
+  ]
+}
+```
+</details>
+
+[Full report for massageenvy.com](https://fecto.ai/report/massageenvy.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 

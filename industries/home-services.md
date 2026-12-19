@@ -2,13 +2,105 @@
 
 HVAC, plumbing, electrical, cleaning and repair companies with service areas and online booking an agent can use.
 
-Updated 2026-12-18 · 54 sites checked · 29 listed · [back to the list](../README.md)
+Updated 2026-12-19 · 68 sites checked · 37 listed · [back to the list](../README.md)
 
 | | Sites checked | Listed | llms.txt | …auto-generated | Business record | Declared action | Booking provider | Blocks an AI crawler |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|
-| Home services | 54 | 29 | 51% | 42% | 72% | 2% | 38% | 6% |
+| Home services | 68 | 37 | 48% | 41% | 72% | 2% | 45% | 5% |
 
 Percentages are of the sites that answered; *auto-generated* is the share of llms.txt files signed by an SEO plugin or still carrying a default summary. Only sites that show at least two signals and let AI crawlers in are listed below.
+
+### [Automatic Climate](https://automaticclimate.com)
+`automaticclimate.com` · Fecto score 78/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ HVACBusiness (12 fields) | — | ✅ ServiceTitan | allowed |
+
+<details><summary>llms.txt · custom summary · 24 lines, 12 links</summary>
+
+~~~markdown
+# Automatic Climate
+
+> Automatic Climate provides heating, air conditioning, and indoor air quality services in Richmond and Central Virginia.
+
+## Services and contact
+
+- [HVAC services](https://automaticclimate.com/hvac-services-richmond-va/): Service categories and information.
+- [Heating services](https://automaticclimate.com/hvac-services-richmond-va/heating-services/): Heating installation, maintenance, and repair.
+- [Contact Automatic Climate](https://automaticclimate.com/contact-us/): Contact and scheduling information.
+
+## Homeowner resources
+
+- [The Comfort Journal](https://automaticclimate.com/blog/): Heating, cooling, and home comfort guides.
+- [Sitemap](https://automaticclimate.com/sitemap_index.xml): Public pages and articles.
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": [
+    "HVACBusiness",
+    "Organization"
+  ],
+  "name": "Automatic Climate",
+  "url": "https://automaticclimate.com",
+  "telephone": "804-803-1983",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "5601 Biggs Rd",
+    "addressLocality": "Richmond",
+    "addressRegion": "VA",
+    "postalCode": "23224",
+    "addressCountry": "US"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": "37.500923989079",
+    "longitude": "-77.500721455819"
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
+      "opens": "08:00",
+      "closes": "16:30"
+    }
+  ],
+  "areaServed": [
+    {
+      "@type": "Place",
+      "name": "Richmond, Virginia"
+    },
+    {
+      "@type": "Place",
+      "name": "Henrico County, Virginia"
+    },
+    {
+      "@type": "Place",
+      "name": "Short Pump, Virginia"
+    }
+  ],
+  "sameAs": [
+    "https://www.facebook.com/AutomaticClimate",
+    "https://www.instagram.com/automaticclimate_/",
+    "https://www.linkedin.com/company/automatic-climate"
+  ]
+}
+```
+</details>
+
+[Full report for automaticclimate.com](https://fecto.ai/report/automaticclimate.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
 
 ### [Sky Heating, AC, Plumbing & Electrical](https://skyheating.com)
 `skyheating.com` · Fecto score 77/100
@@ -120,6 +212,58 @@ Horizon Services focuses on residential air conditioning, heating, plumbing, and
 </details>
 
 [Full report for horizonservices.com](https://fecto.ai/report/horizonservices.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Cundiff Heating and Air Conditioning](https://www.cundiffheating.com)
+`cundiffheating.com` · Fecto score 61/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ LocalBusiness (4 fields) | — | ✅ ServiceTitan | allowed |
+
+<details><summary>llms.txt · custom summary · 71 lines, 4 links</summary>
+
+~~~markdown
+# Cundiff HVAC
+> The site presents Cundiff Heating & Air Conditioning, a family-owned HVAC company serving Roanoke and communities across Southwest Virginia, with emergency service available 24/7. Its offerings include air conditioning and furnace repair and installation, heat pumps, ductless mini-splits, geothermal systems, preventive maintenance, duct cleaning, and indoor air quality improvements. The site emphasizes certified technicians, local expertise, personalized solutions, energy efficiency, transparent estimates, and financing options, and provides service details for areas including Salem, Hollins, Moneta, Union Hall, and Smith Mountain Lake. It also includes contact information, a privacy policy, and career opportunities.
+
+## Homepage link
+- [home](https://www.cundiffheating.com/)
+
+## Sitemap
+- [Sitemap](https://www.cundiffheating.com/sitemap.xml)
+
+## AI Agent Access
+
+This site is powered by Wix and supports the Model Context Protocol (MCP)
+for agentic AI access. AI agents can connect directly to retrieve live,
+up-to-date site content - no scraping required.
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org/",
+  "@type": "LocalBusiness",
+  "name": "Cundiff Heating and Air Conditioning ",
+  "url": "https://www.cundiffheating.com",
+  "telephone": "5406854769",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "US",
+    "addressLocality": "Roanoke",
+    "addressRegion": "VA",
+    "postalCode": "24012-3135",
+    "streetAddress": "4111 Plantation Road Northeast"
+  }
+}
+```
+</details>
+
+[Full report for cundiffheating.com](https://fecto.ai/report/cundiffheating.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -1030,6 +1174,78 @@ Mr. Handyman helps homeowners and businesses with handyman services, including b
 
 ---
 
+### [Bradley Mechanical](https://www.bradleymechanical.com)
+`bradleymechanical.com` · Fecto score 53/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | — | — | ✅ ServiceTitan Scheduler | allowed |
+
+<details><summary>llms.txt · custom summary · 8 lines, 2 links</summary>
+
+~~~markdown
+# Bradley Mechanical
+
+> Offering expert HVAC, plumbing, electrical, and home performance services.
+
+## Key pages
+
+- [Home](https://bradleymechanical.com/)
+- [Contact](https://bradleymechanical.com/contact)
+~~~
+</details>
+
+[Full report for bradleymechanical.com](https://fecto.ai/report/bradleymechanical.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Genz-Ryan Heating, Cooling, Plumbing, & Electrical](https://genzryan.com)
+`genzryan.com` · Fecto score 31/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (5 fields) | — | ✅ ServiceTitan | allowed |
+
+<details><summary>llms.txt · default summary · 350 lines, 332 links</summary>
+
+~~~markdown
+# Genz-Ryan Heating, Cooling, Plumbing, & Electrical
+
+Website: https://genzryan.com/
+
+## Sitemaps
+
+- [XML sitemap](https://genzryan.com/sitemap.xml): every page search engines should index
+
+## Posts
+
+- [Why Is My Furnace Blowing Cold Air During Twin Cities Freeze Warnings?](https://genzryan.com/blog/furnace-blowing-cold-air-twin-cities-freeze.md): Furnace blowing cold air in subzero weather? Learn safe checks, common causes, and when to call Genz-Ryan for furnace repair in the Twin Cities.
+- [Breakers Tripping in Your Saint Paul Home This Winter? Your Electrical Panel Might Be Outdated](https://genzryan.com/blog/time-for-panel-upgrade-saint-paul.md): Breakers tripping in your Saint Paul home this winter? Learn the warning signs of an outdated electrical panel and when to consider an upgrade.
+- [Can a Heat Pump Really Handle Minnesota’s Brutal Winter? What Twin Cities Homeowners Should Know](https://genzryan.com/blog/can-a-heat-pump-really-handle-minnesotas-brutal-winter-what-twin-cities-homeowners-should-know.md): Can heat pumps handle Minnesota's subzero winters? Learn about cold-climate performance, backup heating, and when to contact Genz-Ryan.
+- [The Hidden Cost of Hard Water: Protecting Your Plumbing System in Minnesota](https://genzryan.com/blog/hard-water-plumbing-minnesota.md): Hard water causing plumbing problems? Contact Genz-Ryan for professional water treatment and 
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "Organization",
+  "name": "Genz-Ryan Heating, Cooling, Plumbing, & Electrical",
+  "url": "https://genzryan.com/",
+  "sameAs": [
+    "https://www.facebook.com/genzryan/",
+    "https://www.instagram.com/genzryanmn/",
+    "https://www.tiktok.com/@genzryanmn"
+  ]
+}
+```
+</details>
+
+[Full report for genzryan.com](https://fecto.ai/report/genzryan.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [Radiant Plumbing, Air Conditioning & Electrical](https://radiantplumbing.com)
 `radiantplumbing.com` · Fecto score 84/100
 
@@ -1413,6 +1629,119 @@ NW Maids
 </details>
 
 [Full report for nwmaids.com](https://fecto.ai/report/nwmaids.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [1st Choice Heating & Cooling](https://www.1stchoiceheating.com)
+`1stchoiceheating.com` · Fecto score 75/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| — | ✅ HVACBusiness (12 fields) | — | ✅ ServiceTitan | allowed |
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": [
+    "HVACBusiness"
+  ],
+  "name": "1st Choice Heating & Cooling",
+  "url": "1stchoiceheating.com",
+  "telephone": [
+    "262-683-7490"
+  ],
+  "priceRange": "$100 - $500",
+  "address": [
+    {
+      "@type": "PostalAddress",
+      "streetAddress": "S82W19246 Apollo Drive, Unit B",
+      "addressLocality": "Muskego",
+      "addressRegion": "WI",
+      "postalCode": "53150",
+      "addressCountry": "US"
+    }
+  ],
+  "geo": [
+    {
+      "@type": "GeoCoordinates",
+      "latitude": 42.8958638,
+      "longitude": -88.1542545
+    }
+  ],
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
+      "opens": "12:00",
+      "closes": "23:59"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Saturday"
+      ],
+      "opens": "12:00",
+      "closes": "23:59"
+    }
+  ],
+  "areaServed": {
+    "@type": "City",
+    "name": [
+      "Waukesha, WI",
+      "West Allis, WI",
+      "Muskego, WI",
+      "Franklin, WI",
+      "Pewaukee, WI",
+      "Milwaukee, WI",
+      "New Berlin, WI",
+      "Hales Corners, WI",
+      "Oak Creek, WI",
+      "Greenfield, WI"
+    ]
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "5",
+    "reviewCount": "5"
+  },
+  "sameAs": [
+    "https://www.facebook.com/1stchoiceheating",
+    "https://www.youtube.com/@sunset53189",
+    "https://x.com/1stChoiceHeatng"
+  ],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Heating, Air Conditioning, and Indoor Air Quality Services",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Furnace Repair"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Furnace Installation"
+        }
+      }
+    ]
+  }
+}
+```
+</details>
+
+[Full report for 1stchoiceheating.com](https://fecto.ai/report/1stchoiceheating.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -2247,6 +2576,170 @@ NW Maids
 
 ---
 
+### [Burkhardt Heating, Cooling, Plumbing & Electric](https://www.burkhardtheating.com)
+`burkhardtheating.com` · Fecto score 72/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| — | ✅ LocalBusiness (11 fields) | — | ✅ ServiceTitan, ServiceTitan Scheduler | allowed |
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Burkhardt Heating, Cooling, Plumbing & Electric",
+  "url": "https://www.burkhardtheating.com/",
+  "telephone": "414-206-3049",
+  "priceRange": "$-$$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "8232 N Teutonia Ave",
+    "addressLocality": "Milwaukee",
+    "addressRegion": "WI",
+    "postalCode": "53209",
+    "addressCountry": "US"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 43.16832665694218,
+    "longitude": -87.9640269153442
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ],
+      "opens": "00:00",
+      "closes": "23:59"
+    }
+  ],
+  "areaServed": [
+    "Addison",
+    "Barton",
+    "Bayside"
+  ],
+  "sameAs": [
+    "https://www.facebook.com/p/Burkhardt-Heating-Cooling-Plumbing-and-Electric-100063837316583/",
+    "https://www.linkedin.com/company/burkhardt-heating-co",
+    "https://www.instagram.com/burkhardtheating/"
+  ]
+}
+```
+</details>
+
+[Full report for burkhardtheating.com](https://fecto.ai/report/burkhardtheating.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Capital Heating, Cooling, Electric & Plumbing](https://www.capitalhvac.com)
+`capitalhvac.com` · Fecto score 72/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| — | ✅ HVACBusiness (14 fields) | — | ✅ ServiceTitan | allowed |
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "HVACBusiness",
+  "name": "Capital Heating, Cooling, Electric & Plumbing",
+  "url": "https://www.capitalhvac.com/",
+  "telephone": "+1-414-246-1184",
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "W134 N5368 Campbell Dr.",
+    "addressLocality": "Menomonee Falls",
+    "addressRegion": "WI",
+    "postalCode": "53051",
+    "addressCountry": "US"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 43.1130711,
+    "longitude": -88.0792465
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ],
+      "opens": "00:00",
+      "closes": "23:59"
+    }
+  ],
+  "areaServed": [
+    {
+      "@type": "AdministrativeArea",
+      "name": "Milwaukee County"
+    },
+    {
+      "@type": "City",
+      "name": "Milwaukee"
+    },
+    {
+      "@type": "City",
+      "name": "Brookfield"
+    }
+  ],
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.9",
+    "reviewCount": "1250"
+  },
+  "sameAs": [
+    "https://www.google.com/maps/place/Capital+Heating,+Cooling,+Electric,+and+Plumbing/data=!4m2!3m1!1s0x0:0x9a34f2d6a8baef0f",
+    "https://www.facebook.com/CapitalHVACWI",
+    "https://www.instagram.com/capitalheatingcooling/"
+  ],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "HVAC Services in Milwaukee",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "AC Repair",
+          "url": "https://www.capitalhvac.com/cooling/ac-repair/"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "AC Installation & Replacement",
+          "url": "https://www.capitalhvac.com/cooling/ac-installation-replacement/"
+        }
+      }
+    ]
+  }
+}
+```
+</details>
+
+[Full report for capitalhvac.com](https://fecto.ai/report/capitalhvac.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [D&F Plumbing, Heating and Cooling](https://dandfplumbing.com)
 `dandfplumbing.com` · Fecto score 72/100
 
@@ -2344,6 +2837,34 @@ NW Maids
 </details>
 
 [Full report for perfectplumbingheatingair.com](https://fecto.ai/report/perfectplumbingheatingair.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Michael & Son Services](https://michaelandson.com)
+`michaelandson.com` · Fecto score 68/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| — | ✅ Organization (4 fields) | — | ✅ ServiceTitan | allowed |
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Michael & Son Services",
+  "url": "https://michaelandson.com/alexandria",
+  "sameAs": [
+    "https://www.facebook.com/michaelandson/",
+    "https://twitter.com/michaelandson",
+    "https://www.youtube.com/user/michaelandsonsvcs/"
+  ]
+}
+```
+</details>
+
+[Full report for michaelandson.com](https://fecto.ai/report/michaelandson.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 

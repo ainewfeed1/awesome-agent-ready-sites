@@ -799,5 +799,94 @@
     "sitemap": 90
    }
   }
+ },
+ {
+  "date": "2026-12-19",
+  "industries": {
+   "dental": {
+    "reachable": 115,
+    "businessRecord": 79,
+    "declaredAction": 3,
+    "bookingProvider": 14,
+    "blocksAi": 18,
+    "blockedByRobots": 6,
+    "blockedByServer": 18,
+    "llmsTxt": 33,
+    "llmsGenerated": 47,
+    "sitemap": 95
+   },
+   "legal": {
+    "reachable": 57,
+    "businessRecord": 82,
+    "declaredAction": 2,
+    "bookingProvider": 7,
+    "blocksAi": 16,
+    "blockedByRobots": 2,
+    "blockedByServer": 16,
+    "llmsTxt": 44,
+    "llmsGenerated": 60,
+    "sitemap": 100
+   },
+   "home-services": {
+    "reachable": 60,
+    "businessRecord": 72,
+    "declaredAction": 2,
+    "bookingProvider": 45,
+    "blocksAi": 5,
+    "blockedByRobots": 0,
+    "blockedByServer": 5,
+    "llmsTxt": 48,
+    "llmsGenerated": 41,
+    "sitemap": 100
+   },
+   "health-and-wellness": {
+    "reachable": 124,
+    "businessRecord": 70,
+    "declaredAction": 2,
+    "bookingProvider": 6,
+    "blocksAi": 10,
+    "blockedByRobots": 2,
+    "blockedByServer": 10,
+    "llmsTxt": 32,
+    "llmsGenerated": 40,
+    "sitemap": 98
+   },
+   "restaurants-and-hospitality": {
+    "reachable": 50,
+    "businessRecord": 48,
+    "declaredAction": 12,
+    "bookingProvider": 44,
+    "blocksAi": 6,
+    "blockedByRobots": 0,
+    "blockedByServer": 6,
+    "llmsTxt": 12,
+    "llmsGenerated": 0,
+    "sitemap": 92
+   },
+   "agencies-and-consultants": {
+    "reachable": 121,
+    "businessRecord": 83,
+    "declaredAction": 0,
+    "bookingProvider": 14,
+    "blocksAi": 17,
+    "blockedByRobots": 6,
+    "blockedByServer": 15,
+    "llmsTxt": 46,
+    "llmsGenerated": 50,
+    "sitemap": 98
+   },
+   "saas-and-dev-tools": {
+    "reachable": 506,
+    "businessRecord": 56,
+    "declaredAction": 2,
+    "bookingProvider": 8,
+    "blocksAi": 6,
+    "blockedByRobots": 3,
+    "blockedByServer": 4,
+    "llmsTxt": 71,
+    "llmsGenerated": 19,
+    "sitemap": 90
+   }
+  }
  }
 ]
