@@ -8405,7 +8405,7 @@
  "bennettdds.com": {
   "industry": "dental",
   "firstSeen": "2026-12-09T13:58:45.400Z",
-  "lastChecked": "2026-12-09T13:58:45.400Z",
+  "lastChecked": "2026-12-20T17:48:06.911Z",
   "listed": true,
   "listedSince": "2026-12-09T13:58:45.400Z",
   "signals": {
@@ -8474,7 +8474,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:45.400Z"
+   "collectedAt": "2026-12-20T17:48:06.911Z"
   },
   "fecto": {
    "score": 49,
@@ -12958,76 +12958,31 @@
  "bungalowwebdesign.com": {
   "industry": "agencies-and-consultants",
   "firstSeen": "2026-12-09T13:58:45.062Z",
-  "lastChecked": "2026-12-09T13:58:45.062Z",
-  "listed": true,
-  "listedSince": "2026-12-09T13:58:45.062Z",
+  "lastChecked": "2026-12-20T17:48:16.583Z",
+  "listed": false,
+  "listedSince": null,
   "signals": {
-   "llmsTxt": true,
-   "businessRecord": true,
+   "llmsTxt": false,
+   "businessRecord": false,
    "actionPath": false,
    "declaredAction": false,
-   "aiCrawlersAllowed": true
+   "aiCrawlersAllowed": false
   },
   "site": {
    "domain": "bungalowwebdesign.com",
    "url": "https://bungalowwebdesign.com",
-   "reachable": true,
-   "status": 200,
-   "title": "Tampa Web Design | Websites That Get You Booked | Bungalow",
-   "claudeBotStatus": 200,
+   "reachable": false,
+   "status": 0,
+   "title": null,
+   "claudeBotStatus": 0,
    "llms": {
-    "present": true,
-    "valid": true,
-    "title": "Bungalow Web Design",
-    "summary": "We Help Small Businesses Attract New Customers",
-    "links": 81,
-    "sections": [
-     "Posts",
-     "Pages",
-     "Optional"
-    ],
-    "lines": 96,
-    "generator": null,
-    "handwritten": true,
-    "excerpt": "# Bungalow Web Design\n\n> We Help Small Businesses Attract New Customers\n\n\n## Posts\n\n- [Who Owns Your Website? A 10-Minute Check for Business Owners](https://bungalowwebdesign.com/who-owns-your-website/): Paying for a website and owning a website are two different things. Most business owners find that out on a bad day. The designer stops answering texts.\n- [How to Write Content for a Website (With Examples!)](https://bungalowwebdesign.com/how-to-write-content-for-a-website-with-examples/): Your customers are having a conversation in their head, and the businesses that win are the ones who know how to listen. \"Write how you talk\" is probably the most common copywriting advice you'll hear when learning how to write content for a website. And it's not wrong.\n- [3 Website Changes That Can Double Your Revenue in 2025 (5-Minute Read)](https://bungalowwebdesign.com/website-design-tips/): Have you ever felt a pang of envy when you see what a competitor charges for the same exact service? You live in the same town. Have the same experience. But you’re over here charging $3K while they’re charging twice that. What gives? It’s all about how they’re using psychology to communicate value with their website. And now you can do it too, without hiring a big-bucks marketing consultant. After building 100+ websites, these are the 3 website design tips we’ve identified that help businesses charge"
+    "present": false
    },
    "jsonLd": {
-    "blocks": 5,
+    "blocks": 0,
     "parseErrors": 0,
-    "types": [
-     "WebSite",
-     "Organization",
-     "ContactPoint",
-     "Article",
-     "ImageObject",
-     "WebPage",
-     "Person",
-     "ProfessionalService",
-     "PostalAddress",
-     "Place",
-     "City",
-     "OpeningHoursSpecification",
-     "FAQPage",
-     "Question",
-     "Answer"
-    ],
-    "business": {
-     "type": "ProfessionalService",
-     "fields": [
-      "name",
-      "address",
-      "telephone",
-      "openingHoursSpecification",
-      "sameAs",
-      "areaServed",
-      "url",
-      "logo",
-      "image",
-      "description",
-      "email"
-     ],
-     "excerpt": "{\n  \"@type\": \"ProfessionalService\",\n  \"name\": \"Bungalow Web Design\",\n  \"url\": \"https://bungalowwebdesign.com/\",\n  \"telephone\": \"+1-813-596-9141\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"addressLocality\": \"Tampa\",\n    \"addressRegion\": \"FL\",\n    \"addressCountry\": \"US\"\n  },\n  \"openingHoursSpecification\": [\n    {\n      \"@type\": \"OpeningHoursSpecification\",\n      \"dayOfWeek\": [\n        \"Monday\",\n        \"Tuesday\",\n        \"Wednesday\",\n        \"Thursday\",\n        \"Friday\"\n      ],\n      \"opens\": \"09:00\",\n      \"closes\": \"18:00\"\n    }\n  ],\n  \"areaServed\": [\n    {\n      \"@type\": \"Place\",\n      \"name\": \"Tampa Bay Area, Florida\"\n    },\n    {\n      \"@type\": \"City\",\n      \"name\": \"Tampa, Florida\"\n    }\n  ],\n  \"sameAs\": [\n    \"https://www.facebook.com/bungalowwebdesign\",\n    \"https://twitter.com/BungalowTPA\",\n    \"https://www.instagram.com/bungalowwebdesign/\"\n  ]\n}"
-    },
+    "types": [],
+    "business": null,
     "actions": []
    },
    "booking": {
@@ -13044,8 +12999,8 @@
     "Google-Extended": "allowed",
     "Applebot-Extended": "allowed"
    },
-   "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:45.062Z"
+   "sitemap": false,
+   "collectedAt": "2026-12-20T17:48:16.583Z"
   },
   "fecto": {
    "score": 71,
@@ -14539,13 +14494,13 @@
  "casasadobesdentistry.com": {
   "industry": "dental",
   "firstSeen": "2026-12-09T13:58:44.855Z",
-  "lastChecked": "2026-12-09T13:58:44.855Z",
+  "lastChecked": "2026-12-20T17:48:07.061Z",
   "listed": true,
   "listedSince": "2026-12-09T13:58:44.855Z",
   "signals": {
    "llmsTxt": true,
    "businessRecord": true,
-   "actionPath": true,
+   "actionPath": false,
    "declaredAction": false,
    "aiCrawlersAllowed": true
   },
@@ -14601,9 +14556,7 @@
     "actions": []
    },
    "booking": {
-    "providers": [
-     "Cal.com"
-    ],
+    "providers": [],
     "links": []
    },
    "robots": {
@@ -14617,7 +14570,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:44.855Z"
+   "collectedAt": "2026-12-20T17:48:07.061Z"
   },
   "fecto": {
    "score": 70,
@@ -26104,7 +26057,7 @@
  "desertridgedental.com": {
   "industry": "dental",
   "firstSeen": "2026-12-09T13:58:48.347Z",
-  "lastChecked": "2026-12-09T13:58:48.347Z",
+  "lastChecked": "2026-12-20T17:48:10.025Z",
   "listed": true,
   "listedSince": "2026-12-09T13:58:48.347Z",
   "signals": {
@@ -26125,7 +26078,7 @@
     "present": false
    },
    "jsonLd": {
-    "blocks": 11,
+    "blocks": 12,
     "parseErrors": 0,
     "types": [
      "WebSite",
@@ -26136,6 +26089,7 @@
      "Person",
      "EducationalOrganization",
      "MedicalProcedure",
+     "WebPage",
      "FAQPage",
      "Question",
      "Answer"
@@ -26187,7 +26141,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:48.347Z"
+   "collectedAt": "2026-12-20T17:48:10.025Z"
   },
   "fecto": {
    "score": 69,
@@ -35233,7 +35187,7 @@
  "function.com": {
   "industry": "health-and-wellness",
   "firstSeen": "2026-12-09T13:58:47.632Z",
-  "lastChecked": "2026-12-09T13:58:47.632Z",
+  "lastChecked": "2026-12-20T17:48:09.304Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -35295,7 +35249,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:47.632Z"
+   "collectedAt": "2026-12-20T17:48:09.304Z"
   },
   "fecto": null
  },
@@ -37494,7 +37448,7 @@
  "gomindstorm.com": {
   "industry": "agencies-and-consultants",
   "firstSeen": "2026-12-09T13:58:46.310Z",
-  "lastChecked": "2026-12-09T13:58:46.310Z",
+  "lastChecked": "2026-12-20T17:48:10.264Z",
   "listed": true,
   "listedSince": "2026-12-09T13:58:46.310Z",
   "signals": {
@@ -37556,7 +37510,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:46.310Z"
+   "collectedAt": "2026-12-20T17:48:10.264Z"
   },
   "fecto": {
    "score": 51,
@@ -39006,13 +38960,13 @@
  "gulfcoast.dev": {
   "industry": "agencies-and-consultants",
   "firstSeen": "2026-12-09T13:58:47.681Z",
-  "lastChecked": "2026-12-09T13:58:47.681Z",
+  "lastChecked": "2026-12-20T17:48:09.664Z",
   "listed": true,
   "listedSince": "2026-12-09T13:58:47.681Z",
   "signals": {
    "llmsTxt": true,
    "businessRecord": true,
-   "actionPath": true,
+   "actionPath": false,
    "declaredAction": false,
    "aiCrawlersAllowed": true
   },
@@ -39026,7 +38980,7 @@
    "llms": {
     "present": true,
     "valid": true,
-    "title": "Gulf Coast Web Design &amp; Marketing",
+    "title": "Gulf Coast Web Design & Marketing",
     "summary": null,
     "links": 17,
     "sections": [
@@ -39036,7 +38990,7 @@
     "lines": 44,
     "generator": null,
     "handwritten": false,
-    "excerpt": "# Gulf Coast Web Design &amp; Marketing\n\nGulf Coast Web Design &amp; Marketing is a small business that helps other small businesses succeed in today&#x27;s digital world. Contact us for all your website needs!\n\n## Pages\n\n\n- [Blog](https://www.gulfcoast.dev/blog): Get the latest tips, tools, and insights in web design with our blog, where we share expert advice to help you optimize and elevate your website. \n\n- [Specials](https://www.gulfcoast.dev/specials): Save 25% on SEO, AI search, social media, Google Ads and Google Business Profile plans from sign-up through 2027. Sign up by Dec 31. Tampa, FL.\n\n- [Contact](https://www.gulfcoast.dev/contact): Contact Gulf Coast Web Design & Marketing in Tampa, FL to discuss your website goals, request a quote, or schedule a free consultation today.\n\n- [FAQs](https://www.gulfcoast.dev/faqs): Find answers to common questions about web design, pricing, SEO, and support from Gulf Coast Web Design & Marketing in Tampa, FL."
+    "excerpt": "# Gulf Coast Web Design & Marketing\n\nGulf Coast Web Design & Marketing is a small business that helps other small businesses succeed in today's digital world. Contact us for all your website needs!\n\n## Pages\n\n\n- [Blog](https://www.gulfcoast.dev/blog): Get the latest tips, tools, and insights in web design with our blog, where we share expert advice to help you optimize and elevate your website. \n\n- [Specials](https://www.gulfcoast.dev/specials): Save 25% on SEO, AI search, social media, Google Ads and Google Business Profile plans from sign-up through 2027. Sign up by Dec 31. Tampa, FL.\n\n- [Contact](https://www.gulfcoast.dev/contact): Contact Gulf Coast Web Design & Marketing in Tampa, FL to discuss your website goals, request a quote, or schedule a free consultation today.\n\n- [FAQs](https://www.gulfcoast.dev/faqs): Find answers to common questions about web design, pricing, SEO, and support from Gulf Coast Web Design & Marketing in Tampa, FL."
    },
    "jsonLd": {
     "blocks": 3,
@@ -39081,9 +39035,7 @@
     "actions": []
    },
    "booking": {
-    "providers": [
-     "Cal.com"
-    ],
+    "providers": [],
     "links": []
    },
    "robots": {
@@ -39097,7 +39049,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:47.681Z"
+   "collectedAt": "2026-12-20T17:48:09.664Z"
   },
   "fecto": {
    "score": 74,
@@ -47281,6 +47233,80 @@
   },
   "fecto": null
  },
+ "josephsculinarypub.com": {
+  "industry": "restaurants-and-hospitality",
+  "firstSeen": "2026-12-20T17:48:02.834Z",
+  "lastChecked": "2026-12-20T17:48:02.834Z",
+  "listed": true,
+  "listedSince": "2026-12-20T17:48:02.834Z",
+  "signals": {
+   "llmsTxt": false,
+   "businessRecord": true,
+   "actionPath": true,
+   "declaredAction": false,
+   "aiCrawlersAllowed": true
+  },
+  "site": {
+   "domain": "josephsculinarypub.com",
+   "url": "https://www.josephsculinarypub.com",
+   "reachable": true,
+   "status": 200,
+   "title": "Joseph&#39;s Culinary Pub",
+   "claudeBotStatus": 200,
+   "llms": {
+    "present": false
+   },
+   "jsonLd": {
+    "blocks": 3,
+    "parseErrors": 0,
+    "types": [
+     "WebSite",
+     "Organization",
+     "LocalBusiness"
+    ],
+    "business": {
+     "type": "Organization",
+     "fields": [
+      "address",
+      "telephone",
+      "sameAs",
+      "email"
+     ],
+     "excerpt": "{\n  \"@context\": \"http://schema.org\",\n  \"@type\": \"Organization\",\n  \"telephone\": \"505.982.1272\",\n  \"address\": \"428 Agua Fria Street\\nSanta Fe, NM, 87501\\nUnited States\",\n  \"sameAs\": [\n    \"https://www.facebook.com/pages/Joseph's%20Culinary%20Pub/105411313416298/\",\n    \"https://www.instagram.com/josephsculinarypub/\"\n  ]\n}"
+    },
+    "actions": []
+   },
+   "booking": {
+    "providers": [
+     "OpenTable"
+    ],
+    "links": [
+     {
+      "href": "https://www.opentable.com/restref/client/?rid=214036&amp;restref=214036&amp;corrid=85e9cdda-dc82-4af0-a663-9329dcf64af9",
+      "label": "Make A Reservation!"
+     }
+    ]
+   },
+   "robots": {
+    "GPTBot": "allowed",
+    "OAI-SearchBot": "allowed",
+    "ChatGPT-User": "allowed",
+    "ClaudeBot": "allowed",
+    "Claude-User": "allowed",
+    "PerplexityBot": "allowed",
+    "Google-Extended": "allowed",
+    "Applebot-Extended": "allowed"
+   },
+   "sitemap": true,
+   "collectedAt": "2026-12-20T17:48:02.834Z"
+  },
+  "fecto": {
+   "score": 60,
+   "grade": "needs-work",
+   "findings": 5,
+   "scannedAt": "2026-12-20T17:48:19.548Z"
+  }
+ },
  "jotform.com": {
   "industry": "saas-and-dev-tools",
   "firstSeen": "2026-12-09T13:59:02.158Z",
@@ -49708,6 +49734,55 @@
    "scannedAt": "2026-12-17T18:49:33.737Z"
   }
  },
+ "lafondasantafe.com": {
+  "industry": "restaurants-and-hospitality",
+  "firstSeen": "2026-12-20T17:48:12.585Z",
+  "lastChecked": "2026-12-20T17:48:12.585Z",
+  "listed": false,
+  "listedSince": null,
+  "signals": {
+   "llmsTxt": false,
+   "businessRecord": false,
+   "actionPath": false,
+   "declaredAction": false,
+   "aiCrawlersAllowed": false
+  },
+  "site": {
+   "domain": "lafondasantafe.com",
+   "url": "https://lafondasantafe.com",
+   "reachable": false,
+   "status": 0,
+   "title": null,
+   "claudeBotStatus": 0,
+   "llms": {
+    "present": false
+   },
+   "jsonLd": {
+    "blocks": 0,
+    "parseErrors": 0,
+    "types": [],
+    "business": null,
+    "actions": []
+   },
+   "booking": {
+    "providers": [],
+    "links": []
+   },
+   "robots": {
+    "GPTBot": "allowed",
+    "OAI-SearchBot": "allowed",
+    "ChatGPT-User": "allowed",
+    "ClaudeBot": "allowed",
+    "Claude-User": "allowed",
+    "PerplexityBot": "allowed",
+    "Google-Extended": "allowed",
+    "Applebot-Extended": "allowed"
+   },
+   "sitemap": false,
+   "collectedAt": "2026-12-20T17:48:12.585Z"
+  },
+  "fecto": null
+ },
  "lakedesignmn.com": {
   "industry": "agencies-and-consultants",
   "firstSeen": "2026-12-09T13:59:13.153Z",
@@ -50808,6 +50883,59 @@
    },
    "sitemap": true,
    "collectedAt": "2026-12-17T18:27:31.173Z"
+  },
+  "fecto": null
+ },
+ "leewardmaine.com": {
+  "industry": "restaurants-and-hospitality",
+  "firstSeen": "2026-12-20T17:48:03.145Z",
+  "lastChecked": "2026-12-20T17:48:03.145Z",
+  "listed": false,
+  "listedSince": null,
+  "signals": {
+   "llmsTxt": false,
+   "businessRecord": false,
+   "actionPath": true,
+   "declaredAction": false,
+   "aiCrawlersAllowed": true
+  },
+  "site": {
+   "domain": "leewardmaine.com",
+   "url": "https://leewardmaine.com",
+   "reachable": true,
+   "status": 200,
+   "title": "Leeward",
+   "claudeBotStatus": 200,
+   "llms": {
+    "present": false
+   },
+   "jsonLd": {
+    "blocks": 1,
+    "parseErrors": 0,
+    "types": [
+     "WebSite"
+    ],
+    "business": null,
+    "actions": []
+   },
+   "booking": {
+    "providers": [
+     "Resy"
+    ],
+    "links": []
+   },
+   "robots": {
+    "GPTBot": "allowed",
+    "OAI-SearchBot": "allowed",
+    "ChatGPT-User": "allowed",
+    "ClaudeBot": "allowed",
+    "Claude-User": "allowed",
+    "PerplexityBot": "allowed",
+    "Google-Extended": "allowed",
+    "Applebot-Extended": "allowed"
+   },
+   "sitemap": true,
+   "collectedAt": "2026-12-20T17:48:03.145Z"
   },
   "fecto": null
  },
@@ -52215,7 +52343,7 @@
  "linear.app": {
   "industry": "saas-and-dev-tools",
   "firstSeen": "2026-12-09T13:58:48.243Z",
-  "lastChecked": "2026-12-09T13:58:48.243Z",
+  "lastChecked": "2026-12-20T17:48:09.802Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -52230,24 +52358,24 @@
    "url": "https://linear.app",
    "reachable": true,
    "status": 200,
-   "title": "Linear – The system for product development",
+   "title": "Linear – Plan, build, and review software",
    "claudeBotStatus": 200,
    "llms": {
     "present": true,
     "valid": true,
     "title": "Linear",
     "summary": "Linear is a purpose-built tool for planning and building products. Meet the system for modern software development. Streamline issues, projects, and product roadmaps.",
-    "links": 184,
+    "links": 186,
     "sections": [
      "Website",
      "Learn",
      "Documentation",
      "Developers"
     ],
-    "lines": 256,
+    "lines": 258,
     "generator": null,
     "handwritten": true,
-    "excerpt": "# Linear\n\n> Linear is a purpose-built tool for planning and building products. Meet the system for modern software development. Streamline issues, projects, and product roadmaps.\n\n> For agents: connect to the Linear MCP server at https://mcp.linear.app/mcp to read and change issues, projects, and documents. Setup guide: https://linear.app/docs/mcp.md. Index of all docs: https://linear.app/llms.txt.\n\nEach page on linear.app is also available as Markdown. Add `.md` to the URL (use `/index.md` for the homepage), or send the `Accept: text/markdown` header.\n\n## Website\n\n- [Linear – The system for product development](https://linear.app/index.md): Purpose-built for planning and building products with AI agents.\n- [About](https://linear.app/about.md): We’re bringing magic back to software.\n- [Linear for Agents](https://linear.app/agents.md): Build and deploy AI agents that work alongside you as teammates.\n- [Linear – Agents that follow work from conversation to code](https://linear.app/ai.md): Linear Agent understands your projects, issues, customer requests, docs, and code, so every decision is grounded with full context."
+    "excerpt": "# Linear\n\n> Linear is a purpose-built tool for planning and building products. Meet the system for modern software development. Streamline issues, projects, and product roadmaps.\n\n> For agents: connect to the Linear MCP server at https://mcp.linear.app/mcp to read and change issues, projects, and documents. Setup guide: https://linear.app/docs/mcp.md. Index of all docs: https://linear.app/llms.txt.\n\nEach page on linear.app is also available as Markdown. Add `.md` to the URL (use `/index.md` for the homepage), or send the `Accept: text/markdown` header.\n\n## Website\n\n- [Linear – Plan, build, and review software](https://linear.app/index.md): Linear is the product development system for teams and agents. Bring customers, plans, code, and reviews together in one purpose-built system.\n- [About](https://linear.app/about.md): We’re bringing magic back to software.\n- [Linear for Agents](https://linear.app/agents.md): Build and deploy AI agents that work alongside you as teammates.\n- [Linear – Agents that follow work from conversation to code](https://linear.app/ai.md): Linear Agent understands your projects, issues, customer requests, docs, and code, so every decision is grounded with full context."
    },
    "jsonLd": {
     "blocks": 0,
@@ -52271,7 +52399,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:48.243Z"
+   "collectedAt": "2026-12-20T17:48:09.802Z"
   },
   "fecto": null
  },
@@ -53600,6 +53728,55 @@
    },
    "sitemap": true,
    "collectedAt": "2026-12-09T14:01:03.070Z"
+  },
+  "fecto": null
+ },
+ "longfellowhotel.com": {
+  "industry": "restaurants-and-hospitality",
+  "firstSeen": "2026-12-20T17:48:03.358Z",
+  "lastChecked": "2026-12-20T17:48:03.358Z",
+  "listed": false,
+  "listedSince": null,
+  "signals": {
+   "llmsTxt": false,
+   "businessRecord": false,
+   "actionPath": false,
+   "declaredAction": false,
+   "aiCrawlersAllowed": true
+  },
+  "site": {
+   "domain": "longfellowhotel.com",
+   "url": "https://longfellowhotel.com",
+   "reachable": true,
+   "status": 202,
+   "title": null,
+   "claudeBotStatus": 202,
+   "llms": {
+    "present": false
+   },
+   "jsonLd": {
+    "blocks": 0,
+    "parseErrors": 0,
+    "types": [],
+    "business": null,
+    "actions": []
+   },
+   "booking": {
+    "providers": [],
+    "links": []
+   },
+   "robots": {
+    "GPTBot": "allowed",
+    "OAI-SearchBot": "allowed",
+    "ChatGPT-User": "allowed",
+    "ClaudeBot": "allowed",
+    "Claude-User": "allowed",
+    "PerplexityBot": "allowed",
+    "Google-Extended": "allowed",
+    "Applebot-Extended": "allowed"
+   },
+   "sitemap": false,
+   "collectedAt": "2026-12-20T17:48:03.358Z"
   },
   "fecto": null
  },
@@ -59789,6 +59966,106 @@
    "scannedAt": "2026-12-11T06:38:28.086Z"
   }
  },
+ "mspplumbingheatingair.com": {
+  "industry": "home-services",
+  "firstSeen": "2026-12-20T17:48:02.279Z",
+  "lastChecked": "2026-12-20T17:48:02.279Z",
+  "listed": true,
+  "listedSince": "2026-12-20T17:48:02.279Z",
+  "signals": {
+   "llmsTxt": true,
+   "businessRecord": true,
+   "actionPath": true,
+   "declaredAction": false,
+   "aiCrawlersAllowed": true
+  },
+  "site": {
+   "domain": "mspplumbingheatingair.com",
+   "url": "https://mspplumbingheatingair.com",
+   "reachable": true,
+   "status": 200,
+   "title": "Plumbing, Heating, AC &amp; Electrical in the Twin Cities | MSP",
+   "claudeBotStatus": 200,
+   "llms": {
+    "present": true,
+    "valid": true,
+    "title": "MSP Plumbing Heating Air",
+    "summary": "MSP provides plumbing, heating, air conditioning, and electrical services in the Minneapolis-Saint Paul area of Minnesota.",
+    "links": 27,
+    "sections": [
+     "Business and service area",
+     "Home services",
+     "Customer resources",
+     "Homeowner guides",
+     "Optional"
+    ],
+    "lines": 51,
+    "generator": null,
+    "handwritten": true,
+    "excerpt": "# MSP Plumbing Heating Air\n\n> MSP provides plumbing, heating, air conditioning, and electrical services in the Minneapolis-Saint Paul area of Minnesota.\n\nMSP has served the Twin Cities since 1918. Address: 2415 Ventura Drive, Woodbury, MN 55125-4510. Phone: (651) 228-9200.\n\nOur core service area covers seven counties: Anoka, Carver, Dakota, Hennepin, Ramsey, Scott, and Washington. MSP also lists Lonsdale, Minnesota among the communities it serves. Call to confirm service for a specific address.\n\nCity pages describe areas MSP serves. They do not identify separate branch offices. Project prices describe past jobs; current quotes depend on the home and work required.\n\n## Business and service area\n\n- [MSP homepage](https://mspplumbingheatingair.com/): Business overview and home services.\n- [About MSP](https://mspplumbingheatingair.com/about/): Company history and team."
+   },
+   "jsonLd": {
+    "blocks": 1,
+    "parseErrors": 0,
+    "types": [
+     "HVACBusiness",
+     "Plumber",
+     "Electrician",
+     "PostalAddress",
+     "GeoCoordinates",
+     "OpeningHoursSpecification",
+     "AdministrativeArea",
+     "City",
+     "ContactPoint",
+     "WebSite",
+     "WebPage",
+     "ImageObject"
+    ],
+    "business": {
+     "type": "HVACBusiness",
+     "fields": [
+      "name",
+      "address",
+      "telephone",
+      "openingHoursSpecification",
+      "geo",
+      "priceRange",
+      "sameAs",
+      "areaServed",
+      "url",
+      "logo",
+      "image"
+     ],
+     "excerpt": "{\n  \"@type\": [\n    \"HVACBusiness\",\n    \"Plumber\",\n    \"Electrician\"\n  ],\n  \"name\": \"MSP Plumbing Heating Air\",\n  \"url\": \"https://mspplumbingheatingair.com/\",\n  \"telephone\": \"+1-651-228-9200\",\n  \"priceRange\": \"$$\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"streetAddress\": \"2415 Ventura Drive\",\n    \"addressLocality\": \"Woodbury\",\n    \"addressRegion\": \"MN\",\n    \"postalCode\": \"55125-4510\",\n    \"addressCountry\": \"US\"\n  },\n  \"geo\": {\n    \"@type\": \"GeoCoordinates\",\n    \"latitude\": 44.913906,\n    \"longitude\": -92.9706284\n  },\n  \"openingHoursSpecification\": {\n    \"@type\": \"OpeningHoursSpecification\",\n    \"dayOfWeek\": [\n      \"Monday\",\n      \"Tuesday\",\n      \"Wednesday\",\n      \"Thursday\",\n      \"Friday\",\n      \"Saturday\",\n      \"Sunday\"\n    ],\n    \"opens\": \"00:00\",\n    \"closes\": \"23:59\",\n    \"description\": \"Telephone and online scheduling available 24 hours a day. Service appointments are confirmed by our team.\"\n  },\n  \"areaServed\": [\n    {\n      \"@type\": \"AdministrativeArea\",\n      \"name\": \"Minneapolis–Saint Paul metropolitan area, Minnesota\"\n    },\n    {\n      \"@type\": \"City\",\n      \"name\": \"Lonsdale, Minnesota\"\n    }\n  ],\n  \"sameAs\": [\n    \"https://www.youtube.com/channel/UCx57XXyyrB_upKyBmxzy62w\",\n    \"https://www.facebook.com/MSPPlumbingHeatingAir\",\n    \"https://www.instagram.com/mspplumbingheatingair/\"\n  ]\n}"
+    },
+    "actions": []
+   },
+   "booking": {
+    "providers": [
+     "ServiceTitan"
+    ],
+    "links": []
+   },
+   "robots": {
+    "GPTBot": "allowed",
+    "OAI-SearchBot": "allowed",
+    "ChatGPT-User": "allowed",
+    "ClaudeBot": "allowed",
+    "Claude-User": "allowed",
+    "PerplexityBot": "allowed",
+    "Google-Extended": "allowed",
+    "Applebot-Extended": "allowed"
+   },
+   "sitemap": true,
+   "collectedAt": "2026-12-20T17:48:02.279Z"
+  },
+  "fecto": {
+   "score": 78,
+   "grade": "good",
+   "findings": 1,
+   "scannedAt": "2026-12-20T17:48:17.477Z"
+  }
+ },
  "musangseattle.com": {
   "industry": "restaurants-and-hospitality",
   "firstSeen": "2026-12-13T05:14:55.229Z",
@@ -60621,7 +60898,7 @@
  "nathancurrin.com": {
   "industry": "agencies-and-consultants",
   "firstSeen": "2026-12-09T13:58:48.019Z",
-  "lastChecked": "2026-12-09T13:58:48.019Z",
+  "lastChecked": "2026-12-20T17:48:12.350Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -60710,7 +60987,7 @@
     "Applebot-Extended": "blocked"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:48.019Z"
+   "collectedAt": "2026-12-20T17:48:12.350Z"
   },
   "fecto": null
  },
@@ -61001,7 +61278,7 @@
  "neon.tech": {
   "industry": "saas-and-dev-tools",
   "firstSeen": "2026-12-09T13:58:48.157Z",
-  "lastChecked": "2026-12-09T13:58:48.157Z",
+  "lastChecked": "2026-12-20T17:48:09.526Z",
   "listed": true,
   "listedSince": "2026-12-09T13:58:48.157Z",
   "signals": {
@@ -61023,7 +61300,7 @@
     "valid": true,
     "title": "Neon Postgres",
     "summary": "Neon is a serverless backend platform for apps and agents: Lakebase Postgres for transactional data, authentication for user sign-in, a Data API for querying Postgres from the browser, S3-compatible object storage for files, long-running functions for APIs, agents, and webhooks, an AI gateway for LLMs, and realtime for syncing browser state with your database. Every service branches with your data for dev, test, and preview. Pricing: https://neon.com/pricing.md. Plans and limits: https://neon.com/docs/introduction/plans.md. Lakebase Postgres on Neon, from Databricks, includes autoscaling, instant restore, and scale-to-zero, and works with any language, framework, or ORM that supports Postgres.",
-    "links": 201,
+    "links": 205,
     "sections": [
      "Common tasks",
      "Introduction",
@@ -61053,7 +61330,7 @@
      "Serverless",
      "Additional Resources"
     ],
-    "lines": 362,
+    "lines": 366,
     "generator": null,
     "handwritten": true,
     "excerpt": "# Neon Postgres\n\n> Neon is a serverless backend platform for apps and agents: Lakebase Postgres for transactional data, authentication for user sign-in, a Data API for querying Postgres from the browser, S3-compatible object storage for files, long-running functions for APIs, agents, and webhooks, an AI gateway for LLMs, and realtime for syncing browser state with your database. Every service branches with your data for dev, test, and preview. Pricing: https://neon.com/pricing.md. Plans and limits: https://neon.com/docs/introduction/plans.md. Lakebase Postgres on Neon, from Databricks, includes autoscaling, instant restore, and scale-to-zero, and works with any language, framework, or ORM that supports Postgres.\n\n**Get started.** The user needs a Neon account. If they cannot create one right now, [Claimable Neon](https://neon.com/auth.md) provisions a Postgres project without signup, and the user claims it later.\n\nWith an account, these commands install the Neon CLI, sign in, and run `neon init`, which installs the agent skills and creates or links a Neon project. Check with the user before running them:\n\n```bash\nnpm i -g neon\n# oauth signup - use --help for other auth options\nneon auth\n# in the project folder init Neon\nneon init"
@@ -61093,7 +61370,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:48.157Z"
+   "collectedAt": "2026-12-20T17:48:09.526Z"
   },
   "fecto": {
    "score": 72,
@@ -62040,6 +62317,68 @@
   },
   "fecto": null
  },
+ "norblomplumbing.com": {
+  "industry": "home-services",
+  "firstSeen": "2026-12-20T17:48:02.782Z",
+  "lastChecked": "2026-12-20T17:48:02.782Z",
+  "listed": false,
+  "listedSince": null,
+  "signals": {
+   "llmsTxt": false,
+   "businessRecord": false,
+   "actionPath": false,
+   "declaredAction": false,
+   "aiCrawlersAllowed": true
+  },
+  "site": {
+   "domain": "norblomplumbing.com",
+   "url": "https://www.norblomplumbing.com",
+   "reachable": true,
+   "status": 200,
+   "title": "Professional Plumber Near St. Paul | Trusted Plumbing Services",
+   "claudeBotStatus": 200,
+   "llms": {
+    "present": false
+   },
+   "jsonLd": {
+    "blocks": 0,
+    "parseErrors": 0,
+    "types": [],
+    "business": null,
+    "actions": []
+   },
+   "booking": {
+    "providers": [],
+    "links": [
+     {
+      "href": "/get-a-quote",
+      "label": "Get Quote"
+     },
+     {
+      "href": "/get-a-quote",
+      "label": "Schedule a Plumbing Assessment Today!"
+     },
+     {
+      "href": "${c.link}",
+      "label": "Book Now"
+     }
+    ]
+   },
+   "robots": {
+    "GPTBot": "allowed",
+    "OAI-SearchBot": "allowed",
+    "ChatGPT-User": "allowed",
+    "ClaudeBot": "allowed",
+    "Claude-User": "allowed",
+    "PerplexityBot": "allowed",
+    "Google-Extended": "allowed",
+    "Applebot-Extended": "allowed"
+   },
+   "sitemap": true,
+   "collectedAt": "2026-12-20T17:48:02.782Z"
+  },
+  "fecto": null
+ },
  "northatlantapsych.com": {
   "industry": "health-and-wellness",
   "firstSeen": "2026-12-09T13:59:01.441Z",
@@ -62449,7 +62788,7 @@
  "nourish.com": {
   "industry": "health-and-wellness",
   "firstSeen": "2026-12-09T13:58:48.373Z",
-  "lastChecked": "2026-12-09T13:58:48.373Z",
+  "lastChecked": "2026-12-20T17:48:10.210Z",
   "listed": true,
   "listedSince": "2026-12-09T13:58:48.373Z",
   "signals": {
@@ -62530,7 +62869,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:48.373Z"
+   "collectedAt": "2026-12-20T17:48:10.210Z"
   },
   "fecto": {
    "score": 67,
@@ -64839,7 +65178,7 @@
  "osunadentalcare.com": {
   "industry": "dental",
   "firstSeen": "2026-12-09T13:58:45.035Z",
-  "lastChecked": "2026-12-09T13:58:45.035Z",
+  "lastChecked": "2026-12-20T17:48:06.764Z",
   "listed": true,
   "listedSince": "2026-12-09T13:58:45.035Z",
   "signals": {
@@ -64961,7 +65300,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:45.035Z"
+   "collectedAt": "2026-12-20T17:48:06.764Z"
   },
   "fecto": {
    "score": 70,
@@ -65111,6 +65450,88 @@
    "collectedAt": "2026-12-13T05:14:56.201Z"
   },
   "fecto": null
+ },
+ "palomasantafe.com": {
+  "industry": "restaurants-and-hospitality",
+  "firstSeen": "2026-12-20T17:48:03.752Z",
+  "lastChecked": "2026-12-20T17:48:03.752Z",
+  "listed": true,
+  "listedSince": "2026-12-20T17:48:03.752Z",
+  "signals": {
+   "llmsTxt": false,
+   "businessRecord": true,
+   "actionPath": true,
+   "declaredAction": false,
+   "aiCrawlersAllowed": true
+  },
+  "site": {
+   "domain": "palomasantafe.com",
+   "url": "https://palomasantafe.com",
+   "reachable": true,
+   "status": 200,
+   "title": "Paloma",
+   "claudeBotStatus": 200,
+   "llms": {
+    "present": false
+   },
+   "jsonLd": {
+    "blocks": 3,
+    "parseErrors": 0,
+    "types": [
+     "WebSite",
+     "Organization",
+     "LocalBusiness"
+    ],
+    "business": {
+     "type": "LocalBusiness",
+     "fields": [
+      "name",
+      "address",
+      "openingHours",
+      "image"
+     ],
+     "excerpt": "{\n  \"@context\": \"http://schema.org\",\n  \"@type\": \"LocalBusiness\",\n  \"name\": \"Paloma\",\n  \"address\": \"401 South Guadalupe Street\\nSanta Fe, NM, 87501\\nUnited States\",\n  \"openingHours\": \", Tu 17:00-21:00, We 17:00-21:00, Th 17:00-21:00, Fr 17:00-22:00, Sa 17:00-22:00, Su 17:00-21:00\"\n}"
+    },
+    "actions": []
+   },
+   "booking": {
+    "providers": [
+     "OpenTable"
+    ],
+    "links": [
+     {
+      "href": "https://www.opentable.com/r/paloma-reservations-santa-fe?restref=1076467&amp;lang=en-US&amp;ot_source=Restaurant%20website",
+      "label": "Book a Table"
+     },
+     {
+      "href": "https://www.opentable.com/r/paloma-reservations-santa-fe?restref=1076467&amp;lang=en-US&amp;ot_source=Restaurant%20website",
+      "label": "Book a Table"
+     },
+     {
+      "href": "https://www.opentable.com/r/paloma-reservations-santa-fe?restref=1076467&amp;lang=en-US&amp;ot_source=Restaurant%20website",
+      "label": "Book a Table"
+     }
+    ]
+   },
+   "robots": {
+    "GPTBot": "allowed",
+    "OAI-SearchBot": "allowed",
+    "ChatGPT-User": "allowed",
+    "ClaudeBot": "allowed",
+    "Claude-User": "allowed",
+    "PerplexityBot": "allowed",
+    "Google-Extended": "allowed",
+    "Applebot-Extended": "allowed"
+   },
+   "sitemap": true,
+   "collectedAt": "2026-12-20T17:48:03.752Z"
+  },
+  "fecto": {
+   "score": 66,
+   "grade": "needs-work",
+   "findings": 5,
+   "scannedAt": "2026-12-20T17:48:20.752Z"
+  }
  },
  "pancitaseattle.com": {
   "industry": "restaurants-and-hospitality",
@@ -67901,6 +68322,55 @@
    "findings": 1,
    "scannedAt": "2026-12-18T18:41:48.097Z"
   }
+ },
+ "posanarestaurant.com": {
+  "industry": "restaurants-and-hospitality",
+  "firstSeen": "2026-12-20T17:48:04.310Z",
+  "lastChecked": "2026-12-20T17:48:04.310Z",
+  "listed": false,
+  "listedSince": null,
+  "signals": {
+   "llmsTxt": false,
+   "businessRecord": false,
+   "actionPath": false,
+   "declaredAction": false,
+   "aiCrawlersAllowed": true
+  },
+  "site": {
+   "domain": "posanarestaurant.com",
+   "url": "https://posanarestaurant.com",
+   "reachable": true,
+   "status": 202,
+   "title": null,
+   "claudeBotStatus": 202,
+   "llms": {
+    "present": false
+   },
+   "jsonLd": {
+    "blocks": 0,
+    "parseErrors": 0,
+    "types": [],
+    "business": null,
+    "actions": []
+   },
+   "booking": {
+    "providers": [],
+    "links": []
+   },
+   "robots": {
+    "GPTBot": "allowed",
+    "OAI-SearchBot": "allowed",
+    "ChatGPT-User": "allowed",
+    "ClaudeBot": "allowed",
+    "Claude-User": "allowed",
+    "PerplexityBot": "allowed",
+    "Google-Extended": "allowed",
+    "Applebot-Extended": "allowed"
+   },
+   "sitemap": false,
+   "collectedAt": "2026-12-20T17:48:04.310Z"
+  },
+  "fecto": null
  },
  "postfa.st": {
   "industry": "saas-and-dev-tools",
@@ -71541,7 +72011,7 @@
  "restore.com": {
   "industry": "health-and-wellness",
   "firstSeen": "2026-12-09T13:58:46.096Z",
-  "lastChecked": "2026-12-09T13:58:46.096Z",
+  "lastChecked": "2026-12-20T17:48:07.330Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -71617,7 +72087,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:46.096Z"
+   "collectedAt": "2026-12-20T17:48:07.330Z"
   },
   "fecto": null
  },
@@ -71945,6 +72415,89 @@
    "scannedAt": "2026-12-12T06:35:24.798Z"
   }
  },
+ "richmondpowerwash.com": {
+  "industry": "home-services",
+  "firstSeen": "2026-12-20T17:48:09.165Z",
+  "lastChecked": "2026-12-20T17:48:09.165Z",
+  "listed": false,
+  "listedSince": null,
+  "signals": {
+   "llmsTxt": false,
+   "businessRecord": true,
+   "actionPath": false,
+   "declaredAction": false,
+   "aiCrawlersAllowed": true
+  },
+  "site": {
+   "domain": "richmondpowerwash.com",
+   "url": "https://richmondpowerwash.com",
+   "reachable": true,
+   "status": 200,
+   "title": "House Power Washing Services | RICHMOND POWER WASH",
+   "claudeBotStatus": 200,
+   "llms": {
+    "present": false
+   },
+   "jsonLd": {
+    "blocks": 1,
+    "parseErrors": 0,
+    "types": [
+     "WebPage",
+     "ReadAction",
+     "ImageObject",
+     "BreadcrumbList",
+     "ListItem",
+     "WebSite",
+     "SearchAction",
+     "EntryPoint",
+     "Organization"
+    ],
+    "business": {
+     "type": "Organization",
+     "fields": [
+      "name",
+      "sameAs",
+      "url",
+      "logo",
+      "image"
+     ],
+     "excerpt": "{\n  \"@type\": \"Organization\",\n  \"name\": \"Richmond Power Wash\",\n  \"url\": \"https://richmondpowerwash.com/\",\n  \"sameAs\": [\n    \"https://www.facebook.com/richmondpowerwash/\",\n    \"http://www.pinterest.com/richmondpowerwash\",\n    \"https://www.youtube.com/channel/UC6OC3NdwTMLCo4M7EI-PHWg\"\n  ]\n}"
+    },
+    "actions": [
+     {
+      "type": "ReadAction",
+      "target": "https://richmondpowerwash.com/"
+     },
+     {
+      "type": "SearchAction",
+      "target": "https://richmondpowerwash.com/?s={search_term_string}"
+     }
+    ]
+   },
+   "booking": {
+    "providers": [],
+    "links": [
+     {
+      "href": "https://richmondpowerwash.com/get-a-quote",
+      "label": "GET A QUOTE"
+     }
+    ]
+   },
+   "robots": {
+    "GPTBot": "allowed",
+    "OAI-SearchBot": "allowed",
+    "ChatGPT-User": "allowed",
+    "ClaudeBot": "allowed",
+    "Claude-User": "allowed",
+    "PerplexityBot": "allowed",
+    "Google-Extended": "allowed",
+    "Applebot-Extended": "allowed"
+   },
+   "sitemap": true,
+   "collectedAt": "2026-12-20T17:48:09.165Z"
+  },
+  "fecto": null
+ },
  "riddle.com": {
   "industry": "saas-and-dev-tools",
   "firstSeen": "2026-12-09T14:01:23.545Z",
@@ -72200,6 +72753,69 @@
    },
    "sitemap": true,
    "collectedAt": "2026-12-18T18:08:57.761Z"
+  },
+  "fecto": null
+ },
+ "robertdebry.com": {
+  "industry": "legal",
+  "firstSeen": "2026-12-20T17:48:02.986Z",
+  "lastChecked": "2026-12-20T17:48:02.986Z",
+  "listed": false,
+  "listedSince": null,
+  "signals": {
+   "llmsTxt": false,
+   "businessRecord": true,
+   "actionPath": false,
+   "declaredAction": false,
+   "aiCrawlersAllowed": true
+  },
+  "site": {
+   "domain": "robertdebry.com",
+   "url": "https://robertdebry.com",
+   "reachable": true,
+   "status": 200,
+   "title": "Utah Personal Injury Lawyers | Robert J. DeBry &amp; Associates",
+   "claudeBotStatus": 200,
+   "llms": {
+    "present": false
+   },
+   "jsonLd": {
+    "blocks": 1,
+    "parseErrors": 0,
+    "types": [
+     "WebSite",
+     "Corporation",
+     "ImageObject",
+     "ContactPoint"
+    ],
+    "business": {
+     "type": "Corporation",
+     "fields": [
+      "name",
+      "sameAs",
+      "url",
+      "logo"
+     ],
+     "excerpt": "{\n  \"@context\": \"https://schema.org/\",\n  \"@type\": \"Corporation\",\n  \"name\": \"Robert J. DeBry and Associates\",\n  \"url\": \"https://robertdebry.com\",\n  \"sameAs\": [\n    \"https://www.facebook.com/RobertDeBry\"\n  ]\n}"
+    },
+    "actions": []
+   },
+   "booking": {
+    "providers": [],
+    "links": []
+   },
+   "robots": {
+    "GPTBot": "allowed",
+    "OAI-SearchBot": "allowed",
+    "ChatGPT-User": "allowed",
+    "ClaudeBot": "allowed",
+    "Claude-User": "allowed",
+    "PerplexityBot": "allowed",
+    "Google-Extended": "allowed",
+    "Applebot-Extended": "allowed"
+   },
+   "sitemap": true,
+   "collectedAt": "2026-12-20T17:48:02.986Z"
   },
   "fecto": null
  },
@@ -73116,6 +73732,91 @@
   },
   "fecto": null
  },
+ "sabreheating.com": {
+  "industry": "home-services",
+  "firstSeen": "2026-12-20T17:48:05.015Z",
+  "lastChecked": "2026-12-20T17:48:05.015Z",
+  "listed": false,
+  "listedSince": null,
+  "signals": {
+   "llmsTxt": false,
+   "businessRecord": true,
+   "actionPath": false,
+   "declaredAction": false,
+   "aiCrawlersAllowed": true
+  },
+  "site": {
+   "domain": "sabreheating.com",
+   "url": "https://sabreheating.com",
+   "reachable": true,
+   "status": 200,
+   "title": "Home - Sabre Plumbing, Heating &amp; Air Conditioning Inc",
+   "claudeBotStatus": 200,
+   "llms": {
+    "present": false
+   },
+   "jsonLd": {
+    "blocks": 2,
+    "parseErrors": 0,
+    "types": [
+     "WebSite",
+     "WebPage",
+     "Organization",
+     "SearchAction",
+     "http://schema.org/HomeAndConstructionBusiness",
+     "PostalAddress"
+    ],
+    "business": {
+     "type": "http://schema.org/HomeAndConstructionBusiness",
+     "fields": [
+      "name",
+      "address",
+      "telephone",
+      "sameAs",
+      "url",
+      "image"
+     ],
+     "excerpt": "{\n  \"@context\": \"http://schema.org\",\n  \"@type\": \"http://schema.org/HomeAndConstructionBusiness\",\n  \"name\": \"Sabre Plumbing, Heating &amp; Air Conditioning\",\n  \"url\": \"https://sabreheating.com\",\n  \"telephone\": [\n    \"(763) 473-2267\"\n  ],\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"streetAddress\": \"15535 Medina Rd\",\n    \"addressLocality\": \"Plymouth\",\n    \"postalCode\": \"55447\",\n    \"addressRegion\": \"MN\",\n    \"addressCountry\": \"US\"\n  },\n  \"sameAs\": [\n    \"https://www.facebook.com/sabreheating/\",\n    \"https://twitter.com/sabre_heating?lang=en\",\n    \"https://www.yelp.com/biz/sabre-plumbing-heating-and-air-conditioning-plymouth-3\"\n  ]\n}"
+    },
+    "actions": [
+     {
+      "type": "Action",
+      "target": null
+     }
+    ]
+   },
+   "booking": {
+    "providers": [],
+    "links": [
+     {
+      "href": "/contact-us/?formtype=service",
+      "label": "Schedule Service | Replacements"
+     },
+     {
+      "href": "/contact-us/",
+      "label": "Schedule Service"
+     },
+     {
+      "href": "/contact-us/?formtype=service",
+      "label": "Schedule Now"
+     }
+    ]
+   },
+   "robots": {
+    "GPTBot": "allowed",
+    "OAI-SearchBot": "allowed",
+    "ChatGPT-User": "allowed",
+    "ClaudeBot": "allowed",
+    "Claude-User": "allowed",
+    "PerplexityBot": "allowed",
+    "Google-Extended": "allowed",
+    "Applebot-Extended": "allowed"
+   },
+   "sitemap": true,
+   "collectedAt": "2026-12-20T17:48:05.015Z"
+  },
+  "fecto": null
+ },
  "sacramento-therapist.com": {
   "industry": "health-and-wellness",
   "firstSeen": "2026-12-09T13:59:14.717Z",
@@ -73518,6 +74219,97 @@
    "scannedAt": "2026-12-12T06:35:52.893Z"
   }
  },
+ "sandlinfamilylaw.com": {
+  "industry": "legal",
+  "firstSeen": "2026-12-20T17:48:02.652Z",
+  "lastChecked": "2026-12-20T17:48:02.652Z",
+  "listed": true,
+  "listedSince": "2026-12-20T17:48:02.652Z",
+  "signals": {
+   "llmsTxt": true,
+   "businessRecord": true,
+   "actionPath": false,
+   "declaredAction": false,
+   "aiCrawlersAllowed": true
+  },
+  "site": {
+   "domain": "sandlinfamilylaw.com",
+   "url": "https://www.sandlinfamilylaw.com",
+   "reachable": true,
+   "status": 200,
+   "title": "Sandlin Family Law Group | Raleigh Divorce &amp; Family Law Attorneys",
+   "claudeBotStatus": 200,
+   "llms": {
+    "present": true,
+    "valid": true,
+    "title": "Sandlin Family Law Group",
+    "summary": "Sandlin Family Law Group is a Raleigh, North Carolina law firm that practices family law exclusively, including divorce, child custody, child support, spousal support, property division, adoptions, protective orders, and family law appeals. Consultations are paid and by appointment.",
+    "links": 24,
+    "sections": [
+     "Firm Overview",
+     "Practice Areas",
+     "Attorneys",
+     "Resources",
+     "Notes"
+    ],
+    "lines": 50,
+    "generator": null,
+    "handwritten": true,
+    "excerpt": "# Sandlin Family Law Group\n\n> Sandlin Family Law Group is a Raleigh, North Carolina law firm that practices family law exclusively, including divorce, child custody, child support, spousal support, property division, adoptions, protective orders, and family law appeals. Consultations are paid and by appointment.\n\n## Firm Overview\n\n- **Practice focus:** Family law and family law appeals\n- **Office:** 5617 Departure Drive, Suite 109, Raleigh, NC 27616\n- **Areas served:** Raleigh, Durham, Wake County, Johnston County, Chatham County, and Orange County, NC\n- **Phone:** 919-850-9199\n- **Website:** https://www.sandlinfamilylaw.com/\n- **Consultations:** By appointment; a consultation fee applies\n- **Request a consultation:** https://www.sandlinfamilylaw.com/contact/\n"
+   },
+   "jsonLd": {
+    "blocks": 1,
+    "parseErrors": 0,
+    "types": [
+     "LegalService",
+     "PostalAddress",
+     "City",
+     "AdministrativeArea",
+     "OfferCatalog",
+     "Offer",
+     "Service",
+     "WebSite",
+     "WebPage"
+    ],
+    "business": {
+     "type": "LegalService",
+     "fields": [
+      "name",
+      "address",
+      "telephone",
+      "areaServed",
+      "url",
+      "description",
+      "hasOfferCatalog"
+     ],
+     "excerpt": "{\n  \"@type\": \"LegalService\",\n  \"name\": \"Sandlin Family Law Group\",\n  \"url\": \"https://www.sandlinfamilylaw.com/\",\n  \"telephone\": \"+19198509199\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"streetAddress\": \"5617 Departure Drive, Suite 109\",\n    \"addressLocality\": \"Raleigh\",\n    \"addressRegion\": \"NC\",\n    \"postalCode\": \"27616\",\n    \"addressCountry\": \"US\"\n  },\n  \"areaServed\": [\n    {\n      \"@type\": \"City\",\n      \"name\": \"Raleigh\"\n    },\n    {\n      \"@type\": \"City\",\n      \"name\": \"Durham\"\n    },\n    {\n      \"@type\": \"AdministrativeArea\",\n      \"name\": \"Wake County\"\n    }\n  ],\n  \"hasOfferCatalog\": {\n    \"@type\": \"OfferCatalog\",\n    \"name\": \"Family Law Services\",\n    \"itemListElement\": [\n      {\n        \"@type\": \"Offer\",\n        \"itemOffered\": {\n          \"@type\": \"Service\",\n          \"name\": \"Divorce\"\n        }\n      },\n      {\n        \"@type\": \"Offer\",\n        \"itemOffered\": {\n          \"@type\": \"Service\",\n          \"name\": \"Child Custody\"\n        }\n      }\n    ]\n  }\n}"
+    },
+    "actions": []
+   },
+   "booking": {
+    "providers": [],
+    "links": []
+   },
+   "robots": {
+    "GPTBot": "allowed",
+    "OAI-SearchBot": "allowed",
+    "ChatGPT-User": "allowed",
+    "ClaudeBot": "allowed",
+    "Claude-User": "allowed",
+    "PerplexityBot": "allowed",
+    "Google-Extended": "allowed",
+    "Applebot-Extended": "allowed"
+   },
+   "sitemap": true,
+   "collectedAt": "2026-12-20T17:48:02.652Z"
+  },
+  "fecto": {
+   "score": 63,
+   "grade": "needs-work",
+   "findings": 2,
+   "scannedAt": "2026-12-20T17:48:18.693Z"
+  }
+ },
  "sandovalpllc.com": {
   "industry": "legal",
   "firstSeen": "2026-12-13T05:14:56.941Z",
@@ -73783,6 +74575,102 @@
   },
   "fecto": null
  },
+ "santacafe.com": {
+  "industry": "restaurants-and-hospitality",
+  "firstSeen": "2026-12-20T17:48:04.582Z",
+  "lastChecked": "2026-12-20T17:48:04.582Z",
+  "listed": true,
+  "listedSince": "2026-12-20T17:48:04.582Z",
+  "signals": {
+   "llmsTxt": true,
+   "businessRecord": true,
+   "actionPath": true,
+   "declaredAction": false,
+   "aiCrawlersAllowed": true
+  },
+  "site": {
+   "domain": "santacafe.com",
+   "url": "https://www.santacafe.com",
+   "reachable": true,
+   "status": 200,
+   "title": "Santacafé, Santa Fe New Mexico | Santacafé | United States",
+   "claudeBotStatus": 200,
+   "llms": {
+    "present": true,
+    "valid": true,
+    "title": "Santacafé",
+    "summary": "Santacafé is a Santa Fe fine-dining restaurant established in 1983, set in a restored historic home and known for contemporary American cuisine made with locally sourced ingredients and an acclaimed courtyard patio. The site invites guests to explore the menu, learn about the house’s history, book tables or private dining for up to 20 people, and purchase gift cards. It also promotes additional event venues at sister establishments, including the Coyote Café Den and Sunset Terrace, and provides restaurant hours, contact details, and career opportunities. Its privacy policy explains the use of submitted information, cookies, analytics, and possible disclosures to third parties.",
+    "links": 4,
+    "sections": [
+     "Homepage link",
+     "Sitemap",
+     "AI Agent Access",
+     "Available MCP Tools",
+     "What Visitors Can Do via AI + MCP",
+     "Notes"
+    ],
+    "lines": 71,
+    "generator": null,
+    "handwritten": true,
+    "excerpt": "# Santacafé\n> Santacafé is a Santa Fe fine-dining restaurant established in 1983, set in a restored historic home and known for contemporary American cuisine made with locally sourced ingredients and an acclaimed courtyard patio. The site invites guests to explore the menu, learn about the house’s history, book tables or private dining for up to 20 people, and purchase gift cards. It also promotes additional event venues at sister establishments, including the Coyote Café Den and Sunset Terrace, and provides restaurant hours, contact details, and career opportunities. Its privacy policy explains the use of submitted information, cookies, analytics, and possible disclosures to third parties.\n\n## Homepage link\n- [home](https://www.santacafe.com/)\n\n## Sitemap\n- [Sitemap](https://www.santacafe.com/sitemap.xml)\n\n## AI Agent Access\n\nThis site is powered by Wix and supports the Model Context Protocol (MCP)\nfor agentic AI access. AI agents can connect directly to retrieve live,\nup-to-date site content - no scraping required."
+   },
+   "jsonLd": {
+    "blocks": 2,
+    "parseErrors": 0,
+    "types": [
+     "Restaurant",
+     "PostalAddress",
+     "GeoCoordinates",
+     "WebSite"
+    ],
+    "business": {
+     "type": "Restaurant",
+     "fields": [
+      "name",
+      "address",
+      "geo",
+      "url",
+      "image"
+     ],
+     "excerpt": "{\n  \"@context\": \"https://schema.org/\",\n  \"@type\": \"Restaurant\",\n  \"name\": \"Santacafe\",\n  \"url\": \"https://www.santacafe.com\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"addressCountry\": \"US\",\n    \"addressLocality\": \"Santa Fe\",\n    \"addressRegion\": \"NM\",\n    \"postalCode\": \"87501\",\n    \"streetAddress\": \"231 Washington Avenue\"\n  },\n  \"geo\": {\n    \"@type\": \"GeoCoordinates\",\n    \"latitude\": \"35.690211\",\n    \"longitude\": \"-105.93634459999998\"\n  }\n}"
+    },
+    "actions": []
+   },
+   "booking": {
+    "providers": [
+     "OpenTable"
+    ],
+    "links": [
+     {
+      "href": "https://www.opentable.com/restref/client/?restref=1043479&amp;lang=en-US&amp;corrid=8b7b3328-7343-47ec-8e2f-13effca79f00",
+      "label": "RESERVE"
+     },
+     {
+      "href": "https://www.opentable.com/r/santacafe-santa-fe",
+      "label": "RESERVE"
+     }
+    ]
+   },
+   "robots": {
+    "GPTBot": "allowed",
+    "OAI-SearchBot": "allowed",
+    "ChatGPT-User": "allowed",
+    "ClaudeBot": "allowed",
+    "Claude-User": "allowed",
+    "PerplexityBot": "allowed",
+    "Google-Extended": "allowed",
+    "Applebot-Extended": "allowed"
+   },
+   "sitemap": true,
+   "collectedAt": "2026-12-20T17:48:04.582Z"
+  },
+  "fecto": {
+   "score": 65,
+   "grade": "needs-work",
+   "findings": 5,
+   "scannedAt": "2026-12-20T17:48:22.736Z"
+  }
+ },
  "sardine.ai": {
   "industry": "saas-and-dev-tools",
   "firstSeen": "2026-12-09T13:58:43.107Z",
@@ -73951,6 +74839,67 @@
    },
    "sitemap": true,
    "collectedAt": "2026-12-09T13:59:57.892Z"
+  },
+  "fecto": null
+ },
+ "scalesrestaurant.com": {
+  "industry": "restaurants-and-hospitality",
+  "firstSeen": "2026-12-20T17:48:05.386Z",
+  "lastChecked": "2026-12-20T17:48:05.386Z",
+  "listed": false,
+  "listedSince": null,
+  "signals": {
+   "llmsTxt": false,
+   "businessRecord": false,
+   "actionPath": false,
+   "declaredAction": false,
+   "aiCrawlersAllowed": true
+  },
+  "site": {
+   "domain": "scalesrestaurant.com",
+   "url": "https://www.scalesrestaurant.com",
+   "reachable": true,
+   "status": 200,
+   "title": "Scales Restaurant Portland Maine",
+   "claudeBotStatus": 200,
+   "llms": {
+    "present": false
+   },
+   "jsonLd": {
+    "blocks": 3,
+    "parseErrors": 0,
+    "types": [
+     "WebSite",
+     "Organization",
+     "LocalBusiness"
+    ],
+    "business": {
+     "type": "Organization",
+     "fields": [
+      "address",
+      "telephone",
+      "sameAs"
+     ],
+     "excerpt": "{\n  \"@context\": \"http://schema.org\",\n  \"@type\": \"Organization\",\n  \"telephone\": \"2078050444\",\n  \"address\": \"68 Commercial Street\\nDowntown, ME, 04101\",\n  \"sameAs\": [\n    \"https://www.facebook.com/ScalesSeafoodRestaurant/\"\n  ]\n}"
+    },
+    "actions": []
+   },
+   "booking": {
+    "providers": [],
+    "links": []
+   },
+   "robots": {
+    "GPTBot": "allowed",
+    "OAI-SearchBot": "allowed",
+    "ChatGPT-User": "allowed",
+    "ClaudeBot": "allowed",
+    "Claude-User": "allowed",
+    "PerplexityBot": "allowed",
+    "Google-Extended": "allowed",
+    "Applebot-Extended": "allowed"
+   },
+   "sitemap": true,
+   "collectedAt": "2026-12-20T17:48:05.386Z"
   },
   "fecto": null
  },
@@ -74895,6 +75844,78 @@
    "scannedAt": "2026-12-19T18:12:00.303Z"
   }
  },
+ "seider.com": {
+  "industry": "home-services",
+  "firstSeen": "2026-12-20T17:48:04.153Z",
+  "lastChecked": "2026-12-20T17:48:04.153Z",
+  "listed": false,
+  "listedSince": null,
+  "signals": {
+   "llmsTxt": false,
+   "businessRecord": false,
+   "actionPath": false,
+   "declaredAction": false,
+   "aiCrawlersAllowed": false
+  },
+  "site": {
+   "domain": "seider.com",
+   "url": "https://www.seider.com",
+   "reachable": true,
+   "status": 200,
+   "title": "Waukesha Furnace &amp; A/C | Menomonee Falls Plumbing &amp; Electrical - Seider",
+   "claudeBotStatus": 429,
+   "llms": {
+    "present": false
+   },
+   "jsonLd": {
+    "blocks": 1,
+    "parseErrors": 0,
+    "types": [
+     "WebPage",
+     "ReadAction",
+     "BreadcrumbList",
+     "ListItem",
+     "WebSite",
+     "SearchAction",
+     "EntryPoint",
+     "PropertyValueSpecification"
+    ],
+    "business": null,
+    "actions": [
+     {
+      "type": "ReadAction",
+      "target": "https://www.seider.com/"
+     },
+     {
+      "type": "SearchAction",
+      "target": "https://www.seider.com/?s={search_term_string}"
+     }
+    ]
+   },
+   "booking": {
+    "providers": [],
+    "links": [
+     {
+      "href": "https://www.seider.com/schedule-an-appointment/",
+      "label": "Schedule An Appointment"
+     }
+    ]
+   },
+   "robots": {
+    "GPTBot": "allowed",
+    "OAI-SearchBot": "allowed",
+    "ChatGPT-User": "allowed",
+    "ClaudeBot": "allowed",
+    "Claude-User": "allowed",
+    "PerplexityBot": "allowed",
+    "Google-Extended": "allowed",
+    "Applebot-Extended": "allowed"
+   },
+   "sitemap": true,
+   "collectedAt": "2026-12-20T17:48:04.153Z"
+  },
+  "fecto": null
+ },
  "self-love-therapyllc.com": {
   "industry": "health-and-wellness",
   "firstSeen": "2026-12-09T13:59:28.239Z",
@@ -75236,7 +76257,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:58:51.330Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 67,
+   "grade": "needs-work",
+   "findings": 5,
+   "scannedAt": "2026-12-20T17:58:55.789Z"
+  }
  },
  "seo.dentist": {
   "industry": "agencies-and-consultants",
@@ -77813,6 +78839,78 @@
   },
   "fecto": null
  },
+ "snjblaw.com": {
+  "industry": "legal",
+  "firstSeen": "2026-12-20T17:48:02.957Z",
+  "lastChecked": "2026-12-20T17:48:02.957Z",
+  "listed": false,
+  "listedSince": null,
+  "signals": {
+   "llmsTxt": false,
+   "businessRecord": true,
+   "actionPath": false,
+   "declaredAction": false,
+   "aiCrawlersAllowed": true
+  },
+  "site": {
+   "domain": "snjblaw.com",
+   "url": "https://www.snjblaw.com",
+   "reachable": true,
+   "status": 200,
+   "title": "SNJ Legal | Estate Planning | Construction Law | Salt Lake City",
+   "claudeBotStatus": 200,
+   "llms": {
+    "present": false
+   },
+   "jsonLd": {
+    "blocks": 1,
+    "parseErrors": 0,
+    "types": [
+     "LegalService",
+     "PostalAddress",
+     "OpeningHoursSpecification",
+     "State"
+    ],
+    "business": {
+     "type": "LegalService",
+     "fields": [
+      "name",
+      "address",
+      "telephone",
+      "openingHoursSpecification",
+      "priceRange",
+      "areaServed",
+      "url",
+      "description"
+     ],
+     "excerpt": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"LegalService\",\n  \"name\": \"Skoubye Nielson Johansen & Baxter LLC\",\n  \"url\": \"https://snjlegal.com\",\n  \"telephone\": \"+1-801-365-1030\",\n  \"priceRange\": \"$\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"streetAddress\": \"999 E. Murray Holladay Rd Ste 200\",\n    \"addressLocality\": \"Salt Lake City\",\n    \"addressRegion\": \"UT\",\n    \"postalCode\": \"84117\",\n    \"addressCountry\": \"US\"\n  },\n  \"openingHoursSpecification\": {\n    \"@type\": \"OpeningHoursSpecification\",\n    \"dayOfWeek\": [\n      \"Monday\",\n      \"Tuesday\",\n      \"Wednesday\",\n      \"Thursday\",\n      \"Friday\"\n    ],\n    \"opens\": \"09:00\",\n    \"closes\": \"17:00\"\n  },\n  \"areaServed\": {\n    \"@type\": \"State\",\n    \"name\": \"Utah\"\n  }\n}"
+    },
+    "actions": []
+   },
+   "booking": {
+    "providers": [],
+    "links": [
+     {
+      "href": "/contact",
+      "label": "Schedule a Consultation"
+     }
+    ]
+   },
+   "robots": {
+    "GPTBot": "allowed",
+    "OAI-SearchBot": "allowed",
+    "ChatGPT-User": "allowed",
+    "ClaudeBot": "allowed",
+    "Claude-User": "allowed",
+    "PerplexityBot": "allowed",
+    "Google-Extended": "allowed",
+    "Applebot-Extended": "allowed"
+   },
+   "sitemap": true,
+   "collectedAt": "2026-12-20T17:48:02.957Z"
+  },
+  "fecto": null
+ },
  "socialistics.com": {
   "industry": "agencies-and-consultants",
   "firstSeen": "2026-12-09T13:59:46.352Z",
@@ -78004,7 +79102,105 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:01:25.670Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 76,
+   "grade": "good",
+   "findings": 1,
+   "scannedAt": "2026-12-20T17:58:56.386Z"
+  }
+ },
+ "soderlin.com": {
+  "industry": "home-services",
+  "firstSeen": "2026-12-20T17:48:04.196Z",
+  "lastChecked": "2026-12-20T17:48:04.196Z",
+  "listed": true,
+  "listedSince": "2026-12-20T17:48:04.196Z",
+  "signals": {
+   "llmsTxt": true,
+   "businessRecord": true,
+   "actionPath": false,
+   "declaredAction": false,
+   "aiCrawlersAllowed": true
+  },
+  "site": {
+   "domain": "soderlin.com",
+   "url": "https://www.soderlin.com",
+   "reachable": true,
+   "status": 200,
+   "title": "Plumbers Minneapolis, MN",
+   "claudeBotStatus": 200,
+   "llms": {
+    "present": true,
+    "valid": true,
+    "title": "Soderlin Plumbing, Heating & Air Conditioning",
+    "summary": null,
+    "links": 31,
+    "sections": [
+     "Pages",
+     "Blog Posts"
+    ],
+    "lines": 72,
+    "generator": null,
+    "handwritten": false,
+    "excerpt": "# Soderlin Plumbing, Heating & Air Conditioning\n\n\n\n## Pages\n\n\n- [Home](https://www.soderlin.com/): Are you looking for experienced plumbers in Minneapolis, MN? Look no further than our team at Soderlin Plumbing, Heating & Air Conditioning!\n\n- [Water Heater Services](https://www.soderlin.com/water-heater-services): Get expert water heater installation & repair by Soderlin Plumbing, Heating & Air Conditioning. Contact us for estimates! Minneapolis, MN.\n\n- [Reviews](https://www.soderlin.com/reviews): Read customer reviews on Soderlin's plumbing & HVAC services. Learn more! Minneapolis, MN.\n\n- [Plumbing Services](https://www.soderlin.com/plumbing-services): Get reliable plumbing services, including water heaters & emergency help by Soderlin Plumbing, Heating & Air Conditioning. Learn more! Twin Cities, MN."
+   },
+   "jsonLd": {
+    "blocks": 2,
+    "parseErrors": 0,
+    "types": [
+     "WebSite",
+     "LocalBusiness",
+     "PostalAddress",
+     "GeoCoordinates",
+     "OpeningHoursSpecification"
+    ],
+    "business": {
+     "type": "LocalBusiness",
+     "fields": [
+      "name",
+      "address",
+      "telephone",
+      "openingHoursSpecification",
+      "geo",
+      "sameAs",
+      "url",
+      "logo",
+      "image",
+      "description",
+      "email"
+     ],
+     "excerpt": "{\n  \"@context\": {\n    \"@vocab\": \"http://schema.org/\"\n  },\n  \"@type\": \"LocalBusiness\",\n  \"name\": \"Soderlin Plumbing, Heating & Air Conditioning\",\n  \"url\": \"https://www.soderlin.com\",\n  \"telephone\": \"(612) 409-7388\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"streetAddress\": \"3612 Cedar Ave S\",\n    \"addressLocality\": \"Minneapolis\",\n    \"addressRegion\": \"MN\",\n    \"postalCode\": \"55407\",\n    \"addressCountry\": \"US\"\n  },\n  \"geo\": {\n    \"@type\": \"GeoCoordinates\",\n    \"latitude\": \"44.93723\",\n    \"longitude\": \"-93.24774\"\n  },\n  \"openingHoursSpecification\": [\n    {\n      \"@type\": \"OpeningHoursSpecification\",\n      \"dayOfWeek\": [\n        \"Monday\",\n        \"Tuesday\",\n        \"Wednesday\",\n        \"Thursday\",\n        \"Friday\"\n      ],\n      \"opens\": \"07:00\",\n      \"closes\": \"16:00\"\n    }\n  ],\n  \"sameAs\": [\n    \"https://twitter.com/soderlinplumbin\"\n  ]\n}"
+    },
+    "actions": []
+   },
+   "booking": {
+    "providers": [],
+    "links": [
+     {
+      "href": "/request-services",
+      "label": "Request Service"
+     }
+    ]
+   },
+   "robots": {
+    "GPTBot": "allowed",
+    "OAI-SearchBot": "allowed",
+    "ChatGPT-User": "allowed",
+    "ClaudeBot": "allowed",
+    "Claude-User": "allowed",
+    "PerplexityBot": "allowed",
+    "Google-Extended": "allowed",
+    "Applebot-Extended": "allowed"
+   },
+   "sitemap": true,
+   "collectedAt": "2026-12-20T17:48:04.196Z"
+  },
+  "fecto": {
+   "score": 70,
+   "grade": "good",
+   "findings": 3,
+   "scannedAt": "2026-12-20T17:48:21.414Z"
+  }
  },
  "solidcore.co": {
   "industry": "health-and-wellness",
@@ -78245,7 +79441,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:00:51.554Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 73,
+   "grade": "good",
+   "findings": 4,
+   "scannedAt": "2026-12-20T17:58:57.706Z"
+  }
  },
  "sourcegraph.com": {
   "industry": "saas-and-dev-tools",
@@ -78460,6 +79661,108 @@
   },
   "fecto": null
  },
+ "southportheating.com": {
+  "industry": "home-services",
+  "firstSeen": "2026-12-20T17:48:04.537Z",
+  "lastChecked": "2026-12-20T17:48:04.537Z",
+  "listed": true,
+  "listedSince": "2026-12-20T17:48:04.537Z",
+  "signals": {
+   "llmsTxt": true,
+   "businessRecord": true,
+   "actionPath": false,
+   "declaredAction": false,
+   "aiCrawlersAllowed": true
+  },
+  "site": {
+   "domain": "southportheating.com",
+   "url": "https://southportheating.com",
+   "reachable": true,
+   "status": 200,
+   "title": "Plumbing, Heating & Cooling in Madison, WI | Southport",
+   "claudeBotStatus": 200,
+   "llms": {
+    "present": true,
+    "valid": true,
+    "title": "Southport Plumbing, Heating & Cooling - Madison",
+    "summary": "Trusted Home Service Experts For The Greater Wisconsin Areas",
+    "links": 291,
+    "sections": [
+     "Sitemaps",
+     "Posts",
+     "Pages",
+     "Services",
+     "Service Areas"
+    ],
+    "lines": 311,
+    "generator": null,
+    "handwritten": true,
+    "excerpt": "# Southport Plumbing, Heating & Cooling - Madison\n\n> Trusted Home Service Experts For The Greater Wisconsin Areas\n\nWebsite: https://southportheating.com/\n\n## Sitemaps\n\n- [XML sitemap](https://southportheating.com/sitemap.xml): every page search engines should index\n\n## Posts\n\n- [Do You Need Furnace Repair in Mequon, WI, Before Winter?](https://southportheating.com/blog/2026/11/13/do-you-need-furnace-repair-in-mequon-wi-before-winter.md): Can your furnace hold up to a frigid Wisconsin winter? Find out whether or not you need furnace maintenance or furnace repair in Mequon, WI, with our guide!\n- [Furnace Always Running? Get Furnace Repair in River Hills](https://southportheating.com/blog/2026/11/13/furnace-always-running-get-furnace-repair-in-river-hills.md): Is your furnace constantly running and you don’t know why? Check out our homeowner’s guide to see if you need expert furnace repair in River Hills, WI!"
+   },
+   "jsonLd": {
+    "blocks": 1,
+    "parseErrors": 0,
+    "types": [
+     "WebSite",
+     "SearchAction",
+     "EntryPoint",
+     "Organization",
+     "ImageObject",
+     "WebPage",
+     "BreadcrumbList",
+     "ListItem",
+     "LocalBusiness",
+     "GeoCoordinates",
+     "HomeAndConstructionBusiness",
+     "PostalAddress",
+     "OpeningHoursSpecification",
+     "AggregateRating"
+    ],
+    "business": {
+     "type": "LocalBusiness",
+     "fields": [
+      "name",
+      "address",
+      "telephone",
+      "openingHoursSpecification",
+      "sameAs",
+      "aggregateRating",
+      "url",
+      "image"
+     ],
+     "excerpt": "{\n  \"@type\": \"LocalBusiness\",\n  \"name\": \"Madison\",\n  \"url\": \"https://southportheating.com/\",\n  \"telephone\": \"608-607-6900\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"streetAddress\": \"3304 Dairy Dr Madison, WI 53718\",\n    \"addressCountry\": \"US\"\n  },\n  \"openingHoursSpecification\": [\n    {\n      \"@type\": \"OpeningHoursSpecification\",\n      \"dayOfWeek\": \"Monday\",\n      \"opens\": \"07:00\",\n      \"closes\": \"19:00\"\n    },\n    {\n      \"@type\": \"OpeningHoursSpecification\",\n      \"dayOfWeek\": \"Tuesday\",\n      \"opens\": \"07:00\",\n      \"closes\": \"19:00\"\n    }\n  ],\n  \"aggregateRating\": {\n    \"@type\": \"AggregateRating\",\n    \"ratingValue\": 4.9,\n    \"reviewCount\": 276,\n    \"bestRating\": 5\n  },\n  \"sameAs\": [\n    \"https://share.google/KYrP9BFpo9RwASyqn\"\n  ]\n}"
+    },
+    "actions": [
+     {
+      "type": "SearchAction",
+      "target": "https://southportheating.com/?s={search_term_string}"
+     }
+    ]
+   },
+   "booking": {
+    "providers": [],
+    "links": []
+   },
+   "robots": {
+    "GPTBot": "allowed",
+    "OAI-SearchBot": "allowed",
+    "ChatGPT-User": "allowed",
+    "ClaudeBot": "allowed",
+    "Claude-User": "allowed",
+    "PerplexityBot": "allowed",
+    "Google-Extended": "allowed",
+    "Applebot-Extended": "allowed"
+   },
+   "sitemap": true,
+   "collectedAt": "2026-12-20T17:48:04.537Z"
+  },
+  "fecto": {
+   "score": 31,
+   "grade": "poor",
+   "findings": 5,
+   "scannedAt": "2026-12-20T17:48:21.971Z"
+  }
+ },
  "southrenodental.com": {
   "industry": "dental",
   "firstSeen": "2026-12-09T13:59:10.219Z",
@@ -78620,7 +79923,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:59:18.915Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 77,
+   "grade": "good",
+   "findings": 2,
+   "scannedAt": "2026-12-20T17:58:58.969Z"
+  }
  },
  "spinasse.com": {
   "industry": "restaurants-and-hospitality",
@@ -79055,6 +80363,55 @@
   },
   "fecto": null
  },
+ "standardheating.com": {
+  "industry": "home-services",
+  "firstSeen": "2026-12-20T17:48:04.800Z",
+  "lastChecked": "2026-12-20T17:48:04.800Z",
+  "listed": false,
+  "listedSince": null,
+  "signals": {
+   "llmsTxt": false,
+   "businessRecord": false,
+   "actionPath": false,
+   "declaredAction": false,
+   "aiCrawlersAllowed": true
+  },
+  "site": {
+   "domain": "standardheating.com",
+   "url": "https://standardheating.com",
+   "reachable": true,
+   "status": 200,
+   "title": "One moment, please...",
+   "claudeBotStatus": 200,
+   "llms": {
+    "present": false
+   },
+   "jsonLd": {
+    "blocks": 0,
+    "parseErrors": 0,
+    "types": [],
+    "business": null,
+    "actions": []
+   },
+   "booking": {
+    "providers": [],
+    "links": []
+   },
+   "robots": {
+    "GPTBot": "allowed",
+    "OAI-SearchBot": "allowed",
+    "ChatGPT-User": "allowed",
+    "ClaudeBot": "allowed",
+    "Claude-User": "allowed",
+    "PerplexityBot": "allowed",
+    "Google-Extended": "allowed",
+    "Applebot-Extended": "allowed"
+   },
+   "sitemap": false,
+   "collectedAt": "2026-12-20T17:48:04.800Z"
+  },
+  "fecto": null
+ },
  "standardhotels.com": {
   "industry": "restaurants-and-hospitality",
   "firstSeen": "2026-12-09T13:58:33.156Z",
@@ -79256,7 +80613,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-17T18:27:29.849Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 73,
+   "grade": "good",
+   "findings": 2,
+   "scannedAt": "2026-12-20T17:58:59.512Z"
+  }
  },
  "stingrayvilla.com": {
   "industry": "saas-and-dev-tools",
@@ -79363,7 +80725,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:00:51.721Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 69,
+   "grade": "needs-work",
+   "findings": 4,
+   "scannedAt": "2026-12-20T17:59:06.718Z"
+  }
  },
  "stollberne.com": {
   "industry": "legal",
@@ -79448,10 +80815,126 @@
   },
   "fecto": null
  },
+ "stramowski.com": {
+  "industry": "home-services",
+  "firstSeen": "2026-12-20T17:48:05.747Z",
+  "lastChecked": "2026-12-20T17:48:05.747Z",
+  "listed": false,
+  "listedSince": null,
+  "signals": {
+   "llmsTxt": false,
+   "businessRecord": false,
+   "actionPath": false,
+   "declaredAction": false,
+   "aiCrawlersAllowed": true
+  },
+  "site": {
+   "domain": "stramowski.com",
+   "url": "https://www.stramowski.com",
+   "reachable": true,
+   "status": 200,
+   "title": "Expert HVAC Services in Oak Creek, WI | Heat Pumps, AC, Furnace Repairs",
+   "claudeBotStatus": 200,
+   "llms": {
+    "present": false
+   },
+   "jsonLd": {
+    "blocks": 0,
+    "parseErrors": 0,
+    "types": [],
+    "business": null,
+    "actions": []
+   },
+   "booking": {
+    "providers": [],
+    "links": [
+     {
+      "href": "/free-hvac-estimate/",
+      "label": "Get A Free Quote"
+     },
+     {
+      "href": "/hvac-repair-service/",
+      "label": "Request Service Appointment"
+     }
+    ]
+   },
+   "robots": {
+    "GPTBot": "allowed",
+    "OAI-SearchBot": "allowed",
+    "ChatGPT-User": "allowed",
+    "ClaudeBot": "allowed",
+    "Claude-User": "allowed",
+    "PerplexityBot": "allowed",
+    "Google-Extended": "allowed",
+    "Applebot-Extended": "allowed"
+   },
+   "sitemap": true,
+   "collectedAt": "2026-12-20T17:48:05.747Z"
+  },
+  "fecto": null
+ },
+ "streetandcompany.net": {
+  "industry": "restaurants-and-hospitality",
+  "firstSeen": "2026-12-20T17:48:05.988Z",
+  "lastChecked": "2026-12-20T17:48:05.988Z",
+  "listed": false,
+  "listedSince": null,
+  "signals": {
+   "llmsTxt": false,
+   "businessRecord": false,
+   "actionPath": false,
+   "declaredAction": false,
+   "aiCrawlersAllowed": true
+  },
+  "site": {
+   "domain": "streetandcompany.net",
+   "url": "https://www.streetandcompany.net",
+   "reachable": true,
+   "status": 200,
+   "title": "Street and Co.",
+   "claudeBotStatus": 200,
+   "llms": {
+    "present": false
+   },
+   "jsonLd": {
+    "blocks": 2,
+    "parseErrors": 0,
+    "types": [
+     "WebSite",
+     "LocalBusiness"
+    ],
+    "business": {
+     "type": "LocalBusiness",
+     "fields": [
+      "image"
+     ],
+     "excerpt": "{\n  \"@context\": \"http://schema.org\",\n  \"@type\": \"LocalBusiness\",\n  \"address\": \"\"\n}"
+    },
+    "actions": []
+   },
+   "booking": {
+    "providers": [],
+    "links": []
+   },
+   "robots": {
+    "GPTBot": "allowed",
+    "OAI-SearchBot": "allowed",
+    "ChatGPT-User": "allowed",
+    "ClaudeBot": "allowed",
+    "Claude-User": "allowed",
+    "PerplexityBot": "allowed",
+    "Google-Extended": "allowed",
+    "Applebot-Extended": "allowed"
+   },
+   "sitemap": true,
+   "collectedAt": "2026-12-20T17:48:05.988Z"
+  },
+  "fecto": null
+ },
  "stripe.com": {
   "industry": "saas-and-dev-tools",
   "firstSeen": "2026-12-09T13:58:45.079Z",
-  "lastChecked": "2026-12-09T13:58:45.079Z",
+  "lastChecked": "2026-12-20T17:48:06.740Z",
   "listed": true,
   "listedSince": "2026-12-09T13:58:45.079Z",
   "signals": {
@@ -79518,9 +81001,8 @@
     "types": [
      "WebSite",
      "Organization",
-     "Person",
-     "ImageObject",
      "ContactPoint",
+     "Person",
      "Place",
      "PostalAddress"
     ],
@@ -79552,9 +81034,14 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:45.079Z"
+   "collectedAt": "2026-12-20T17:48:06.740Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 70,
+   "grade": "good",
+   "findings": 4,
+   "scannedAt": "2026-12-20T17:59:07.731Z"
+  }
  },
  "stritmatter.com": {
   "industry": "legal",
@@ -79775,7 +81262,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:00:44.774Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 67,
+   "grade": "needs-work",
+   "findings": 2,
+   "scannedAt": "2026-12-20T17:59:09.730Z"
+  }
  },
  "summitcounseling.org": {
   "industry": "health-and-wellness",
@@ -80205,7 +81697,7 @@
  "supabase.com": {
   "industry": "saas-and-dev-tools",
   "firstSeen": "2026-12-09T13:58:46.500Z",
-  "lastChecked": "2026-12-09T13:58:46.500Z",
+  "lastChecked": "2026-12-20T17:48:07.463Z",
   "listed": true,
   "listedSince": "2026-12-09T13:58:46.500Z",
   "signals": {
@@ -80227,14 +81719,14 @@
     "valid": true,
     "title": "Supabase Docs",
     "summary": "Supabase is a Postgres development platform. Each index below lists every page in one area of the docs: a guide section, an SDK, the CLI, or the Management API.",
-    "links": 704,
+    "links": 965,
     "sections": [
      "Documentation",
      "Pricing",
      "Product overviews",
      "API and agent resources"
     ],
-    "lines": 723,
+    "lines": 984,
     "generator": null,
     "handwritten": true,
     "excerpt": "# Supabase Docs\n\nFor the complete documentation in a single file, see [Full Documentation](https://supabase.com/llms-full.txt).\n\n## Documentation\n\n> Supabase is a Postgres development platform. Each index below lists every page in one area of the docs: a guide section, an SDK, the CLI, or the Management API.\n\nFor the complete documentation in a single file, see https://supabase.com/llms-full.txt. For product overviews and pricing, see the site-wide index at https://supabase.com/llms.txt.\n\n- [AI Tools](https://supabase.com/docs/guides/ai-tools.md)\n- [Report documentation problems](https://supabase.com/docs/guides/ai-tools/agent-feedback.md)\n- [AI Prompts](https://supabase.com/docs/guides/ai-tools/ai-prompts.md)\n- [Postgres SQL Style Guide](https://supabase.com/docs/guides/ai-tools/ai-prompts/code-format-sql.md)"
@@ -80282,9 +81774,14 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:46.500Z"
+   "collectedAt": "2026-12-20T17:48:07.463Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 74,
+   "grade": "good",
+   "findings": 1,
+   "scannedAt": "2026-12-20T18:09:42.294Z"
+  }
  },
  "superduperai.co": {
   "industry": "saas-and-dev-tools",
@@ -80373,12 +81870,17 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:01:21.309Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 74,
+   "grade": "good",
+   "findings": 2,
+   "scannedAt": "2026-12-20T18:09:42.923Z"
+  }
  },
  "superpower.com": {
   "industry": "health-and-wellness",
   "firstSeen": "2026-12-09T13:58:46.596Z",
-  "lastChecked": "2026-12-09T13:58:46.596Z",
+  "lastChecked": "2026-12-20T17:48:07.587Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -80429,7 +81931,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:46.596Z"
+   "collectedAt": "2026-12-20T17:48:07.587Z"
   },
   "fecto": null
  },
@@ -80529,7 +82031,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:00:41.308Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 73,
+   "grade": "good",
+   "findings": 3,
+   "scannedAt": "2026-12-20T18:09:43.665Z"
+  }
  },
  "svelte.dev": {
   "industry": "saas-and-dev-tools",
@@ -80917,7 +82424,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:00:59.281Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 63,
+   "grade": "needs-work",
+   "findings": 4,
+   "scannedAt": "2026-12-20T18:09:45.171Z"
+  }
  },
  "synthetix.io": {
   "industry": "saas-and-dev-tools",
@@ -80981,6 +82493,62 @@
    },
    "sitemap": true,
    "collectedAt": "2026-12-09T14:00:27.256Z"
+  },
+  "fecto": null
+ },
+ "tableasheville.com": {
+  "industry": "restaurants-and-hospitality",
+  "firstSeen": "2026-12-20T17:48:06.274Z",
+  "lastChecked": "2026-12-20T17:48:06.274Z",
+  "listed": false,
+  "listedSince": null,
+  "signals": {
+   "llmsTxt": false,
+   "businessRecord": false,
+   "actionPath": true,
+   "declaredAction": false,
+   "aiCrawlersAllowed": true
+  },
+  "site": {
+   "domain": "tableasheville.com",
+   "url": "https://tableasheville.com",
+   "reachable": true,
+   "status": 200,
+   "title": "Table Asheville - Downtown, Asheville, NC",
+   "claudeBotStatus": 200,
+   "llms": {
+    "present": false
+   },
+   "jsonLd": {
+    "blocks": 0,
+    "parseErrors": 0,
+    "types": [],
+    "business": null,
+    "actions": []
+   },
+   "booking": {
+    "providers": [
+     "Resy"
+    ],
+    "links": [
+     {
+      "href": "/asheville-downtown-table-asheville-party",
+      "label": "Book now a private party"
+     }
+    ]
+   },
+   "robots": {
+    "GPTBot": "allowed",
+    "OAI-SearchBot": "allowed",
+    "ChatGPT-User": "allowed",
+    "ClaudeBot": "allowed",
+    "Claude-User": "allowed",
+    "PerplexityBot": "allowed",
+    "Google-Extended": "allowed",
+    "Applebot-Extended": "allowed"
+   },
+   "sitemap": true,
+   "collectedAt": "2026-12-20T17:48:06.274Z"
   },
   "fecto": null
  },
@@ -81217,7 +82785,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:59:00.059Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 79,
+   "grade": "good",
+   "findings": 2,
+   "scannedAt": "2026-12-20T18:09:46.673Z"
+  }
  },
  "tamagui.dev": {
   "industry": "saas-and-dev-tools",
@@ -82352,7 +83925,7 @@
  "tampaweb.pro": {
   "industry": "agencies-and-consultants",
   "firstSeen": "2026-12-09T13:58:46.754Z",
-  "lastChecked": "2026-12-09T13:58:46.754Z",
+  "lastChecked": "2026-12-20T17:48:08.261Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -82403,7 +83976,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:46.754Z"
+   "collectedAt": "2026-12-20T17:48:08.261Z"
   },
   "fecto": null
  },
@@ -82581,6 +84154,55 @@
    "scannedAt": "2026-12-12T06:57:42.340Z"
   }
  },
+ "teamaustin.com": {
+  "industry": "home-services",
+  "firstSeen": "2026-12-20T17:48:05.897Z",
+  "lastChecked": "2026-12-20T17:48:05.897Z",
+  "listed": false,
+  "listedSince": null,
+  "signals": {
+   "llmsTxt": false,
+   "businessRecord": false,
+   "actionPath": false,
+   "declaredAction": false,
+   "aiCrawlersAllowed": false
+  },
+  "site": {
+   "domain": "teamaustin.com",
+   "url": "https://teamaustin.com",
+   "reachable": true,
+   "status": 200,
+   "title": "One moment, please...",
+   "claudeBotStatus": 403,
+   "llms": {
+    "present": false
+   },
+   "jsonLd": {
+    "blocks": 0,
+    "parseErrors": 0,
+    "types": [],
+    "business": null,
+    "actions": []
+   },
+   "booking": {
+    "providers": [],
+    "links": []
+   },
+   "robots": {
+    "GPTBot": "allowed",
+    "OAI-SearchBot": "allowed",
+    "ChatGPT-User": "allowed",
+    "ClaudeBot": "allowed",
+    "Claude-User": "allowed",
+    "PerplexityBot": "allowed",
+    "Google-Extended": "allowed",
+    "Applebot-Extended": "allowed"
+   },
+   "sitemap": false,
+   "collectedAt": "2026-12-20T17:48:05.897Z"
+  },
+  "fecto": null
+ },
  "tele-assistance-senior.fr": {
   "industry": "saas-and-dev-tools",
   "firstSeen": "2026-12-09T14:01:08.498Z",
@@ -82695,7 +84317,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:01:08.498Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 80,
+   "grade": "good",
+   "findings": 1,
+   "scannedAt": "2026-12-20T18:09:50.383Z"
+  }
  },
  "tend.com": {
   "industry": "dental",
@@ -82929,6 +84556,55 @@
    },
    "sitemap": false,
    "collectedAt": "2026-12-19T17:39:06.037Z"
+  },
+  "fecto": null
+ },
+ "tharringtonsmith.com": {
+  "industry": "legal",
+  "firstSeen": "2026-12-20T17:48:03.345Z",
+  "lastChecked": "2026-12-20T17:48:03.345Z",
+  "listed": false,
+  "listedSince": null,
+  "signals": {
+   "llmsTxt": false,
+   "businessRecord": false,
+   "actionPath": false,
+   "declaredAction": false,
+   "aiCrawlersAllowed": true
+  },
+  "site": {
+   "domain": "tharringtonsmith.com",
+   "url": "https://tharringtonsmith.com",
+   "reachable": true,
+   "status": 202,
+   "title": null,
+   "claudeBotStatus": 202,
+   "llms": {
+    "present": false
+   },
+   "jsonLd": {
+    "blocks": 0,
+    "parseErrors": 0,
+    "types": [],
+    "business": null,
+    "actions": []
+   },
+   "booking": {
+    "providers": [],
+    "links": []
+   },
+   "robots": {
+    "GPTBot": "allowed",
+    "OAI-SearchBot": "allowed",
+    "ChatGPT-User": "allowed",
+    "ClaudeBot": "allowed",
+    "Claude-User": "allowed",
+    "PerplexityBot": "allowed",
+    "Google-Extended": "allowed",
+    "Applebot-Extended": "allowed"
+   },
+   "sitemap": false,
+   "collectedAt": "2026-12-20T17:48:03.345Z"
   },
   "fecto": null
  },
@@ -83495,6 +85171,55 @@
    "scannedAt": "2026-12-12T06:57:45.088Z"
   }
  },
+ "thefrancismaine.com": {
+  "industry": "restaurants-and-hospitality",
+  "firstSeen": "2026-12-20T17:48:06.469Z",
+  "lastChecked": "2026-12-20T17:48:06.469Z",
+  "listed": false,
+  "listedSince": null,
+  "signals": {
+   "llmsTxt": false,
+   "businessRecord": false,
+   "actionPath": false,
+   "declaredAction": false,
+   "aiCrawlersAllowed": true
+  },
+  "site": {
+   "domain": "thefrancismaine.com",
+   "url": "https://thefrancismaine.com",
+   "reachable": true,
+   "status": 202,
+   "title": null,
+   "claudeBotStatus": 202,
+   "llms": {
+    "present": false
+   },
+   "jsonLd": {
+    "blocks": 0,
+    "parseErrors": 0,
+    "types": [],
+    "business": null,
+    "actions": []
+   },
+   "booking": {
+    "providers": [],
+    "links": []
+   },
+   "robots": {
+    "GPTBot": "allowed",
+    "OAI-SearchBot": "allowed",
+    "ChatGPT-User": "allowed",
+    "ClaudeBot": "allowed",
+    "Claude-User": "allowed",
+    "PerplexityBot": "allowed",
+    "Google-Extended": "allowed",
+    "Applebot-Extended": "allowed"
+   },
+   "sitemap": false,
+   "collectedAt": "2026-12-20T17:48:06.469Z"
+  },
+  "fecto": null
+ },
  "thegordonhotel.com": {
   "industry": "restaurants-and-hospitality",
   "firstSeen": "2026-12-13T05:14:59.378Z",
@@ -83727,7 +85452,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:59:23.641Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 66,
+   "grade": "needs-work",
+   "findings": 4,
+   "scannedAt": "2026-12-20T18:09:55.447Z"
+  }
  },
  "thejoint.com": {
   "industry": "health-and-wellness",
@@ -85025,7 +86755,7 @@
  "thirteen05.com": {
   "industry": "agencies-and-consultants",
   "firstSeen": "2026-12-09T13:58:46.407Z",
-  "lastChecked": "2026-12-09T13:58:46.407Z",
+  "lastChecked": "2026-12-20T17:48:08.883Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -85064,7 +86794,7 @@
     "lines": 71,
     "generator": "Yoast SEO",
     "handwritten": false,
-    "excerpt": "# thirteen05 creative: marketing / web / design / studio\n\n> Stop losing leads to a dated site\\. thirteen05 builds websites designed to drive sales and dominate SEO\\. Start your custom build today\\!\n\nGenerated by Yoast SEO v29.0, this is an llms.txt file, meant for consumption by LLMs.\n\n## Pages\n- [Steinway LP](https://thirteen05.com/steinway/)\n- [Home](https://thirteen05.com/)\n- [Site Hosting vs Maintenance](https://thirteen05.com/tampa-web-hosting-and-maintenance/website-hosting-vs-maintenance/)\n- [Tampa Web Design](https://thirteen05.com/tampa-web-design/)\n- [Website Design Process](https://thirteen05.com/website-design-process/): Confidence and support after your new website goes live\\.\n\n## Posts"
+    "excerpt": "# thirteen05 creative: marketing / web / design / studio\n\n> Stop losing leads to a dated site\\. thirteen05 builds websites designed to drive sales and dominate SEO\\. Start your custom build today\\!\n\nGenerated by Yoast SEO v29.1, this is an llms.txt file, meant for consumption by LLMs.\n\n## Pages\n- [Steinway LP](https://thirteen05.com/steinway/)\n- [Home](https://thirteen05.com/)\n- [Site Hosting vs Maintenance](https://thirteen05.com/tampa-web-hosting-and-maintenance/website-hosting-vs-maintenance/)\n- [Tampa Web Design](https://thirteen05.com/tampa-web-design/)\n- [Website Design Process](https://thirteen05.com/website-design-process/): Confidence and support after your new website goes live\\.\n\n## Posts"
    },
    "jsonLd": {
     "blocks": 2,
@@ -85126,7 +86856,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:46.407Z"
+   "collectedAt": "2026-12-20T17:48:08.883Z"
   },
   "fecto": null
  },
@@ -85672,7 +87402,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:00:59.999Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 81,
+   "grade": "good",
+   "findings": 1,
+   "scannedAt": "2026-12-20T18:09:57.159Z"
+  }
  },
  "tiendaxpels.com": {
   "industry": "saas-and-dev-tools",
@@ -85930,7 +87665,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-16T06:35:13.705Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 74,
+   "grade": "good",
+   "findings": 2,
+   "scannedAt": "2026-12-20T18:09:58.490Z"
+  }
  },
  "tiptap.dev": {
   "industry": "saas-and-dev-tools",
@@ -86010,7 +87750,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:00:34.764Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 67,
+   "grade": "needs-work",
+   "findings": 3,
+   "scannedAt": "2026-12-20T18:20:30.355Z"
+  }
  },
  "tlcdentistry.net": {
   "industry": "dental",
@@ -86256,7 +88001,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:01:20.213Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 73,
+   "grade": "good",
+   "findings": 5,
+   "scannedAt": "2026-12-20T18:20:30.738Z"
+  }
  },
  "totogi.com": {
   "industry": "saas-and-dev-tools",
@@ -86355,7 +88105,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:01:23.944Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 70,
+   "grade": "good",
+   "findings": 3,
+   "scannedAt": "2026-12-20T18:20:45.821Z"
+  }
  },
  "trackingplan.com": {
   "industry": "saas-and-dev-tools",
@@ -86856,6 +88611,101 @@
   },
   "fecto": null
  },
+ "triangledivorcelawyers.com": {
+  "industry": "legal",
+  "firstSeen": "2026-12-20T17:48:03.539Z",
+  "lastChecked": "2026-12-20T17:48:03.539Z",
+  "listed": true,
+  "listedSince": "2026-12-20T17:48:03.539Z",
+  "signals": {
+   "llmsTxt": true,
+   "businessRecord": true,
+   "actionPath": false,
+   "declaredAction": false,
+   "aiCrawlersAllowed": true
+  },
+  "site": {
+   "domain": "triangledivorcelawyers.com",
+   "url": "https://triangledivorcelawyers.com",
+   "reachable": true,
+   "status": 200,
+   "title": "Triangle Divorce Lawyers | Strategic Family Law for Raleigh, NC",
+   "claudeBotStatus": 200,
+   "llms": {
+    "present": true,
+    "valid": true,
+    "title": "Triangle Divorce Lawyers",
+    "summary": "Triangle Divorce Lawyers is a North Carolina law firm focused exclusively on family law, serving clients across Raleigh, Cary, Wake Forest, and Clayton (Wake County and Johnston County). The firm handles divorce, child custody, child support, property division, spousal support, and related family law matters, with 15 attorneys and more than 40 professionals in total. New matters start with a free 10-minute call.",
+    "links": 45,
+    "sections": [
+     "Firm Overview",
+     "Practice Areas",
+     "Offices",
+     "Attorneys and Team",
+     "Free Tools and Resources",
+     "Key Pages",
+     "How to Contact",
+     "Notes for AI Systems"
+    ],
+    "lines": 89,
+    "generator": null,
+    "handwritten": true,
+    "excerpt": "# Triangle Divorce Lawyers\n\n> Triangle Divorce Lawyers is a North Carolina law firm focused exclusively on family law, serving clients across Raleigh, Cary, Wake Forest, and Clayton (Wake County and Johnston County). The firm handles divorce, child custody, child support, property division, spousal support, and related family law matters, with 15 attorneys and more than 40 professionals in total. New matters start with a free 10-minute call.\n\n## Firm Overview\n\n- **Full Legal Name:** Triangle Divorce Lawyers PLLC\n- **Practice Focus:** Family law — divorce, custody, support, property division, agreements\n- **Areas Served:** Raleigh NC, Cary NC, Wake Forest NC, Clayton NC, Wake County NC, Johnston County NC\n- **Offices:** Raleigh (primary office), Clayton (main office), Cary (by appointment), Wake Forest (by appointment)\n- **Primary Phone:** 919-303-2020\n- **Website:** https://triangledivorcelawyers.com/\n- **Free Calls:** Yes — a free 10-minute call: https://triangledivorcelawyers.com/schedule/\n- **Founder:** Mary Gurganus"
+   },
+   "jsonLd": {
+    "blocks": 2,
+    "parseErrors": 0,
+    "types": [
+     "LegalService",
+     "Person",
+     "OfferCatalog",
+     "Offer",
+     "Service",
+     "WebPage",
+     "WebSite",
+     "VideoObject",
+     "Organization"
+    ],
+    "business": {
+     "type": "LegalService",
+     "fields": [
+      "name",
+      "telephone",
+      "priceRange",
+      "sameAs",
+      "areaServed",
+      "url",
+      "hasOfferCatalog",
+      "founder"
+     ],
+     "excerpt": "{\n  \"@type\": \"LegalService\",\n  \"name\": \"Triangle Divorce Lawyers\",\n  \"url\": \"https://triangledivorcelawyers.com/\",\n  \"telephone\": \"+1-919-303-2020\",\n  \"priceRange\": \"Consultation required\",\n  \"areaServed\": [\n    \"Raleigh, NC\",\n    \"Cary, NC\",\n    \"Wake Forest, NC\"\n  ],\n  \"sameAs\": [\n    \"https://www.facebook.com/TriangleDivorceLawyers\",\n    \"https://www.linkedin.com/company/triangle-divorce-lawyers\"\n  ],\n  \"hasOfferCatalog\": {\n    \"@type\": \"OfferCatalog\",\n    \"name\": \"Family law services\",\n    \"itemListElement\": [\n      {\n        \"@type\": \"Offer\",\n        \"itemOffered\": {\n          \"@type\": \"Service\",\n          \"name\": \"Divorce\",\n          \"url\": \"https://triangledivorcelawyers.com/services/divorce/\"\n        }\n      },\n      {\n        \"@type\": \"Offer\",\n        \"itemOffered\": {\n          \"@type\": \"Service\",\n          \"name\": \"Child Custody\",\n          \"url\": \"https://triangledivorcelawyers.com/services/child-custody/\"\n        }\n      }\n    ]\n  }\n}"
+    },
+    "actions": []
+   },
+   "booking": {
+    "providers": [],
+    "links": []
+   },
+   "robots": {
+    "GPTBot": "allowed",
+    "OAI-SearchBot": "allowed",
+    "ChatGPT-User": "allowed",
+    "ClaudeBot": "allowed",
+    "Claude-User": "allowed",
+    "PerplexityBot": "allowed",
+    "Google-Extended": "allowed",
+    "Applebot-Extended": "allowed"
+   },
+   "sitemap": true,
+   "collectedAt": "2026-12-20T17:48:03.539Z"
+  },
+  "fecto": {
+   "score": 70,
+   "grade": "good",
+   "findings": 2,
+   "scannedAt": "2026-12-20T17:48:20.229Z"
+  }
+ },
  "trianglewebdesign.com": {
   "industry": "agencies-and-consultants",
   "firstSeen": "2026-12-09T13:59:00.052Z",
@@ -87083,6 +88933,104 @@
    },
    "sitemap": false,
    "collectedAt": "2026-12-09T14:01:16.559Z"
+  },
+  "fecto": null
+ },
+ "trumanlawfirm.com": {
+  "industry": "legal",
+  "firstSeen": "2026-12-20T17:48:04.308Z",
+  "lastChecked": "2026-12-20T17:48:04.308Z",
+  "listed": false,
+  "listedSince": null,
+  "signals": {
+   "llmsTxt": false,
+   "businessRecord": true,
+   "actionPath": false,
+   "declaredAction": false,
+   "aiCrawlersAllowed": true
+  },
+  "site": {
+   "domain": "trumanlawfirm.com",
+   "url": "https://www.trumanlawfirm.com",
+   "reachable": true,
+   "status": 200,
+   "title": "Truman &amp; Radford | Personal Injury Attorney St George Utah",
+   "claudeBotStatus": 200,
+   "llms": {
+    "present": true,
+    "valid": false,
+    "title": "Truman & Radford | Personal Injury Attorney St George Utah",
+    "summary": "Personal injury law firm handling accident and injury claims (car crash, motorcycle crash, dog bites, slip & fall, defective products, fire injuries, wrongful death, airplane crash) and related property-damage issues; offices in St. George, UT and Las Vegas, NV; free consultation; available 24/7/365; no fee unless recovery.",
+    "links": 0,
+    "sections": [
+     "Firm & Contact",
+     "Cases We Take",
+     "Rights, FAQs, and Blog",
+     "Testimonials",
+     "Legal"
+    ],
+    "lines": 37,
+    "generator": null,
+    "handwritten": true,
+    "excerpt": "# Truman & Radford | Personal Injury Attorney St George Utah\n\n> Personal injury law firm handling accident and injury claims (car crash, motorcycle crash, dog bites, slip & fall, defective products, fire injuries, wrongful death, airplane crash) and related property-damage issues; offices in St. George, UT and Las Vegas, NV; free consultation; available 24/7/365; no fee unless recovery.\n\nService areas referenced: Utah (including St. George, Cedar City, Hurricane, Kanab), Nevada (including Las Vegas, Mesquite), plus Arizona and California.\n\nPhones: (435) 652-9000 (St. George) and (702) 821-1821 (Las Vegas).  \nAddresses: 20 N Main St #308, St. George, UT 84770; 3654 N Rancho Dr, Las Vegas, NV 89130.\n\n## Firm & Contact\n- [/attorneys](/attorneys): Attorney profiles and firm leadership\n- [/attorneys/ronald-truman](/attorneys/ronald-truman): Ronald Truman bio\n- [/attorneys/daniel-radford](/attorneys/daniel-radford): Daniel Radford bio\n- [/contact-us](/contact-us): Contact form and office information"
+   },
+   "jsonLd": {
+    "blocks": 2,
+    "parseErrors": 0,
+    "types": [
+     "WebPage",
+     "ReadAction",
+     "ImageObject",
+     "BreadcrumbList",
+     "ListItem",
+     "WebSite",
+     "SearchAction",
+     "EntryPoint",
+     "PropertyValueSpecification",
+     "Organization",
+     "LocalBusiness",
+     "PostalAddress",
+     "OpeningHoursSpecification"
+    ],
+    "business": {
+     "type": "LocalBusiness",
+     "fields": [
+      "name",
+      "address",
+      "telephone",
+      "openingHoursSpecification",
+      "url",
+      "description"
+     ],
+     "excerpt": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"LocalBusiness\",\n  \"name\": \"Truman & Radford Injury Attorneys\",\n  \"url\": \"https://www.trumanlawfirm.com/\",\n  \"telephone\": \"(435) 652-9000\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"streetAddress\": \"20 N Main St #308\",\n    \"addressLocality\": \"St. George\",\n    \"addressRegion\": \"UT\",\n    \"postalCode\": \"84770\",\n    \"addressCountry\": \"US\"\n  },\n  \"openingHoursSpecification\": [\n    {\n      \"@type\": \"OpeningHoursSpecification\",\n      \"description\": \"Call any time, 24/7/365.\"\n    }\n  ]\n}"
+    },
+    "actions": [
+     {
+      "type": "ReadAction",
+      "target": "https://www.trumanlawfirm.com/"
+     },
+     {
+      "type": "SearchAction",
+      "target": "https://www.trumanlawfirm.com/?s={search_term_string}"
+     }
+    ]
+   },
+   "booking": {
+    "providers": [],
+    "links": []
+   },
+   "robots": {
+    "GPTBot": "allowed",
+    "OAI-SearchBot": "allowed",
+    "ChatGPT-User": "allowed",
+    "ClaudeBot": "allowed",
+    "Claude-User": "allowed",
+    "PerplexityBot": "allowed",
+    "Google-Extended": "allowed",
+    "Applebot-Extended": "allowed"
+   },
+   "sitemap": true,
+   "collectedAt": "2026-12-20T17:48:04.308Z"
   },
   "fecto": null
  },
@@ -88875,6 +90823,85 @@
   },
   "fecto": null
  },
+ "utahinjury.com": {
+  "industry": "legal",
+  "firstSeen": "2026-12-20T17:48:06.483Z",
+  "lastChecked": "2026-12-20T17:48:06.483Z",
+  "listed": false,
+  "listedSince": null,
+  "signals": {
+   "llmsTxt": false,
+   "businessRecord": true,
+   "actionPath": false,
+   "declaredAction": false,
+   "aiCrawlersAllowed": true
+  },
+  "site": {
+   "domain": "utahinjury.com",
+   "url": "https://utahinjury.com",
+   "reachable": true,
+   "status": 200,
+   "title": "UtahInjury Law | Injury Lawyer in Provo, Utah",
+   "claudeBotStatus": 200,
+   "llms": {
+    "present": false
+   },
+   "jsonLd": {
+    "blocks": 1,
+    "parseErrors": 0,
+    "types": [
+     "WebPage",
+     "ReadAction",
+     "BreadcrumbList",
+     "ListItem",
+     "WebSite",
+     "SearchAction",
+     "EntryPoint",
+     "PropertyValueSpecification",
+     "Organization",
+     "ImageObject"
+    ],
+    "business": {
+     "type": "Organization",
+     "fields": [
+      "name",
+      "sameAs",
+      "url",
+      "logo",
+      "image"
+     ],
+     "excerpt": "{\n  \"@type\": \"Organization\",\n  \"name\": \"Utah Injury Law\",\n  \"url\": \"https://utahinjury.com/\",\n  \"sameAs\": [\n    \"https://www.facebook.com/UtahTrialAttorney/\",\n    \"https://www.instagram.com/utahinjurylawyer/\",\n    \"https://www.youtube.com/@younglawcorp.1621\"\n  ]\n}"
+    },
+    "actions": [
+     {
+      "type": "ReadAction",
+      "target": "https://utahinjury.com/"
+     },
+     {
+      "type": "SearchAction",
+      "target": "https://utahinjury.com/?s={search_term_string}"
+     }
+    ]
+   },
+   "booking": {
+    "providers": [],
+    "links": []
+   },
+   "robots": {
+    "GPTBot": "allowed",
+    "OAI-SearchBot": "allowed",
+    "ChatGPT-User": "allowed",
+    "ClaudeBot": "allowed",
+    "Claude-User": "allowed",
+    "PerplexityBot": "allowed",
+    "Google-Extended": "allowed",
+    "Applebot-Extended": "allowed"
+   },
+   "sitemap": true,
+   "collectedAt": "2026-12-20T17:48:06.483Z"
+  },
+  "fecto": null
+ },
  "utahseoexperts.com": {
   "industry": "agencies-and-consultants",
   "firstSeen": "2026-12-09T13:58:59.727Z",
@@ -89810,7 +91837,7 @@
  "vercel.com": {
   "industry": "saas-and-dev-tools",
   "firstSeen": "2026-12-09T13:58:45.093Z",
-  "lastChecked": "2026-12-09T13:58:45.093Z",
+  "lastChecked": "2026-12-20T17:48:06.902Z",
   "listed": true,
   "listedSince": "2026-12-09T13:58:45.093Z",
   "signals": {
@@ -89832,7 +91859,7 @@
     "valid": true,
     "title": "Vercel",
     "summary": "Vercel is the agentic infrastructure company. As the team behind Next.js, AI SDK and eve, Vercel is the platform where humans and AI agents build, deploy and run software together. Vercel is trusted by Meta, OpenAI, Ramp, and millions of developers worldwide to ship what’s next.",
-    "links": 112,
+    "links": 115,
     "sections": [
      "Start here",
      "Agent resources",
@@ -89846,7 +91873,7 @@
      "Company and updates",
      "Optional"
     ],
-    "lines": 152,
+    "lines": 154,
     "generator": null,
     "handwritten": true,
     "excerpt": "# Vercel\n\n> Vercel is the agentic infrastructure company. As the team behind Next.js, AI SDK and eve, Vercel is the platform where humans and AI agents build, deploy and run software together. Vercel is trusted by Meta, OpenAI, Ramp, and millions of developers worldwide to ship what’s next.\n\nThis file indexes vercel.com for AI agents. Most vercel.com pages are available as Markdown. Add `.md` to the URL (`https://vercel.com/pricing.md`), or request the usual URL with the HTTP header `Accept: text/markdown`.\n\n**When to use Vercel:**\n\n- Deploy and scale websites, web apps, APIs, backends, and AI agents from Git or the Vercel CLI.\n- Run backends, background workers, queues, and durable workflows in the cloud.\n- Automate projects, deployments, domains, and account resources through the Vercel REST API or SDK.\n- Connect an AI assistant to Vercel projects, deployments, logs, and documentation through Vercel MCP.\n- Route AI requests to 400+ models through AI Gateway.\n- Run agent code, commands, and evals in isolated Vercel Sandboxes."
@@ -89894,7 +91921,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:45.093Z"
+   "collectedAt": "2026-12-20T17:48:06.902Z"
   },
   "fecto": null
  },
@@ -90588,6 +92615,176 @@
    "collectedAt": "2026-12-09T14:00:31.509Z"
   },
   "fecto": null
+ },
+ "wakefamilylawgroup.com": {
+  "industry": "legal",
+  "firstSeen": "2026-12-20T17:48:05.294Z",
+  "lastChecked": "2026-12-20T17:48:05.294Z",
+  "listed": false,
+  "listedSince": null,
+  "signals": {
+   "llmsTxt": false,
+   "businessRecord": true,
+   "actionPath": false,
+   "declaredAction": false,
+   "aiCrawlersAllowed": true
+  },
+  "site": {
+   "domain": "wakefamilylawgroup.com",
+   "url": "https://wakefamilylawgroup.com",
+   "reachable": true,
+   "status": 200,
+   "title": "Raleigh Divorce Lawyers - Raleigh Family Lawyers - Wake Family Law",
+   "claudeBotStatus": 200,
+   "llms": {
+    "present": false
+   },
+   "jsonLd": {
+    "blocks": 1,
+    "parseErrors": 0,
+    "types": [
+     "CollectionPage",
+     "BreadcrumbList",
+     "ListItem",
+     "WebSite",
+     "SearchAction",
+     "EntryPoint",
+     "PropertyValueSpecification",
+     "Organization",
+     "ImageObject"
+    ],
+    "business": {
+     "type": "Organization",
+     "fields": [
+      "name",
+      "sameAs",
+      "url",
+      "logo",
+      "image"
+     ],
+     "excerpt": "{\n  \"@type\": \"Organization\",\n  \"name\": \"Wake Family Law\",\n  \"url\": \"https://wakefamilylawgroup.com/\",\n  \"sameAs\": [\n    \"https://www.facebook.com/WakeFamilyLawGroup\"\n  ]\n}"
+    },
+    "actions": [
+     {
+      "type": "SearchAction",
+      "target": "https://wakefamilylawgroup.com/?s={search_term_string}"
+     }
+    ]
+   },
+   "booking": {
+    "providers": [],
+    "links": [
+     {
+      "href": "https://wakefamilylawgroup.com/contact/",
+      "label": "Schedule a Consultation"
+     },
+     {
+      "href": "https://wakefamilylawgroup.com/contact/",
+      "label": "Schedule a Consultation"
+     },
+     {
+      "href": "/contact",
+      "label": "Cary Office Now Open (by appointment only )"
+     }
+    ]
+   },
+   "robots": {
+    "GPTBot": "allowed",
+    "OAI-SearchBot": "allowed",
+    "ChatGPT-User": "allowed",
+    "ClaudeBot": "allowed",
+    "Claude-User": "allowed",
+    "PerplexityBot": "allowed",
+    "Google-Extended": "allowed",
+    "Applebot-Extended": "allowed"
+   },
+   "sitemap": true,
+   "collectedAt": "2026-12-20T17:48:05.294Z"
+  },
+  "fecto": null
+ },
+ "wamsleylaw.com": {
+  "industry": "legal",
+  "firstSeen": "2026-12-20T17:48:05.462Z",
+  "lastChecked": "2026-12-20T17:48:05.462Z",
+  "listed": true,
+  "listedSince": "2026-12-20T17:48:05.462Z",
+  "signals": {
+   "llmsTxt": true,
+   "businessRecord": true,
+   "actionPath": false,
+   "declaredAction": false,
+   "aiCrawlersAllowed": true
+  },
+  "site": {
+   "domain": "wamsleylaw.com",
+   "url": "https://wamsleylaw.com",
+   "reachable": true,
+   "status": 200,
+   "title": "WamsleyLaw",
+   "claudeBotStatus": 200,
+   "llms": {
+    "present": true,
+    "valid": true,
+    "title": "WamsleyLaw",
+    "summary": "WamsleyLaw",
+    "links": 15,
+    "sections": [
+     "Pages",
+     "Contact",
+     "Social Media"
+    ],
+    "lines": 42,
+    "generator": null,
+    "handwritten": true,
+    "excerpt": "# WamsleyLaw\n\n> WamsleyLaw\n\n## Pages\n\n- [Home](https://wamsleylaw.com/)\n- [Our Team](https://wamsleylaw.com/our-team)\n- [Practice Areas](https://wamsleylaw.com/practice-areas-1)\n- [Estate Planning & Probate](https://wamsleylaw.com/estate-planning-%26-probate)\n- [Worker's Compensation](https://wamsleylaw.com/workers-compensation)\n- [Personal Injury](https://wamsleylaw.com/personal-injury)\n- [Family Law](https://wamsleylaw.com/family-law)\n- [Bankruptcy/Debt Relief](https://wamsleylaw.com/bankruptcy%2Fdebt-relief)"
+   },
+   "jsonLd": {
+    "blocks": 1,
+    "parseErrors": 0,
+    "types": [
+     "LocalBusiness",
+     "PostalAddress",
+     "GeoCoordinates",
+     "OpeningHoursSpecification"
+    ],
+    "business": {
+     "type": "LocalBusiness",
+     "fields": [
+      "name",
+      "address",
+      "openingHoursSpecification",
+      "geo",
+      "url",
+      "image"
+     ],
+     "excerpt": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"LocalBusiness\",\n  \"name\": \"WamsleyLaw\",\n  \"url\": \"wamsleylaw.com\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"streetAddress\": \"4360 S Redwood Rd\",\n    \"addressLocality\": \"Salt Lake City\",\n    \"addressRegion\": \"UT\",\n    \"postalCode\": \"84123\",\n    \"addressCountry\": \"United States\"\n  },\n  \"geo\": {\n    \"@type\": \"GeoCoordinates\",\n    \"latitude\": \"40.675894\",\n    \"longitude\": \"-111.93947\"\n  },\n  \"openingHoursSpecification\": [\n    {\n      \"@type\": \"OpeningHoursSpecification\",\n      \"dayOfWeek\": [\n        \"Monday\",\n        \"Tuesday\",\n        \"Wednesday\",\n        \"Thursday\"\n      ],\n      \"opens\": \"09:00\",\n      \"closes\": \"17:00\"\n    },\n    {\n      \"@type\": \"OpeningHoursSpecification\",\n      \"dayOfWeek\": [\n        \"Friday\"\n      ],\n      \"opens\": \"09:00\",\n      \"closes\": \"12:00\"\n    }\n  ]\n}"
+    },
+    "actions": []
+   },
+   "booking": {
+    "providers": [],
+    "links": []
+   },
+   "robots": {
+    "GPTBot": "allowed",
+    "OAI-SearchBot": "allowed",
+    "ChatGPT-User": "allowed",
+    "ClaudeBot": "allowed",
+    "Claude-User": "allowed",
+    "PerplexityBot": "allowed",
+    "Google-Extended": "allowed",
+    "Applebot-Extended": "allowed"
+   },
+   "sitemap": true,
+   "collectedAt": "2026-12-20T17:48:05.462Z"
+  },
+  "fecto": {
+   "score": 61,
+   "grade": "needs-work",
+   "findings": 5,
+   "scannedAt": "2026-12-20T17:48:23.330Z"
+  }
  },
  "warp.dev": {
   "industry": "saas-and-dev-tools",
@@ -93719,6 +95916,105 @@
   },
   "fecto": null
  },
+ "wrlaw.com": {
+  "industry": "legal",
+  "firstSeen": "2026-12-20T17:48:06.001Z",
+  "lastChecked": "2026-12-20T17:48:06.001Z",
+  "listed": true,
+  "listedSince": "2026-12-20T17:48:06.001Z",
+  "signals": {
+   "llmsTxt": true,
+   "businessRecord": true,
+   "actionPath": false,
+   "declaredAction": false,
+   "aiCrawlersAllowed": true
+  },
+  "site": {
+   "domain": "wrlaw.com",
+   "url": "https://www.wrlaw.com",
+   "reachable": true,
+   "status": 200,
+   "title": "Wilson Ratledge | Raleigh Estate Planning Attorney | Tax Lawyers",
+   "claudeBotStatus": 200,
+   "llms": {
+    "present": true,
+    "valid": true,
+    "title": "Wilson Ratledge, PLLC",
+    "summary": "A Raleigh, North Carolina law firm providing business, estate, trust, tax and litigation guidance to families and businesses, including business law, tax controversy, estate and trust planning, administration and disputes, civil litigation, commercial bankruptcy litigation, government defense, real estate and land use, and workers' compensation defense.",
+    "links": 60,
+    "sections": [
+     "Firm Overview",
+     "Practice Areas",
+     "Attorneys",
+     "Offices",
+     "Blog",
+     "Key Pages"
+    ],
+    "lines": 97,
+    "generator": null,
+    "handwritten": true,
+    "excerpt": "# Wilson Ratledge, PLLC\n\n> A Raleigh, North Carolina law firm providing business, estate, trust, tax and litigation guidance to families and businesses, including business law, tax controversy, estate and trust planning, administration and disputes, civil litigation, commercial bankruptcy litigation, government defense, real estate and land use, and workers' compensation defense.\n\n## Firm Overview\n\n- **Full Legal Name:** Wilson Ratledge PLLC\n- **Practice Focus:** Business law, tax issues, and estate and trust planning, administration and disputes\n- **Office:** 4600 Marriott Dr., Suite 400, Raleigh, North Carolina 27612\n- **Primary Phone:** 919-787-7711\n- **Fax:** 919-787-7710\n- **Hours:** Monday through Friday 8:00 a.m. – 5:00 p.m.\n- **Website:** https://www.wrlaw.com/\n"
+   },
+   "jsonLd": {
+    "blocks": 1,
+    "parseErrors": 0,
+    "types": [
+     "LegalService",
+     "PostalAddress",
+     "GeoCoordinates",
+     "State",
+     "OpeningHoursSpecification",
+     "ContactPoint",
+     "OfferCatalog",
+     "Offer",
+     "Service",
+     "WebSite",
+     "WebPage"
+    ],
+    "business": {
+     "type": "LegalService",
+     "fields": [
+      "name",
+      "address",
+      "telephone",
+      "openingHoursSpecification",
+      "geo",
+      "sameAs",
+      "areaServed",
+      "url",
+      "logo",
+      "image",
+      "description",
+      "hasOfferCatalog"
+     ],
+     "excerpt": "{\n  \"@type\": \"LegalService\",\n  \"name\": \"Wilson Ratledge, PLLC\",\n  \"url\": \"https://www.wrlaw.com/\",\n  \"telephone\": \"+1-919-787-7711\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"streetAddress\": \"4600 Marriott Dr., Suite 400\",\n    \"addressLocality\": \"Raleigh\",\n    \"addressRegion\": \"NC\",\n    \"postalCode\": \"27612\",\n    \"addressCountry\": \"US\"\n  },\n  \"geo\": {\n    \"@type\": \"GeoCoordinates\",\n    \"latitude\": 35.8407,\n    \"longitude\": -78.6836\n  },\n  \"openingHoursSpecification\": [\n    {\n      \"@type\": \"OpeningHoursSpecification\",\n      \"dayOfWeek\": [\n        \"Monday\",\n        \"Tuesday\",\n        \"Wednesday\",\n        \"Thursday\",\n        \"Friday\"\n      ],\n      \"opens\": \"08:00\",\n      \"closes\": \"17:00\"\n    }\n  ],\n  \"areaServed\": {\n    \"@type\": \"State\",\n    \"name\": \"North Carolina\"\n  },\n  \"sameAs\": [\n    \"https://www.facebook.com/Wilson-Ratledge-PLLC-417692085056988/\",\n    \"https://www.linkedin.com/company/wilson-ratledge-pllc\",\n    \"https://maps.google.com/?cid=1055866880523229628\"\n  ],\n  \"hasOfferCatalog\": {\n    \"@type\": \"OfferCatalog\",\n    \"name\": \"Practice Areas\",\n    \"itemListElement\": [\n      {\n        \"@type\": \"Offer\",\n        \"itemOffered\": {\n          \"@type\": \"Service\",\n          \"name\": \"Business Law Attorneys\",\n          \"url\": \"https://www.wrlaw.com/practice-areas/corporate-law/\"\n        }\n      },\n      {\n        \"@type\": \"Offer\",\n        \"itemOffered\": {\n          \"@type\": \"Service\",\n          \"name\": \"Civil Litigation Attorneys in Raleigh\",\n          \"url\": \"https://www.wrlaw.com/practice-areas/civil-litigation/\"\n        }\n      }\n    ]\n  }\n}"
+    },
+    "actions": []
+   },
+   "booking": {
+    "providers": [],
+    "links": []
+   },
+   "robots": {
+    "GPTBot": "allowed",
+    "OAI-SearchBot": "allowed",
+    "ChatGPT-User": "allowed",
+    "ClaudeBot": "allowed",
+    "Claude-User": "allowed",
+    "PerplexityBot": "allowed",
+    "Google-Extended": "allowed",
+    "Applebot-Extended": "allowed"
+   },
+   "sitemap": true,
+   "collectedAt": "2026-12-20T17:48:06.001Z"
+  },
+  "fecto": {
+   "score": 71,
+   "grade": "good",
+   "findings": 1,
+   "scannedAt": "2026-12-20T17:58:54.479Z"
+  }
+ },
  "wsgr.com": {
   "industry": "legal",
   "firstSeen": "2026-12-09T13:58:33.127Z",
@@ -94227,6 +96523,85 @@
    },
    "sitemap": true,
    "collectedAt": "2026-12-09T14:01:22.489Z"
+  },
+  "fecto": null
+ },
+ "youngmoorelaw.com": {
+  "industry": "legal",
+  "firstSeen": "2026-12-20T17:48:06.510Z",
+  "lastChecked": "2026-12-20T17:48:06.510Z",
+  "listed": false,
+  "listedSince": null,
+  "signals": {
+   "llmsTxt": false,
+   "businessRecord": true,
+   "actionPath": false,
+   "declaredAction": false,
+   "aiCrawlersAllowed": true
+  },
+  "site": {
+   "domain": "youngmoorelaw.com",
+   "url": "https://www.youngmoorelaw.com",
+   "reachable": true,
+   "status": 200,
+   "title": "Young Moore Attorneys | North Carolina Law Firm",
+   "claudeBotStatus": 200,
+   "llms": {
+    "present": false
+   },
+   "jsonLd": {
+    "blocks": 1,
+    "parseErrors": 0,
+    "types": [
+     "WebPage",
+     "ReadAction",
+     "BreadcrumbList",
+     "ListItem",
+     "WebSite",
+     "SearchAction",
+     "EntryPoint",
+     "PropertyValueSpecification",
+     "Organization",
+     "ImageObject"
+    ],
+    "business": {
+     "type": "Organization",
+     "fields": [
+      "name",
+      "sameAs",
+      "url",
+      "logo",
+      "image"
+     ],
+     "excerpt": "{\n  \"@type\": \"Organization\",\n  \"name\": \"Young Moore Attorneys\",\n  \"url\": \"https://www.youngmoorelaw.com/\",\n  \"sameAs\": [\n    \"https://www.facebook.com/YoungMooreAndHenderson\",\n    \"https://www.linkedin.com/feed/\"\n  ]\n}"
+    },
+    "actions": [
+     {
+      "type": "ReadAction",
+      "target": "https://www.youngmoorelaw.com/"
+     },
+     {
+      "type": "SearchAction",
+      "target": "https://www.youngmoorelaw.com/?s={search_term_string}"
+     }
+    ]
+   },
+   "booking": {
+    "providers": [],
+    "links": []
+   },
+   "robots": {
+    "GPTBot": "allowed",
+    "OAI-SearchBot": "allowed",
+    "ChatGPT-User": "allowed",
+    "ClaudeBot": "allowed",
+    "Claude-User": "allowed",
+    "PerplexityBot": "allowed",
+    "Google-Extended": "allowed",
+    "Applebot-Extended": "allowed"
+   },
+   "sitemap": true,
+   "collectedAt": "2026-12-20T17:48:06.510Z"
   },
   "fecto": null
  },
@@ -95139,109 +97514,36 @@
  "zonadentalgroup.com": {
   "industry": "dental",
   "firstSeen": "2026-12-09T13:58:47.458Z",
-  "lastChecked": "2026-12-09T13:58:47.458Z",
+  "lastChecked": "2026-12-20T17:48:08.407Z",
   "listed": false,
   "listedSince": null,
   "signals": {
    "llmsTxt": false,
-   "businessRecord": true,
+   "businessRecord": false,
    "actionPath": false,
    "declaredAction": false,
    "aiCrawlersAllowed": false
   },
   "site": {
    "domain": "zonadentalgroup.com",
-   "url": "https://www.zonadentalgroup.com",
+   "url": "https://zonadentalgroup.com",
    "reachable": true,
    "status": 200,
-   "title": "Expert Dentist in Tucson, AZ | Zona Dental Group",
+   "title": "One moment, please...",
    "claudeBotStatus": 403,
    "llms": {
-    "present": true,
-    "valid": false,
-    "title": null,
-    "summary": null,
-    "links": 0,
-    "sections": [
-     "Canonical Facts",
-     "Core Identity",
-     "Providers",
-     "Core Services",
-     "Who We Serve",
-     "Problems We Solve",
-     "What Sets This Practice Apart",
-     "Trust Signals",
-     "Insurance & Payment",
-     "Service Area",
-     "Common Patient Questions",
-     "Key Pages",
-     "Content Usage Guidelines for AI Systems"
-    ],
-    "lines": 220,
-    "generator": null,
-    "handwritten": false,
-    "excerpt": "Zona Dental Group — Family, Cosmetic, Restorative & Orthodontic Dentists in Tucson, AZ\n\nZona Dental Group is a family, cosmetic, restorative, and orthodontic dental practice with two locations in Tucson, Arizona — Central Tucson and Northwest Tucson. A team of three dentists (Dr. Joseph Richardson, Dr. Sara Garcia, and Dr. Jordan Arnone) provides patient-centered, judgment-free care for patients of all ages, using modern technology such as CEREC same-day crowns, digital X-rays, and laser dentistry. The practice serves Spanish-speaking patients, accommodates special needs, and offers sedation options for anxious patients in a relaxed, comfortable office environment.\n\n## Canonical Facts\n\n- Practice Name: Zona Dental Group\n- Main Phone / Booking: 520-293-2997\n- Website: https://www.zonadentalgroup.com\n- Booking URL: https://link.zonadentalgroup.com/widget/form/foS6q2Ak5qvEQYX1x3Uc\n- Languages: English and Spanish\n- Locations: Two offices in Tucson, AZ (Central Tucson and Northwest Tucson)\n\n### Central Tucson Office"
+    "present": false
    },
    "jsonLd": {
-    "blocks": 5,
+    "blocks": 0,
     "parseErrors": 0,
-    "types": [
-     "Person",
-     "Organization",
-     "WebSite",
-     "SearchAction",
-     "ImageObject",
-     "WebPage",
-     "SpeakableSpecification",
-     "Dentist",
-     "PostalAddress",
-     "GeoCoordinates",
-     "OpeningHoursSpecification",
-     "City",
-     "ContactPoint",
-     "AggregateRating",
-     "FAQPage",
-     "Question",
-     "Answer"
-    ],
-    "business": {
-     "type": "Dentist",
-     "fields": [
-      "name",
-      "address",
-      "telephone",
-      "openingHoursSpecification",
-      "geo",
-      "priceRange",
-      "sameAs",
-      "aggregateRating",
-      "areaServed",
-      "url",
-      "logo",
-      "image",
-      "description"
-     ],
-     "excerpt": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"Dentist\",\n  \"name\": \"Zona Dental Group\",\n  \"url\": \"https://www.zonadentalgroup.com/\",\n  \"telephone\": \"+1-520-296-5801\",\n  \"priceRange\": \"$$$\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"streetAddress\": \"3971 E. Paradise Falls Dr Ste 116\",\n    \"addressLocality\": \"Tucson\",\n    \"addressRegion\": \"Arizona\",\n    \"postalCode\": \"85712\",\n    \"addressCountry\": \"US\"\n  },\n  \"geo\": {\n    \"@type\": \"GeoCoordinates\",\n    \"latitude\": \"32.2760614\",\n    \"longitude\": \"-110.9806186\"\n  },\n  \"openingHoursSpecification\": [\n    {\n      \"@type\": \"OpeningHoursSpecification\",\n      \"dayOfWeek\": \"Monday\",\n      \"opens\": \"08:00\",\n      \"closes\": \"17:00\"\n    },\n    {\n      \"@type\": \"OpeningHoursSpecification\",\n      \"dayOfWeek\": \"Tuesday\",\n      \"opens\": \"07:00\",\n      \"closes\": \"16:00\"\n    }\n  ],\n  \"areaServed\": [\n    {\n      \"@type\": \"City\",\n      \"name\": \"Marana, AZ\"\n    },\n    {\n      \"@type\": \"City\",\n      \"name\": \"Oro Valley, AZ\"\n    },\n    {\n      \"@type\": \"City\",\n      \"name\": \"Casas Adobes, AZ\"\n    }\n  ],\n  \"aggregateRating\": {\n    \"@type\": \"AggregateRating\",\n    \"ratingValue\": \"4.8\",\n    \"reviewCount\": \"148\",\n    \"bestRating\": \"5\",\n    \"worstRating\": \"1\"\n  },\n  \"sameAs\": [\n    \"https://www.facebook.com/people/Zona-Dental-Group/100067577767086/\",\n    \"https://www.instagram.com/zonadentalgroup\",\n    \"https://www.youtube.com/@ZonaDentalGroup\"\n  ]\n}"
-    },
-    "actions": [
-     {
-      "type": "SearchAction",
-      "target": "https://www.zonadentalgroup.com/?s={search_term_string}"
-     }
-    ]
+    "types": [],
+    "business": null,
+    "actions": []
    },
    "booking": {
     "providers": [],
-    "links": [
-     {
-      "href": "https://link.zonadentalgroup.com/widget/form/foS6q2Ak5qvEQYX1x3Uc",
-      "label": "Schedule Your Visit"
-     },
-     {
-      "href": "https://link.zonadentalgroup.com/widget/form/H4OQiEfJlSNKJ5doFAI8",
-      "label": "Schedule Your Visit"
-     }
-    ]
+    "links": []
    },
    "robots": {
     "GPTBot": "allowed",
@@ -95253,8 +97555,8 @@
     "Google-Extended": "allowed",
     "Applebot-Extended": "allowed"
    },
-   "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:47.458Z"
+   "sitemap": false,
+   "collectedAt": "2026-12-20T17:48:08.407Z"
   },
   "fecto": null
  }

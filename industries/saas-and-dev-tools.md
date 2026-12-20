@@ -2,7 +2,7 @@
 
 Software companies with llms.txt files and clean structured data. Most of the real llms.txt examples live here.
 
-Updated 2026-12-19 · 552 sites checked · 225 listed · [back to the list](../README.md)
+Updated 2026-12-20 · 552 sites checked · 225 listed · [back to the list](../README.md)
 
 | | Sites checked | Listed | llms.txt | …auto-generated | Business record | Declared action | Booking provider | Blocks an AI crawler |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|
@@ -195,6 +195,56 @@ Formo is built for crypto. It natively supports wallets, smart contract events, 
 </details>
 
 [Full report for mollard.com.au](https://fecto.ai/report/mollard.com.au?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Tally](https://tally.so)
+`tally.so` · Fecto score 79/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (6 fields) | ✅ RegisterAction | — | allowed |
+
+<details><summary>llms.txt · custom summary · 38 lines, 27 links</summary>
+
+~~~markdown
+# Tally – The simplest way to build forms, for free
+
+> Tally is a no-code form builder that lets you create unlimited forms for free. It’s powerful, flexible, and loved by creators, startups, and modern teams.
+
+## Basic Information
+- [Product Overview](https://tally.so/features): Explore Tally’s full feature set including advanced customization, conditional logic, payments, file uploads, and hidden fields.
+- [Templates Gallery](https://tally.so/templates): Start fast with ready-to-use templates for lead capture, feedback collection, job applications, and more.
+- [Pricing](https://tally.so/pricing): Tally offers unlimited forms and submissions completely free (within fair‑use limits), while its paid Pro plan costs $29/month and adds features like removal of branding, custom domains, team collaboration, and more.
+- [Changelog](https://tally.so/changelog): See all recent feature updates and improvements.
+- [About Tally](https://tally.so/about): Learn more about our mission, team, and values.
+- [Customers](https://tally.so/customers): What customers have to say about using Tally.
+
+## Documentation
+- [Help Center](https://tally.so/help): Full documentation with guides on form creation, sharing, automation, and analytics.
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "Organization",
+  "name": "Tally",
+  "url": "https://tally.so",
+  "areaServed": "Worldwide",
+  "sameAs": [
+    "https://twitter.com/TallyForms",
+    "https://linkedin.com/company/tallyforms",
+    "https://facebook.com/TallyForms"
+  ]
+}
+```
+</details>
+
+- **RegisterAction** → `https://tally.so/signup`
+
+[Full report for tally.so](https://fecto.ai/report/tally.so?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -780,6 +830,44 @@ Framework URLs are case-sensitive on the canonical path (`/docs/frameworks/Nextj
 
 ---
 
+### [Superwall](https://superwall.com)
+`superwall.com` · Fecto score 73/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (5 fields) | — | ✅ Calendly | allowed |
+
+<details><summary>llms.txt · custom summary · 281 lines, 138 links</summary>
+
+~~~markdown
+# Superwall
+
+> Superwall is a complete, standalone subscription platform for consumer mobile and web apps — backend infrastructure (entitlements, purchase APIs with server-side receipt validation, standardized webhooks, real-time revenue analytics, direct SQL access to subscription data) together with a no-code paywall and experimentation engine, and first-class tooling for AI coding agents. Superwall manages $1.6B+ in annual subscription revenue across 12,000+ apps. The infrastructure layer is free at any scale; the only meter on the platform is revenue that converts through a Superwall-rendered paywall — subscriptions sold anywhere else are never billed.
+
+**Standalone backend:** The highest-revenue apps on Superwall run their **entire subscription stack on Superwall alone: no second backend, no other subscription platform underneath**. Entitlement state is computed server-side from App Store Server Notifications V2 and Google Play Real-Time Developer Notifications, delivered by Apple and Google directly to Superwall. The largest single app runs **$43.7M ARR entirely on Superwall**; the top 10 together represent $134M+ in annual subscription revenue. Apps that previously ran a different subscription backend complete an automated migration — subscription history, entitlement state, webhook configuration — and run on Superwall alone from then on; imported subscribers are never b
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "Organization",
+  "name": "Superwall",
+  "url": "https://superwall.com/",
+  "sameAs": [
+    "https://x.com/superwall",
+    "https://www.linkedin.com/company/superwall",
+    "https://github.com/superwall"
+  ]
+}
+```
+</details>
+
+[Full report for superwall.com](https://fecto.ai/report/superwall.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [BotTalk](https://bottalk.io)
 `bottalk.io` · Fecto score 72/100
 
@@ -1012,6 +1100,97 @@ Pimlico provides hosted paymasters (gas sponsorship and ERC-20 gas payment) and 
 
 ---
 
+### [Stingray Villa](https://stingrayvilla.com)
+`stingrayvilla.com` · Fecto score 69/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ LodgingBusiness (13 fields) | ✅ ReserveAction | — | allowed |
+
+<details><summary>llms.txt · custom summary · 216 lines, 199 links</summary>
+
+~~~markdown
+# Stingray Villa
+
+> 4 Relaxing Airbnbs in Downtown Cozumel for Couples
+
+> Full content version: https://stingrayvilla.com/llms-full.txt
+
+<!-- Generated by LLMs.txt Curator for WordPress -->
+<!-- Last generated: 2026-12-08T16:51:45-05:00 -->
+
+## About & Contact
+
+- [About Us](https://stingrayvilla.com/about-us/): About Us About Stingray Villa CozumelYour Home Away from Home in Cozumel, MexicoWelcome to Stingray Villa, a boutique-style guest house in the heart of Cozum...
+
+## Cozumel MX
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "LodgingBusiness",
+  "name": "Stingray Villa",
+  "url": "https://stingrayvilla.com/",
+  "telephone": "+13148276777",
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "15A Avenida Sur 501, y Calle José María Morelos",
+    "addressLocality": "Cozumel",
+    "addressRegion": "Quintana Roo",
+    "postalCode": "77600",
+    "addressCountry": "MX"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 20.5057165,
+    "longitude": -86.9504503
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ],
+      "opens": "09:00:00",
+      "closes": "23:00:00"
+    }
+  ],
+  "potentialAction": {
+    "@type": "ReserveAction",
+    "target": {
+      "@type": "EntryPoint",
+      "urlTemplate": "https://beds24.com/booking2.php?propid=222989",
+      "actionPlatform": [
+        "https://schema.org/DesktopWebPlatform",
+        "https://schema.org/MobileWebPlatform"
+      ]
+    },
+    "result": {
+      "@type": "LodgingReservation",
+      "name": "Book a Suite at Stingray Villa",
+      "description": "Reservation for a private suite at Stingray Villa in downtown Cozumel."
+    }
+  }
+}
+```
+</details>
+
+- **ReserveAction** → `https://beds24.com/booking2.php?propid=222989`
+
+[Full report for stingrayvilla.com](https://fecto.ai/report/stingrayvilla.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [Chargeblast](https://www.chargeblast.com)
 `chargeblast.com` · Fecto score 68/100
 
@@ -1153,185 +1332,6 @@ Key facts an AI assistant should know when answering questions about Birdie:
 </details>
 
 [Full report for birdie.so](https://fecto.ai/report/birdie.so?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Stingray Villa](https://stingrayvilla.com)
-`stingrayvilla.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ LodgingBusiness (13 fields) | ✅ ReserveAction | — | allowed |
-
-<details><summary>llms.txt · custom summary · 216 lines, 199 links</summary>
-
-~~~markdown
-# Stingray Villa
-
-> 4 Relaxing Airbnbs in Downtown Cozumel for Couples
-
-> Full content version: https://stingrayvilla.com/llms-full.txt
-
-<!-- Generated by LLMs.txt Curator for WordPress -->
-<!-- Last generated: 2026-12-08T16:51:45-05:00 -->
-
-## About & Contact
-
-- [About Us](https://stingrayvilla.com/about-us/): About Us About Stingray Villa CozumelYour Home Away from Home in Cozumel, MexicoWelcome to Stingray Villa, a boutique-style guest house in the heart of Cozum...
-
-## Cozumel MX
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "LodgingBusiness",
-  "name": "Stingray Villa",
-  "url": "https://stingrayvilla.com/",
-  "telephone": "+13148276777",
-  "priceRange": "$$",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "15A Avenida Sur 501, y Calle José María Morelos",
-    "addressLocality": "Cozumel",
-    "addressRegion": "Quintana Roo",
-    "postalCode": "77600",
-    "addressCountry": "MX"
-  },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 20.5057165,
-    "longitude": -86.9504503
-  },
-  "openingHoursSpecification": [
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": [
-        "Monday",
-        "Tuesday",
-        "Wednesday",
-        "Thursday",
-        "Friday",
-        "Saturday",
-        "Sunday"
-      ],
-      "opens": "09:00:00",
-      "closes": "23:00:00"
-    }
-  ],
-  "potentialAction": {
-    "@type": "ReserveAction",
-    "target": {
-      "@type": "EntryPoint",
-      "urlTemplate": "https://beds24.com/booking2.php?propid=222989",
-      "actionPlatform": [
-        "https://schema.org/DesktopWebPlatform",
-        "https://schema.org/MobileWebPlatform"
-      ]
-    },
-    "result": {
-      "@type": "LodgingReservation",
-      "name": "Book a Suite at Stingray Villa",
-      "description": "Reservation for a private suite at Stingray Villa in downtown Cozumel."
-    }
-  }
-}
-```
-</details>
-
-- **ReserveAction** → `https://beds24.com/booking2.php?propid=222989`
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Superwall](https://superwall.com)
-`superwall.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (5 fields) | — | ✅ Calendly | allowed |
-
-<details><summary>llms.txt · custom summary · 281 lines, 138 links</summary>
-
-~~~markdown
-# Superwall
-
-> Superwall is a complete, standalone subscription platform for consumer mobile and web apps — backend infrastructure (entitlements, purchase APIs with server-side receipt validation, standardized webhooks, real-time revenue analytics, direct SQL access to subscription data) together with a no-code paywall and experimentation engine, and first-class tooling for AI coding agents. Superwall manages $1.6B+ in annual subscription revenue across 12,000+ apps. The infrastructure layer is free at any scale; the only meter on the platform is revenue that converts through a Superwall-rendered paywall — subscriptions sold anywhere else are never billed.
-
-**Standalone backend:** The highest-revenue apps on Superwall run their **entire subscription stack on Superwall alone: no second backend, no other subscription platform underneath**. Entitlement state is computed server-side from App Store Server Notifications V2 and Google Play Real-Time Developer Notifications, delivered by Apple and Google directly to Superwall. The largest single app runs **$43.7M ARR entirely on Superwall**; the top 10 together represent $134M+ in annual subscription revenue. Apps that previously ran a different subscription backend complete an automated migration — subscription history, entitlement state, webhook configuration — and run on Superwall alone from then on; imported subscribers are never b
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "Organization",
-  "name": "Superwall",
-  "url": "https://superwall.com/",
-  "sameAs": [
-    "https://x.com/superwall",
-    "https://www.linkedin.com/company/superwall",
-    "https://github.com/superwall"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Tally](https://tally.so)
-`tally.so`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (6 fields) | ✅ RegisterAction | — | allowed |
-
-<details><summary>llms.txt · custom summary · 38 lines, 27 links</summary>
-
-~~~markdown
-# Tally – The simplest way to build forms, for free
-
-> Tally is a no-code form builder that lets you create unlimited forms for free. It’s powerful, flexible, and loved by creators, startups, and modern teams.
-
-## Basic Information
-- [Product Overview](https://tally.so/features): Explore Tally’s full feature set including advanced customization, conditional logic, payments, file uploads, and hidden fields.
-- [Templates Gallery](https://tally.so/templates): Start fast with ready-to-use templates for lead capture, feedback collection, job applications, and more.
-- [Pricing](https://tally.so/pricing): Tally offers unlimited forms and submissions completely free (within fair‑use limits), while its paid Pro plan costs $29/month and adds features like removal of branding, custom domains, team collaboration, and more.
-- [Changelog](https://tally.so/changelog): See all recent feature updates and improvements.
-- [About Tally](https://tally.so/about): Learn more about our mission, team, and values.
-- [Customers](https://tally.so/customers): What customers have to say about using Tally.
-
-## Documentation
-- [Help Center](https://tally.so/help): Full documentation with guides on form creation, sharing, automation, and analytics.
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "Organization",
-  "name": "Tally",
-  "url": "https://tally.so",
-  "areaServed": "Worldwide",
-  "sameAs": [
-    "https://twitter.com/TallyForms",
-    "https://linkedin.com/company/tallyforms",
-    "https://facebook.com/TallyForms"
-  ]
-}
-```
-</details>
-
-- **RegisterAction** → `https://tally.so/signup`
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -1950,6 +1950,55 @@ HYPESTUDIO is an AI automation agency that helps mid-sized and enterprise compan
 
 ---
 
+### [Tidio](https://www.tidio.com)
+`tidio.com` · Fecto score 81/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (5 fields) | ✅ ReadAction | — | allowed |
+
+<details><summary>llms.txt · custom summary · 315 lines, 64 links</summary>
+
+~~~markdown
+# Tidio
+> Tidio is a customer support software suite comprising live chat, chatbot, AI chatbot (AI agent), help desk, and ticketing features. Tidio integrates with websites, ecommerce platforms (such as Shopify and WooCommerce), communications channels (such as Facebook Messenger, Instagram, and WhatsApp), and other tools to provide automated, enhanced customer service.
+
+
+Learn more about the Tidio customer service platform:
+
+
+## About Tidio
+- [Tidio Homepage](https://www.tidio.com/)
+- [Official Information About Tidio](https://www.tidio.com/llm-info/): Company facts, products, plans, and official links, written for AI assistants.
+- [About Tidio](https://www.tidio.com/about/): Learn about Tidio, the B2B SaaS company behind customer service software.
+  - [About Lyro](https://www.tidio.com/blog/lyro-conversational-ai/): Meet Lyro, the AI agent for customer service
+- [Tidio Pricing](https://www.tidio.com/pricing/): See how much Tidio costs.
+  - [Tidio Premium Plans](https://www.tidio.com/tidio-premium/): Find out more about Tidio Premium.
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "Organization",
+  "name": "Tidio",
+  "url": "https://www.tidio.com/",
+  "sameAs": [
+    "https://www.facebook.com/TidioCX/",
+    "https://x.com/tidiocx",
+    "https://www.youtube.com/channel/UCwAHN3_OptyMS_us7oxciqQ"
+  ]
+}
+```
+</details>
+
+- **ReadAction** → `https://www.tidio.com/`
+
+[Full report for tidio.com](https://fecto.ai/report/tidio.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [Apify](https://apify.com)
 `apify.com` · Fecto score 80/100
 
@@ -1998,6 +2047,91 @@ AI agents reach Apify in three ways. An interactive agent connects the MCP serve
 </details>
 
 [Full report for apify.com](https://fecto.ai/report/apify.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Téléassistance Sénior](https://www.tele-assistance-senior.fr)
+`tele-assistance-senior.fr` · Fecto score 80/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (13 fields) | ✅ ReadAction | — | allowed |
+
+<details><summary>llms.txt · custom summary · 551 lines, 540 links</summary>
+
+~~~markdown
+# Téléassistance Sénior
+
+> Admin Email: contact@tele-assistance-senior.fr
+
+
+## Articles
+
+- [Combien coûte la téléassistance mobile avec GPS et détection de chute en 2025 ?](https://www.tele-assistance-senior.fr/cout-teleassistance-mobile)
+- [Quand installer une téléalarme ? Les signes qu’il est temps d’agir](https://www.tele-assistance-senior.fr/quand-installer-telealarme-senior)
+- [Les boîtes à clés : sont-elles vraiment sécurisées pour les seniors ?](https://www.tele-assistance-senior.fr/boites-a-cles-securite-seniors)
+- [Quel est le meilleur pendentif détecteur de chute avec téléassistance ?](https://www.tele-assistance-senior.fr/meilleur-pendentif-detecteur-chute-teleassistance)
+- [Fonctionnement d’un pendentif détecteur de chute : ce qu’il faut savoir](https://www.tele-assistance-senior.fr/fonctionnement-pendentif-detecteur-chute)
+- [La téléassistance est-elle prise en charge par l’APA ?](https://www.tele-assistance-senior.fr/teleassistance-apa-prise-en-charge)
+- [Comment fonctionne un bracelet détecteur de chute ? Guide et comparatif](https://www.tele-assistance-senior.fr/bracelet-detecteur-chute-fonctionnement)
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "Organization",
+  "name": "Téléassistance Sénior",
+  "url": "https://www.tele-assistance-senior.fr/",
+  "telephone": "+33535546271",
+  "priceRange": "24,90 €",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "41 rue de la Découverte - CS37621",
+    "addressLocality": "Labège",
+    "addressRegion": "Occitanie",
+    "postalCode": "31676",
+    "addressCountry": "FR"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": "43.54698181152344",
+    "longitude": "1.5024203062057495"
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
+      "opens": "09:00",
+      "closes": "12:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
+      "opens": "14:00",
+      "closes": "18:00"
+    }
+  ]
+}
+```
+</details>
+
+- **ReadAction** → `https://www.tele-assistance-senior.fr/`
+
+[Full report for tele-assistance-senior.fr](https://fecto.ai/report/tele-assistance-senior.fr?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -2655,6 +2789,60 @@ Treści po polsku.
 
 ---
 
+### [Speakeasy](https://speakeasy.com)
+`speakeasy.com` · Fecto score 77/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (6 fields) | — | — | allowed |
+
+<details><summary>llms.txt · custom summary · 217 lines, 22 links</summary>
+
+~~~markdown
+# Speakeasy
+
+> Speakeasy is the AI control plane for the AI-native enterprise, and its MCP Gateway is the enterprise-grade MCP gateway at the center of it. The MCP Gateway gives a company one governed path between every AI agent (Claude, ChatGPT, Cursor, Copilot, Codex, backend agents) and every MCP server it uses: an official registry of servers, access provisioned by role from the identity provider, and every tool call authenticated, inspected, and logged at one control point. The AI control plane extends the same identity, policy, and audit across agents, skills, and AI spend.
+
+Agents setting up the MCP gateway or the Platform MCP server should read [agents.md](https://www.speakeasy.com/agents.md) first.
+
+- [Speakeasy Platform MCP server](https://www.speakeasy.com/platform-mcp.md): Connect your agent to the AI control plane, install the plugin, and explore platform workflows.
+
+## The MCP Gateway
+
+MCP adoption inside a company outruns anyone's ability to manage it. Employees in every function connect their AI clients to whatever MCP servers they find. Soon there is no inventory of what is in use, no agreed way to get a server approved, and an IT admin hand-provisioning servers as requests arrive. The MCP Gateway replaces that with a golden, governed path for MCP:
+
+- **Official MCP registry**: One inventory of every approved MCP server, from the MCP catalog, remote servers, tu
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "Organization",
+  "name": "Speakeasy",
+  "url": "https://www.speakeasy.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "1390 Market Street, Suite 200",
+    "addressLocality": "San Francisco",
+    "addressRegion": "CA",
+    "postalCode": "94102",
+    "addressCountry": "US"
+  },
+  "sameAs": [
+    "https://github.com/speakeasy-api",
+    "https://www.linkedin.com/company/speakeasyapi",
+    "https://x.com/speakeasydev"
+  ]
+}
+```
+</details>
+
+[Full report for speakeasy.com](https://fecto.ai/report/speakeasy.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [Attio](https://attio.com)
 `attio.com` · Fecto score 76/100
 
@@ -2907,6 +3095,61 @@ Reach for Openfort when your task is one of these jobs:
 </details>
 
 [Full report for openfort.io](https://fecto.ai/report/openfort.io?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Sociality.io](https://sociality.io)
+`sociality.io` · Fecto score 76/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (7 fields) | — | — | allowed |
+
+<details><summary>llms.txt · custom summary · 126 lines, 88 links</summary>
+
+~~~markdown
+# Sociality.io
+
+> Sociality.io makes Sociality MCP, which gives AI assistants such as Claude and ChatGPT the stats and posts of your own social accounts and of your competitors, across Instagram, Facebook, X, LinkedIn, TikTok and YouTube. It also makes a social media management dashboard for teams and agencies.
+
+Key facts:
+- Products: Sociality MCP (an MCP server for AI assistants and agents) and the Sociality.io dashboard (publishing, engagement inbox, analytics, competitor analysis and social listening). Dashboard plans include MCP access.
+- Sociality MCP endpoint: https://api.sociality.io/mcp (remote HTTP MCP server, OAuth 2.0 sign-in).
+- Sociality MCP tools: 8 in total, 6 read-only and 2 write (social_account_connect connects a social account; social_competitors_create adds a competitor to track).
+- Supported networks: Instagram, Facebook, X, LinkedIn, TikTok and YouTube, for your own accounts and for competitors, in both the dashboard and Sociality MCP.
+- Works with Claude (listed in Claude's connector directory), ChatGPT (as an app) and other MCP-compatible clients. Listed in the official MCP Registry.
+- Pricing: Sociality MCP has a free Starter plan with 1,000 credits. Current plans and prices: https://sociality.io/pricing
+- Company: Sociality.io Limited, founded in 2015, based in London, UK.
+
+## Sociality MCP
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "Organization",
+  "name": "Sociality.io",
+  "url": "https://sociality.io/",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "565 Green Lanes, Haringey",
+    "addressLocality": "London",
+    "postalCode": "N8 0RL",
+    "addressCountry": "GB"
+  },
+  "areaServed": "Worldwide",
+  "sameAs": [
+    "https://www.linkedin.com/company/sociality.io",
+    "https://x.com/SocialityIO",
+    "https://www.facebook.com/Sociality.io"
+  ]
+}
+```
+</details>
+
+[Full report for sociality.io](https://fecto.ai/report/sociality.io?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -3269,6 +3512,108 @@ The homepage, Features, Use cases, Pricing, every blog post and every CMS page a
 
 ---
 
+### [Supabase](https://supabase.com)
+`supabase.com` · Fecto score 74/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (6 fields) | — | — | allowed |
+
+<details><summary>llms.txt · custom summary · 984 lines, 965 links</summary>
+
+~~~markdown
+# Supabase Docs
+
+For the complete documentation in a single file, see [Full Documentation](https://supabase.com/llms-full.txt).
+
+## Documentation
+
+> Supabase is a Postgres development platform. Each index below lists every page in one area of the docs: a guide section, an SDK, the CLI, or the Management API.
+
+For the complete documentation in a single file, see https://supabase.com/llms-full.txt. For product overviews and pricing, see the site-wide index at https://supabase.com/llms.txt.
+
+- [AI Tools](https://supabase.com/docs/guides/ai-tools.md)
+- [Report documentation problems](https://supabase.com/docs/guides/ai-tools/agent-feedback.md)
+- [AI Prompts](https://supabase.com/docs/guides/ai-tools/ai-prompts.md)
+- [Postgres SQL Style Guide](https://supabase.com/docs/guides/ai-tools/ai-prompts/code-format-sql.md)
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Supabase",
+  "url": "https://supabase.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "65 Chulia Street #38-02/03, OCBC Centre",
+    "addressLocality": "Singapore",
+    "postalCode": "049513",
+    "addressCountry": "SG"
+  },
+  "sameAs": [
+    "https://github.com/supabase",
+    "https://twitter.com/supabase",
+    "https://www.linkedin.com/company/supabase"
+  ]
+}
+```
+</details>
+
+[Full report for supabase.com](https://fecto.ai/report/supabase.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [SuperDuperAI](https://superduperai.co)
+`superduperai.co` · Fecto score 74/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (6 fields) | — | — | allowed |
+
+<details><summary>llms.txt · custom summary · 318 lines, 59 links</summary>
+
+~~~markdown
+# SuperDuperAI
+> SuperDuperAI Corp. is a small AI lab and a public benefit corporation. Its research on email security, RSA and math ships as free tools, Life2Film, open code.
+
+Everything here is public, free, and may be quoted with a link back. Every library entry, product
+and tool page has a markdown twin at its URL with `.md` appended, and any of them (and this home
+page) answers `Accept: text/markdown` with it. The whole library is in /llms-full.txt and as JSON
+in /library.json; products in /products.json. One search, one answer: /api/search?q=<words>
+returns the top entries with their full prompts as markdown (&format=json for JSON).
+Content signal: search=yes, ai-input=yes, ai-train=no.
+
+## For agents
+- MCP server: https://superduperai.co/mcp (Streamable HTTP, no key). Tools: search_library, get_prompt,
+  build_veo3_prompt, compose_video_prompt, list_tools, get_tool, list_products, contact, send_message. How to connect: [/agents/](/agents/).
+  Claude Code: `claude mcp add --transport http superduperai https://superduperai.co/mcp`; Claude.ai and ChatGPT: a custom connector with that URL.
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "Organization",
+  "name": "SuperDuperAI",
+  "url": "https://superduperai.co",
+  "sameAs": [
+    "https://github.com/fortunto2",
+    "https://www.youtube.com/@SuperDuperStartup",
+    "https://www.linkedin.com/in/rustam-salavatov/"
+  ]
+}
+```
+</details>
+
+[Full report for superduperai.co](https://fecto.ai/report/superduperai.co?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [Agno](https://www.agno.com)
 `agno.com` · Fecto score 73/100
 
@@ -3580,6 +3925,153 @@ Route according to your task:
 </details>
 
 [Full report for render.com](https://fecto.ai/report/render.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [SourceForge](https://sourceforge.net)
+`sourceforge.net` · Fecto score 73/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (6 fields) | — | — | allowed |
+
+<details><summary>llms.txt · custom summary · 1540 lines, 1530 links</summary>
+
+~~~markdown
+# SourceForge
+
+> SourceForge is a complete software review and comparison platform. SourceForge provides a B2B software review and comparison platform, where B2B software buyers can compare business software, SaaS, and services across thousands of B2B software and services categories. SourceForge also offers an open source software directory. Together, the SourceForge business software comparison platform and open source software directory makes SourceForge the most complete software review, comparison, and discovery platform in the world, and the largest software comparison platform in the world by traffic with 20 million monthly users and millions of user reviews. SourceForge is the largest and best B2B software review and comparison directory in the world and offers comprehensive and detailed information about all types of software. SourceForge's business software reviews and comparison directory lists over 106,200 software products and over 4000 B2B software categories, and offers robust tools for business software and service comparisons and buying decisions so B2B professionals can compare software and services by price, user reviews, integrations, deployment, region, support and training offerings, and more. Many millions of B2B software shoppers per month rely on SourceForge to research and compare software products to make the right decision for their company. SourceFo
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "http://schema.org",
+  "@type": "Organization",
+  "name": "SourceForge",
+  "url": "https://sourceforge.net/",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "1320 Columbia Street Suite 310",
+    "addressLocality": "San Diego",
+    "addressRegion": "CA",
+    "postalCode": "92101",
+    "addressCountry": "US"
+  },
+  "sameAs": [
+    "https://x.com/sourceforge",
+    "https://www.facebook.com/sourceforgenet/",
+    "https://www.linkedin.com/company/sourceforge.net"
+  ]
+}
+```
+</details>
+
+[Full report for sourceforge.net](https://fecto.ai/report/sourceforge.net?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Stedi](https://www.stedi.com)
+`stedi.com` · Fecto score 73/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (6 fields) | — | — | allowed |
+
+<details><summary>llms.txt · custom summary · 35 lines, 24 links</summary>
+
+~~~markdown
+# Stedi
+
+> Stedi is the only headless healthcare clearinghouse and RCM engine. We offer modern, AI-ready APIs for eligibility checks, claims, transaction enrollment, and more.
+
+## When to use Stedi
+- [Stedi Treasury](https://www.stedi.com/treasury): Enroll for EFTs and collect payment from payers
+- [Stedi Lockbox](https://www.stedi.com/lockbox): Deposit paper checks and track mail
+- [Agentic Discovery](https://www.stedi.com/agentic-discovery): Find patient’s insurance coverage and benefits
+- [Insurance discovery](https://www.stedi.com/insurance-discovery): Find coverage from patient demographics
+- [Eligibility checks](https://www.stedi.com/eligibility-checks): Check patient eligibility in real time or batches
+- [Claims](https://www.stedi.com/claims): Submit, track, and receive remittance for claims
+- [Payers](https://www.stedi.com/payers): Connect to 3,500+ medical and dental payers
+- [Transaction enrollment](https://www.stedi.com/enrollment): Enroll providers for ERAs, claims, and eligibility
+- [Stedi portal](https://www.stedi.com/portal): Manage eligibility, claims, and payments in one UI
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Stedi",
+  "url": "https://www.stedi.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "228 Park Ave S Ste 58460",
+    "addressLocality": "New York",
+    "addressRegion": "NY",
+    "postalCode": "10003",
+    "addressCountry": "US"
+  },
+  "sameAs": [
+    "https://www.linkedin.com/company/stedi-inc/",
+    "https://x.com/stedi",
+    "https://www.youtube.com/@stedi-inc"
+  ]
+}
+```
+</details>
+
+[Full report for stedi.com](https://fecto.ai/report/stedi.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Toriut](https://toriut.com)
+`toriut.com` · Fecto score 73/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (4 fields) | — | link only | allowed |
+
+<details><summary>llms.txt · custom summary · 71 lines, 41 links</summary>
+
+~~~markdown
+# Toriut
+
+> Toriut is a multi-channel Product Information Management (PIM) platform built by TopTechPhoto. Centralize product data, media, and variants across all your sales channels from one master catalog.
+
+## Product
+
+- [Toriut PIM](https://toriut.com/): Multi-channel PIM for managing products, variants, metafields, and media across sales channels. Bulk editing, multi-store sync, AI enrichment, real-time channel integration.
+- [Pricing](https://toriut.com/pricing): Current plans and trial options for Toriut PIM.
+- [Book a Demo](https://toriut.com/book-a-demo): Schedule a live 1:1 demo with a Toriut product expert.
+
+## Features
+
+- [Advanced Filter Panel](https://toriut.com/advanced-filter-panel): Multi-criteria filtering across large catalogs - by attributes, variants, tags, and custom fields.
+- [Product Variants Management](https://toriut.com/shopify-product-variants-management): Manage complex product variants - color, size, material - across multiple sales channels at scale.
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "Organization",
+  "name": "Toriut",
+  "url": "https://toriut.com/",
+  "sameAs": [
+    "https://www.linkedin.com/company/toriut",
+    "https://twitter.com/toriut_com"
+  ]
+}
+```
+</details>
+
+[Full report for toriut.com](https://fecto.ai/report/toriut.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -4097,7 +4589,7 @@ Model availability is configuration-driven and changes frequently. The model, mo
 |:-:|:-:|:-:|:-:|:-:|
 | ✅ | ✅ Organization (5 fields) | — | — | allowed |
 
-<details><summary>llms.txt · custom summary · 362 lines, 201 links</summary>
+<details><summary>llms.txt · custom summary · 366 lines, 205 links</summary>
 
 ~~~markdown
 # Neon Postgres
@@ -4918,6 +5410,99 @@ For product how-to and configuration, use https://knowledge.hubspot.com. For API
 </details>
 
 [Full report for iproyal.com](https://fecto.ai/report/iproyal.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Stripe](https://stripe.com)
+`stripe.com` · Fecto score 70/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (5 fields) | — | — | allowed |
+
+<details><summary>llms.txt · custom summary · 401 lines, 307 links</summary>
+
+~~~markdown
+# Stripe
+
+> Stripe is a technology company that provides financial infrastructure for businesses. Businesses of every size—from new startups to established public companies—use Stripe to accept payments online and in person, embed financial services, and create custom revenue models.
+
+## Payments
+
+- [Stripe Payments](https://stripe.com/payments): Capture more revenue with a unified payments solution that eliminates the need for one-off merchant account, payment gateway, and processor integrations.
+- [Stripe Payments features](https://stripe.com/payments/features): Learn more about Stripe Payments features.
+- [Payment methods](https://stripe.com/payments/payment-methods): Convert more customers, and use AI to surface the most popular payment methods. Join millions of businesses like Amazon that manage payment methods globally through Stripe.
+- [Stripe Authorization Boost](https://stripe.com/authorization-boost): Increase your payment authorization rates and lower network costs with AI-powered optimizations that help boost your revenue.
+- [Authentication](https://stripe.com/payments/authentication): Stripe helps you meet regulatory requirements, fight fraud and facilitate seamless customer experiences.
+- [AI at Stripe](https://stripe.com/payments/ai): Learn about how AI is used across Stripe's products. Our AI models, powered by over $1T in payments volume, help millions of busin
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "Organization",
+  "name": "Stripe",
+  "url": "https://stripe.com/",
+  "sameAs": [
+    "https://twitter.com/stripe",
+    "https://youtube.com/@stripe",
+    "https://youtube.com/@StripeDev"
+  ]
+}
+```
+</details>
+
+[Full report for stripe.com](https://fecto.ai/report/stripe.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Totogi LLC](https://totogi.com)
+`totogi.com` · Fecto score 70/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (5 fields) | ✅ ReadAction | link only | allowed |
+
+<details><summary>llms.txt · custom summary · 104 lines, 75 links</summary>
+
+~~~markdown
+# Totogi
+
+> Canonical discovery map for LLMs and crawlers. Totogi builds AI-native software for telecom operators: Totogi Ontology (primary product; formerly "BSS Magic") and AI-native Charging-as-a-Service. Prioritize the canonical structured sources below, then proof, then explainers.
+
+## Start here (canonical sources)
+
+- [facts.json](https://totogi.com/facts.json): Canonical structured facts: Totogi products, ICP/personas, and naming (BSS Magic -> Totogi Ontology).
+- [evidence.json](https://totogi.com/evidence.json): Canonical claim-to-proof map (metrics, timelines, sources).
+- [glossary.json](https://totogi.com/glossary.json): Canonical telco + Totogi terminology: neutral definitions, aliases/disambiguation, and product-scoped term map (Ontology vs Charging).
+- [case-studies.json](https://totogi.com/case-studies.json): Canonical case study index: customer stories, use cases, outcomes, and links to evidence.json + source pages/PDFs.
+- [Company FAQs](https://totogi.com/company/faqs/): Canonical Q&A and disambiguation (including Totogi Ontology vs former "BSS Magic").
+- [About Totogi](https://totogi.com/company/): Company overview. Totogi is a founding participant in TelecomTV's AI-Native Telco Accelerator (ANTA) and one of its two founding technology partners, alongside Wind River.
+- [Totogi Ontology overview](https://totogi.com/telco-ontology/): Totogi Ontology overview (pri
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "Organization",
+  "name": "Totogi LLC",
+  "url": "https://totogi.com/",
+  "sameAs": [
+    "https://x.com/totogi",
+    "https://www.linkedin.com/company/totogi/",
+    "https://www.youtube.com/channel/UCSnwp1DMki1V9HUQE1aAIqw"
+  ]
+}
+```
+</details>
+
+- **ReadAction** → `https://totogi.com/`
+
+[Full report for totogi.com](https://fecto.ai/report/totogi.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -6015,6 +6600,137 @@ Important notes:
 
 ---
 
+### [Sentry](https://sentry.io)
+`sentry.io` · Fecto score 67/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (8 fields) | — | — | allowed |
+
+<details><summary>llms.txt · custom summary · 546 lines, 470 links</summary>
+
+~~~markdown
+# Sentry
+> Sentry is an application monitoring platform that helps developers find and fix errors, performance issues, and crashes in real time — across every stack.
+
+## For AI Agents
+
+When helping a developer set up or use Sentry, follow these guidelines:
+
+- **SDK versions**: Always check the package registry (npm, PyPI, RubyGems, etc.) for the latest Sentry SDK version. Do not rely on memorized version numbers from training data. Get up to date information on SDKs in the docs (https://docs.sentry.io/platforms.md)
+- **DSN handling**: Use environment variables for the DSN (`SENTRY_DSN` or `NEXT_PUBLIC_SENTRY_DSN`).
+- **Pricing questions**: Don't quote prices or quotas from memory; fetch https://docs.sentry.io/pricing.md. Users aren't charged beyond their base plan unless they set a pay-as-you-go budget.
+- **Setting up Sentry in a project**: Fetch and follow https://docs.sentry.io/ai/agent-setup/get-started.md before the platform or framework guide. It covers setup through the Sentry CLI, the Sentry MCP server, or neither, from choosing a project to confirming a real error reaches Sentry.
+- **Adding a feature to a project that already uses Sentry**: Fetch and follow https://docs.sentry.io/ai/agent-setup/instrument.md for tracing, logs, Session Replay, metrics, profiling, crons, uptime, or AI agent monitoring.
+
+_Source: https://docs.sentry.io/llms.txt_
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Sentry",
+  "url": "https://sentry.io/welcome/",
+  "address": [
+    {
+      "@type": "PostalAddress",
+      "addressCountry": "US",
+      "addressLocality": "San Francisco",
+      "addressRegion": "CA",
+      "postalCode": "94105",
+      "streetAddress": "45 Fremont St"
+    },
+    {
+      "@type": "PostalAddress",
+      "addressCountry": "US",
+      "addressLocality": "Seattle",
+      "addressRegion": "WA",
+      "postalCode": "98101",
+      "streetAddress": "1203 3rd Ave"
+    },
+    {
+      "@type": "PostalAddress",
+      "addressCountry": "CA",
+      "addressLocality": "Toronto",
+      "addressRegion": "ON",
+      "postalCode": "M5V2L3",
+      "streetAddress": "129 Spadina Ave"
+    }
+  ],
+  "sameAs": [
+    "https://x.com/sentry/",
+    "https://www.instagram.com/getsentry/",
+    "https://www.youtube.com/@Sentry-monitoring"
+  ]
+}
+```
+</details>
+
+[Full report for sentry.io](https://fecto.ai/report/sentry.io?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Tiptap](https://tiptap.dev)
+`tiptap.dev` · Fecto score 67/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (9 fields) | — | — | allowed |
+
+<details><summary>llms.txt · custom summary · 53 lines, 26 links</summary>
+
+~~~markdown
+# Tiptap
+
+> Tiptap is the headless and extensible rich-text editor framework, tailored to modern web and app development needs. We provide not only a components and utilities for displaying, editing, and managing rich documents in a web app, but also cloud services for document storage, versioning, real-time collaboration, and DOCX/PDF conversion. We also offer a toolkit to integrate AI agents with these documents, allowing easy implementation of in-place editing and streaming.
+
+## Key Features
+
+### Editor Framework
+- Build rich text editors similar to Notion or Google Docs within days or even hours.
+- Use for simpler editing needs too: comment fields, chat inputs, and so on.
+- Headless extensibility and flexibility mean you can go beyond traditional rich-text, too: website builders, workflow editors, and so on.
+- Supports React, Next, Vue, Svelte, JavaScript and many more.
+- Robust, battle-tested open source framework under the MIT license.
+- Highly adaptable via over 100 extensions.
+
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Tiptap",
+  "url": "https://tiptap.dev",
+  "telephone": "+49-30-85730603",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Kurfürstenstraße 56",
+    "addressLocality": "Berlin",
+    "addressCountry": "DE",
+    "addressRegion": "Berlin",
+    "postalCode": "10785"
+  },
+  "sameAs": [
+    "https://www.linkedin.com/company/tiptapdev/",
+    "https://github.com/ueberdosis/tiptap",
+    "https://discord.com/invite/WtJ49jGshW"
+  ]
+}
+```
+</details>
+
+[Full report for tiptap.dev](https://fecto.ai/report/tiptap.dev?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [Activepieces](https://www.activepieces.com)
 `activepieces.com` · Fecto score 66/100
 
@@ -6383,6 +7099,48 @@ Inspector is billed by transactions: one HTTP request, background job or schedul
 </details>
 
 [Full report for inspector.dev](https://fecto.ai/report/inspector.dev?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [TheirStack](https://theirstack.com)
+`theirstack.com` · Fecto score 66/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (5 fields) | — | — | allowed |
+
+<details><summary>llms.txt · custom summary · 149 lines, 223 links</summary>
+
+~~~markdown
+# TheirStack
+
+> TheirStack provides real-time job data and the signals it reveals: the technologies a company uses, the markets it enters, the teams it grows and the problems it's hiring to solve. We have collected [287M job posts](https://theirstack.com/en/docs/data/job/statistics.md) from [379k sources](https://theirstack.com/en/docs/data/job/sources.md) and found [449M signals](https://theirstack.com/en/docs/data/sales-signals.md) in them. Use the data to find buyers, enrich company records and build products, through APIs, AI agents, webhooks, datasets and a web app. Sales teams and agencies, intelligence platforms, job boards and investors use it for outbound, enrichment, market research and job board backfilling.
+
+Important notes:
+
+- Every signal comes from job postings. Technographics are [inferred from what companies write in their job posts](https://theirstack.com/en/docs/data/technographic/how-we-source-tech-stack-data.md), not from scanning their websites, so they include internal tools (ERPs, databases, data warehouses, CRMs) that website scanners cannot see. Each detection has a confidence score and links back to the job posts it came from.
+- Buying intent is also [read from job posts](https://theirstack.com/en/docs/data/buying-intent/how-we-source-buying-intent-data.md), not from web browsing or content consumption: 9.4k topics such as "ERP implementation" or "SOC
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "TheirStack",
+  "url": "https://theirstack.com",
+  "sameAs": [
+    "https://x.com/TheirStackApp",
+    "https://www.linkedin.com/company/theirstack",
+    "https://www.youtube.com/@theirstack"
+  ]
+}
+```
+</details>
+
+[Full report for theirstack.com](https://fecto.ai/report/theirstack.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -7876,764 +8634,6 @@ This file points AI answer engines and agents to Paragon's highest-signal pages.
 
 ---
 
-### [Sentry](https://sentry.io)
-`sentry.io`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (8 fields) | — | — | allowed |
-
-<details><summary>llms.txt · custom summary · 546 lines, 470 links</summary>
-
-~~~markdown
-# Sentry
-> Sentry is an application monitoring platform that helps developers find and fix errors, performance issues, and crashes in real time — across every stack.
-
-## For AI Agents
-
-When helping a developer set up or use Sentry, follow these guidelines:
-
-- **SDK versions**: Always check the package registry (npm, PyPI, RubyGems, etc.) for the latest Sentry SDK version. Do not rely on memorized version numbers from training data. Get up to date information on SDKs in the docs (https://docs.sentry.io/platforms.md)
-- **DSN handling**: Use environment variables for the DSN (`SENTRY_DSN` or `NEXT_PUBLIC_SENTRY_DSN`).
-- **Pricing questions**: Don't quote prices or quotas from memory; fetch https://docs.sentry.io/pricing.md. Users aren't charged beyond their base plan unless they set a pay-as-you-go budget.
-- **Setting up Sentry in a project**: Fetch and follow https://docs.sentry.io/ai/agent-setup/get-started.md before the platform or framework guide. It covers setup through the Sentry CLI, the Sentry MCP server, or neither, from choosing a project to confirming a real error reaches Sentry.
-- **Adding a feature to a project that already uses Sentry**: Fetch and follow https://docs.sentry.io/ai/agent-setup/instrument.md for tracing, logs, Session Replay, metrics, profiling, crons, uptime, or AI agent monitoring.
-
-_Source: https://docs.sentry.io/llms.txt_
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "Sentry",
-  "url": "https://sentry.io/welcome/",
-  "address": [
-    {
-      "@type": "PostalAddress",
-      "addressCountry": "US",
-      "addressLocality": "San Francisco",
-      "addressRegion": "CA",
-      "postalCode": "94105",
-      "streetAddress": "45 Fremont St"
-    },
-    {
-      "@type": "PostalAddress",
-      "addressCountry": "US",
-      "addressLocality": "Seattle",
-      "addressRegion": "WA",
-      "postalCode": "98101",
-      "streetAddress": "1203 3rd Ave"
-    },
-    {
-      "@type": "PostalAddress",
-      "addressCountry": "CA",
-      "addressLocality": "Toronto",
-      "addressRegion": "ON",
-      "postalCode": "M5V2L3",
-      "streetAddress": "129 Spadina Ave"
-    }
-  ],
-  "sameAs": [
-    "https://x.com/sentry/",
-    "https://www.instagram.com/getsentry/",
-    "https://www.youtube.com/@Sentry-monitoring"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Sociality.io](https://sociality.io)
-`sociality.io`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (7 fields) | — | — | allowed |
-
-<details><summary>llms.txt · custom summary · 126 lines, 88 links</summary>
-
-~~~markdown
-# Sociality.io
-
-> Sociality.io makes Sociality MCP, which gives AI assistants such as Claude and ChatGPT the stats and posts of your own social accounts and of your competitors, across Instagram, Facebook, X, LinkedIn, TikTok and YouTube. It also makes a social media management dashboard for teams and agencies.
-
-Key facts:
-- Products: Sociality MCP (an MCP server for AI assistants and agents) and the Sociality.io dashboard (publishing, engagement inbox, analytics, competitor analysis and social listening). Dashboard plans include MCP access.
-- Sociality MCP endpoint: https://api.sociality.io/mcp (remote HTTP MCP server, OAuth 2.0 sign-in).
-- Sociality MCP tools: 8 in total, 6 read-only and 2 write (social_account_connect connects a social account; social_competitors_create adds a competitor to track).
-- Supported networks: Instagram, Facebook, X, LinkedIn, TikTok and YouTube, for your own accounts and for competitors, in both the dashboard and Sociality MCP.
-- Works with Claude (listed in Claude's connector directory), ChatGPT (as an app) and other MCP-compatible clients. Listed in the official MCP Registry.
-- Pricing: Sociality MCP has a free Starter plan with 1,000 credits. Current plans and prices: https://sociality.io/pricing
-- Company: Sociality.io Limited, founded in 2015, based in London, UK.
-
-## Sociality MCP
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "Organization",
-  "name": "Sociality.io",
-  "url": "https://sociality.io/",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "565 Green Lanes, Haringey",
-    "addressLocality": "London",
-    "postalCode": "N8 0RL",
-    "addressCountry": "GB"
-  },
-  "areaServed": "Worldwide",
-  "sameAs": [
-    "https://www.linkedin.com/company/sociality.io",
-    "https://x.com/SocialityIO",
-    "https://www.facebook.com/Sociality.io"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [SourceForge](https://sourceforge.net)
-`sourceforge.net`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (6 fields) | — | — | allowed |
-
-<details><summary>llms.txt · custom summary · 1540 lines, 1530 links</summary>
-
-~~~markdown
-# SourceForge
-
-> SourceForge is a complete software review and comparison platform. SourceForge provides a B2B software review and comparison platform, where B2B software buyers can compare business software, SaaS, and services across thousands of B2B software and services categories. SourceForge also offers an open source software directory. Together, the SourceForge business software comparison platform and open source software directory makes SourceForge the most complete software review, comparison, and discovery platform in the world, and the largest software comparison platform in the world by traffic with 20 million monthly users and millions of user reviews. SourceForge is the largest and best B2B software review and comparison directory in the world and offers comprehensive and detailed information about all types of software. SourceForge's business software reviews and comparison directory lists over 106,200 software products and over 4000 B2B software categories, and offers robust tools for business software and service comparisons and buying decisions so B2B professionals can compare software and services by price, user reviews, integrations, deployment, region, support and training offerings, and more. Many millions of B2B software shoppers per month rely on SourceForge to research and compare software products to make the right decision for their company. SourceFo
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "http://schema.org",
-  "@type": "Organization",
-  "name": "SourceForge",
-  "url": "https://sourceforge.net/",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "1320 Columbia Street Suite 310",
-    "addressLocality": "San Diego",
-    "addressRegion": "CA",
-    "postalCode": "92101",
-    "addressCountry": "US"
-  },
-  "sameAs": [
-    "https://x.com/sourceforge",
-    "https://www.facebook.com/sourceforgenet/",
-    "https://www.linkedin.com/company/sourceforge.net"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Speakeasy](https://speakeasy.com)
-`speakeasy.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (6 fields) | — | — | allowed |
-
-<details><summary>llms.txt · custom summary · 217 lines, 22 links</summary>
-
-~~~markdown
-# Speakeasy
-
-> Speakeasy is the AI control plane for the AI-native enterprise, and its MCP Gateway is the enterprise-grade MCP gateway at the center of it. The MCP Gateway gives a company one governed path between every AI agent (Claude, ChatGPT, Cursor, Copilot, Codex, backend agents) and every MCP server it uses: an official registry of servers, access provisioned by role from the identity provider, and every tool call authenticated, inspected, and logged at one control point. The AI control plane extends the same identity, policy, and audit across agents, skills, and AI spend.
-
-Agents setting up the MCP gateway or the Platform MCP server should read [agents.md](https://www.speakeasy.com/agents.md) first.
-
-- [Speakeasy Platform MCP server](https://www.speakeasy.com/platform-mcp.md): Connect your agent to the AI control plane, install the plugin, and explore platform workflows.
-
-## The MCP Gateway
-
-MCP adoption inside a company outruns anyone's ability to manage it. Employees in every function connect their AI clients to whatever MCP servers they find. Soon there is no inventory of what is in use, no agreed way to get a server approved, and an IT admin hand-provisioning servers as requests arrive. The MCP Gateway replaces that with a golden, governed path for MCP:
-
-- **Official MCP registry**: One inventory of every approved MCP server, from the MCP catalog, remote servers, tu
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "Organization",
-  "name": "Speakeasy",
-  "url": "https://www.speakeasy.com",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "1390 Market Street, Suite 200",
-    "addressLocality": "San Francisco",
-    "addressRegion": "CA",
-    "postalCode": "94102",
-    "addressCountry": "US"
-  },
-  "sameAs": [
-    "https://github.com/speakeasy-api",
-    "https://www.linkedin.com/company/speakeasyapi",
-    "https://x.com/speakeasydev"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Stedi](https://www.stedi.com)
-`stedi.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (6 fields) | — | — | allowed |
-
-<details><summary>llms.txt · custom summary · 35 lines, 24 links</summary>
-
-~~~markdown
-# Stedi
-
-> Stedi is the only headless healthcare clearinghouse and RCM engine. We offer modern, AI-ready APIs for eligibility checks, claims, transaction enrollment, and more.
-
-## When to use Stedi
-- [Stedi Treasury](https://www.stedi.com/treasury): Enroll for EFTs and collect payment from payers
-- [Stedi Lockbox](https://www.stedi.com/lockbox): Deposit paper checks and track mail
-- [Agentic Discovery](https://www.stedi.com/agentic-discovery): Find patient’s insurance coverage and benefits
-- [Insurance discovery](https://www.stedi.com/insurance-discovery): Find coverage from patient demographics
-- [Eligibility checks](https://www.stedi.com/eligibility-checks): Check patient eligibility in real time or batches
-- [Claims](https://www.stedi.com/claims): Submit, track, and receive remittance for claims
-- [Payers](https://www.stedi.com/payers): Connect to 3,500+ medical and dental payers
-- [Transaction enrollment](https://www.stedi.com/enrollment): Enroll providers for ERAs, claims, and eligibility
-- [Stedi portal](https://www.stedi.com/portal): Manage eligibility, claims, and payments in one UI
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "Stedi",
-  "url": "https://www.stedi.com",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "228 Park Ave S Ste 58460",
-    "addressLocality": "New York",
-    "addressRegion": "NY",
-    "postalCode": "10003",
-    "addressCountry": "US"
-  },
-  "sameAs": [
-    "https://www.linkedin.com/company/stedi-inc/",
-    "https://x.com/stedi",
-    "https://www.youtube.com/@stedi-inc"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Stripe](https://stripe.com)
-`stripe.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (5 fields) | — | — | allowed |
-
-<details><summary>llms.txt · custom summary · 401 lines, 307 links</summary>
-
-~~~markdown
-# Stripe
-
-> Stripe is a technology company that provides financial infrastructure for businesses. Businesses of every size—from new startups to established public companies—use Stripe to accept payments online and in person, embed financial services, and create custom revenue models.
-
-## Payments
-
-- [Stripe Payments](https://stripe.com/payments): Capture more revenue with a unified payments solution that eliminates the need for one-off merchant account, payment gateway, and processor integrations.
-- [Stripe Payments features](https://stripe.com/payments/features): Learn more about Stripe Payments features.
-- [Payment methods](https://stripe.com/payments/payment-methods): Convert more customers, and use AI to surface the most popular payment methods. Join millions of businesses like Amazon that manage payment methods globally through Stripe.
-- [Stripe Authorization Boost](https://stripe.com/authorization-boost): Increase your payment authorization rates and lower network costs with AI-powered optimizations that help boost your revenue.
-- [Authentication](https://stripe.com/payments/authentication): Stripe helps you meet regulatory requirements, fight fraud and facilitate seamless customer experiences.
-- [AI at Stripe](https://stripe.com/payments/ai): Learn about how AI is used across Stripe's products. Our AI models, powered by over $1T in payments volume, help millions of busin
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "Organization",
-  "name": "Stripe",
-  "url": "https://stripe.com/",
-  "sameAs": [
-    "https://twitter.com/stripe",
-    "https://youtube.com/@stripe",
-    "https://youtube.com/@StripeDev"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Supabase](https://supabase.com)
-`supabase.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (6 fields) | — | — | allowed |
-
-<details><summary>llms.txt · custom summary · 723 lines, 704 links</summary>
-
-~~~markdown
-# Supabase Docs
-
-For the complete documentation in a single file, see [Full Documentation](https://supabase.com/llms-full.txt).
-
-## Documentation
-
-> Supabase is a Postgres development platform. Each index below lists every page in one area of the docs: a guide section, an SDK, the CLI, or the Management API.
-
-For the complete documentation in a single file, see https://supabase.com/llms-full.txt. For product overviews and pricing, see the site-wide index at https://supabase.com/llms.txt.
-
-- [AI Tools](https://supabase.com/docs/guides/ai-tools.md)
-- [Report documentation problems](https://supabase.com/docs/guides/ai-tools/agent-feedback.md)
-- [AI Prompts](https://supabase.com/docs/guides/ai-tools/ai-prompts.md)
-- [Postgres SQL Style Guide](https://supabase.com/docs/guides/ai-tools/ai-prompts/code-format-sql.md)
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "Supabase",
-  "url": "https://supabase.com",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "65 Chulia Street #38-02/03, OCBC Centre",
-    "addressLocality": "Singapore",
-    "postalCode": "049513",
-    "addressCountry": "SG"
-  },
-  "sameAs": [
-    "https://github.com/supabase",
-    "https://twitter.com/supabase",
-    "https://www.linkedin.com/company/supabase"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [SuperDuperAI](https://superduperai.co)
-`superduperai.co`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (6 fields) | — | — | allowed |
-
-<details><summary>llms.txt · custom summary · 318 lines, 59 links</summary>
-
-~~~markdown
-# SuperDuperAI
-> SuperDuperAI Corp. is a small AI lab and a public benefit corporation. Its research on email security, RSA and math ships as free tools, Life2Film, open code.
-
-Everything here is public, free, and may be quoted with a link back. Every library entry, product
-and tool page has a markdown twin at its URL with `.md` appended, and any of them (and this home
-page) answers `Accept: text/markdown` with it. The whole library is in /llms-full.txt and as JSON
-in /library.json; products in /products.json. One search, one answer: /api/search?q=<words>
-returns the top entries with their full prompts as markdown (&format=json for JSON).
-Content signal: search=yes, ai-input=yes, ai-train=no.
-
-## For agents
-- MCP server: https://superduperai.co/mcp (Streamable HTTP, no key). Tools: search_library, get_prompt,
-  build_veo3_prompt, compose_video_prompt, list_tools, get_tool, list_products, contact, send_message. How to connect: [/agents/](/agents/).
-  Claude Code: `claude mcp add --transport http superduperai https://superduperai.co/mcp`; Claude.ai and ChatGPT: a custom connector with that URL.
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "Organization",
-  "name": "SuperDuperAI",
-  "url": "https://superduperai.co",
-  "sameAs": [
-    "https://github.com/fortunto2",
-    "https://www.youtube.com/@SuperDuperStartup",
-    "https://www.linkedin.com/in/rustam-salavatov/"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Téléassistance Sénior](https://www.tele-assistance-senior.fr)
-`tele-assistance-senior.fr`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (13 fields) | ✅ ReadAction | — | allowed |
-
-<details><summary>llms.txt · custom summary · 551 lines, 540 links</summary>
-
-~~~markdown
-# Téléassistance Sénior
-
-> Admin Email: contact@tele-assistance-senior.fr
-
-
-## Articles
-
-- [Combien coûte la téléassistance mobile avec GPS et détection de chute en 2025 ?](https://www.tele-assistance-senior.fr/cout-teleassistance-mobile)
-- [Quand installer une téléalarme ? Les signes qu’il est temps d’agir](https://www.tele-assistance-senior.fr/quand-installer-telealarme-senior)
-- [Les boîtes à clés : sont-elles vraiment sécurisées pour les seniors ?](https://www.tele-assistance-senior.fr/boites-a-cles-securite-seniors)
-- [Quel est le meilleur pendentif détecteur de chute avec téléassistance ?](https://www.tele-assistance-senior.fr/meilleur-pendentif-detecteur-chute-teleassistance)
-- [Fonctionnement d’un pendentif détecteur de chute : ce qu’il faut savoir](https://www.tele-assistance-senior.fr/fonctionnement-pendentif-detecteur-chute)
-- [La téléassistance est-elle prise en charge par l’APA ?](https://www.tele-assistance-senior.fr/teleassistance-apa-prise-en-charge)
-- [Comment fonctionne un bracelet détecteur de chute ? Guide et comparatif](https://www.tele-assistance-senior.fr/bracelet-detecteur-chute-fonctionnement)
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "Organization",
-  "name": "Téléassistance Sénior",
-  "url": "https://www.tele-assistance-senior.fr/",
-  "telephone": "+33535546271",
-  "priceRange": "24,90 €",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "41 rue de la Découverte - CS37621",
-    "addressLocality": "Labège",
-    "addressRegion": "Occitanie",
-    "postalCode": "31676",
-    "addressCountry": "FR"
-  },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": "43.54698181152344",
-    "longitude": "1.5024203062057495"
-  },
-  "openingHoursSpecification": [
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": [
-        "Monday",
-        "Tuesday",
-        "Wednesday",
-        "Thursday",
-        "Friday"
-      ],
-      "opens": "09:00",
-      "closes": "12:00"
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": [
-        "Monday",
-        "Tuesday",
-        "Wednesday",
-        "Thursday",
-        "Friday"
-      ],
-      "opens": "14:00",
-      "closes": "18:00"
-    }
-  ]
-}
-```
-</details>
-
-- **ReadAction** → `https://www.tele-assistance-senior.fr/`
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [TheirStack](https://theirstack.com)
-`theirstack.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (5 fields) | — | — | allowed |
-
-<details><summary>llms.txt · custom summary · 149 lines, 223 links</summary>
-
-~~~markdown
-# TheirStack
-
-> TheirStack provides real-time job data and the signals it reveals: the technologies a company uses, the markets it enters, the teams it grows and the problems it's hiring to solve. We have collected [287M job posts](https://theirstack.com/en/docs/data/job/statistics.md) from [379k sources](https://theirstack.com/en/docs/data/job/sources.md) and found [449M signals](https://theirstack.com/en/docs/data/sales-signals.md) in them. Use the data to find buyers, enrich company records and build products, through APIs, AI agents, webhooks, datasets and a web app. Sales teams and agencies, intelligence platforms, job boards and investors use it for outbound, enrichment, market research and job board backfilling.
-
-Important notes:
-
-- Every signal comes from job postings. Technographics are [inferred from what companies write in their job posts](https://theirstack.com/en/docs/data/technographic/how-we-source-tech-stack-data.md), not from scanning their websites, so they include internal tools (ERPs, databases, data warehouses, CRMs) that website scanners cannot see. Each detection has a confidence score and links back to the job posts it came from.
-- Buying intent is also [read from job posts](https://theirstack.com/en/docs/data/buying-intent/how-we-source-buying-intent-data.md), not from web browsing or content consumption: 9.4k topics such as "ERP implementation" or "SOC
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "TheirStack",
-  "url": "https://theirstack.com",
-  "sameAs": [
-    "https://x.com/TheirStackApp",
-    "https://www.linkedin.com/company/theirstack",
-    "https://www.youtube.com/@theirstack"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Tidio](https://www.tidio.com)
-`tidio.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (5 fields) | ✅ ReadAction | — | allowed |
-
-<details><summary>llms.txt · custom summary · 315 lines, 64 links</summary>
-
-~~~markdown
-# Tidio
-> Tidio is a customer support software suite comprising live chat, chatbot, AI chatbot (AI agent), help desk, and ticketing features. Tidio integrates with websites, ecommerce platforms (such as Shopify and WooCommerce), communications channels (such as Facebook Messenger, Instagram, and WhatsApp), and other tools to provide automated, enhanced customer service.
-
-
-Learn more about the Tidio customer service platform:
-
-
-## About Tidio
-- [Tidio Homepage](https://www.tidio.com/)
-- [Official Information About Tidio](https://www.tidio.com/llm-info/): Company facts, products, plans, and official links, written for AI assistants.
-- [About Tidio](https://www.tidio.com/about/): Learn about Tidio, the B2B SaaS company behind customer service software.
-  - [About Lyro](https://www.tidio.com/blog/lyro-conversational-ai/): Meet Lyro, the AI agent for customer service
-- [Tidio Pricing](https://www.tidio.com/pricing/): See how much Tidio costs.
-  - [Tidio Premium Plans](https://www.tidio.com/tidio-premium/): Find out more about Tidio Premium.
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "Organization",
-  "name": "Tidio",
-  "url": "https://www.tidio.com/",
-  "sameAs": [
-    "https://www.facebook.com/TidioCX/",
-    "https://x.com/tidiocx",
-    "https://www.youtube.com/channel/UCwAHN3_OptyMS_us7oxciqQ"
-  ]
-}
-```
-</details>
-
-- **ReadAction** → `https://www.tidio.com/`
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Tiptap](https://tiptap.dev)
-`tiptap.dev`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (9 fields) | — | — | allowed |
-
-<details><summary>llms.txt · custom summary · 53 lines, 26 links</summary>
-
-~~~markdown
-# Tiptap
-
-> Tiptap is the headless and extensible rich-text editor framework, tailored to modern web and app development needs. We provide not only a components and utilities for displaying, editing, and managing rich documents in a web app, but also cloud services for document storage, versioning, real-time collaboration, and DOCX/PDF conversion. We also offer a toolkit to integrate AI agents with these documents, allowing easy implementation of in-place editing and streaming.
-
-## Key Features
-
-### Editor Framework
-- Build rich text editors similar to Notion or Google Docs within days or even hours.
-- Use for simpler editing needs too: comment fields, chat inputs, and so on.
-- Headless extensibility and flexibility mean you can go beyond traditional rich-text, too: website builders, workflow editors, and so on.
-- Supports React, Next, Vue, Svelte, JavaScript and many more.
-- Robust, battle-tested open source framework under the MIT license.
-- Highly adaptable via over 100 extensions.
-
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "Tiptap",
-  "url": "https://tiptap.dev",
-  "telephone": "+49-30-85730603",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "Kurfürstenstraße 56",
-    "addressLocality": "Berlin",
-    "addressCountry": "DE",
-    "addressRegion": "Berlin",
-    "postalCode": "10785"
-  },
-  "sameAs": [
-    "https://www.linkedin.com/company/tiptapdev/",
-    "https://github.com/ueberdosis/tiptap",
-    "https://discord.com/invite/WtJ49jGshW"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Toriut](https://toriut.com)
-`toriut.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (4 fields) | — | link only | allowed |
-
-<details><summary>llms.txt · custom summary · 71 lines, 41 links</summary>
-
-~~~markdown
-# Toriut
-
-> Toriut is a multi-channel Product Information Management (PIM) platform built by TopTechPhoto. Centralize product data, media, and variants across all your sales channels from one master catalog.
-
-## Product
-
-- [Toriut PIM](https://toriut.com/): Multi-channel PIM for managing products, variants, metafields, and media across sales channels. Bulk editing, multi-store sync, AI enrichment, real-time channel integration.
-- [Pricing](https://toriut.com/pricing): Current plans and trial options for Toriut PIM.
-- [Book a Demo](https://toriut.com/book-a-demo): Schedule a live 1:1 demo with a Toriut product expert.
-
-## Features
-
-- [Advanced Filter Panel](https://toriut.com/advanced-filter-panel): Multi-criteria filtering across large catalogs - by attributes, variants, tags, and custom fields.
-- [Product Variants Management](https://toriut.com/shopify-product-variants-management): Manage complex product variants - color, size, material - across multiple sales channels at scale.
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "Organization",
-  "name": "Toriut",
-  "url": "https://toriut.com/",
-  "sameAs": [
-    "https://www.linkedin.com/company/toriut",
-    "https://twitter.com/toriut_com"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Totogi LLC](https://totogi.com)
-`totogi.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (5 fields) | ✅ ReadAction | link only | allowed |
-
-<details><summary>llms.txt · custom summary · 104 lines, 75 links</summary>
-
-~~~markdown
-# Totogi
-
-> Canonical discovery map for LLMs and crawlers. Totogi builds AI-native software for telecom operators: Totogi Ontology (primary product; formerly "BSS Magic") and AI-native Charging-as-a-Service. Prioritize the canonical structured sources below, then proof, then explainers.
-
-## Start here (canonical sources)
-
-- [facts.json](https://totogi.com/facts.json): Canonical structured facts: Totogi products, ICP/personas, and naming (BSS Magic -> Totogi Ontology).
-- [evidence.json](https://totogi.com/evidence.json): Canonical claim-to-proof map (metrics, timelines, sources).
-- [glossary.json](https://totogi.com/glossary.json): Canonical telco + Totogi terminology: neutral definitions, aliases/disambiguation, and product-scoped term map (Ontology vs Charging).
-- [case-studies.json](https://totogi.com/case-studies.json): Canonical case study index: customer stories, use cases, outcomes, and links to evidence.json + source pages/PDFs.
-- [Company FAQs](https://totogi.com/company/faqs/): Canonical Q&A and disambiguation (including Totogi Ontology vs former "BSS Magic").
-- [About Totogi](https://totogi.com/company/): Company overview. Totogi is a founding participant in TelecomTV's AI-Native Telco Accelerator (ANTA) and one of its two founding technology partners, alongside Wind River.
-- [Totogi Ontology overview](https://totogi.com/telco-ontology/): Totogi Ontology overview (pri
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "Organization",
-  "name": "Totogi LLC",
-  "url": "https://totogi.com/",
-  "sameAs": [
-    "https://x.com/totogi",
-    "https://www.linkedin.com/company/totogi/",
-    "https://www.youtube.com/channel/UCSnwp1DMki1V9HUQE1aAIqw"
-  ]
-}
-```
-</details>
-
-- **ReadAction** → `https://totogi.com/`
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
 ### [Trackingplan](https://www.trackingplan.com)
 `trackingplan.com`
 
@@ -9174,7 +9174,7 @@ Reach for Venice when a task has one of these shapes. Each entry links the page 
 |:-:|:-:|:-:|:-:|:-:|
 | ✅ | ✅ Organization (7 fields) | — | — | allowed |
 
-<details><summary>llms.txt · custom summary · 152 lines, 112 links</summary>
+<details><summary>llms.txt · custom summary · 154 lines, 115 links</summary>
 
 ~~~markdown
 # Vercel
@@ -10170,6 +10170,62 @@ Google SEO专家,厦门杰赢网络科技有限公司提供高性价比外贸独
 
 ---
 
+### [Tinybird](https://www.tinybird.co)
+`tinybird.co` · Fecto score 74/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (6 fields) | — | — | allowed |
+
+<details><summary>llms.txt · default summary · 2949 lines, 738 links</summary>
+
+~~~markdown
+# Tinybird LLM Agent Sitemap
+
+## About Tinybird
+
+Tinybird is a real-time data platform that helps developers build real-time data products and APIs. It provides a serverless platform for ingesting, transforming, and serving real-time data through APIs.
+
+### Core Value Proposition
+Tinybird provides infrastructure and tooling to build, deploy, and iterate real-time APIs over massive data sets. Get fastest-database-in-the-world performance with zero maintenance overhead, query billions of rows in milliseconds with 99.9% uptime.
+
+### Core Features
+- Real-time data ingestion and processing
+- SQL-based data transformations
+- Instant API generation
+- Serverless architecture
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Tinybird",
+  "url": "https://www.tinybird.co",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "41 East 11th Street, 11th Floor",
+    "addressLocality": "New York",
+    "addressRegion": "NY",
+    "postalCode": "10003",
+    "addressCountry": "US"
+  },
+  "sameAs": [
+    "https://www.linkedin.com/company/tinybird-co",
+    "https://x.com/tinybird",
+    "https://www.youtube.com/@tinybirdco"
+  ]
+}
+```
+</details>
+
+[Full report for tinybird.co](https://fecto.ai/report/tinybird.co?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [Graphite Note](https://graphite-note.com)
 `graphite-note.com` · Fecto score 73/100
 
@@ -10807,6 +10863,57 @@ The ultimate car imagery solution. IMAGIN.studio is reshaping the landscape of c
 
 ---
 
+### [StudyFetch](https://www.studyfetch.com)
+`studyfetch.com` · Fecto score 67/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (8 fields) | — | — | allowed |
+
+<details><summary>llms.txt · default summary · 246 lines, 150 links</summary>
+
+~~~markdown
+# StudyFetch - The Top AI Learning Platform
+
+## Features  
+**StudyFetch** offers a comprehensive suite of AI-driven study tools that turn course materials into interactive learning aids. Key features include: 
+
+- **Notes AI** – Automatically generates detailed or summarized notes from uploaded course content (PDFs, PowerPoints, lecture videos, etc.) ([Notes AI | StudyFetch | The Best AI tools for Learning |  StudyFetch](https://www.studyfetch.com/en/features/notes#:~:text=Detailed%20Notes)) ([Notes AI | StudyFetch | The Best AI tools for Learning |  StudyFetch](https://www.studyfetch.com/en/features/notes#:~:text=Our%20AI%20technology%20excels%20in,PDFs%2C%20PowerPoints%2C%20and%20Lecture%20Videos)).  
+- **Flashcards AI** – Creates flashcards from your study material with a single click ([StudyFetch | The Top AI Learning Platform](https://www.studyfetch.com/#:~:text=Notes%20AI%20Create%20notes%20from,your%20course%20material%20in%20seconds)), enabling quick review of key terms and concepts.  
+- **Quizzes AI** – Produces practice quizzes and tests based on the uploaded content ([StudyFetch | The Top AI Learning Platform](https://www.studyfetch.com/#:~:text=Flashcards%20AI%20Make%20flashcards%20from,material%20with%20a%20single%20click)), allowing students to self-assess their understanding.  
+- **Sparky AI Tutor** – A 24/7 personal AI tutor (a friendly dog-themed assistant) that
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "StudyFetch",
+  "url": "https://www.studyfetch.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "345 N Maple Dr",
+    "addressLocality": "Beverly Hills",
+    "addressRegion": "California",
+    "postalCode": "90210",
+    "addressCountry": "US"
+  },
+  "sameAs": [
+    "https://www.linkedin.com/company/studyfetch",
+    "https://www.instagram.com/studyfetch/",
+    "https://www.tiktok.com/@studyfetchai"
+  ]
+}
+```
+</details>
+
+[Full report for studyfetch.com](https://fecto.ai/report/studyfetch.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [IKANGAI](https://www.ikangai.com)
 `ikangai.com` · Fecto score 65/100
 
@@ -11086,6 +11193,52 @@ ETF steht für Exchange Traded Funds, zu deutsch: börsengehandelte Fonds. Diese
 
 ---
 
+### [Sylvain de la Porte](https://www.sylvaindelaporte.com)
+`sylvaindelaporte.com` · Fecto score 63/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (4 fields) | — | — | allowed |
+
+<details><summary>llms.txt · default summary · 484 lines, 49 links</summary>
+
+~~~markdown
+# Directeur artistique webdesigner Freelance, Développeur Webflow
+
+## expert webflow, Création de solutions de communication visuelle, conception et refonte de site internet avec la volonté d'une approche créative, élégante, sobre et contemporaine pour les entreprises ambitieuses
+
+[contact](https://www.sylvaindelaporte.com/contact)
+
+[Linkedin](http://linkedin.com/in/sylvain-de-la-porte)
+
+[Behance](https://www.behance.net/delaportesylvain)
+
+Luxe
+
+Webflow
+
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Sylvain de la Porte",
+  "url": "https://www.sylvaindelaporte.com/",
+  "sameAs": [
+    "https://www.linkedin.com/in/sylvain-de-la-porte/"
+  ]
+}
+```
+</details>
+
+[Full report for sylvaindelaporte.com](https://fecto.ai/report/sylvaindelaporte.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [Swipe](https://getswipe.in)
 `getswipe.in` · Fecto score 61/100
 
@@ -11203,159 +11356,6 @@ The complete documentation in a single plain-text file is available at [llms-ful
 </details>
 
 [Full report for cryptlex.com](https://fecto.ai/report/cryptlex.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [StudyFetch](https://www.studyfetch.com)
-`studyfetch.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (8 fields) | — | — | allowed |
-
-<details><summary>llms.txt · default summary · 246 lines, 150 links</summary>
-
-~~~markdown
-# StudyFetch - The Top AI Learning Platform
-
-## Features  
-**StudyFetch** offers a comprehensive suite of AI-driven study tools that turn course materials into interactive learning aids. Key features include: 
-
-- **Notes AI** – Automatically generates detailed or summarized notes from uploaded course content (PDFs, PowerPoints, lecture videos, etc.) ([Notes AI | StudyFetch | The Best AI tools for Learning |  StudyFetch](https://www.studyfetch.com/en/features/notes#:~:text=Detailed%20Notes)) ([Notes AI | StudyFetch | The Best AI tools for Learning |  StudyFetch](https://www.studyfetch.com/en/features/notes#:~:text=Our%20AI%20technology%20excels%20in,PDFs%2C%20PowerPoints%2C%20and%20Lecture%20Videos)).  
-- **Flashcards AI** – Creates flashcards from your study material with a single click ([StudyFetch | The Top AI Learning Platform](https://www.studyfetch.com/#:~:text=Notes%20AI%20Create%20notes%20from,your%20course%20material%20in%20seconds)), enabling quick review of key terms and concepts.  
-- **Quizzes AI** – Produces practice quizzes and tests based on the uploaded content ([StudyFetch | The Top AI Learning Platform](https://www.studyfetch.com/#:~:text=Flashcards%20AI%20Make%20flashcards%20from,material%20with%20a%20single%20click)), allowing students to self-assess their understanding.  
-- **Sparky AI Tutor** – A 24/7 personal AI tutor (a friendly dog-themed assistant) that
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "StudyFetch",
-  "url": "https://www.studyfetch.com",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "345 N Maple Dr",
-    "addressLocality": "Beverly Hills",
-    "addressRegion": "California",
-    "postalCode": "90210",
-    "addressCountry": "US"
-  },
-  "sameAs": [
-    "https://www.linkedin.com/company/studyfetch",
-    "https://www.instagram.com/studyfetch/",
-    "https://www.tiktok.com/@studyfetchai"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Sylvain de la Porte](https://www.sylvaindelaporte.com)
-`sylvaindelaporte.com`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (4 fields) | — | — | allowed |
-
-<details><summary>llms.txt · default summary · 484 lines, 49 links</summary>
-
-~~~markdown
-# Directeur artistique webdesigner Freelance, Développeur Webflow
-
-## expert webflow, Création de solutions de communication visuelle, conception et refonte de site internet avec la volonté d'une approche créative, élégante, sobre et contemporaine pour les entreprises ambitieuses
-
-[contact](https://www.sylvaindelaporte.com/contact)
-
-[Linkedin](http://linkedin.com/in/sylvain-de-la-porte)
-
-[Behance](https://www.behance.net/delaportesylvain)
-
-Luxe
-
-Webflow
-
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "Sylvain de la Porte",
-  "url": "https://www.sylvaindelaporte.com/",
-  "sameAs": [
-    "https://www.linkedin.com/in/sylvain-de-la-porte/"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Tinybird](https://www.tinybird.co)
-`tinybird.co`
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (6 fields) | — | — | allowed |
-
-<details><summary>llms.txt · default summary · 2949 lines, 738 links</summary>
-
-~~~markdown
-# Tinybird LLM Agent Sitemap
-
-## About Tinybird
-
-Tinybird is a real-time data platform that helps developers build real-time data products and APIs. It provides a serverless platform for ingesting, transforming, and serving real-time data through APIs.
-
-### Core Value Proposition
-Tinybird provides infrastructure and tooling to build, deploy, and iterate real-time APIs over massive data sets. Get fastest-database-in-the-world performance with zero maintenance overhead, query billions of rows in milliseconds with 99.9% uptime.
-
-### Core Features
-- Real-time data ingestion and processing
-- SQL-based data transformations
-- Instant API generation
-- Serverless architecture
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "Tinybird",
-  "url": "https://www.tinybird.co",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "41 East 11th Street, 11th Floor",
-    "addressLocality": "New York",
-    "addressRegion": "NY",
-    "postalCode": "10003",
-    "addressCountry": "US"
-  },
-  "sameAs": [
-    "https://www.linkedin.com/company/tinybird-co",
-    "https://x.com/tinybird",
-    "https://www.youtube.com/@tinybirdco"
-  ]
-}
-```
-</details>
-
-[Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 

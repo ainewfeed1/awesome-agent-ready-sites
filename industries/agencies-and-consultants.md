@@ -2,11 +2,11 @@
 
 Marketing agencies, coaches and consultants that make their offer and their intro call readable to assistants.
 
-Updated 2026-12-19 · 127 sites checked · 44 listed · [back to the list](../README.md)
+Updated 2026-12-20 · 127 sites checked · 43 listed · [back to the list](../README.md)
 
 | | Sites checked | Listed | llms.txt | …auto-generated | Business record | Declared action | Booking provider | Blocks an AI crawler |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|
-| Agencies and consultants | 127 | 44 | 46% | 50% | 83% | 0% | 14% | 17% |
+| Agencies and consultants | 127 | 43 | 46% | 51% | 83% | 0% | 13% | 17% |
 
 Percentages are of the sites that answered; *auto-generated* is the share of llms.txt files signed by an SEO plugin or still carrying a default summary. Only sites that show at least two signals and let AI crawlers in are listed below.
 
@@ -689,106 +689,6 @@ Phone +1 502-387-1142. Email shaun@shaunwilsondesigns.com. Hours Monday to Frida
 
 ---
 
-### [Gulf Coast Web Design & Marketing](https://www.gulfcoast.dev)
-`gulfcoast.dev` · Fecto score 74/100
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ ProfessionalService (13 fields) | — | ✅ Cal.com | allowed |
-
-<details><summary>llms.txt · default summary · 44 lines, 17 links</summary>
-
-~~~markdown
-# Gulf Coast Web Design &amp; Marketing
-
-Gulf Coast Web Design &amp; Marketing is a small business that helps other small businesses succeed in today&#x27;s digital world. Contact us for all your website needs!
-
-## Pages
-
-
-- [Blog](https://www.gulfcoast.dev/blog): Get the latest tips, tools, and insights in web design with our blog, where we share expert advice to help you optimize and elevate your website. 
-
-- [Specials](https://www.gulfcoast.dev/specials): Save 25% on SEO, AI search, social media, Google Ads and Google Business Profile plans from sign-up through 2027. Sign up by Dec 31. Tampa, FL.
-
-- [Contact](https://www.gulfcoast.dev/contact): Contact Gulf Coast Web Design & Marketing in Tampa, FL to discuss your website goals, request a quote, or schedule a free consultation today.
-
-- [FAQs](https://www.gulfcoast.dev/faqs): Find answers to common questions about web design, pricing, SEO, and support from Gulf Coast Web Design & Marketing in Tampa, FL.
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": [
-    "ProfessionalService",
-    "LocalBusiness"
-  ],
-  "name": "Gulf Coast Web Design & Marketing",
-  "url": "https://www.gulfcoast.dev/",
-  "telephone": "+1-813-279-0484",
-  "priceRange": "$$",
-  "address": {
-    "@type": "PostalAddress",
-    "addressLocality": "Wesley Chapel",
-    "addressRegion": "FL",
-    "addressCountry": "US"
-  },
-  "areaServed": [
-    {
-      "@type": "City",
-      "name": "Tampa, FL"
-    },
-    {
-      "@type": "City",
-      "name": "Wesley Chapel, FL"
-    },
-    {
-      "@type": "AdministrativeArea",
-      "name": "Tampa Bay Area, FL"
-    }
-  ],
-  "sameAs": [
-    "https://facebook.com/people/Gulf-Coast-Web-Design-and-Marketing-LLC/100078545028606/",
-    "https://instagram.com/gulfcoastwebdesign/",
-    "https://www.google.com/maps/place/Gulf+Coast+Web+Design+%26+Marketing/data=!4m2!3m1!1s0x0:0xf9f7d28c646f554c"
-  ],
-  "hasOfferCatalog": {
-    "@type": "OfferCatalog",
-    "name": "Web Design & Marketing Services",
-    "itemListElement": [
-      {
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Service",
-          "name": "Simple Website",
-          "description": "Custom web design and development with on-page SEO and minor updates. Hosting is $64/mo.",
-          "url": "https://www.gulfcoast.dev/web-design"
-        },
-        "priceCurrency": "USD",
-        "price": "700"
-      },
-      {
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Service",
-          "name": "SEO Website Package",
-          "description": "Custom web design and development with on-page SEO and edits on your rough draft. Hosting with minor updates is $64/mo.",
-          "url": "https://www.gulfcoast.dev/web-design"
-        },
-        "priceCurrency": "USD",
-        "price": "1150"
-      }
-    ]
-  }
-}
-```
-</details>
-
-[Full report for gulfcoast.dev](https://fecto.ai/report/gulfcoast.dev?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
 ### [JLB](https://jlbworks.com)
 `jlbworks.com` · Fecto score 74/100
 
@@ -1069,80 +969,6 @@ Prices on these pages are starting points. The exact figure is confirmed on the 
 </details>
 
 [Full report for websymphonies.com](https://fecto.ai/report/websymphonies.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Bungalow Web Design](https://bungalowwebdesign.com)
-`bungalowwebdesign.com` · Fecto score 71/100
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ ProfessionalService (11 fields) | — | — | allowed |
-
-<details><summary>llms.txt · custom summary · 96 lines, 81 links</summary>
-
-~~~markdown
-# Bungalow Web Design
-
-> We Help Small Businesses Attract New Customers
-
-
-## Posts
-
-- [Who Owns Your Website? A 10-Minute Check for Business Owners](https://bungalowwebdesign.com/who-owns-your-website/): Paying for a website and owning a website are two different things. Most business owners find that out on a bad day. The designer stops answering texts.
-- [How to Write Content for a Website (With Examples!)](https://bungalowwebdesign.com/how-to-write-content-for-a-website-with-examples/): Your customers are having a conversation in their head, and the businesses that win are the ones who know how to listen. "Write how you talk" is probably the most common copywriting advice you'll hear when learning how to write content for a website. And it's not wrong.
-- [3 Website Changes That Can Double Your Revenue in 2025 (5-Minute Read)](https://bungalowwebdesign.com/website-design-tips/): Have you ever felt a pang of envy when you see what a competitor charges for the same exact service? You live in the same town. Have the same experience. But you’re over here charging $3K while they’re charging twice that. What gives? It’s all about how they’re using psychology to communicate value with their website. And now you can do it too, without hiring a big-bucks marketing consultant. After building 100+ websites, these are the 3 website design tips we’ve identified that help businesses charge
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "ProfessionalService",
-  "name": "Bungalow Web Design",
-  "url": "https://bungalowwebdesign.com/",
-  "telephone": "+1-813-596-9141",
-  "address": {
-    "@type": "PostalAddress",
-    "addressLocality": "Tampa",
-    "addressRegion": "FL",
-    "addressCountry": "US"
-  },
-  "openingHoursSpecification": [
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": [
-        "Monday",
-        "Tuesday",
-        "Wednesday",
-        "Thursday",
-        "Friday"
-      ],
-      "opens": "09:00",
-      "closes": "18:00"
-    }
-  ],
-  "areaServed": [
-    {
-      "@type": "Place",
-      "name": "Tampa Bay Area, Florida"
-    },
-    {
-      "@type": "City",
-      "name": "Tampa, Florida"
-    }
-  ],
-  "sameAs": [
-    "https://www.facebook.com/bungalowwebdesign",
-    "https://twitter.com/BungalowTPA",
-    "https://www.instagram.com/bungalowwebdesign/"
-  ]
-}
-```
-</details>
-
-[Full report for bungalowwebdesign.com](https://fecto.ai/report/bungalowwebdesign.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -2487,6 +2313,106 @@ Generated by Yoast SEO v29.0, this is an llms.txt file, meant for consumption by
 </details>
 
 [Full report for webdesigncharlottenc.com](https://fecto.ai/report/webdesigncharlottenc.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Gulf Coast Web Design & Marketing](https://www.gulfcoast.dev)
+`gulfcoast.dev` · Fecto score 74/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ ProfessionalService (13 fields) | — | — | allowed |
+
+<details><summary>llms.txt · default summary · 44 lines, 17 links</summary>
+
+~~~markdown
+# Gulf Coast Web Design & Marketing
+
+Gulf Coast Web Design & Marketing is a small business that helps other small businesses succeed in today's digital world. Contact us for all your website needs!
+
+## Pages
+
+
+- [Blog](https://www.gulfcoast.dev/blog): Get the latest tips, tools, and insights in web design with our blog, where we share expert advice to help you optimize and elevate your website. 
+
+- [Specials](https://www.gulfcoast.dev/specials): Save 25% on SEO, AI search, social media, Google Ads and Google Business Profile plans from sign-up through 2027. Sign up by Dec 31. Tampa, FL.
+
+- [Contact](https://www.gulfcoast.dev/contact): Contact Gulf Coast Web Design & Marketing in Tampa, FL to discuss your website goals, request a quote, or schedule a free consultation today.
+
+- [FAQs](https://www.gulfcoast.dev/faqs): Find answers to common questions about web design, pricing, SEO, and support from Gulf Coast Web Design & Marketing in Tampa, FL.
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": [
+    "ProfessionalService",
+    "LocalBusiness"
+  ],
+  "name": "Gulf Coast Web Design & Marketing",
+  "url": "https://www.gulfcoast.dev/",
+  "telephone": "+1-813-279-0484",
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Wesley Chapel",
+    "addressRegion": "FL",
+    "addressCountry": "US"
+  },
+  "areaServed": [
+    {
+      "@type": "City",
+      "name": "Tampa, FL"
+    },
+    {
+      "@type": "City",
+      "name": "Wesley Chapel, FL"
+    },
+    {
+      "@type": "AdministrativeArea",
+      "name": "Tampa Bay Area, FL"
+    }
+  ],
+  "sameAs": [
+    "https://facebook.com/people/Gulf-Coast-Web-Design-and-Marketing-LLC/100078545028606/",
+    "https://instagram.com/gulfcoastwebdesign/",
+    "https://www.google.com/maps/place/Gulf+Coast+Web+Design+%26+Marketing/data=!4m2!3m1!1s0x0:0xf9f7d28c646f554c"
+  ],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Web Design & Marketing Services",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Simple Website",
+          "description": "Custom web design and development with on-page SEO and minor updates. Hosting is $64/mo.",
+          "url": "https://www.gulfcoast.dev/web-design"
+        },
+        "priceCurrency": "USD",
+        "price": "700"
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "SEO Website Package",
+          "description": "Custom web design and development with on-page SEO and edits on your rough draft. Hosting with minor updates is $64/mo.",
+          "url": "https://www.gulfcoast.dev/web-design"
+        },
+        "priceCurrency": "USD",
+        "price": "1150"
+      }
+    ]
+  }
+}
+```
+</details>
+
+[Full report for gulfcoast.dev](https://fecto.ai/report/gulfcoast.dev?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 

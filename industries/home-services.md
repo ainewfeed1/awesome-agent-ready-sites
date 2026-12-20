@@ -2,11 +2,11 @@
 
 HVAC, plumbing, electrical, cleaning and repair companies with service areas and online booking an agent can use.
 
-Updated 2026-12-19 · 68 sites checked · 37 listed · [back to the list](../README.md)
+Updated 2026-12-20 · 78 sites checked · 40 listed · [back to the list](../README.md)
 
 | | Sites checked | Listed | llms.txt | …auto-generated | Business record | Declared action | Booking provider | Blocks an AI crawler |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|
-| Home services | 68 | 37 | 48% | 41% | 72% | 2% | 45% | 5% |
+| Home services | 78 | 40 | 46% | 41% | 69% | 1% | 40% | 7% |
 
 Percentages are of the sites that answered; *auto-generated* is the share of llms.txt files signed by an SEO plugin or still carrying a default summary. Only sites that show at least two signals and let AI crawlers in are listed below.
 
@@ -99,6 +99,97 @@ Percentages are of the sites that answered; *auto-generated* is the share of llm
 </details>
 
 [Full report for automaticclimate.com](https://fecto.ai/report/automaticclimate.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [MSP Plumbing Heating Air](https://mspplumbingheatingair.com)
+`mspplumbingheatingair.com` · Fecto score 78/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ HVACBusiness (11 fields) | — | ✅ ServiceTitan | allowed |
+
+<details><summary>llms.txt · custom summary · 51 lines, 27 links</summary>
+
+~~~markdown
+# MSP Plumbing Heating Air
+
+> MSP provides plumbing, heating, air conditioning, and electrical services in the Minneapolis-Saint Paul area of Minnesota.
+
+MSP has served the Twin Cities since 1918. Address: 2415 Ventura Drive, Woodbury, MN 55125-4510. Phone: (651) 228-9200.
+
+Our core service area covers seven counties: Anoka, Carver, Dakota, Hennepin, Ramsey, Scott, and Washington. MSP also lists Lonsdale, Minnesota among the communities it serves. Call to confirm service for a specific address.
+
+City pages describe areas MSP serves. They do not identify separate branch offices. Project prices describe past jobs; current quotes depend on the home and work required.
+
+## Business and service area
+
+- [MSP homepage](https://mspplumbingheatingair.com/): Business overview and home services.
+- [About MSP](https://mspplumbingheatingair.com/about/): Company history and team.
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": [
+    "HVACBusiness",
+    "Plumber",
+    "Electrician"
+  ],
+  "name": "MSP Plumbing Heating Air",
+  "url": "https://mspplumbingheatingair.com/",
+  "telephone": "+1-651-228-9200",
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "2415 Ventura Drive",
+    "addressLocality": "Woodbury",
+    "addressRegion": "MN",
+    "postalCode": "55125-4510",
+    "addressCountry": "US"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 44.913906,
+    "longitude": -92.9706284
+  },
+  "openingHoursSpecification": {
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "opens": "00:00",
+    "closes": "23:59",
+    "description": "Telephone and online scheduling available 24 hours a day. Service appointments are confirmed by our team."
+  },
+  "areaServed": [
+    {
+      "@type": "AdministrativeArea",
+      "name": "Minneapolis–Saint Paul metropolitan area, Minnesota"
+    },
+    {
+      "@type": "City",
+      "name": "Lonsdale, Minnesota"
+    }
+  ],
+  "sameAs": [
+    "https://www.youtube.com/channel/UCx57XXyyrB_upKyBmxzy62w",
+    "https://www.facebook.com/MSPPlumbingHeatingAir",
+    "https://www.instagram.com/mspplumbingheatingair/"
+  ]
+}
+```
+</details>
+
+[Full report for mspplumbingheatingair.com](https://fecto.ai/report/mspplumbingheatingair.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -1243,6 +1334,77 @@ Website: https://genzryan.com/
 </details>
 
 [Full report for genzryan.com](https://fecto.ai/report/genzryan.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Madison](https://southportheating.com)
+`southportheating.com` · Fecto score 31/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ LocalBusiness (8 fields) | — | — | allowed |
+
+<details><summary>llms.txt · custom summary · 311 lines, 291 links</summary>
+
+~~~markdown
+# Southport Plumbing, Heating & Cooling - Madison
+
+> Trusted Home Service Experts For The Greater Wisconsin Areas
+
+Website: https://southportheating.com/
+
+## Sitemaps
+
+- [XML sitemap](https://southportheating.com/sitemap.xml): every page search engines should index
+
+## Posts
+
+- [Do You Need Furnace Repair in Mequon, WI, Before Winter?](https://southportheating.com/blog/2026/11/13/do-you-need-furnace-repair-in-mequon-wi-before-winter.md): Can your furnace hold up to a frigid Wisconsin winter? Find out whether or not you need furnace maintenance or furnace repair in Mequon, WI, with our guide!
+- [Furnace Always Running? Get Furnace Repair in River Hills](https://southportheating.com/blog/2026/11/13/furnace-always-running-get-furnace-repair-in-river-hills.md): Is your furnace constantly running and you don’t know why? Check out our homeowner’s guide to see if you need expert furnace repair in River Hills, WI!
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "LocalBusiness",
+  "name": "Madison",
+  "url": "https://southportheating.com/",
+  "telephone": "608-607-6900",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "3304 Dairy Dr Madison, WI 53718",
+    "addressCountry": "US"
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": "Monday",
+      "opens": "07:00",
+      "closes": "19:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": "Tuesday",
+      "opens": "07:00",
+      "closes": "19:00"
+    }
+  ],
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": 4.9,
+    "reviewCount": 276,
+    "bestRating": 5
+  },
+  "sameAs": [
+    "https://share.google/KYrP9BFpo9RwASyqn"
+  ]
+}
+```
+</details>
+
+[Full report for southportheating.com](https://fecto.ai/report/southportheating.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -2837,6 +2999,82 @@ NW Maids
 </details>
 
 [Full report for perfectplumbingheatingair.com](https://fecto.ai/report/perfectplumbingheatingair.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Soderlin Plumbing, Heating & Air Conditioning](https://www.soderlin.com)
+`soderlin.com` · Fecto score 70/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ LocalBusiness (11 fields) | — | link only | allowed |
+
+<details><summary>llms.txt · default summary · 72 lines, 31 links</summary>
+
+~~~markdown
+# Soderlin Plumbing, Heating & Air Conditioning
+
+
+
+## Pages
+
+
+- [Home](https://www.soderlin.com/): Are you looking for experienced plumbers in Minneapolis, MN? Look no further than our team at Soderlin Plumbing, Heating & Air Conditioning!
+
+- [Water Heater Services](https://www.soderlin.com/water-heater-services): Get expert water heater installation & repair by Soderlin Plumbing, Heating & Air Conditioning. Contact us for estimates! Minneapolis, MN.
+
+- [Reviews](https://www.soderlin.com/reviews): Read customer reviews on Soderlin's plumbing & HVAC services. Learn more! Minneapolis, MN.
+
+- [Plumbing Services](https://www.soderlin.com/plumbing-services): Get reliable plumbing services, including water heaters & emergency help by Soderlin Plumbing, Heating & Air Conditioning. Learn more! Twin Cities, MN.
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": {
+    "@vocab": "http://schema.org/"
+  },
+  "@type": "LocalBusiness",
+  "name": "Soderlin Plumbing, Heating & Air Conditioning",
+  "url": "https://www.soderlin.com",
+  "telephone": "(612) 409-7388",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "3612 Cedar Ave S",
+    "addressLocality": "Minneapolis",
+    "addressRegion": "MN",
+    "postalCode": "55407",
+    "addressCountry": "US"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": "44.93723",
+    "longitude": "-93.24774"
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
+      "opens": "07:00",
+      "closes": "16:00"
+    }
+  ],
+  "sameAs": [
+    "https://twitter.com/soderlinplumbin"
+  ]
+}
+```
+</details>
+
+[Full report for soderlin.com](https://fecto.ai/report/soderlin.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 

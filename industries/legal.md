@@ -2,11 +2,11 @@
 
 Law firms and legal services that tell assistants what they handle, where, and how to start a consultation.
 
-Updated 2026-12-19 · 65 sites checked · 22 listed · [back to the list](../README.md)
+Updated 2026-12-20 · 76 sites checked · 26 listed · [back to the list](../README.md)
 
 | | Sites checked | Listed | llms.txt | …auto-generated | Business record | Declared action | Booking provider | Blocks an AI crawler |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|
-| Legal | 65 | 22 | 44% | 60% | 82% | 2% | 7% | 16% |
+| Legal | 76 | 26 | 43% | 52% | 84% | 1% | 6% | 13% |
 
 Percentages are of the sites that answered; *auto-generated* is the share of llms.txt files signed by an SEO plugin or still carrying a default summary. Only sites that show at least two signals and let AI crawlers in are listed below.
 
@@ -631,6 +631,344 @@ Last updated: September 2026
 </details>
 
 [Full report for forthepeople.com](https://fecto.ai/report/forthepeople.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Wilson Ratledge, PLLC](https://www.wrlaw.com)
+`wrlaw.com` · Fecto score 71/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ LegalService (12 fields) | — | — | allowed |
+
+<details><summary>llms.txt · custom summary · 97 lines, 60 links</summary>
+
+~~~markdown
+# Wilson Ratledge, PLLC
+
+> A Raleigh, North Carolina law firm providing business, estate, trust, tax and litigation guidance to families and businesses, including business law, tax controversy, estate and trust planning, administration and disputes, civil litigation, commercial bankruptcy litigation, government defense, real estate and land use, and workers' compensation defense.
+
+## Firm Overview
+
+- **Full Legal Name:** Wilson Ratledge PLLC
+- **Practice Focus:** Business law, tax issues, and estate and trust planning, administration and disputes
+- **Office:** 4600 Marriott Dr., Suite 400, Raleigh, North Carolina 27612
+- **Primary Phone:** 919-787-7711
+- **Fax:** 919-787-7710
+- **Hours:** Monday through Friday 8:00 a.m. – 5:00 p.m.
+- **Website:** https://www.wrlaw.com/
+
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "LegalService",
+  "name": "Wilson Ratledge, PLLC",
+  "url": "https://www.wrlaw.com/",
+  "telephone": "+1-919-787-7711",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "4600 Marriott Dr., Suite 400",
+    "addressLocality": "Raleigh",
+    "addressRegion": "NC",
+    "postalCode": "27612",
+    "addressCountry": "US"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 35.8407,
+    "longitude": -78.6836
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
+      "opens": "08:00",
+      "closes": "17:00"
+    }
+  ],
+  "areaServed": {
+    "@type": "State",
+    "name": "North Carolina"
+  },
+  "sameAs": [
+    "https://www.facebook.com/Wilson-Ratledge-PLLC-417692085056988/",
+    "https://www.linkedin.com/company/wilson-ratledge-pllc",
+    "https://maps.google.com/?cid=1055866880523229628"
+  ],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Practice Areas",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Business Law Attorneys",
+          "url": "https://www.wrlaw.com/practice-areas/corporate-law/"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Civil Litigation Attorneys in Raleigh",
+          "url": "https://www.wrlaw.com/practice-areas/civil-litigation/"
+        }
+      }
+    ]
+  }
+}
+```
+</details>
+
+[Full report for wrlaw.com](https://fecto.ai/report/wrlaw.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Triangle Divorce Lawyers](https://triangledivorcelawyers.com)
+`triangledivorcelawyers.com` · Fecto score 70/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ LegalService (8 fields) | — | — | allowed |
+
+<details><summary>llms.txt · custom summary · 89 lines, 45 links</summary>
+
+~~~markdown
+# Triangle Divorce Lawyers
+
+> Triangle Divorce Lawyers is a North Carolina law firm focused exclusively on family law, serving clients across Raleigh, Cary, Wake Forest, and Clayton (Wake County and Johnston County). The firm handles divorce, child custody, child support, property division, spousal support, and related family law matters, with 15 attorneys and more than 40 professionals in total. New matters start with a free 10-minute call.
+
+## Firm Overview
+
+- **Full Legal Name:** Triangle Divorce Lawyers PLLC
+- **Practice Focus:** Family law — divorce, custody, support, property division, agreements
+- **Areas Served:** Raleigh NC, Cary NC, Wake Forest NC, Clayton NC, Wake County NC, Johnston County NC
+- **Offices:** Raleigh (primary office), Clayton (main office), Cary (by appointment), Wake Forest (by appointment)
+- **Primary Phone:** 919-303-2020
+- **Website:** https://triangledivorcelawyers.com/
+- **Free Calls:** Yes — a free 10-minute call: https://triangledivorcelawyers.com/schedule/
+- **Founder:** Mary Gurganus
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "LegalService",
+  "name": "Triangle Divorce Lawyers",
+  "url": "https://triangledivorcelawyers.com/",
+  "telephone": "+1-919-303-2020",
+  "priceRange": "Consultation required",
+  "areaServed": [
+    "Raleigh, NC",
+    "Cary, NC",
+    "Wake Forest, NC"
+  ],
+  "sameAs": [
+    "https://www.facebook.com/TriangleDivorceLawyers",
+    "https://www.linkedin.com/company/triangle-divorce-lawyers"
+  ],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Family law services",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Divorce",
+          "url": "https://triangledivorcelawyers.com/services/divorce/"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Child Custody",
+          "url": "https://triangledivorcelawyers.com/services/child-custody/"
+        }
+      }
+    ]
+  }
+}
+```
+</details>
+
+[Full report for triangledivorcelawyers.com](https://fecto.ai/report/triangledivorcelawyers.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Sandlin Family Law Group](https://www.sandlinfamilylaw.com)
+`sandlinfamilylaw.com` · Fecto score 63/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ LegalService (7 fields) | — | — | allowed |
+
+<details><summary>llms.txt · custom summary · 50 lines, 24 links</summary>
+
+~~~markdown
+# Sandlin Family Law Group
+
+> Sandlin Family Law Group is a Raleigh, North Carolina law firm that practices family law exclusively, including divorce, child custody, child support, spousal support, property division, adoptions, protective orders, and family law appeals. Consultations are paid and by appointment.
+
+## Firm Overview
+
+- **Practice focus:** Family law and family law appeals
+- **Office:** 5617 Departure Drive, Suite 109, Raleigh, NC 27616
+- **Areas served:** Raleigh, Durham, Wake County, Johnston County, Chatham County, and Orange County, NC
+- **Phone:** 919-850-9199
+- **Website:** https://www.sandlinfamilylaw.com/
+- **Consultations:** By appointment; a consultation fee applies
+- **Request a consultation:** https://www.sandlinfamilylaw.com/contact/
+
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "LegalService",
+  "name": "Sandlin Family Law Group",
+  "url": "https://www.sandlinfamilylaw.com/",
+  "telephone": "+19198509199",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "5617 Departure Drive, Suite 109",
+    "addressLocality": "Raleigh",
+    "addressRegion": "NC",
+    "postalCode": "27616",
+    "addressCountry": "US"
+  },
+  "areaServed": [
+    {
+      "@type": "City",
+      "name": "Raleigh"
+    },
+    {
+      "@type": "City",
+      "name": "Durham"
+    },
+    {
+      "@type": "AdministrativeArea",
+      "name": "Wake County"
+    }
+  ],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Family Law Services",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Divorce"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Child Custody"
+        }
+      }
+    ]
+  }
+}
+```
+</details>
+
+[Full report for sandlinfamilylaw.com](https://fecto.ai/report/sandlinfamilylaw.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [WamsleyLaw](https://wamsleylaw.com)
+`wamsleylaw.com` · Fecto score 61/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ LocalBusiness (6 fields) | — | — | allowed |
+
+<details><summary>llms.txt · custom summary · 42 lines, 15 links</summary>
+
+~~~markdown
+# WamsleyLaw
+
+> WamsleyLaw
+
+## Pages
+
+- [Home](https://wamsleylaw.com/)
+- [Our Team](https://wamsleylaw.com/our-team)
+- [Practice Areas](https://wamsleylaw.com/practice-areas-1)
+- [Estate Planning & Probate](https://wamsleylaw.com/estate-planning-%26-probate)
+- [Worker's Compensation](https://wamsleylaw.com/workers-compensation)
+- [Personal Injury](https://wamsleylaw.com/personal-injury)
+- [Family Law](https://wamsleylaw.com/family-law)
+- [Bankruptcy/Debt Relief](https://wamsleylaw.com/bankruptcy%2Fdebt-relief)
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "WamsleyLaw",
+  "url": "wamsleylaw.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "4360 S Redwood Rd",
+    "addressLocality": "Salt Lake City",
+    "addressRegion": "UT",
+    "postalCode": "84123",
+    "addressCountry": "United States"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": "40.675894",
+    "longitude": "-111.93947"
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday"
+      ],
+      "opens": "09:00",
+      "closes": "17:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Friday"
+      ],
+      "opens": "09:00",
+      "closes": "12:00"
+    }
+  ]
+}
+```
+</details>
+
+[Full report for wamsleylaw.com](https://fecto.ai/report/wamsleylaw.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 

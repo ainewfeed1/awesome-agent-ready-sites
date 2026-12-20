@@ -2,11 +2,11 @@
 
 Restaurants and hotels with reservations an assistant can see and act on.
 
-Updated 2026-12-19 · 65 sites checked · 18 listed · [back to the list](../README.md)
+Updated 2026-12-20 · 76 sites checked · 21 listed · [back to the list](../README.md)
 
 | | Sites checked | Listed | llms.txt | …auto-generated | Business record | Declared action | Booking provider | Blocks an AI crawler |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|
-| Restaurants and hospitality | 65 | 18 | 12% | 0% | 48% | 12% | 44% | 6% |
+| Restaurants and hospitality | 76 | 21 | 12% | 0% | 45% | 10% | 45% | 5% |
 
 Percentages are of the sites that answered; *auto-generated* is the share of llms.txt files signed by an SEO plugin or still carrying a default summary. Only sites that show at least two signals and let AI crawlers in are listed below.
 
@@ -181,6 +181,62 @@ Percentages are of the sites that answered; *auto-generated* is the share of llm
 - **ReserveAction** → `https://www.hilton.com/en/book/reservation/rooms/?ctyhocn=PDXCUQQ`
 
 [Full report for theporterhotel.com](https://fecto.ai/report/theporterhotel.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Santacafe](https://www.santacafe.com)
+`santacafe.com` · Fecto score 65/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Restaurant (5 fields) | — | ✅ OpenTable | allowed |
+
+<details><summary>llms.txt · custom summary · 71 lines, 4 links</summary>
+
+~~~markdown
+# Santacafé
+> Santacafé is a Santa Fe fine-dining restaurant established in 1983, set in a restored historic home and known for contemporary American cuisine made with locally sourced ingredients and an acclaimed courtyard patio. The site invites guests to explore the menu, learn about the house’s history, book tables or private dining for up to 20 people, and purchase gift cards. It also promotes additional event venues at sister establishments, including the Coyote Café Den and Sunset Terrace, and provides restaurant hours, contact details, and career opportunities. Its privacy policy explains the use of submitted information, cookies, analytics, and possible disclosures to third parties.
+
+## Homepage link
+- [home](https://www.santacafe.com/)
+
+## Sitemap
+- [Sitemap](https://www.santacafe.com/sitemap.xml)
+
+## AI Agent Access
+
+This site is powered by Wix and supports the Model Context Protocol (MCP)
+for agentic AI access. AI agents can connect directly to retrieve live,
+up-to-date site content - no scraping required.
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org/",
+  "@type": "Restaurant",
+  "name": "Santacafe",
+  "url": "https://www.santacafe.com",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "US",
+    "addressLocality": "Santa Fe",
+    "addressRegion": "NM",
+    "postalCode": "87501",
+    "streetAddress": "231 Washington Avenue"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": "35.690211",
+    "longitude": "-105.93634459999998"
+  }
+}
+```
+</details>
+
+[Full report for santacafe.com](https://fecto.ai/report/santacafe.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -780,6 +836,30 @@ up-to-date site content - no scraping required.
 
 ---
 
+### [Paloma](https://palomasantafe.com)
+`palomasantafe.com` · Fecto score 66/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| — | ✅ LocalBusiness (4 fields) | — | ✅ OpenTable | allowed |
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "http://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Paloma",
+  "address": "401 South Guadalupe Street\nSanta Fe, NM, 87501\nUnited States",
+  "openingHours": ", Tu 17:00-21:00, We 17:00-21:00, Th 17:00-21:00, Fr 17:00-22:00, Sa 17:00-22:00, Su 17:00-21:00"
+}
+```
+</details>
+
+[Full report for palomasantafe.com](https://fecto.ai/report/palomasantafe.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [Le Pigeon](https://www.lepigeon.com)
 `lepigeon.com` · Fecto score 64/100
 
@@ -862,4 +942,31 @@ up-to-date site content - no scraping required.
 </details>
 
 [Full report for oddduckaustin.com](https://fecto.ai/report/oddduckaustin.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [Joseph&#39;s Culinary Pub](https://www.josephsculinarypub.com)
+`josephsculinarypub.com` · Fecto score 60/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| — | ✅ Organization (4 fields) | — | ✅ OpenTable | allowed |
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "http://schema.org",
+  "@type": "Organization",
+  "telephone": "505.982.1272",
+  "address": "428 Agua Fria Street\nSanta Fe, NM, 87501\nUnited States",
+  "sameAs": [
+    "https://www.facebook.com/pages/Joseph's%20Culinary%20Pub/105411313416298/",
+    "https://www.instagram.com/josephsculinarypub/"
+  ]
+}
+```
+</details>
+
+[Full report for josephsculinarypub.com](https://fecto.ai/report/josephsculinarypub.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
