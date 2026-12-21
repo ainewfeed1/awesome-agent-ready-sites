@@ -4121,7 +4121,7 @@
  "anthropic.com": {
   "industry": "saas-and-dev-tools",
   "firstSeen": "2026-12-09T13:58:51.474Z",
-  "lastChecked": "2026-12-09T13:58:51.474Z",
+  "lastChecked": "2026-12-21T21:41:08.623Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -4174,7 +4174,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:51.474Z"
+   "collectedAt": "2026-12-21T21:41:08.623Z"
   },
   "fecto": null
  },
@@ -11295,7 +11295,7 @@
  "bowersandoki.com": {
   "industry": "dental",
   "firstSeen": "2026-12-09T13:58:49.234Z",
-  "lastChecked": "2026-12-09T13:58:49.234Z",
+  "lastChecked": "2026-12-21T21:41:06.463Z",
   "listed": true,
   "listedSince": "2026-12-09T13:58:49.234Z",
   "signals": {
@@ -11392,7 +11392,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:49.234Z"
+   "collectedAt": "2026-12-21T21:41:06.463Z"
   },
   "fecto": {
    "score": 74,
@@ -11843,36 +11843,71 @@
  "briarhillsdental.com": {
   "industry": "dental",
   "firstSeen": "2026-12-09T13:58:50.841Z",
-  "lastChecked": "2026-12-09T13:58:50.841Z",
+  "lastChecked": "2026-12-21T21:41:07.925Z",
   "listed": false,
   "listedSince": null,
   "signals": {
    "llmsTxt": false,
-   "businessRecord": false,
+   "businessRecord": true,
    "actionPath": false,
    "declaredAction": false,
    "aiCrawlersAllowed": false
   },
   "site": {
    "domain": "briarhillsdental.com",
-   "url": "https://briarhillsdental.com",
-   "reachable": false,
-   "status": 403,
-   "title": null,
+   "url": "https://www.briarhillsdental.com",
+   "reachable": true,
+   "status": 200,
+   "title": "Omaha, NE Dentist",
    "claudeBotStatus": 403,
    "llms": {
     "present": false
    },
    "jsonLd": {
-    "blocks": 0,
+    "blocks": 2,
     "parseErrors": 0,
-    "types": [],
-    "business": null,
+    "types": [
+     "MedicalBusiness",
+     "PostalAddress",
+     "GeoCoordinates",
+     "OpeningHoursSpecification",
+     "WebSite"
+    ],
+    "business": {
+     "type": "MedicalBusiness",
+     "fields": [
+      "name",
+      "address",
+      "telephone",
+      "openingHoursSpecification",
+      "geo",
+      "priceRange",
+      "sameAs",
+      "url",
+      "logo",
+      "description",
+      "email"
+     ],
+     "excerpt": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"MedicalBusiness\",\n  \"name\": \"Briar Hills Dental Omaha\",\n  \"url\": \"https://www.briarhillsdental.com\",\n  \"telephone\": \"(402) 572-4180\",\n  \"priceRange\": \"Call for pricing options\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"addressLocality\": \"Omaha\",\n    \"addressRegion\": \"NE\",\n    \"postalCode\": \"68118\",\n    \"streetAddress\": \"16821 Blondo Street\",\n    \"addressCountry\": \"US\"\n  },\n  \"geo\": {\n    \"@type\": \"GeoCoordinates\",\n    \"latitude\": 41.277147,\n    \"longitude\": -96.181841\n  },\n  \"openingHoursSpecification\": [\n    {\n      \"@type\": \"OpeningHoursSpecification\",\n      \"dayOfWeek\": [\n        \"Monday\"\n      ],\n      \"opens\": \"08:00\",\n      \"closes\": \"18:00\"\n    },\n    {\n      \"@type\": \"OpeningHoursSpecification\",\n      \"dayOfWeek\": [\n        \"Tuesday\",\n        \"Wednesday\",\n        \"Thursday\"\n      ],\n      \"opens\": \"08:00\",\n      \"closes\": \"17:00\"\n    }\n  ],\n  \"sameAs\": [\n    \"https://www.allcaredentalomaha.com/blog\",\n    \"https://www.facebook.com/AllCareDentalOmaha\",\n    \"https://twitter.com/AllCareDentalO\"\n  ]\n}"
+    },
     "actions": []
    },
    "booking": {
     "providers": [],
-    "links": []
+    "links": [
+     {
+      "href": "https://www.briarhillsdental.com/appointment",
+      "label": "Make an Appointment"
+     },
+     {
+      "href": "https://www.briarhillsdental.com/appointment",
+      "label": "Make an Appointment"
+     },
+     {
+      "href": "https://www.briarhillsdental.com/appointment",
+      "label": "Make an Appointment"
+     }
+    ]
    },
    "robots": {
     "GPTBot": "allowed",
@@ -11884,8 +11919,8 @@
     "Google-Extended": "allowed",
     "Applebot-Extended": "allowed"
    },
-   "sitemap": false,
-   "collectedAt": "2026-12-09T13:58:50.841Z"
+   "sitemap": true,
+   "collectedAt": "2026-12-21T21:41:07.925Z"
   },
   "fecto": null
  },
@@ -18233,7 +18268,7 @@
  "clerk.com": {
   "industry": "saas-and-dev-tools",
   "firstSeen": "2026-12-09T13:58:49.047Z",
-  "lastChecked": "2026-12-09T13:58:49.047Z",
+  "lastChecked": "2026-12-21T21:41:05.422Z",
   "listed": true,
   "listedSince": "2026-12-09T13:58:49.047Z",
   "signals": {
@@ -18248,14 +18283,14 @@
    "url": "https://clerk.com",
    "reachable": true,
    "status": 200,
-   "title": "Clerk | Authentication and User Management",
+   "title": "Clerk | Auth and User Management for Humans and Agents",
    "claudeBotStatus": 200,
    "llms": {
     "present": true,
     "valid": true,
     "title": "Clerk",
-    "summary": "Clerk is user management for developers: sign-up, sign-in, and prebuilt UI components, multi-tenant organizations, enterprise SSO, subscription billing, and machine-to-machine auth, with SDKs for Next.js, React, and most web and mobile frameworks.",
-    "links": 59,
+    "summary": "Clerk is user management for developers: sign-up, sign-in, and prebuilt UI components, multi-tenant organizations, enterprise SSO, fraud and abuse protection, subscription billing, and machine-to-machine auth, with SDKs for Next.js, React, and most web and mobile frameworks.",
+    "links": 62,
     "sections": [
      "When to use Clerk",
      "Build with AI",
@@ -18275,10 +18310,10 @@
      "Legal",
      "Optional"
     ],
-    "lines": 114,
+    "lines": 116,
     "generator": null,
     "handwritten": true,
-    "excerpt": "# Clerk\n\n> Clerk is user management for developers: sign-up, sign-in, and prebuilt UI components, multi-tenant organizations, enterprise SSO, subscription billing, and machine-to-machine auth, with SDKs for Next.js, React, and most web and mobile frameworks.\n\nFor AI agents and automation, use the tools and markdown surfaces below. Append `.md` to any `/docs`, `/articles`, `/blog`, `/changelog`, or `/glossary` URL to get the page as markdown.\n\n## When to use Clerk\n\nUse Clerk when an application needs sign-up, sign-in, and user management: prebuilt UI components, social login, MFA, multi-tenant organizations, enterprise SSO and SCIM, subscription billing, or machine-to-machine and API-key auth. For AI-assisted setup, start with the Clerk plugin under Build with AI. API specs are under API references.\n\n## Build with AI\n\n- [Clerk plugin](https://clerk.com/docs/guides/ai/plugin.md): If absent, ask the user for permission to install it for the coding agents on this machine. If they agree, run `npx -y plugins add clerk/skills --yes`. It includes Clerk Skills and the MCP server.\n- [Clerk setup prompt](https://clerk.com/SKILL.md): The `clerk-setup` prompt for adding authentication with an agent"
+    "excerpt": "# Clerk\n\n> Clerk is user management for developers: sign-up, sign-in, and prebuilt UI components, multi-tenant organizations, enterprise SSO, fraud and abuse protection, subscription billing, and machine-to-machine auth, with SDKs for Next.js, React, and most web and mobile frameworks.\n\nFor AI agents and automation, use the tools and markdown surfaces below. Append `.md` to any `/docs`, `/articles`, `/blog`, `/changelog`, or `/glossary` URL to get the page as markdown.\n\n## When to use Clerk\n\nUse Clerk when an application needs sign-up, sign-in, and user management: prebuilt UI components, social login, MFA, multi-tenant organizations, enterprise SSO and SCIM, fraud and abuse protection, subscription billing, or machine-to-machine and API-key auth. For AI-assisted setup, start with the Clerk plugin under Build with AI. API specs are under API references.\n\n## Build with AI\n\n- [Clerk plugin](https://clerk.com/docs/guides/ai/plugin.md): If absent, ask the user for permission to install it for the coding agents on this machine. If they agree, run `npx -y plugins add clerk/skills --yes`. It includes Clerk Skills and the MCP server.\n- [Clerk setup prompt](https://clerk.com/SKILL.md): The `clerk-setup` prompt for adding authentication with an agent"
    },
    "jsonLd": {
     "blocks": 3,
@@ -18322,7 +18357,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:49.047Z"
+   "collectedAt": "2026-12-21T21:41:05.422Z"
   },
   "fecto": {
    "score": 73,
@@ -21902,7 +21937,7 @@
  "coronadofamilydentalnm.com": {
   "industry": "dental",
   "firstSeen": "2026-12-09T13:58:50.466Z",
-  "lastChecked": "2026-12-09T13:58:50.466Z",
+  "lastChecked": "2026-12-21T21:41:07.370Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -21965,7 +22000,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:50.466Z"
+   "collectedAt": "2026-12-21T21:41:07.370Z"
   },
   "fecto": null
  },
@@ -28983,36 +29018,59 @@
  "drlynnianni.com": {
   "industry": "health-and-wellness",
   "firstSeen": "2026-12-09T13:58:50.662Z",
-  "lastChecked": "2026-12-09T13:58:50.662Z",
+  "lastChecked": "2026-12-21T21:41:07.908Z",
   "listed": false,
   "listedSince": null,
   "signals": {
    "llmsTxt": false,
-   "businessRecord": false,
+   "businessRecord": true,
    "actionPath": false,
    "declaredAction": false,
    "aiCrawlersAllowed": false
   },
   "site": {
    "domain": "drlynnianni.com",
-   "url": "https://drlynnianni.com",
-   "reachable": false,
-   "status": 403,
-   "title": null,
+   "url": "https://www.drlynnianni.com",
+   "reachable": true,
+   "status": 200,
+   "title": "Lynn Ianni | Therapist in Seattle, WA | Find Support Today",
    "claudeBotStatus": 403,
    "llms": {
     "present": false
    },
    "jsonLd": {
-    "blocks": 0,
+    "blocks": 2,
     "parseErrors": 0,
-    "types": [],
-    "business": null,
+    "types": [
+     "MedicalBusiness",
+     "PostalAddress",
+     "GeoCoordinates",
+     "WebSite"
+    ],
+    "business": {
+     "type": "MedicalBusiness",
+     "fields": [
+      "name",
+      "address",
+      "telephone",
+      "geo",
+      "priceRange",
+      "url",
+      "description",
+      "email"
+     ],
+     "excerpt": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"MedicalBusiness\",\n  \"name\": \"Lynn Ianni\",\n  \"url\": \"https://www.drlynnianni.com\",\n  \"telephone\": \"310-617-0719\",\n  \"priceRange\": \"Call for pricing options\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"addressLocality\": \"Seattle\",\n    \"addressRegion\": \"WA\",\n    \"postalCode\": \"98126\",\n    \"streetAddress\": \"6308 36th Ave SW\",\n    \"addressCountry\": \"US\"\n  },\n  \"geo\": {\n    \"@type\": \"GeoCoordinates\",\n    \"latitude\": 47.54632,\n    \"longitude\": -122.377303\n  }\n}"
+    },
     "actions": []
    },
    "booking": {
     "providers": [],
-    "links": []
+    "links": [
+     {
+      "href": "https://www.drlynnianni.com/appointment-request",
+      "label": "Appointment Request"
+     }
+    ]
    },
    "robots": {
     "GPTBot": "allowed",
@@ -29024,8 +29082,8 @@
     "Google-Extended": "allowed",
     "Applebot-Extended": "allowed"
    },
-   "sitemap": false,
-   "collectedAt": "2026-12-09T13:58:50.662Z"
+   "sitemap": true,
+   "collectedAt": "2026-12-21T21:41:07.908Z"
   },
   "fecto": null
  },
@@ -33968,98 +34026,36 @@
  "forefrontweb.com": {
   "industry": "agencies-and-consultants",
   "firstSeen": "2026-12-09T13:58:50.595Z",
-  "lastChecked": "2026-12-09T13:58:50.595Z",
-  "listed": true,
-  "listedSince": "2026-12-09T13:58:50.595Z",
+  "lastChecked": "2026-12-21T21:41:06.814Z",
+  "listed": false,
+  "listedSince": null,
   "signals": {
-   "llmsTxt": true,
-   "businessRecord": true,
+   "llmsTxt": false,
+   "businessRecord": false,
    "actionPath": false,
    "declaredAction": false,
-   "aiCrawlersAllowed": true
+   "aiCrawlersAllowed": false
   },
   "site": {
    "domain": "forefrontweb.com",
    "url": "https://forefrontweb.com",
-   "reachable": true,
-   "status": 200,
-   "title": "Columbus Digital Marketing Agency, Driving Leads Since 2001",
-   "claudeBotStatus": 200,
+   "reachable": false,
+   "status": 403,
+   "title": null,
+   "claudeBotStatus": 403,
    "llms": {
-    "present": true,
-    "valid": true,
-    "title": "ForeFront Web",
-    "summary": "ForeFront Web is a Columbus digital marketing agency running SEO, paid search, and web design for Ohio businesses and healthcare practices nationwide\\.",
-    "links": 33,
-    "sections": [
-     "Pages",
-     "Posts",
-     "Portfolio",
-     "Checklists",
-     "People",
-     "Job Openings",
-     "Categories",
-     "Optional"
-    ],
-    "lines": 54,
-    "generator": "Yoast SEO",
-    "handwritten": false,
-    "excerpt": "# ForeFront Web\n\n> ForeFront Web is a Columbus digital marketing agency running SEO, paid search, and web design for Ohio businesses and healthcare practices nationwide\\.\n\nGenerated by Yoast SEO v28.7, this is an llms.txt file, meant for consumption by LLMs.\n\n## Pages\n- [Home](https://forefrontweb.com/)\n- [Contact](https://forefrontweb.com/contact/)\n- [Free SEO Page Check](https://forefrontweb.com/free-seo-page-check/)\n- [Digital Marketing For Healthcare](https://forefrontweb.com/healthcare-marketing/)\n- [Urgent Care Marketing](https://forefrontweb.com/urgent-care-marketing/)\n\n## Posts"
+    "present": false
    },
    "jsonLd": {
-    "blocks": 2,
+    "blocks": 0,
     "parseErrors": 0,
-    "types": [
-     "WebPage",
-     "ReadAction",
-     "BreadcrumbList",
-     "ListItem",
-     "WebSite",
-     "SearchAction",
-     "EntryPoint",
-     "PropertyValueSpecification",
-     "Organization",
-     "ImageObject",
-     "LocalBusiness",
-     "PostalAddress",
-     "AggregateRating",
-     "OpeningHoursSpecification"
-    ],
-    "business": {
-     "type": "LocalBusiness",
-     "fields": [
-      "name",
-      "address",
-      "telephone",
-      "openingHoursSpecification",
-      "priceRange",
-      "sameAs",
-      "aggregateRating",
-      "url",
-      "logo",
-      "image"
-     ],
-     "excerpt": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"LocalBusiness\",\n  \"name\": \"ForeFront Web\",\n  \"url\": \"https://forefrontweb.com/\",\n  \"telephone\": \"614-886-4000\",\n  \"priceRange\": \"$$\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"streetAddress\": \"7155 Post Road\",\n    \"addressLocality\": \"Dublin\",\n    \"addressRegion\": \"OH\",\n    \"postalCode\": \"43016\",\n    \"addressCountry\": \"US\"\n  },\n  \"openingHoursSpecification\": [\n    {\n      \"@type\": \"OpeningHoursSpecification\",\n      \"dayOfWeek\": [\n        \"Monday\",\n        \"Tuesday\",\n        \"Wednesday\",\n        \"Thursday\"\n      ],\n      \"opens\": \"08:00\",\n      \"closes\": \"17:00\"\n    },\n    {\n      \"@type\": \"OpeningHoursSpecification\",\n      \"dayOfWeek\": [\n        \"Friday\"\n      ],\n      \"opens\": \"08:00\",\n      \"closes\": \"15:00\"\n    }\n  ],\n  \"aggregateRating\": {\n    \"@type\": \"AggregateRating\",\n    \"ratingValue\": 5,\n    \"bestRating\": 5,\n    \"worstRating\": 1,\n    \"ratingCount\": 40\n  },\n  \"sameAs\": [\n    \"https://www.facebook.com/ForeFrontWeb\",\n    \"https://twitter.com/forefront\",\n    \"https://www.instagram.com/forefrontweb/\"\n  ]\n}"
-    },
-    "actions": [
-     {
-      "type": "ReadAction",
-      "target": "https://forefrontweb.com/"
-     },
-     {
-      "type": "SearchAction",
-      "target": "https://forefrontweb.com/?s={search_term_string}"
-     }
-    ]
+    "types": [],
+    "business": null,
+    "actions": []
    },
    "booking": {
     "providers": [],
-    "links": [
-     {
-      "href": "https://calendar.google.com/calendar/appointments/schedules/AcZssZ26TJsYIOgbqsMV3FqMu7_7Et704jxZolwoo1L2e6UGiNjq2ncBYuNH-jmKJoBrBNWZplEOq0BJ",
-      "label": "Schedule A Call"
-     }
-    ]
+    "links": []
    },
    "robots": {
     "GPTBot": "allowed",
@@ -34072,7 +34068,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:50.595Z"
+   "collectedAt": "2026-12-21T21:41:06.814Z"
   },
   "fecto": {
    "score": 79,
@@ -35256,7 +35252,7 @@
  "fyvemarketing.com": {
   "industry": "agencies-and-consultants",
   "firstSeen": "2026-12-09T13:58:50.946Z",
-  "lastChecked": "2026-12-09T13:58:50.946Z",
+  "lastChecked": "2026-12-21T21:41:08.328Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -35308,7 +35304,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:50.946Z"
+   "collectedAt": "2026-12-21T21:41:08.328Z"
   },
   "fecto": null
  },
@@ -48362,36 +48358,90 @@
  "kelleyddsabq.com": {
   "industry": "dental",
   "firstSeen": "2026-12-09T13:58:49.274Z",
-  "lastChecked": "2026-12-09T13:58:49.274Z",
+  "lastChecked": "2026-12-21T21:41:07.983Z",
   "listed": false,
   "listedSince": null,
   "signals": {
    "llmsTxt": false,
-   "businessRecord": false,
+   "businessRecord": true,
    "actionPath": false,
    "declaredAction": false,
    "aiCrawlersAllowed": false
   },
   "site": {
    "domain": "kelleyddsabq.com",
-   "url": "https://kelleyddsabq.com",
-   "reachable": false,
-   "status": 0,
-   "title": null,
-   "claudeBotStatus": 0,
+   "url": "https://www.kelleyddsabq.com",
+   "reachable": true,
+   "status": 200,
+   "title": "Dentist Albuquerque, NM | Kelley Family Dental Center",
+   "claudeBotStatus": 403,
    "llms": {
     "present": false
    },
    "jsonLd": {
-    "blocks": 0,
+    "blocks": 4,
     "parseErrors": 0,
-    "types": [],
-    "business": null,
-    "actions": []
+    "types": [
+     "WebPage",
+     "ReadAction",
+     "ImageObject",
+     "BreadcrumbList",
+     "ListItem",
+     "WebSite",
+     "SearchAction",
+     "EntryPoint",
+     "PropertyValueSpecification",
+     "Organization",
+     "Person",
+     "MedicalOrganization",
+     "PostalAddress",
+     "Dentist",
+     "OpeningHoursSpecification",
+     "GeoCoordinates"
+    ],
+    "business": {
+     "type": "Dentist",
+     "fields": [
+      "name",
+      "address",
+      "telephone",
+      "openingHoursSpecification",
+      "geo",
+      "priceRange",
+      "sameAs",
+      "url",
+      "logo",
+      "image"
+     ],
+     "excerpt": "{\n  \"@context\": \"http://schema.org\",\n  \"@type\": \"Dentist\",\n  \"name\": \" Kelley Family Dental Center\",\n  \"url\": \"https://www.kelleyddsabq.com\",\n  \"telephone\": \"505-207-3343\",\n  \"priceRange\": 0,\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"addressLocality\": \"A3 Albuquerque\",\n    \"addressRegion\": \"NM\",\n    \"postalCode\": \"87120\",\n    \"streetAddress\": \"4801 Montano Rd NW\",\n    \"addressCountry\": \"US\"\n  },\n  \"geo\": {\n    \"@type\": \"GeoCoordinates\",\n    \"latitude\": \"35.153563\",\n    \"longitude\": \"-106.6975686\"\n  },\n  \"openingHoursSpecification\": [\n    {\n      \"@type\": \"OpeningHoursSpecification\",\n      \"dayOfWeek\": \"Monday\",\n      \"opens\": \"7.00 AM\",\n      \"closes\": \"4.00 PM\"\n    },\n    {\n      \"@type\": \"OpeningHoursSpecification\",\n      \"dayOfWeek\": \"Tuesday\",\n      \"opens\": \"9.00 AM\",\n      \"closes\": \"6.00 PM\"\n    }\n  ],\n  \"sameAs\": [\n    \"https://www.google.com/search?q=Kelley+Family+Dental+Center+4801+Montano+Rd+NW%2C+A3+Albuquerque%2C+NM+87120&rlz=1C1CHBF_enCA1030CA1030&oq=Kelley+Family+Dental+Center+4801+Montano+Rd+NW%2C+A3+Albuquerque%2C+NM+87120&gs_lcrp=EgZjaHJvbWUyBggAEEUYOdIBBzY3M2owajmoAgCwAgA&sourceid=chrome&ie=UTF-8#rlimm=3472427810554465748, https://www.facebook.com/kelleyddsabq/, https://instagram.com/kelleyddsabq, http://twitter.com/kelleyfamdental, https://www.pinterest.com/kelleyfamilydentalcenter\"\n  ]\n}"
+    },
+    "actions": [
+     {
+      "type": "ReadAction",
+      "target": "https://www.kelleyddsabq.com/"
+     },
+     {
+      "type": "SearchAction",
+      "target": "https://www.kelleyddsabq.com/?s={search_term_string}"
+     }
+    ]
    },
    "booking": {
     "providers": [],
-    "links": []
+    "links": [
+     {
+      "href": "https://www.kelleyddsabq.com/request-an-appointment/",
+      "label": "Request An Appointment"
+     },
+     {
+      "href": "https://www.kelleyddsabq.com/request-an-appointment/",
+      "label": "Request An Appointment"
+     },
+     {
+      "href": "https://www.kelleyddsabq.com/request-an-appointment/",
+      "label": "Request an Appointment"
+     }
+    ]
    },
    "robots": {
     "GPTBot": "allowed",
@@ -48403,8 +48453,8 @@
     "Google-Extended": "allowed",
     "Applebot-Extended": "allowed"
    },
-   "sitemap": false,
-   "collectedAt": "2026-12-09T13:58:49.274Z"
+   "sitemap": true,
+   "collectedAt": "2026-12-21T21:41:07.983Z"
   },
   "fecto": null
  },
@@ -53453,13 +53503,13 @@
  "locallogy.com": {
   "industry": "agencies-and-consultants",
   "firstSeen": "2026-12-09T13:58:49.381Z",
-  "lastChecked": "2026-12-09T13:58:49.381Z",
+  "lastChecked": "2026-12-21T21:41:06.528Z",
   "listed": true,
   "listedSince": "2026-12-09T13:58:49.381Z",
   "signals": {
    "llmsTxt": true,
    "businessRecord": true,
-   "actionPath": true,
+   "actionPath": false,
    "declaredAction": false,
    "aiCrawlersAllowed": true
   },
@@ -53513,9 +53563,7 @@
     "actions": []
    },
    "booking": {
-    "providers": [
-     "Cal.com"
-    ],
+    "providers": [],
     "links": []
    },
    "robots": {
@@ -53529,7 +53577,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:49.381Z"
+   "collectedAt": "2026-12-21T21:41:06.528Z"
   },
   "fecto": {
    "score": 69,
@@ -54769,7 +54817,7 @@
  "madisonparkpsych.com": {
   "industry": "health-and-wellness",
   "firstSeen": "2026-12-09T13:58:49.768Z",
-  "lastChecked": "2026-12-09T13:58:49.768Z",
+  "lastChecked": "2026-12-21T21:41:06.056Z",
   "listed": true,
   "listedSince": "2026-12-09T13:58:49.768Z",
   "signals": {
@@ -54802,7 +54850,7 @@
     "lines": 37,
     "generator": "Yoast SEO",
     "handwritten": false,
-    "excerpt": "# Madison Park Psychological Services: New York Therapy \\| Madison Park Psychological Services\n\n> Madison Park Psychological Services’ top\\-rated therapists offer trusted therapy and assessments in NYC to support your emotional well\\-being and personal growth\n\nGenerated by Yoast SEO v29.0, this is an llms.txt file, meant for consumption by LLMs.\n\n## Pages\n- [In the Press](https://madisonparkpsych.com/media-awards/in-the-press/): Explore our features in leading publications like Forbes, USA Today, and Newsweek\\. See how our experts share psychological insights and holistic wisdom across global media outlets to help redefine mental health and personal growth\\.\n- [CBT Therapy NYC to Break Negative Thinking and Feel Emotionally Stronger](https://madisonparkpsych.com/new-york-psychotherapists/cognitive-behavioral-therapy-cbt-in-nyc/)\n- [Couples Therapy NYC to Rebuild Trust and Strengthen Your Relationship](https://madisonparkpsych.com/couples-therapy-nyc/)\n- [Anxiety Therapy NYC to Calm Your Mind and Restore Inner Peace](https://madisonparkpsych.com/anxiety-therapy-nyc/)\n- [Trauma Therapy NYC to Help You Rise from Pain and Restore Your Wellbeing](https://madisonparkpsych.com/understanding-trauma-how-trauma-and-ptsd-can-affect-you/)\n\n## Posts"
+    "excerpt": "# Madison Park Psychological Services: New York Therapy \\| Madison Park Psychological Services\n\n> Madison Park Psychological Services’ top\\-rated therapists offer trusted therapy and assessments in NYC to support your emotional well\\-being and personal growth\n\nGenerated by Yoast SEO v29.1, this is an llms.txt file, meant for consumption by LLMs.\n\n## Pages\n- [In the Press](https://madisonparkpsych.com/media-awards/in-the-press/): Explore our features in leading publications like Forbes, USA Today, and Newsweek\\. See how our experts share psychological insights and holistic wisdom across global media outlets to help redefine mental health and personal growth\\.\n- [CBT Therapy NYC to Break Negative Thinking and Feel Emotionally Stronger](https://madisonparkpsych.com/new-york-psychotherapists/cognitive-behavioral-therapy-cbt-in-nyc/)\n- [Couples Therapy NYC to Rebuild Trust and Strengthen Your Relationship](https://madisonparkpsych.com/couples-therapy-nyc/)\n- [Anxiety Therapy NYC to Calm Your Mind and Restore Inner Peace](https://madisonparkpsych.com/anxiety-therapy-nyc/)\n- [Trauma Therapy NYC to Help You Rise from Pain and Restore Your Wellbeing](https://madisonparkpsych.com/understanding-trauma-how-trauma-and-ptsd-can-affect-you/)\n\n## Posts"
    },
    "jsonLd": {
     "blocks": 1,
@@ -54856,7 +54904,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:49.768Z"
+   "collectedAt": "2026-12-21T21:41:06.056Z"
   },
   "fecto": {
    "score": 73,
@@ -57900,7 +57948,7 @@
  "midtownpractice.com": {
   "industry": "health-and-wellness",
   "firstSeen": "2026-12-09T13:58:48.852Z",
-  "lastChecked": "2026-12-09T13:58:48.852Z",
+  "lastChecked": "2026-12-21T21:41:05.925Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -57971,7 +58019,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:48.852Z"
+   "collectedAt": "2026-12-21T21:41:05.925Z"
   },
   "fecto": null
  },
@@ -64328,7 +64376,7 @@
  "openai.com": {
   "industry": "saas-and-dev-tools",
   "firstSeen": "2026-12-09T13:58:52.020Z",
-  "lastChecked": "2026-12-09T13:58:52.020Z",
+  "lastChecked": "2026-12-21T21:41:08.752Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -64370,7 +64418,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:52.020Z"
+   "collectedAt": "2026-12-21T21:41:08.752Z"
   },
   "fecto": null
  },
@@ -65684,7 +65732,7 @@
  "paramountfamilydental.com": {
   "industry": "dental",
   "firstSeen": "2026-12-09T13:58:50.997Z",
-  "lastChecked": "2026-12-09T13:58:50.997Z",
+  "lastChecked": "2026-12-21T21:41:15.852Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -65764,7 +65812,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:50.997Z"
+   "collectedAt": "2026-12-21T21:41:15.852Z"
   },
   "fecto": null
  },
@@ -68478,7 +68526,7 @@
  "posthog.com": {
   "industry": "saas-and-dev-tools",
   "firstSeen": "2026-12-09T13:58:49.933Z",
-  "lastChecked": "2026-12-09T13:58:49.933Z",
+  "lastChecked": "2026-12-21T21:41:06.091Z",
   "listed": true,
   "listedSince": "2026-12-09T13:58:49.933Z",
   "signals": {
@@ -68499,8 +68547,8 @@
     "present": true,
     "valid": true,
     "title": "PostHog",
-    "summary": "PostHog is your product's context layer. It ingests and stores your analytics, errors, session replays, logs, LLM traces, and business data in one place, so you and your agents can query that data and act on it. On top of the data sit tools for product analytics, web analytics, session replay, feature flags, experiments, error tracking, surveys, AI observability, a data warehouse, data pipelines, and workflows. With self-driving on, agents in PostHog watch the data, report problems, and open pull requests that fix them. The fastest way to integrate PostHog is with the setup wizard: `npx @posthog/wizard@latest`",
-    "links": 267,
+    "summary": "PostHog is your product's context layer. It ingests and stores your analytics, errors, session replays, logs, LLM traces, and business data in one place, so you and your agents can query that data and act on it. On top of the data sit tools for product analytics, web analytics, session replay, feature flags, experiments, error tracking, surveys, AI observability, a data warehouse, data pipelines, and workflows. With self-driving on, agents in PostHog watch the data, report problems, and open pull requests that fix them. To set up PostHog in an app, see the install steps below.",
+    "links": 271,
     "sections": [
      "Free tier",
      "How PostHog works",
@@ -68512,10 +68560,10 @@
      "Agent resources",
      "Optional"
     ],
-    "lines": 252,
+    "lines": 256,
     "generator": null,
     "handwritten": true,
-    "excerpt": "# PostHog\n\n> PostHog is your product's context layer. It ingests and stores your analytics, errors, session replays, logs, LLM traces, and business data in one place, so you and your agents can query that data and act on it. On top of the data sit tools for product analytics, web analytics, session replay, feature flags, experiments, error tracking, surveys, AI observability, a data warehouse, data pipelines, and workflows. With self-driving on, agents in PostHog watch the data, report problems, and open pull requests that fix them. The fastest way to integrate PostHog is with the setup wizard: `npx @posthog/wizard@latest`\n\nPostHog can be added to any web, mobile, or backend application. All docs pages are available as raw Markdown by appending `.md` to any URL.\n\n## Free tier\n\n97% of companies use PostHog for free. Every product below is free up to its monthly allowance:\n\n- Product analytics: 1,000,000 events free, then from $0.00005 per event\n- Session replay: 5,000 recordings free, then from $0.005 per recording\n- Feature flags & Experiments: 1,000,000 requests free, then from $0.0001 per request\n- Surveys: 1,500 survey responses free, then from $0.1 per survey response"
+    "excerpt": "# PostHog\n\n> PostHog is your product's context layer. It ingests and stores your analytics, errors, session replays, logs, LLM traces, and business data in one place, so you and your agents can query that data and act on it. On top of the data sit tools for product analytics, web analytics, session replay, feature flags, experiments, error tracking, surveys, AI observability, a data warehouse, data pipelines, and workflows. With self-driving on, agents in PostHog watch the data, report problems, and open pull requests that fix them. To set up PostHog in an app, see the install steps below.\n\nPostHog can be added to any web, mobile, or backend application. All docs pages are available as raw Markdown by appending `.md` to any URL.\n\nTo add PostHog to an app, run `curl -fsSL https://posthog.com/install.sh | sh`, then `hog setup` in the project's folder. Agents also use hog, the PostHog CLI, to query and manage PostHog from a shell. See https://posthog.com/cli.md.\n\n## Free tier\n\n97% of companies use PostHog for free. Every product below is free up to its monthly allowance:\n\n- Product analytics: 1,000,000 events free, then from $0.00005 per event\n- Session replay: 5,000 recordings free, then from $0.005 per recording"
    },
    "jsonLd": {
     "blocks": 2,
@@ -68554,7 +68602,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:49.933Z"
+   "collectedAt": "2026-12-21T21:41:06.091Z"
   },
   "fecto": {
    "score": 62,
@@ -69866,7 +69914,7 @@
  "purehealthcenter.com": {
   "industry": "health-and-wellness",
   "firstSeen": "2026-12-09T13:58:52.249Z",
-  "lastChecked": "2026-12-09T13:58:52.249Z",
+  "lastChecked": "2026-12-21T21:41:09.041Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -69913,7 +69961,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:52.249Z"
+   "collectedAt": "2026-12-21T21:41:09.041Z"
   },
   "fecto": null
  },
@@ -76158,7 +76206,7 @@
  "sentry.io": {
   "industry": "saas-and-dev-tools",
   "firstSeen": "2026-12-09T13:58:51.330Z",
-  "lastChecked": "2026-12-09T13:58:51.330Z",
+  "lastChecked": "2026-12-21T21:41:08.229Z",
   "listed": true,
   "listedSince": "2026-12-09T13:58:51.330Z",
   "signals": {
@@ -76179,42 +76227,27 @@
     "present": true,
     "valid": true,
     "title": "Sentry",
-    "summary": "Sentry is an application monitoring platform that helps developers find and fix errors, performance issues, and crashes in real time — across every stack.",
-    "links": 470,
+    "summary": "Sentry is application monitoring for developers and their agents. Errors, traces, logs, session replays, profiles, and metrics share one trace ID, and Seer, Sentry's AI debugger, uses that context to find root causes and fix them.",
+    "links": 85,
     "sections": [
      "For AI Agents",
-     "Pricing & Compliance",
-     "API",
-     "SDKs & Documentation",
-     "Integrations (Docs)",
-     "Open Source",
-     "Changelog",
-     "Getting Started",
-     "Home",
+     "Pricing",
+     "Get Started",
+     "Programs",
      "Products",
      "Solutions",
      "Platforms",
-     "Resources",
-     "Customer Stories",
-     "Integrations",
-     "Cookbook",
-     "Events",
-     "Sentry Answers",
-     "About",
-     "Legal",
-     "Pricing",
-     "Signup",
-     "Demo",
-     "Security",
-     "careers",
-     "platforms",
-     "privacy",
-     "terms"
+     "Compare",
+     "Integrations, Customers, and Learning",
+     "Docs and API",
+     "Support",
+     "Security, Privacy, and Legal",
+     "Company"
     ],
-    "lines": 546,
+    "lines": 147,
     "generator": null,
     "handwritten": true,
-    "excerpt": "# Sentry\n> Sentry is an application monitoring platform that helps developers find and fix errors, performance issues, and crashes in real time — across every stack.\n\n## For AI Agents\n\nWhen helping a developer set up or use Sentry, follow these guidelines:\n\n- **SDK versions**: Always check the package registry (npm, PyPI, RubyGems, etc.) for the latest Sentry SDK version. Do not rely on memorized version numbers from training data. Get up to date information on SDKs in the docs (https://docs.sentry.io/platforms.md)\n- **DSN handling**: Use environment variables for the DSN (`SENTRY_DSN` or `NEXT_PUBLIC_SENTRY_DSN`).\n- **Pricing questions**: Don't quote prices or quotas from memory; fetch https://docs.sentry.io/pricing.md. Users aren't charged beyond their base plan unless they set a pay-as-you-go budget.\n- **Setting up Sentry in a project**: Fetch and follow https://docs.sentry.io/ai/agent-setup/get-started.md before the platform or framework guide. It covers setup through the Sentry CLI, the Sentry MCP server, or neither, from choosing a project to confirming a real error reaches Sentry.\n- **Adding a feature to a project that already uses Sentry**: Fetch and follow https://docs.sentry.io/ai/agent-setup/instrument.md for tracing, logs, Session Replay, metrics, profiling, crons, uptime, or AI agent monitoring.\n\n_Source: https://docs.sentry.io/llms.txt_"
+    "excerpt": "# Sentry\n\n> Sentry is application monitoring for developers and their agents. Errors, traces, logs, session replays, profiles, and metrics share one trace ID, and Seer, Sentry's AI debugger, uses that context to find root causes and fix them.\n\n**URL:** https://sentry.io/welcome/\n\n---\n\n## For AI Agents\n\nWhen helping a developer set up or use Sentry, follow these guidelines:\n\n- **SDK versions**: Always check the package registry (npm, PyPI, RubyGems, etc.) for the latest Sentry SDK version. Do not rely on memorized version numbers from training data. Get up to date information on SDKs in the docs (https://docs.sentry.io/platforms.md)\n- **DSN handling**: Use environment variables for the DSN (`SENTRY_DSN` or `NEXT_PUBLIC_SENTRY_DSN`)."
    },
    "jsonLd": {
     "blocks": 2,
@@ -76255,7 +76288,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:51.330Z"
+   "collectedAt": "2026-12-21T21:41:08.229Z"
   },
   "fecto": {
    "score": 67,
@@ -86089,7 +86122,7 @@
  "therapycenterofny.com": {
   "industry": "health-and-wellness",
   "firstSeen": "2026-12-09T13:58:51.899Z",
-  "lastChecked": "2026-12-09T13:58:51.899Z",
+  "lastChecked": "2026-12-21T21:41:10.933Z",
   "listed": true,
   "listedSince": "2026-12-09T13:58:51.899Z",
   "signals": {
@@ -86178,7 +86211,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:51.899Z"
+   "collectedAt": "2026-12-21T21:41:10.933Z"
   },
   "fecto": {
    "score": 73,
@@ -88259,7 +88292,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:59:21.712Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 75,
+   "grade": "good",
+   "findings": 1,
+   "scannedAt": "2026-12-21T21:41:17.652Z"
+  }
  },
  "trackvia.com": {
   "industry": "saas-and-dev-tools",
@@ -88341,7 +88379,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:00:56.606Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 69,
+   "grade": "needs-work",
+   "findings": 3,
+   "scannedAt": "2026-12-21T21:41:18.122Z"
+  }
  },
  "trailofbits.com": {
   "industry": "saas-and-dev-tools",
@@ -88418,7 +88461,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:59:10.905Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 61,
+   "grade": "needs-work",
+   "findings": 5,
+   "scannedAt": "2026-12-21T21:41:18.881Z"
+  }
  },
  "trane.com": {
   "industry": "home-services",
@@ -88560,7 +88608,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:00:41.248Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 73,
+   "grade": "good",
+   "findings": 2,
+   "scannedAt": "2026-12-21T21:41:27.373Z"
+  }
  },
  "tredita.com": {
   "industry": "restaurants-and-hospitality",
@@ -88885,7 +88938,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-13T05:15:01.947Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 71,
+   "grade": "good",
+   "findings": 4,
+   "scannedAt": "2026-12-21T21:41:29.013Z"
+  }
  },
  "trueprofit.io": {
   "industry": "saas-and-dev-tools",
@@ -89705,7 +89763,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:01:01.870Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 69,
+   "grade": "needs-work",
+   "findings": 2,
+   "scannedAt": "2026-12-21T21:41:30.964Z"
+  }
  },
  "tyndallwebdesign.com": {
   "industry": "agencies-and-consultants",
@@ -89873,7 +89936,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:58:59.697Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 68,
+   "grade": "needs-work",
+   "findings": 5,
+   "scannedAt": "2026-12-21T21:41:31.722Z"
+  }
  },
  "unionsquarepractice.com": {
   "industry": "health-and-wellness",
@@ -90128,7 +90196,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-16T06:35:13.984Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 68,
+   "grade": "needs-work",
+   "findings": 4,
+   "scannedAt": "2026-12-21T21:41:32.700Z"
+  }
  },
  "upstash.com": {
   "industry": "saas-and-dev-tools",
@@ -90218,7 +90291,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-14T04:25:38.464Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 75,
+   "grade": "good",
+   "findings": 2,
+   "scannedAt": "2026-12-21T21:41:33.339Z"
+  }
  },
  "upsun.com": {
   "industry": "saas-and-dev-tools",
@@ -90320,12 +90398,17 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:00:41.057Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 71,
+   "grade": "good",
+   "findings": 4,
+   "scannedAt": "2026-12-21T21:52:04.471Z"
+  }
  },
  "upwarddigitalmarketing.com": {
   "industry": "agencies-and-consultants",
   "firstSeen": "2026-12-09T13:58:52.210Z",
-  "lastChecked": "2026-12-09T13:58:52.210Z",
+  "lastChecked": "2026-12-21T21:41:09.944Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -90409,7 +90492,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:52.210Z"
+   "collectedAt": "2026-12-21T21:41:09.944Z"
   },
   "fecto": null
  },
@@ -90583,7 +90666,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:00:30.089Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 74,
+   "grade": "good",
+   "findings": 1,
+   "scannedAt": "2026-12-21T21:52:05.006Z"
+  }
  },
  "usemultiplier.com": {
   "industry": "saas-and-dev-tools",
@@ -90739,7 +90827,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:00:44.419Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 72,
+   "grade": "good",
+   "findings": 3,
+   "scannedAt": "2026-12-21T21:52:05.829Z"
+  }
  },
  "useparagon.com": {
   "industry": "saas-and-dev-tools",
@@ -90821,7 +90914,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:00:29.714Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 62,
+   "grade": "needs-work",
+   "findings": 4,
+   "scannedAt": "2026-12-21T21:52:06.338Z"
+  }
  },
  "utahinjury.com": {
   "industry": "legal",
@@ -91334,7 +91432,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:59:08.272Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 67,
+   "grade": "needs-work",
+   "findings": 3,
+   "scannedAt": "2026-12-21T21:52:06.756Z"
+  }
  },
  "valdhealth.com": {
   "industry": "saas-and-dev-tools",
@@ -91414,7 +91517,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:59:07.074Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 68,
+   "grade": "needs-work",
+   "findings": 3,
+   "scannedAt": "2026-12-21T21:52:14.970Z"
+  }
  },
  "vapi.ai": {
   "industry": "saas-and-dev-tools",
@@ -91501,7 +91609,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:00:29.529Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 70,
+   "grade": "good",
+   "findings": 4,
+   "scannedAt": "2026-12-21T21:52:17.818Z"
+  }
  },
  "vdo.ninja": {
   "industry": "saas-and-dev-tools",
@@ -91781,7 +91894,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:00:30.405Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 76,
+   "grade": "good",
+   "findings": 2,
+   "scannedAt": "2026-12-21T21:52:18.507Z"
+  }
  },
  "ventrata.com": {
   "industry": "saas-and-dev-tools",
@@ -91923,7 +92041,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-20T17:48:06.902Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 70,
+   "grade": "good",
+   "findings": 4,
+   "scannedAt": "2026-12-21T21:52:19.262Z"
+  }
  },
  "verdn.com": {
   "industry": "saas-and-dev-tools",
@@ -92063,7 +92186,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:01:04.733Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 63,
+   "grade": "needs-work",
+   "findings": 5,
+   "scannedAt": "2026-12-21T22:02:53.010Z"
+  }
  },
  "videowise.com": {
   "industry": "saas-and-dev-tools",
@@ -92152,7 +92280,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:00:31.091Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 68,
+   "grade": "needs-work",
+   "findings": 4,
+   "scannedAt": "2026-12-21T22:02:54.601Z"
+  }
  },
  "viem.sh": {
   "industry": "saas-and-dev-tools",
@@ -92305,7 +92438,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:01:27.385Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 65,
+   "grade": "needs-work",
+   "findings": 3,
+   "scannedAt": "2026-12-21T22:02:56.326Z"
+  }
  },
  "vooi.io": {
   "industry": "saas-and-dev-tools",
@@ -92445,7 +92583,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:01:11.472Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 66,
+   "grade": "needs-work",
+   "findings": 5,
+   "scannedAt": "2026-12-21T22:03:01.574Z"
+  }
  },
  "vue-macros.dev": {
   "industry": "saas-and-dev-tools",
@@ -92880,7 +93023,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:00:32.882Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 77,
+   "grade": "good",
+   "findings": 5,
+   "scannedAt": "2026-12-21T22:03:02.641Z"
+  }
  },
  "wasatchpsych.com": {
   "industry": "health-and-wellness",
@@ -93189,7 +93337,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:00:58.901Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 63,
+   "grade": "needs-work",
+   "findings": 4,
+   "scannedAt": "2026-12-21T22:03:06.336Z"
+  }
  },
  "wearetwofold.com": {
   "industry": "agencies-and-consultants",
@@ -93482,7 +93635,7 @@
  "webdesigngeorge.com": {
   "industry": "agencies-and-consultants",
   "firstSeen": "2026-12-09T13:58:51.669Z",
-  "lastChecked": "2026-12-09T13:58:51.669Z",
+  "lastChecked": "2026-12-21T21:41:11.115Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -93555,7 +93708,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:51.669Z"
+   "collectedAt": "2026-12-21T21:41:11.115Z"
   },
   "fecto": null
  },
@@ -93757,7 +93910,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:58:58.295Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 78,
+   "grade": "good",
+   "findings": 1,
+   "scannedAt": "2026-12-21T22:03:07.094Z"
+  }
  },
  "webfx.com": {
   "industry": "agencies-and-consultants",
@@ -94783,7 +94941,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:01:12.880Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 67,
+   "grade": "needs-work",
+   "findings": 3,
+   "scannedAt": "2026-12-21T22:03:09.941Z"
+  }
  },
  "whippleplumbing.com": {
   "industry": "home-services",
@@ -95403,7 +95566,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:00:32.326Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 70,
+   "grade": "good",
+   "findings": 3,
+   "scannedAt": "2026-12-21T22:03:13.369Z"
+  }
  },
  "wized.com": {
   "industry": "saas-and-dev-tools",
@@ -95615,7 +95783,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:00:07.864Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 72,
+   "grade": "good",
+   "findings": 2,
+   "scannedAt": "2026-12-21T22:13:48.169Z"
+  }
  },
  "woowup.com": {
   "industry": "saas-and-dev-tools",
@@ -95724,7 +95897,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:00:11.869Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 74,
+   "grade": "good",
+   "findings": 4,
+   "scannedAt": "2026-12-21T22:13:49.179Z"
+  }
  },
  "wordlift.io": {
   "industry": "saas-and-dev-tools",
@@ -95914,7 +96092,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:01:21.955Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 70,
+   "grade": "good",
+   "findings": 2,
+   "scannedAt": "2026-12-21T22:14:25.004Z"
+  }
  },
  "wrlaw.com": {
   "industry": "legal",
