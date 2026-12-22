@@ -6493,7 +6493,7 @@
  "austincitycounseling.com": {
   "industry": "health-and-wellness",
   "firstSeen": "2026-12-09T13:58:56.190Z",
-  "lastChecked": "2026-12-09T13:58:56.190Z",
+  "lastChecked": "2026-12-22T19:55:50.130Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -6578,7 +6578,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:56.190Z"
+   "collectedAt": "2026-12-22T19:55:50.130Z"
   },
   "fecto": null
  },
@@ -13334,7 +13334,7 @@
  "cal.com": {
   "industry": "saas-and-dev-tools",
   "firstSeen": "2026-12-09T13:58:53.830Z",
-  "lastChecked": "2026-12-09T13:58:53.830Z",
+  "lastChecked": "2026-12-22T19:55:47.605Z",
   "listed": true,
   "listedSince": "2026-12-09T13:58:53.830Z",
   "signals": {
@@ -13356,19 +13356,19 @@
     "valid": true,
     "title": "Cal.com Docs",
     "summary": "The links below point to documentation indexes. Follow each `/_llms/` index recursively until you reach documentation pages.",
-    "links": 58,
+    "links": 71,
     "sections": [
      "Features",
      "OpenAPI Specs",
      "Indexes"
     ],
-    "lines": 74,
+    "lines": 87,
     "generator": "Mintlify",
     "handwritten": false,
-    "excerpt": "# Cal.com Docs\n\n- [API v2 Reference (484 pages)](https://cal.com/docs/_llms/api-v2-reference.txt): Getting Started, CORE, CALENDARS, EVENT TYPES & AUTOMATION, TEAMS, ORGANIZATIONS, AUTH & ACCESS, DEPRECATED.\n\n## Features\n\n- [User booking limits](https://cal.com/docs/features/user-booking-limits.md): Set global booking limits across all your event types to control how many bookings you accept per day, week, month, or year.\n- [Booking link date range](https://cal.com/docs/features/booking-link-date-range.md): Add from and to query parameters to a public booking link so the month view only shows the days you want invitees to pick from.\n- [Book any time](https://cal.com/docs/features/book-any-time.md): Book a guest at a normally blocked time, choose a round-robin host, and review what was overridden.\n- [Select hosts for a Collective booking link](https://cal.com/docs/features/selective-collective-hosts.md): Add a hosts query parameter to a Collective event link so invitees book only the hosts you choose.\n- [Event type sequences](https://cal.com/docs/features/event-type-sequences.md): Let invitees book several of your team's event types back to back from one link.\n- [Conditional booking questions](https://cal.com/docs/features/conditional-booking-questions.md): Show follow-up questions on a booking form based on a booker's answers.\n- [Event type pricing and add-ons](https://cal.com/"
+    "excerpt": "# Cal.com Docs\n\n- [API v2 Reference (500 pages)](https://cal.com/docs/_llms/api-v2-reference.txt): Getting Started, CORE, CALENDARS, EVENT TYPES & AUTOMATION, TEAMS, ORGANIZATIONS, AUTH & ACCESS, DEPRECATED.\n\n## Features\n\n- [User booking limits](https://cal.com/docs/features/user-booking-limits.md): Set global booking limits across all your event types to control how many bookings you accept per day, week, month, or year.\n- [Booking link date range](https://cal.com/docs/features/booking-link-date-range.md): Add from and to query parameters to a public booking link so the month view only shows the days you want invitees to pick from.\n- [Book any time](https://cal.com/docs/features/book-any-time.md): Book a guest at a normally blocked time, choose a round-robin host, and review what was overridden.\n- [Book a host from Team Availability](https://cal.com/docs/features/team-availability-booking.md): Filter Team Availability by round-robin booking link and book a guest with a specific host.\n- [Select hosts for a Collective booking link](https://cal.com/docs/features/selective-collective-hosts.md): Add a hosts query parameter to a Collective event link so invitees book only the hosts you choose.\n- [Event type sequences](https://cal.com/docs/features/event-type-sequences.md): Let invitees book several of your team's event types back to back from one link.\n- [Conditional booking questio"
    },
    "jsonLd": {
-    "blocks": 1,
+    "blocks": 2,
     "parseErrors": 0,
     "types": [
      "Organization",
@@ -13376,7 +13376,10 @@
      "SoftwareApplication",
      "Offer",
      "CreativeWork",
-     "WebSite"
+     "WebSite",
+     "FAQPage",
+     "Question",
+     "Answer"
     ],
     "business": {
      "type": "Organization",
@@ -13410,7 +13413,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:53.830Z"
+   "collectedAt": "2026-12-22T19:55:47.605Z"
   },
   "fecto": {
    "score": 82,
@@ -13473,7 +13476,7 @@
  "calendly.com": {
   "industry": "saas-and-dev-tools",
   "firstSeen": "2026-12-09T13:58:54.530Z",
-  "lastChecked": "2026-12-09T13:58:54.530Z",
+  "lastChecked": "2026-12-22T19:55:48.455Z",
   "listed": true,
   "listedSince": "2026-12-09T13:58:54.530Z",
   "signals": {
@@ -13548,7 +13551,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:54.530Z"
+   "collectedAt": "2026-12-22T19:55:48.455Z"
   },
   "fecto": {
    "score": 71,
@@ -16320,7 +16323,7 @@
  "chicagocounseling.com": {
   "industry": "health-and-wellness",
   "firstSeen": "2026-12-09T13:58:54.086Z",
-  "lastChecked": "2026-12-09T13:58:54.086Z",
+  "lastChecked": "2026-12-22T19:55:48.214Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -16367,7 +16370,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:54.086Z"
+   "collectedAt": "2026-12-22T19:55:48.214Z"
   },
   "fecto": null
  },
@@ -26814,7 +26817,7 @@
  "digitalrabbitkc.com": {
   "industry": "agencies-and-consultants",
   "firstSeen": "2026-12-09T13:58:55.717Z",
-  "lastChecked": "2026-12-09T13:58:55.717Z",
+  "lastChecked": "2026-12-22T19:55:49.019Z",
   "listed": true,
   "listedSince": "2026-12-09T13:58:55.717Z",
   "signals": {
@@ -26829,7 +26832,7 @@
    "url": "https://www.digitalrabbitkc.com",
    "reachable": true,
    "status": 200,
-   "title": "Kansas City Website Design and SEO Services | Digital Rabbit",
+   "title": "Kansas City Website Design &amp; SEO Services | Digital Rabbit",
    "claudeBotStatus": 200,
    "llms": {
     "present": true,
@@ -26852,11 +26855,10 @@
     "excerpt": "# Digital Rabbit KC\n\n> Digital Rabbit KC is a Kansas City-based web design and SEO company helping small businesses, nonprofits, and entrepreneurs build high-performing websites, improve search visibility, and grow online.\n\nDigital Rabbit KC provides custom website design, search engine optimization (SEO), local SEO, website optimization, content strategy, and digital marketing services for organizations throughout the Kansas City metro.\n\n## Core Services\n\n- Custom website design and development\n- Squarespace website design\n- Shopify website design\n- Search engine optimization (SEO)\n- Local SEO\n- Google Business Profile optimization"
    },
    "jsonLd": {
-    "blocks": 3,
+    "blocks": 2,
     "parseErrors": 0,
     "types": [
      "WebSite",
-     "LocalBusiness",
      "Organization",
      "ImageObject",
      "ContactPoint",
@@ -26892,7 +26894,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:55.717Z"
+   "collectedAt": "2026-12-22T19:55:49.019Z"
   },
   "fecto": {
    "score": 65,
@@ -28621,7 +28623,7 @@
  "downtowndentalchatt.com": {
   "industry": "dental",
   "firstSeen": "2026-12-09T13:58:55.189Z",
-  "lastChecked": "2026-12-09T13:58:55.189Z",
+  "lastChecked": "2026-12-22T19:55:48.353Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -28663,7 +28665,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": false,
-   "collectedAt": "2026-12-09T13:58:55.189Z"
+   "collectedAt": "2026-12-22T19:55:48.353Z"
   },
   "fecto": null
  },
@@ -33279,7 +33281,7 @@
  "figma.com": {
   "industry": "saas-and-dev-tools",
   "firstSeen": "2026-12-09T13:58:54.481Z",
-  "lastChecked": "2026-12-09T13:58:54.481Z",
+  "lastChecked": "2026-12-22T19:55:48.132Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -33333,7 +33335,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:54.481Z"
+   "collectedAt": "2026-12-22T19:55:48.132Z"
   },
   "fecto": null
  },
@@ -33617,7 +33619,7 @@
  "fisherdentalomaha.com": {
   "industry": "dental",
   "firstSeen": "2026-12-09T13:58:54.321Z",
-  "lastChecked": "2026-12-09T13:58:54.321Z",
+  "lastChecked": "2026-12-22T19:55:48.727Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -33698,7 +33700,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:54.321Z"
+   "collectedAt": "2026-12-22T19:55:48.727Z"
   },
   "fecto": null
  },
@@ -48067,7 +48069,7 @@
  "kansascitywebdesignpros.com": {
   "industry": "agencies-and-consultants",
   "firstSeen": "2026-12-09T13:58:53.578Z",
-  "lastChecked": "2026-12-09T13:58:53.578Z",
+  "lastChecked": "2026-12-22T19:55:47.335Z",
   "listed": true,
   "listedSince": "2026-12-09T13:58:53.578Z",
   "signals": {
@@ -48166,7 +48168,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:53.578Z"
+   "collectedAt": "2026-12-22T19:55:47.335Z"
   },
   "fecto": {
    "score": 73,
@@ -52152,7 +52154,7 @@
  "lincolnparktherapygroup.com": {
   "industry": "health-and-wellness",
   "firstSeen": "2026-12-09T13:58:52.890Z",
-  "lastChecked": "2026-12-09T13:58:52.890Z",
+  "lastChecked": "2026-12-22T19:55:48.469Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -52236,7 +52238,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:52.890Z"
+   "collectedAt": "2026-12-22T19:55:48.469Z"
   },
   "fecto": null
  },
@@ -52292,7 +52294,7 @@
  "lindgrendentalomaha.com": {
   "industry": "dental",
   "firstSeen": "2026-12-09T13:58:52.739Z",
-  "lastChecked": "2026-12-09T13:58:52.739Z",
+  "lastChecked": "2026-12-22T19:55:47.376Z",
   "listed": true,
   "listedSince": "2026-12-09T13:58:52.739Z",
   "signals": {
@@ -52381,7 +52383,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:52.739Z"
+   "collectedAt": "2026-12-22T19:55:47.376Z"
   },
   "fecto": {
    "score": 69,
@@ -61873,12 +61875,12 @@
  "nmsmilecenter.com": {
   "industry": "dental",
   "firstSeen": "2026-12-09T13:58:55.705Z",
-  "lastChecked": "2026-12-09T13:58:55.705Z",
+  "lastChecked": "2026-12-22T19:55:48.811Z",
   "listed": false,
   "listedSince": null,
   "signals": {
    "llmsTxt": false,
-   "businessRecord": true,
+   "businessRecord": false,
    "actionPath": false,
    "declaredAction": false,
    "aiCrawlersAllowed": true
@@ -61888,66 +61890,21 @@
    "url": "https://nmsmilecenter.com",
    "reachable": true,
    "status": 200,
-   "title": "Dentist in Albuquerque, NM | New Mexico Smile Center",
+   "title": "One moment, please...",
    "claudeBotStatus": 200,
    "llms": {
     "present": false
    },
    "jsonLd": {
-    "blocks": 2,
+    "blocks": 0,
     "parseErrors": 0,
-    "types": [
-     "WebPage",
-     "ReadAction",
-     "BreadcrumbList",
-     "ListItem",
-     "WebSite",
-     "SearchAction",
-     "EntryPoint",
-     "PropertyValueSpecification",
-     "LocalBusiness"
-    ],
-    "business": {
-     "type": "LocalBusiness",
-     "fields": [
-      "name",
-      "address",
-      "telephone",
-      "openingHours",
-      "priceRange",
-      "url",
-      "image",
-      "description"
-     ],
-     "excerpt": "{\n  \"@context\": \"http://schema.org\",\n  \"@type\": \"LocalBusiness\",\n  \"name\": \"New Mexico Smile Center\",\n  \"url\": \"https://nmsmilecenter.com\",\n  \"telephone\": \"+1-(505) 275-1663\",\n  \"priceRange\": \"$$\",\n  \"address\": {\n    \"addressLocality\": \"Albuquerque\",\n    \"addressRegion\": \"NM\",\n    \"postalCode\": \"87111\",\n    \"streetAddress\": \"10151 Montgomery NE, Bldg 3, Ste A \"\n  },\n  \"openingHours\": \"Monday 8 AM–12 PM 1–5 PM,Tuesday 7:30 AM–3:30 PM,Wednesday 8 AM–12 PM 1–5 PM,Thursday 7:30 AM–3:30 PM,Friday 8 AM–12 PM\"\n}"
-    },
-    "actions": [
-     {
-      "type": "ReadAction",
-      "target": "https://nmsmilecenter.doctormmdev4.com/"
-     },
-     {
-      "type": "SearchAction",
-      "target": "https://nmsmilecenter.doctormmdev4.com/?s={search_term_string}"
-     }
-    ]
+    "types": [],
+    "business": null,
+    "actions": []
    },
    "booking": {
     "providers": [],
-    "links": [
-     {
-      "href": "/appointments/",
-      "label": "Request An Appointment Today!"
-     },
-     {
-      "href": "/appointments/",
-      "label": "Request Appointment"
-     },
-     {
-      "href": "/appointments/",
-      "label": "Request Appointment"
-     }
-    ]
+    "links": []
    },
    "robots": {
     "GPTBot": "allowed",
@@ -61959,8 +61916,8 @@
     "Google-Extended": "allowed",
     "Applebot-Extended": "allowed"
    },
-   "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:55.705Z"
+   "sitemap": false,
+   "collectedAt": "2026-12-22T19:55:48.811Z"
   },
   "fecto": null
  },
@@ -62755,7 +62712,7 @@
  "notion.so": {
   "industry": "saas-and-dev-tools",
   "firstSeen": "2026-12-09T13:58:54.163Z",
-  "lastChecked": "2026-12-09T13:58:54.163Z",
+  "lastChecked": "2026-12-22T19:55:47.899Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -62829,7 +62786,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:54.163Z"
+   "collectedAt": "2026-12-22T19:55:47.899Z"
   },
   "fecto": null
  },
@@ -63846,7 +63803,7 @@
  "omahahealthysmiles.com": {
   "industry": "dental",
   "firstSeen": "2026-12-09T13:58:52.377Z",
-  "lastChecked": "2026-12-09T13:58:52.377Z",
+  "lastChecked": "2026-12-22T19:55:47.219Z",
   "listed": true,
   "listedSince": "2026-12-09T13:58:52.377Z",
   "signals": {
@@ -63868,28 +63825,31 @@
     "valid": true,
     "title": "Healthy Smiles Family Dentistry",
     "summary": "Just another Your Dental Sites site",
-    "links": 65,
+    "links": 66,
     "sections": [
      "Pages",
      "Posts",
      "Services",
      "Doctors",
-     "Pages",
-     "Posts",
-     "Services",
-     "Doctors"
+     "Detailed Content"
     ],
-    "lines": 445,
+    "lines": 452,
     "generator": null,
     "handwritten": false,
-    "excerpt": "# Healthy Smiles Family Dentistry\n\n> Just another Your Dental Sites site\n\n\n## Pages\n\n- [Frequently Asked Questions](https://omahahealthysmiles.com/about/faqs/)\n- [Patient Reviews](https://omahahealthysmiles.com/about/patient-reviews/)\n- [Terms of Use](https://omahahealthysmiles.com/terms-of-use/): WEBSITE TERMS OF USE Last Modified: March 2023 BY USING THE WEBSITE https://omahahealthysmiles. com/ AND ALL ASSOCIATED SITES LINKED TO...\n- [Office Fees](https://omahahealthysmiles.com/financial/office-fees/)\n- [Intraoral Camera](https://omahahealthysmiles.com/intraoral-camera/)\n- [Digital Xrays](https://omahahealthysmiles.com/digital-xrays/)\n- [3 Shape - 3D Scanner](https://omahahealthysmiles.com/3d-scanner/)"
+    "excerpt": "# Healthy Smiles Family Dentistry\n\n> Just another Your Dental Sites site\n\n\n## Pages\n\n- [Careers](https://omahahealthysmiles.com/about/careers/)\n- [Frequently Asked Questions](https://omahahealthysmiles.com/about/faqs/)\n- [Patient Reviews](https://omahahealthysmiles.com/about/patient-reviews/)\n- [Terms of Use](https://omahahealthysmiles.com/terms-of-use/): WEBSITE TERMS OF USE Last Modified: March 2023 BY USING THE WEBSITE https://omahahealthysmiles. com/ AND ALL ASSOCIATED SITES LINKED TO...\n- [Office Fees](https://omahahealthysmiles.com/financial/office-fees/)\n- [Intraoral Camera](https://omahahealthysmiles.com/intraoral-camera/)\n- [Digital Xrays](https://omahahealthysmiles.com/digital-xrays/)"
    },
    "jsonLd": {
     "blocks": 1,
     "parseErrors": 0,
     "types": [
      "Dentist",
+     "ImageObject",
      "PostalAddress",
+     "City",
+     "OpeningHoursSpecification",
+     "Person",
+     "Offer",
+     "Service",
      "AggregateRating"
     ],
     "business": {
@@ -63898,16 +63858,19 @@
       "name",
       "address",
       "telephone",
-      "openingHours",
+      "openingHoursSpecification",
       "sameAs",
       "aggregateRating",
+      "areaServed",
       "url",
       "logo",
       "image",
       "description",
+      "makesOffer",
+      "medicalSpecialty",
       "email"
      ],
-     "excerpt": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"Dentist\",\n  \"name\": \"Healthy Smiles Family Dentistry\",\n  \"url\": \"https://omahahealthysmiles.yourdentalsites.com/\",\n  \"telephone\": \"+14024311780\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"addressLocality\": \"Omaha\",\n    \"addressRegion\": \"NE\",\n    \"postalCode\": \"68134\",\n    \"streetAddress\": \"10635 Fort Street\"\n  },\n  \"openingHours\": [\n    \"Mo 8:00-17:00\",\n    \"Tu 8:00-17:00\",\n    \"Th 8:00-17:00\"\n  ],\n  \"aggregateRating\": {\n    \"@type\": \"AggregateRating\",\n    \"ratingValue\": 4.9,\n    \"reviewCount\": 820\n  },\n  \"sameAs\": [\n    \"https://www.facebook.com/thehealthysmiles/\",\n    \"https://www.instagram.com/healthysmilesomaha/\"\n  ]\n}"
+     "excerpt": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"Dentist\",\n  \"name\": \"Healthy Smiles Family Dentistry\",\n  \"url\": \"https://omahahealthysmiles.com/\",\n  \"telephone\": \"+1-402-431-1780\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"streetAddress\": \"10635 Fort Street\",\n    \"addressLocality\": \"Omaha\",\n    \"addressRegion\": \"NE\",\n    \"postalCode\": \"68134\",\n    \"addressCountry\": \"US\"\n  },\n  \"openingHoursSpecification\": [\n    {\n      \"@type\": \"OpeningHoursSpecification\",\n      \"dayOfWeek\": [\n        \"Monday\",\n        \"Tuesday\",\n        \"Wednesday\",\n        \"Thursday\"\n      ],\n      \"opens\": \"08:00\",\n      \"closes\": \"17:00\"\n    },\n    {\n      \"@type\": \"OpeningHoursSpecification\",\n      \"dayOfWeek\": \"Friday\",\n      \"opens\": \"08:00\",\n      \"closes\": \"15:00\"\n    }\n  ],\n  \"areaServed\": {\n    \"@type\": \"City\",\n    \"name\": \"Omaha\",\n    \"address\": {\n      \"@type\": \"PostalAddress\",\n      \"addressLocality\": \"Omaha\",\n      \"addressRegion\": \"NE\",\n      \"addressCountry\": \"US\"\n    }\n  },\n  \"medicalSpecialty\": \"Dentistry\",\n  \"aggregateRating\": {\n    \"@type\": \"AggregateRating\",\n    \"ratingValue\": 4.9,\n    \"bestRating\": 5,\n    \"worstRating\": 1,\n    \"ratingCount\": 829,\n    \"reviewCount\": 829\n  },\n  \"sameAs\": [\n    \"https://www.facebook.com/thehealthysmiles/\",\n    \"https://www.instagram.com/healthysmilesomaha/\",\n    \"https://g.page/CoryWilkinsonDDS?share\"\n  ],\n  \"makesOffer\": [\n    {\n      \"@type\": \"Offer\",\n      \"itemOffered\": {\n        \"@type\": \"Service\",\n        \"name\": \"Dental Checkup\",\n        \"url\": \"https://omahahealthysmiles.com/services/dental-checkup/\"\n      }\n    },\n    {\n      \"@type\": \"Offer\",\n      \"itemOffered\": {\n        \"@type\": \"Service\",\n        \"name\": \"Fillings and Sealants\",\n        \"url\": \"https://omahahealthysmiles.com/services/fillings-and-sealants/\"\n      }\n    },\n    {\n      \"@type\": \"Offer\",\n      \"itemOffered\": {\n        \"@type\": \"Service\",\n        \"name\": \"Pediatric Dentistry\",\n        \"url\": \"https://omahahealthysmiles.com/services/pediatric-dentistry/\"\n      }\n    }\n  ]\n}"
     },
     "actions": []
    },
@@ -63939,7 +63902,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:52.377Z"
+   "collectedAt": "2026-12-22T19:55:47.219Z"
   },
   "fecto": {
    "score": 70,
@@ -66140,7 +66103,7 @@
  "parkwaydentalnm.com": {
   "industry": "dental",
   "firstSeen": "2026-12-09T13:58:52.698Z",
-  "lastChecked": "2026-12-09T13:58:52.698Z",
+  "lastChecked": "2026-12-22T19:55:47.661Z",
   "listed": true,
   "listedSince": "2026-12-09T13:58:52.698Z",
   "signals": {
@@ -66241,7 +66204,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:52.698Z"
+   "collectedAt": "2026-12-22T19:55:47.661Z"
   },
   "fecto": {
    "score": 75,
@@ -72870,7 +72833,7 @@
  "robintek.com": {
   "industry": "agencies-and-consultants",
   "firstSeen": "2026-12-09T13:58:53.261Z",
-  "lastChecked": "2026-12-09T13:58:53.261Z",
+  "lastChecked": "2026-12-22T19:55:49.099Z",
   "listed": true,
   "listedSince": "2026-12-09T13:58:53.261Z",
   "signals": {
@@ -72907,7 +72870,7 @@
     "lines": 60,
     "generator": "Yoast SEO",
     "handwritten": false,
-    "excerpt": "# Robintek: Columbus Website Design, Graphic Design \\& SEO Company: Akron \\& Columbus Web Development, Graphic Design \\& SEO\n\n> Columbus Ohio web design, development, and digital marketing agency\\. We specialize in SEO, custom websites, graphic design, and branding\\.\n\nGenerated by Yoast SEO v29.0, this is an llms.txt file, meant for consumption by LLMs.\n\n## Pages\n- [Who We Serve](https://www.robintek.com/who-we-serve/)\n- [Services](https://www.robintek.com/services/)\n- [Our Work](https://www.robintek.com/our-work/)\n- [Merry Christmas From The Robintek Team](https://www.robintek.com/christmas/)\n- [FAQs](https://www.robintek.com/about-us/faqs/)\n\n## Posts"
+    "excerpt": "# Robintek: Columbus Website Design, Graphic Design \\& SEO Company: Akron \\& Columbus Web Development, Graphic Design \\& SEO\n\n> Columbus Ohio web design, development, and digital marketing agency\\. We specialize in SEO, custom websites, graphic design, and branding\\.\n\nGenerated by Yoast SEO v29.1, this is an llms.txt file, meant for consumption by LLMs.\n\n## Pages\n- [Who We Serve](https://www.robintek.com/who-we-serve/)\n- [Services](https://www.robintek.com/services/)\n- [Our Work](https://www.robintek.com/our-work/)\n- [Merry Christmas From The Robintek Team](https://www.robintek.com/christmas/)\n- [FAQs](https://www.robintek.com/about-us/faqs/)\n\n## Posts"
    },
    "jsonLd": {
     "blocks": 2,
@@ -72962,7 +72925,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:53.261Z"
+   "collectedAt": "2026-12-22T19:55:49.099Z"
   },
   "fecto": {
    "score": 72,
@@ -86007,7 +85970,7 @@
  "therapyaustin.com": {
   "industry": "health-and-wellness",
   "firstSeen": "2026-12-09T13:58:54.498Z",
-  "lastChecked": "2026-12-09T13:58:54.498Z",
+  "lastChecked": "2026-12-22T19:55:48.209Z",
   "listed": true,
   "listedSince": "2026-12-09T13:58:54.498Z",
   "signals": {
@@ -86110,7 +86073,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:54.498Z"
+   "collectedAt": "2026-12-22T19:55:48.209Z"
   },
   "fecto": {
    "score": 28,
@@ -86896,7 +86859,7 @@
  "threeoakstexas.com": {
   "industry": "health-and-wellness",
   "firstSeen": "2026-12-09T13:58:53.741Z",
-  "lastChecked": "2026-12-09T13:58:53.741Z",
+  "lastChecked": "2026-12-22T19:55:48.079Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -86969,7 +86932,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:53.741Z"
+   "collectedAt": "2026-12-22T19:55:48.079Z"
   },
   "fecto": null
  },
@@ -93347,11 +93310,11 @@
  "wearetwofold.com": {
   "industry": "agencies-and-consultants",
   "firstSeen": "2026-12-09T13:58:53.926Z",
-  "lastChecked": "2026-12-09T13:58:53.926Z",
-  "listed": true,
-  "listedSince": "2026-12-09T13:58:53.926Z",
+  "lastChecked": "2026-12-22T19:55:47.584Z",
+  "listed": false,
+  "listedSince": null,
   "signals": {
-   "llmsTxt": true,
+   "llmsTxt": false,
    "businessRecord": true,
    "actionPath": false,
    "declaredAction": false,
@@ -93365,24 +93328,7 @@
    "title": "Kansas City Web Design &amp; Development Agency | Twofold",
    "claudeBotStatus": 200,
    "llms": {
-    "present": true,
-    "valid": true,
-    "title": "Twofold: Twofold \\| A Custom Web Design Agency in Kansas City, MO",
-    "summary": "Custom web design and development for Kansas City businesses\\. WordPress, HubSpot and Shopify sites built to convert\\. See our work and price your project\\.",
-    "links": 28,
-    "sections": [
-     "Pages",
-     "Team",
-     "Case Studies",
-     "Categories",
-     "Case Studies Industry",
-     "Case Studies Platform",
-     "Optional"
-    ],
-    "lines": 47,
-    "generator": "Yoast SEO",
-    "handwritten": false,
-    "excerpt": "# Twofold: Twofold \\| A Custom Web Design Agency in Kansas City, MO\n\n> Custom web design and development for Kansas City businesses\\. WordPress, HubSpot and Shopify sites built to convert\\. See our work and price your project\\.\n\nGenerated by Yoast SEO v29.0, this is an llms.txt file, meant for consumption by LLMs.\n\n## Pages\n- [Twofold SEM](https://wearetwofold.com/twofold-sem/)\n- [Digital Marketing](https://wearetwofold.com/digital-marketing-in-kansas-city/)\n- [Our Culture](https://wearetwofold.com/our-culture/)\n- [Shopify Websites](https://wearetwofold.com/website-design-and-development/shopify-websites/)\n- [HubSpot Websites](https://wearetwofold.com/website-design-and-development/hubspot-websites/)\n\n## Team"
+    "present": false
    },
    "jsonLd": {
     "blocks": 2,
@@ -93450,7 +93396,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:53.926Z"
+   "collectedAt": "2026-12-22T19:55:47.584Z"
   },
   "fecto": {
    "score": 77,
@@ -93715,12 +93661,12 @@
  "webdesignkc.com": {
   "industry": "agencies-and-consultants",
   "firstSeen": "2026-12-09T13:58:52.523Z",
-  "lastChecked": "2026-12-09T13:58:52.523Z",
-  "listed": true,
-  "listedSince": "2026-12-09T13:58:52.523Z",
+  "lastChecked": "2026-12-22T19:55:47.150Z",
+  "listed": false,
+  "listedSince": null,
   "signals": {
-   "llmsTxt": true,
-   "businessRecord": true,
+   "llmsTxt": false,
+   "businessRecord": false,
    "actionPath": false,
    "declaredAction": false,
    "aiCrawlersAllowed": true
@@ -93729,66 +93675,18 @@
    "domain": "webdesignkc.com",
    "url": "https://webdesignkc.com",
    "reachable": true,
-   "status": 200,
-   "title": "Web Design Kansas City &#8226; Web Design KC",
-   "claudeBotStatus": 200,
+   "status": 202,
+   "title": null,
+   "claudeBotStatus": 202,
    "llms": {
-    "present": true,
-    "valid": true,
-    "title": "Web Design KC: we build really cool websites for small businesses\\.",
-    "summary": "Kansas City web design with a personal touch\\. Custom WordPress websites for small businesses and white\\-label builds for agencies\\. Explore our work and pricing\\.",
-    "links": 21,
-    "sections": [
-     "Pages",
-     "Posts",
-     "Categories",
-     "Tags",
-     "Optional"
-    ],
-    "lines": 36,
-    "generator": "Yoast SEO",
-    "handwritten": false,
-    "excerpt": "# Web Design KC: we build really cool websites for small businesses\\.\n\n> Kansas City web design with a personal touch\\. Custom WordPress websites for small businesses and white\\-label builds for agencies\\. Explore our work and pricing\\.\n\nGenerated by Yoast SEO v29.0, this is an llms.txt file, meant for consumption by LLMs.\n\n## Pages\n- [Waldo Web Design](https://webdesignkc.com/waldo-web-design/)\n- [Case Studies](https://webdesignkc.com/case-studies/)\n- [Web Design in Parkville, Missouri](https://webdesignkc.com/parkville-mo-web-design/)\n- [Web Design in Independence, Missouri](https://webdesignkc.com/independence-mo-web-design/)\n- [Industries](https://webdesignkc.com/industries/)\n\n## Posts"
+    "present": false
    },
    "jsonLd": {
-    "blocks": 1,
+    "blocks": 0,
     "parseErrors": 0,
-    "types": [
-     "WebPage",
-     "FAQPage",
-     "ReadAction",
-     "ImageObject",
-     "BreadcrumbList",
-     "ListItem",
-     "WebSite",
-     "SearchAction",
-     "EntryPoint",
-     "PropertyValueSpecification",
-     "Organization",
-     "Question",
-     "Answer"
-    ],
-    "business": {
-     "type": "Organization",
-     "fields": [
-      "name",
-      "sameAs",
-      "url",
-      "logo",
-      "image"
-     ],
-     "excerpt": "{\n  \"@type\": \"Organization\",\n  \"name\": \"WebDesignKC\",\n  \"url\": \"https://webdesignkc.com/\",\n  \"sameAs\": [\n    \"https://www.facebook.com/webdesignkc\"\n  ]\n}"
-    },
-    "actions": [
-     {
-      "type": "ReadAction",
-      "target": "https://webdesignkc.com/"
-     },
-     {
-      "type": "SearchAction",
-      "target": "https://webdesignkc.com/?s={search_term_string}"
-     }
-    ]
+    "types": [],
+    "business": null,
+    "actions": []
    },
    "booking": {
     "providers": [],
@@ -93804,8 +93702,8 @@
     "Google-Extended": "allowed",
     "Applebot-Extended": "allowed"
    },
-   "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:52.523Z"
+   "sitemap": false,
+   "collectedAt": "2026-12-22T19:55:47.150Z"
   },
   "fecto": {
    "score": 74,
@@ -96548,7 +96446,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:01:24.636Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 76,
+   "grade": "good",
+   "findings": 2,
+   "scannedAt": "2026-12-22T19:55:56.199Z"
+  }
  },
  "xuri.me": {
   "industry": "saas-and-dev-tools",
@@ -96707,7 +96610,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:01:22.489Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 78,
+   "grade": "good",
+   "findings": 1,
+   "scannedAt": "2026-12-22T19:55:58.279Z"
+  }
  },
  "youngmoorelaw.com": {
   "industry": "legal",
@@ -96972,7 +96880,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-12T06:35:17.540Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 71,
+   "grade": "good",
+   "findings": 3,
+   "scannedAt": "2026-12-22T19:55:59.820Z"
+  }
  },
  "zealy.io": {
   "industry": "saas-and-dev-tools",
@@ -97054,7 +96967,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:00:08.768Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 66,
+   "grade": "needs-work",
+   "findings": 5,
+   "scannedAt": "2026-12-22T19:56:05.239Z"
+  }
  },
  "zeffy.com": {
   "industry": "saas-and-dev-tools",
@@ -97230,7 +97148,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T13:59:03.394Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 78,
+   "grade": "good",
+   "findings": 1,
+   "scannedAt": "2026-12-22T19:56:06.326Z"
+  }
  },
  "zenml.io": {
   "industry": "saas-and-dev-tools",
@@ -97333,7 +97256,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:00:35.458Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 70,
+   "grade": "good",
+   "findings": 2,
+   "scannedAt": "2026-12-22T19:56:07.514Z"
+  }
  },
  "zep.us": {
   "industry": "saas-and-dev-tools",
@@ -97459,7 +97387,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:00:10.196Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 69,
+   "grade": "needs-work",
+   "findings": 4,
+   "scannedAt": "2026-12-22T19:56:08.019Z"
+  }
  },
  "zindalaw.com": {
   "industry": "legal",
@@ -97614,7 +97547,12 @@
    "sitemap": true,
    "collectedAt": "2026-12-09T14:00:33.777Z"
   },
-  "fecto": null
+  "fecto": {
+   "score": 74,
+   "grade": "good",
+   "findings": 3,
+   "scannedAt": "2026-12-22T19:56:11.177Z"
+  }
  },
  "zipy.ai": {
   "industry": "saas-and-dev-tools",
