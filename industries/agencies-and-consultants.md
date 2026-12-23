@@ -2,11 +2,11 @@
 
 Marketing agencies, coaches and consultants that make their offer and their intro call readable to assistants.
 
-Updated 2026-12-22 · 127 sites checked · 40 listed · [back to the list](../README.md)
+Updated 2026-12-23 · 127 sites checked · 40 listed · [back to the list](../README.md)
 
 | | Sites checked | Listed | llms.txt | …auto-generated | Business record | Declared action | Booking provider | Blocks an AI crawler |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|
-| Agencies and consultants | 127 | 40 | 44% | 48% | 82% | 0% | 13% | 17% |
+| Agencies and consultants | 127 | 40 | 43% | 47% | 82% | 0% | 13% | 17% |
 
 Percentages are of the sites that answered; *auto-generated* is the share of llms.txt files signed by an SEO plugin or still carrying a default summary. Only sites that show at least two signals and let AI crawlers in are listed below.
 
@@ -1023,6 +1023,62 @@ Prices on these pages are starting points. The exact figure is confirmed on the 
 
 ---
 
+### [DD.NYC®](https://dd.nyc)
+`dd.nyc` · Fecto score 69/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (9 fields) | — | — | allowed |
+
+<details><summary>llms.txt · custom summary · 28 lines, 15 links</summary>
+
+~~~markdown
+# DD.NYC®
+
+> DD.NYC® is an award-winning Manhattan-based creative agency specializing in branding, web design, packaging, and video storytelling.
+
+Founded in 2015. Combined team experience: 50+ years.
+
+## Agency
+- [Agency](https://dd.nyc/agency/)
+- [Services](https://dd.nyc/services/)
+- [Industries](https://dd.nyc/industries/)
+- [Selected work](https://dd.nyc/featured-work/)
+- [Contact](https://dd.nyc/contact/)
+
+## Core services
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "Organization",
+  "name": "DD.NYC®",
+  "url": "https://dd.nyc/",
+  "telephone": "+1 212.380.1761",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "85 Broad Street, 17th Floor - Suite 17.005",
+    "postalCode": "10004",
+    "addressLocality": "New York",
+    "addressRegion": "NY",
+    "addressCountry": "US"
+  },
+  "sameAs": [
+    "https://www.instagram.com/dd.nyc/",
+    "https://www.behance.net/ddnyc",
+    "https://dribbble.com/DigitalDesignNYC"
+  ]
+}
+```
+</details>
+
+[Full report for dd.nyc](https://fecto.ai/report/dd.nyc?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [Directive](https://www.directive.com)
 `directive.com` · Fecto score 69/100
 
@@ -1168,8 +1224,65 @@ Graphic Gato builds custom, SEO-optimized websites and provides comprehensive di
 
 ---
 
+### [Digital Rabbit](https://www.digitalrabbitkc.com)
+`digitalrabbitkc.com` · Fecto score 67/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (7 fields) | — | — | allowed |
+
+<details><summary>llms.txt · custom summary · 59 lines, 5 links</summary>
+
+~~~markdown
+# Digital Rabbit KC
+
+> Digital Rabbit KC is a Kansas City-based web design and SEO company helping small businesses, nonprofits, and entrepreneurs build high-performing websites, improve search visibility, and grow online.
+
+Digital Rabbit KC provides custom website design, search engine optimization (SEO), local SEO, website optimization, content strategy, and digital marketing services for organizations throughout the Kansas City metro.
+
+## Core Services
+
+- Custom website design and development
+- Squarespace website design
+- Shopify website design
+- Search engine optimization (SEO)
+- Local SEO
+- Google Business Profile optimization
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "Organization",
+  "name": "Digital Rabbit",
+  "url": "https://www.digitalrabbitkc.com/",
+  "telephone": "+1-605-940-8324",
+  "areaServed": [
+    {
+      "@type": "City",
+      "name": "Kansas City"
+    },
+    {
+      "@type": "City",
+      "name": "Overland Park"
+    },
+    {
+      "@type": "City",
+      "name": "Olathe"
+    }
+  ]
+}
+```
+</details>
+
+[Full report for digitalrabbitkc.com](https://fecto.ai/report/digitalrabbitkc.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [Cinch Web Design](https://www.cinchwebdesign.com)
-`cinchwebdesign.com` · Fecto score 68/100
+`cinchwebdesign.com` · Fecto score 66/100
 
 | llms.txt | Business record | Declared action | Booking path | AI crawlers |
 |:-:|:-:|:-:|:-:|:-:|
@@ -1243,119 +1356,6 @@ Graphic Gato builds custom, SEO-optimized websites and provides comprehensive di
 </details>
 
 [Full report for cinchwebdesign.com](https://fecto.ai/report/cinchwebdesign.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [DD.NYC®](https://dd.nyc)
-`dd.nyc` · Fecto score 68/100
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (9 fields) | — | — | allowed |
-
-<details><summary>llms.txt · custom summary · 28 lines, 15 links</summary>
-
-~~~markdown
-# DD.NYC®
-
-> DD.NYC® is an award-winning Manhattan-based creative agency specializing in branding, web design, packaging, and video storytelling.
-
-Founded in 2015. Combined team experience: 50+ years.
-
-## Agency
-- [Agency](https://dd.nyc/agency/)
-- [Services](https://dd.nyc/services/)
-- [Industries](https://dd.nyc/industries/)
-- [Selected work](https://dd.nyc/featured-work/)
-- [Contact](https://dd.nyc/contact/)
-
-## Core services
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "Organization",
-  "name": "DD.NYC®",
-  "url": "https://dd.nyc/",
-  "telephone": "+1 212.380.1761",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "85 Broad Street, 17th Floor - Suite 17.005",
-    "postalCode": "10004",
-    "addressLocality": "New York",
-    "addressRegion": "NY",
-    "addressCountry": "US"
-  },
-  "sameAs": [
-    "https://www.instagram.com/dd.nyc/",
-    "https://www.behance.net/ddnyc",
-    "https://dribbble.com/DigitalDesignNYC"
-  ]
-}
-```
-</details>
-
-[Full report for dd.nyc](https://fecto.ai/report/dd.nyc?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Digital Rabbit](https://www.digitalrabbitkc.com)
-`digitalrabbitkc.com` · Fecto score 65/100
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (7 fields) | — | — | allowed |
-
-<details><summary>llms.txt · custom summary · 59 lines, 5 links</summary>
-
-~~~markdown
-# Digital Rabbit KC
-
-> Digital Rabbit KC is a Kansas City-based web design and SEO company helping small businesses, nonprofits, and entrepreneurs build high-performing websites, improve search visibility, and grow online.
-
-Digital Rabbit KC provides custom website design, search engine optimization (SEO), local SEO, website optimization, content strategy, and digital marketing services for organizations throughout the Kansas City metro.
-
-## Core Services
-
-- Custom website design and development
-- Squarespace website design
-- Shopify website design
-- Search engine optimization (SEO)
-- Local SEO
-- Google Business Profile optimization
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "Organization",
-  "name": "Digital Rabbit",
-  "url": "https://www.digitalrabbitkc.com/",
-  "telephone": "+1-605-940-8324",
-  "areaServed": [
-    {
-      "@type": "City",
-      "name": "Kansas City"
-    },
-    {
-      "@type": "City",
-      "name": "Overland Park"
-    },
-    {
-      "@type": "City",
-      "name": "Olathe"
-    }
-  ]
-}
-```
-</details>
-
-[Full report for digitalrabbitkc.com](https://fecto.ai/report/digitalrabbitkc.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -2186,7 +2186,7 @@ Gulf Coast Web Design & Marketing is a small business that helps other small bus
 ---
 
 ### [Breakthrough Local SEO](https://www.breakthroughlocal.com)
-`breakthroughlocal.com` · Fecto score 73/100
+`breakthroughlocal.com` · Fecto score 72/100
 
 | llms.txt | Business record | Declared action | Booking path | AI crawlers |
 |:-:|:-:|:-:|:-:|:-:|
@@ -2481,7 +2481,7 @@ Generate Design was founded by Tiffany and Paul Barth in 1998. The agency specia
 |:-:|:-:|:-:|:-:|:-:|
 | ✅ | ✅ LocalBusiness (7 fields) | — | — | allowed |
 
-<details><summary>llms.txt · default summary · 529 lines, 258 links</summary>
+<details><summary>llms.txt · default summary · 529 lines, 517 links</summary>
 
 ~~~markdown
 # Salt Creative
@@ -2491,13 +2491,13 @@ Generate Design was founded by Tiffany and Paul Barth in 1998. The agency specia
 ## Pages
 
 
-- [Idaho&#x27;s Dairy Dynasty: Major Players Keep State at Industry Forefront](https://www.sltcreative.com/web-design-boise-idaho/idaho-dairy-dynasty): While famous for potatoes, Idaho stands tall as the nations third largest dairy state, a powerhouse fueled by vast milk production and sophisticated processing capabilities.
+- [Idaho's Dairy Dynasty: Major Players Keep State at Industry Forefront](https://www.sltcreative.com/web-design-boise-idaho/idaho-dairy-dynasty): While famous for potatoes, Idaho stands tall as the nations third largest dairy state, a powerhouse fueled by vast milk production and sophisticated processing capabilities. [Markdown](https://www.sltcreative.com/web-design-boise-idaho/idaho-dairy-dynasty.md)
 
-- [Functional Medicine Web Design](https://www.sltcreative.com/functional-medicine-web-design): Functional Medicine web design agency Salt Creative offers web design, and exclusive SEO consulting to grow your clinic or practice.
+- [Functional Medicine Web Design](https://www.sltcreative.com/functional-medicine-web-design): Functional Medicine web design agency Salt Creative offers web design, and exclusive SEO consulting to grow your clinic or practice. [Markdown](https://www.sltcreative.com/functional-medicine-web-design.md)
 
-- [The SALT Creative Master Level Certification](https://www.sltcreative.com/the-salt-creative-master-level-certification)
+- [The SALT Creative Master Level Certification](https://www.sltcreative.com/the-salt-creative-master-level-certification): [Markdown](https://www.sltcreative.com/the-salt-creative-master-level-certification.md)
 
-- [Home](https://www.sltcreative.com/): Salt Creative builds custom websites for small businesses — mobile-optimized, SEO-ready, and designed to generate leads from day one.
+- [Home](https://www.sltcreative.com/): Salt Creative builds custom websites for small businesses — mobile-optimized, SEO-ready, and designed to generate leads from day one. [Markdown](https://www.sltcreative.com/home.md)
 ~~~
 </details>
 
@@ -2708,26 +2708,36 @@ Rise above your competition and attract more customers. From Website design to S
 
 | llms.txt | Business record | Declared action | Booking path | AI crawlers |
 |:-:|:-:|:-:|:-:|:-:|
-| ✅ | — | — | ✅ Cal.com, TidyCal | allowed |
+| — | ✅ Organization (9 fields) | — | ✅ Cal.com, TidyCal | allowed |
 
-<details><summary>llms.txt · default summary · 34 lines, 14 links</summary>
+<details><summary>JSON-LD business record (trimmed)</summary>
 
-~~~markdown
-# The Lyon Brand
-
-
-
-## Pages
-
-
-- [About](https://www.thelyonbrand.com/about): The Lyon Brand is a boutique local SEO agency helping landscapers and service businesses grow with search-first marketing strategies.
-
-- [Website (One-Time Build)](https://www.thelyonbrand.com/website--one-time-build)
-
-- [SEO Ready Start](https://www.thelyonbrand.com/services/seo-ready-start): Launch with a strong SEO foundation. Website build, Google Business Profile setup, and local SEO prep before scaling with The Lyon Brand.
-
-- [Website Portfolio](https://www.thelyonbrand.com/case-studies/website-portfolio): View SEO-optimized websites built by The Lyon Brand for landscaping, home service, and professional service businesses.
-~~~
+```json
+{
+  "@type": [
+    "Organization",
+    "ProfessionalService"
+  ],
+  "name": "The Lyon Brand",
+  "url": "https://www.thelyonbrand.com/",
+  "telephone": "+13852101255",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "347 E 4020 S",
+    "addressLocality": "Murray",
+    "addressRegion": "UT",
+    "postalCode": "84107",
+    "addressCountry": "US"
+  },
+  "areaServed": {
+    "@type": "Country",
+    "name": "United States"
+  },
+  "sameAs": [
+    "https://www.linkedin.com/company/the-lyon-brand"
+  ]
+}
+```
 </details>
 
 [Full report for thelyonbrand.com](https://fecto.ai/report/thelyonbrand.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)

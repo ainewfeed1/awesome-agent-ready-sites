@@ -2670,10 +2670,10 @@
    "collectedAt": "2026-12-13T05:15:01.244Z"
   },
   "fecto": {
-   "score": 68,
-   "grade": null,
-   "findings": null,
-   "scannedAt": "2026-12-09T14:45:13Z"
+   "score": 67,
+   "grade": "needs-work",
+   "findings": 3,
+   "scannedAt": "2026-12-23T19:37:07.709Z"
   }
  },
  "aiscribbles.com": {
@@ -4062,9 +4062,9 @@
   },
   "fecto": {
    "score": 71,
-   "grade": null,
-   "findings": null,
-   "scannedAt": "2026-12-09T14:45:13Z"
+   "grade": "good",
+   "findings": 3,
+   "scannedAt": "2026-12-23T19:37:08.778Z"
   }
  },
  "animalz.co": {
@@ -7413,10 +7413,10 @@
    "collectedAt": "2026-12-09T13:59:30.541Z"
   },
   "fecto": {
-   "score": 69,
-   "grade": null,
-   "findings": null,
-   "scannedAt": "2026-12-09T14:45:13Z"
+   "score": 68,
+   "grade": "needs-work",
+   "findings": 2,
+   "scannedAt": "2026-12-23T19:37:14.452Z"
   }
  },
  "azumuta.com": {
@@ -8478,9 +8478,9 @@
   },
   "fecto": {
    "score": 49,
-   "grade": null,
-   "findings": null,
-   "scannedAt": "2026-12-09T14:45:13Z"
+   "grade": "poor",
+   "findings": 4,
+   "scannedAt": "2026-12-23T19:37:19.332Z"
   }
  },
  "benzinga.com": {
@@ -8793,9 +8793,9 @@
   },
   "fecto": {
    "score": 81,
-   "grade": null,
-   "findings": null,
-   "scannedAt": "2026-12-09T14:45:13Z"
+   "grade": "good",
+   "findings": 2,
+   "scannedAt": "2026-12-23T19:37:24.139Z"
   }
  },
  "better-auth.com": {
@@ -9100,10 +9100,10 @@
    "collectedAt": "2026-12-09T13:59:54.620Z"
   },
   "fecto": {
-   "score": 71,
-   "grade": null,
-   "findings": null,
-   "scannedAt": "2026-12-09T14:45:13Z"
+   "score": 72,
+   "grade": "good",
+   "findings": 2,
+   "scannedAt": "2026-12-23T19:37:25.475Z"
   }
  },
  "bhosted.nl": {
@@ -10325,9 +10325,9 @@
   },
   "fecto": {
    "score": 64,
-   "grade": null,
-   "findings": null,
-   "scannedAt": "2026-12-09T14:45:13Z"
+   "grade": "needs-work",
+   "findings": 4,
+   "scannedAt": "2026-12-23T19:37:25.924Z"
   }
  },
  "blueoxweb.com": {
@@ -10896,9 +10896,9 @@
   },
   "fecto": {
    "score": 75,
-   "grade": null,
-   "findings": null,
-   "scannedAt": "2026-12-09T14:45:13Z"
+   "grade": "good",
+   "findings": 4,
+   "scannedAt": "2026-12-23T19:37:28.029Z"
   }
  },
  "booqable.com": {
@@ -11396,9 +11396,9 @@
   },
   "fecto": {
    "score": 74,
-   "grade": null,
-   "findings": null,
-   "scannedAt": "2026-12-09T14:45:13Z"
+   "grade": "good",
+   "findings": 2,
+   "scannedAt": "2026-12-23T19:37:29.268Z"
   }
  },
  "bradleymechanical.com": {
@@ -11720,10 +11720,10 @@
    "collectedAt": "2026-12-09T13:59:20.326Z"
   },
   "fecto": {
-   "score": 73,
-   "grade": null,
-   "findings": null,
-   "scannedAt": "2026-12-09T14:45:13Z"
+   "score": 72,
+   "grade": "good",
+   "findings": 3,
+   "scannedAt": "2026-12-23T19:48:00.841Z"
   }
  },
  "briargatedental.com": {
@@ -13647,10 +13647,10 @@
    "collectedAt": "2026-12-09T13:59:16.347Z"
   },
   "fecto": {
-   "score": 70,
-   "grade": null,
-   "findings": null,
-   "scannedAt": "2026-12-09T14:45:13Z"
+   "score": 71,
+   "grade": "good",
+   "findings": 2,
+   "scannedAt": "2026-12-23T19:48:03.827Z"
   }
  },
  "cambridgepsych.org": {
@@ -14612,9 +14612,9 @@
   },
   "fecto": {
    "score": 70,
-   "grade": null,
-   "findings": null,
-   "scannedAt": "2026-12-09T14:45:13Z"
+   "grade": "good",
+   "findings": 3,
+   "scannedAt": "2026-12-23T19:48:04.304Z"
   }
  },
  "castledental.com": {
@@ -16225,9 +16225,9 @@
   },
   "fecto": {
    "score": 72,
-   "grade": null,
-   "findings": null,
-   "scannedAt": "2026-12-09T14:45:13Z"
+   "grade": "good",
+   "findings": 1,
+   "scannedAt": "2026-12-23T19:48:04.596Z"
   }
  },
  "chestnutasheville.com": {
@@ -16867,10 +16867,10 @@
    "collectedAt": "2026-12-09T13:59:39.204Z"
   },
   "fecto": {
-   "score": 68,
-   "grade": null,
-   "findings": null,
-   "scannedAt": "2026-12-09T14:45:13Z"
+   "score": 66,
+   "grade": "needs-work",
+   "findings": 3,
+   "scannedAt": "2026-12-23T19:48:05.010Z"
   }
  },
  "cincinnaticounseling.org": {
@@ -19294,9 +19294,9 @@
   },
   "fecto": {
    "score": 28,
-   "grade": null,
-   "findings": null,
-   "scannedAt": "2026-12-09T14:45:13Z"
+   "grade": "poor",
+   "findings": 5,
+   "scannedAt": "2026-12-23T19:48:06.151Z"
   }
  },
  "cobalthorizons.com": {
@@ -20086,9 +20086,9 @@
   },
   "fecto": {
    "score": 70,
-   "grade": null,
-   "findings": null,
-   "scannedAt": "2026-12-09T14:45:13Z"
+   "grade": "good",
+   "findings": 2,
+   "scannedAt": "2026-12-23T19:48:07.234Z"
   }
  },
  "coloradolaw.net": {
@@ -20949,9 +20949,9 @@
   },
   "fecto": {
    "score": 67,
-   "grade": null,
-   "findings": null,
-   "scannedAt": "2026-12-09T14:45:13Z"
+   "grade": "needs-work",
+   "findings": 3,
+   "scannedAt": "2026-12-23T19:48:23.706Z"
   }
  },
  "compoundrestaurant.com": {
@@ -23360,10 +23360,10 @@
    "collectedAt": "2026-12-14T04:25:41.104Z"
   },
   "fecto": {
-   "score": 78,
-   "grade": null,
-   "findings": null,
-   "scannedAt": "2026-12-09T14:45:13Z"
+   "score": 79,
+   "grade": "good",
+   "findings": 1,
+   "scannedAt": "2026-12-23T19:48:27.422Z"
   }
  },
  "dandfplumbing.com": {
@@ -24248,10 +24248,10 @@
    "collectedAt": "2026-12-09T13:59:52.551Z"
   },
   "fecto": {
-   "score": 68,
-   "grade": null,
-   "findings": null,
-   "scannedAt": "2026-12-09T14:45:13Z"
+   "score": 69,
+   "grade": "needs-work",
+   "findings": 3,
+   "scannedAt": "2026-12-23T19:58:59.470Z"
   }
  },
  "ddclr.com": {
@@ -24349,9 +24349,9 @@
   },
   "fecto": {
    "score": 71,
-   "grade": null,
-   "findings": null,
-   "scannedAt": "2026-12-09T14:45:13Z"
+   "grade": "good",
+   "findings": 3,
+   "scannedAt": "2026-12-23T19:59:04.806Z"
   }
  },
  "de.fi": {
@@ -24884,15 +24884,15 @@
   },
   "fecto": {
    "score": 70,
-   "grade": null,
-   "findings": null,
-   "scannedAt": "2026-12-09T14:45:13Z"
+   "grade": "good",
+   "findings": 3,
+   "scannedAt": "2026-12-23T19:59:16.592Z"
   }
  },
  "dentalcoknox.com": {
   "industry": "dental",
   "firstSeen": "2026-12-09T13:58:56.394Z",
-  "lastChecked": "2026-12-09T13:58:56.394Z",
+  "lastChecked": "2026-12-23T19:37:02.068Z",
   "listed": true,
   "listedSince": "2026-12-09T13:58:56.394Z",
   "signals": {
@@ -24924,7 +24924,7 @@
      "Frequently Asked Questions",
      "Pages"
     ],
-    "lines": 465,
+    "lines": 452,
     "generator": null,
     "handwritten": true,
     "excerpt": "# Dental Co. of Knoxville\n> Dental practice in Knoxville, TN, US\n## Sitemaps\n- [XML Sitemap](https://www.dentalcoknox.com/sitemap.xml): Contains all public & indexable URLs for this website.\n## About\nYour Smile Is Our Passion\nWe genuinely enjoy our jobs, our patients, and each other. We take pride in building long-lasting patient relationships and love to hear patients say that they like seeing the dentist. Our commitment to patient safety, state-of-the-art technology, and remarkable dental care and results support our high level of service. Our passion for the community drives us to be the most trusted dentist in Knoxville, TN, ensuring that every family has access to world-class clinical expertise right in their backyard.\nOur Community Involvement&nbsp;\nWe proudly support Hardin Valley Elementary School by providing fun and accessible dental care education to their students. We visit the kindergarten class each year to discuss the importance of oral hygiene and practicing good dental health habits. We also show them how to properly brush and floss their teeth so they can have beautiful, cavity-free smiles.&nbsp;\nWe invite you to read our team&rsquo;s bios to learn more about us. We look forward to welcoming you to Dental Co. of Knoxville!&nbsp;\n## Services\n- [Same-Day Dental Crowns](https://www.dentalcoknox.com/services/sameday-dental-crowns/38695)\n- [Cosmetic Dentistry ](htt"
@@ -24985,13 +24985,13 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:56.394Z"
+   "collectedAt": "2026-12-23T19:37:02.068Z"
   },
   "fecto": {
    "score": 71,
-   "grade": null,
-   "findings": null,
-   "scannedAt": "2026-12-09T14:45:13Z"
+   "grade": "good",
+   "findings": 2,
+   "scannedAt": "2026-12-23T19:59:18.903Z"
   }
  },
  "dentalfone.com": {
@@ -25089,9 +25089,9 @@
   },
   "fecto": {
    "score": 74,
-   "grade": null,
-   "findings": null,
-   "scannedAt": "2026-12-09T14:45:13Z"
+   "grade": "good",
+   "findings": 2,
+   "scannedAt": "2026-12-23T19:59:19.815Z"
   }
  },
  "dentalhealthpartners.com": {
@@ -25540,10 +25540,10 @@
    "collectedAt": "2026-12-09T13:59:13.236Z"
   },
   "fecto": {
-   "score": 58,
-   "grade": null,
-   "findings": null,
-   "scannedAt": "2026-12-09T14:45:13Z"
+   "score": 59,
+   "grade": "needs-work",
+   "findings": 5,
+   "scannedAt": "2026-12-23T19:59:21.069Z"
   }
  },
  "dentistinlittlerockar.com": {
@@ -25740,10 +25740,10 @@
    "collectedAt": "2026-12-09T13:59:06.227Z"
   },
   "fecto": {
-   "score": 79,
-   "grade": null,
-   "findings": null,
-   "scannedAt": "2026-12-09T14:45:13Z"
+   "score": 80,
+   "grade": "good",
+   "findings": 4,
+   "scannedAt": "2026-12-23T19:59:21.903Z"
   }
  },
  "dentologie.com": {
@@ -25798,7 +25798,7 @@
  "denvercoloradocounseling.com": {
   "industry": "health-and-wellness",
   "firstSeen": "2026-12-09T13:58:56.714Z",
-  "lastChecked": "2026-12-09T13:58:56.714Z",
+  "lastChecked": "2026-12-23T19:37:01.196Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -25871,7 +25871,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:56.714Z"
+   "collectedAt": "2026-12-23T19:37:01.196Z"
   },
   "fecto": null
  },
@@ -26183,9 +26183,9 @@
   },
   "fecto": {
    "score": 69,
-   "grade": null,
-   "findings": null,
-   "scannedAt": "2026-12-09T14:45:13Z"
+   "grade": "needs-work",
+   "findings": 2,
+   "scannedAt": "2026-12-23T19:59:22.916Z"
   }
  },
  "developer.onetrust.com": {
@@ -26539,7 +26539,7 @@
  "digitaldesignslc.com": {
   "industry": "agencies-and-consultants",
   "firstSeen": "2026-12-09T13:58:56.205Z",
-  "lastChecked": "2026-12-09T13:58:56.205Z",
+  "lastChecked": "2026-12-23T19:37:00.890Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -26602,7 +26602,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:56.205Z"
+   "collectedAt": "2026-12-23T19:37:00.890Z"
   },
   "fecto": null
  },
@@ -26897,10 +26897,10 @@
    "collectedAt": "2026-12-22T19:55:49.019Z"
   },
   "fecto": {
-   "score": 65,
-   "grade": null,
-   "findings": null,
-   "scannedAt": "2026-12-09T14:45:13Z"
+   "score": 67,
+   "grade": "needs-work",
+   "findings": 4,
+   "scannedAt": "2026-12-23T19:59:23.944Z"
   }
  },
  "dilworthcounseling.com": {
@@ -27175,9 +27175,9 @@
   },
   "fecto": {
    "score": 69,
-   "grade": null,
-   "findings": null,
-   "scannedAt": "2026-12-09T14:45:13Z"
+   "grade": "needs-work",
+   "findings": 3,
+   "scannedAt": "2026-12-23T20:10:03.199Z"
   }
  },
  "distinctivedentistryeugene.com": {
@@ -28477,9 +28477,9 @@
   },
   "fecto": {
    "score": 79,
-   "grade": null,
-   "findings": null,
-   "scannedAt": "2026-12-09T14:45:13Z"
+   "grade": "good",
+   "findings": 0,
+   "scannedAt": "2026-12-23T20:10:06.434Z"
   }
  },
  "donobu.com": {
@@ -28574,36 +28574,71 @@
  "dosterdental.com": {
   "industry": "dental",
   "firstSeen": "2026-12-09T13:58:57.440Z",
-  "lastChecked": "2026-12-09T13:58:57.440Z",
+  "lastChecked": "2026-12-23T19:37:02.071Z",
   "listed": false,
   "listedSince": null,
   "signals": {
    "llmsTxt": false,
-   "businessRecord": false,
+   "businessRecord": true,
    "actionPath": false,
    "declaredAction": false,
    "aiCrawlersAllowed": false
   },
   "site": {
    "domain": "dosterdental.com",
-   "url": "https://dosterdental.com",
-   "reachable": false,
-   "status": 403,
-   "title": null,
+   "url": "https://www.dosterdental.com",
+   "reachable": true,
+   "status": 200,
+   "title": "Chattanooga, TN Dentist | Dentist in Chattanooga, TN | Downtown Chattanooga Cosmetic Dentistry | Lookout Mountain, TN Te",
    "claudeBotStatus": 403,
    "llms": {
     "present": false
    },
    "jsonLd": {
-    "blocks": 0,
+    "blocks": 2,
     "parseErrors": 0,
-    "types": [],
-    "business": null,
+    "types": [
+     "MedicalBusiness",
+     "PostalAddress",
+     "GeoCoordinates",
+     "OpeningHoursSpecification",
+     "WebSite"
+    ],
+    "business": {
+     "type": "MedicalBusiness",
+     "fields": [
+      "name",
+      "address",
+      "telephone",
+      "openingHoursSpecification",
+      "geo",
+      "priceRange",
+      "sameAs",
+      "url",
+      "logo",
+      "description",
+      "email"
+     ],
+     "excerpt": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"MedicalBusiness\",\n  \"name\": \"Freeman Doster Sr. & Freeman Doster Jr.\",\n  \"url\": \"https://www.dosterdental.com\",\n  \"telephone\": \"(423) 265-8839\",\n  \"priceRange\": \"Call for pricing options\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"addressLocality\": \"Chattanooga\",\n    \"addressRegion\": \"TN\",\n    \"postalCode\": \"37402\",\n    \"streetAddress\": \"1001 Carter St Suite B\",\n    \"addressCountry\": \"US\"\n  },\n  \"geo\": {\n    \"@type\": \"GeoCoordinates\",\n    \"latitude\": 35.044659,\n    \"longitude\": -85.312778\n  },\n  \"openingHoursSpecification\": [\n    {\n      \"@type\": \"OpeningHoursSpecification\",\n      \"dayOfWeek\": [\n        \"Monday\",\n        \"Tuesday\",\n        \"Wednesday\",\n        \"Thursday\"\n      ],\n      \"opens\": \"08:00\",\n      \"closes\": \"17:00\"\n    }\n  ],\n  \"sameAs\": [\n    \"https://www.facebook.com/DosterDental/\"\n  ]\n}"
+    },
     "actions": []
    },
    "booking": {
     "providers": [],
-    "links": []
+    "links": [
+     {
+      "href": "https://www.dosterdental.com/request-appointment-form",
+      "label": "Request Appointment Form"
+     },
+     {
+      "href": "https://www.dosterdental.com/appointment",
+      "label": "Make an Appointment"
+     },
+     {
+      "href": "https://www.dosterdental.com/appointment",
+      "label": "Make an Appointment"
+     }
+    ]
    },
    "robots": {
     "GPTBot": "allowed",
@@ -28615,8 +28650,8 @@
     "Google-Extended": "allowed",
     "Applebot-Extended": "allowed"
    },
-   "sitemap": false,
-   "collectedAt": "2026-12-09T13:58:57.440Z"
+   "sitemap": true,
+   "collectedAt": "2026-12-23T19:37:02.071Z"
   },
   "fecto": null
  },
@@ -29092,7 +29127,7 @@
  "drprevost.com": {
   "industry": "dental",
   "firstSeen": "2026-12-09T13:58:57.139Z",
-  "lastChecked": "2026-12-09T13:58:57.139Z",
+  "lastChecked": "2026-12-23T19:37:02.055Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -29104,10 +29139,10 @@
   },
   "site": {
    "domain": "drprevost.com",
-   "url": "https://drprevost.com",
+   "url": "https://goldenruledentaltn.com",
    "reachable": true,
    "status": 200,
-   "title": "Golden Rule Dental in Knoxville TN | Family Dentist &amp; Cosmetic Dentist",
+   "title": "Golden Rule Dental | Dentist in Knoxville, TN | Dr. Lasher",
    "claudeBotStatus": 200,
    "llms": {
     "present": false
@@ -29121,16 +29156,7 @@
    },
    "booking": {
     "providers": [],
-    "links": [
-     {
-      "href": "appointments.html",
-      "label": "NEW PATIENT? REQUEST AN APPOINTMENT ONLINE!"
-     },
-     {
-      "href": "appointments.html",
-      "label": "Request an Appointment Online"
-     }
-    ]
+    "links": []
    },
    "robots": {
     "GPTBot": "allowed",
@@ -29143,7 +29169,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": false,
-   "collectedAt": "2026-12-09T13:58:57.139Z"
+   "collectedAt": "2026-12-23T19:37:02.055Z"
   },
   "fecto": null
  },
@@ -29997,7 +30023,7 @@
  "eastatlantacounseling.com": {
   "industry": "health-and-wellness",
   "firstSeen": "2026-12-09T13:58:59.623Z",
-  "lastChecked": "2026-12-09T13:58:59.623Z",
+  "lastChecked": "2026-12-23T19:37:03.184Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -30028,12 +30054,13 @@
     "business": {
      "type": "Organization",
      "fields": [
+      "name",
       "address",
       "telephone",
       "sameAs",
       "email"
      ],
-     "excerpt": "{\n  \"@context\": \"http://schema.org\",\n  \"@type\": \"Organization\",\n  \"telephone\": \"4049133623\",\n  \"address\": \"317 West Hill Street\\nDecatur, GA, 30030\\nUnited States\",\n  \"sameAs\": [\n    \"http://Instagram.com/eastatlantacounseling\",\n    \"http://www.facebook.com/10210052844636287\",\n    \"mailto:admin@eastatlantacounseling.com\"\n  ]\n}"
+     "excerpt": "{\n  \"@context\": \"http://schema.org\",\n  \"@type\": \"Organization\",\n  \"name\": \"East Atlanta Counseling Services\",\n  \"telephone\": \"4049133623\",\n  \"address\": \"317 West Hill Street\\nDecatur, GA, 30030\\nUnited States\",\n  \"sameAs\": [\n    \"http://Instagram.com/eastatlantacounseling\",\n    \"http://www.facebook.com/10210052844636287\",\n    \"mailto:admin@eastatlantacounseling.com\"\n  ]\n}"
     },
     "actions": []
    },
@@ -30065,7 +30092,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:59.623Z"
+   "collectedAt": "2026-12-23T19:37:03.184Z"
   },
   "fecto": null
  },
@@ -32276,9 +32303,9 @@
   },
   "fecto": {
    "score": 71,
-   "grade": null,
-   "findings": null,
-   "scannedAt": "2026-12-09T14:45:13Z"
+   "grade": "good",
+   "findings": 4,
+   "scannedAt": "2026-12-23T20:10:07.156Z"
   }
  },
  "expressplumbingidaho.com": {
@@ -34972,7 +34999,7 @@
  "framer.com": {
   "industry": "saas-and-dev-tools",
   "firstSeen": "2026-12-09T13:58:58.486Z",
-  "lastChecked": "2026-12-09T13:58:58.486Z",
+  "lastChecked": "2026-12-23T19:37:03.020Z",
   "listed": true,
   "listedSince": "2026-12-09T13:58:58.486Z",
   "signals": {
@@ -35047,7 +35074,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:58.486Z"
+   "collectedAt": "2026-12-23T19:37:03.020Z"
   },
   "fecto": {
    "score": 59,
@@ -41651,7 +41678,7 @@
  "hubspot.com": {
   "industry": "saas-and-dev-tools",
   "firstSeen": "2026-12-09T13:58:56.980Z",
-  "lastChecked": "2026-12-09T13:58:56.980Z",
+  "lastChecked": "2026-12-23T19:37:02.117Z",
   "listed": true,
   "listedSince": "2026-12-09T13:58:56.980Z",
   "signals": {
@@ -41753,7 +41780,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:56.980Z"
+   "collectedAt": "2026-12-23T19:37:02.117Z"
   },
   "fecto": {
    "score": 70,
@@ -49229,7 +49256,7 @@
  "knoxlegacydental.com": {
   "industry": "dental",
   "firstSeen": "2026-12-09T13:58:58.998Z",
-  "lastChecked": "2026-12-09T13:58:58.998Z",
+  "lastChecked": "2026-12-23T19:37:04.945Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -49314,7 +49341,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:58.998Z"
+   "collectedAt": "2026-12-23T19:37:04.945Z"
   },
   "fecto": null
  },
@@ -59034,7 +59061,7 @@
  "moderntherapyseattle.com": {
   "industry": "health-and-wellness",
   "firstSeen": "2026-12-09T13:58:59.201Z",
-  "lastChecked": "2026-12-09T13:58:59.201Z",
+  "lastChecked": "2026-12-23T19:37:03.028Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -59055,22 +59082,36 @@
     "present": false
    },
    "jsonLd": {
-    "blocks": 3,
+    "blocks": 4,
     "parseErrors": 0,
     "types": [
      "WebSite",
      "Organization",
-     "LocalBusiness"
+     "LocalBusiness",
+     "MedicalBusiness",
+     "PostalAddress",
+     "Place",
+     "City",
+     "State",
+     "OfferCatalog",
+     "Offer",
+     "PriceSpecification"
     ],
     "business": {
-     "type": "Organization",
+     "type": "MedicalBusiness",
      "fields": [
+      "name",
       "address",
       "telephone",
-      "sameAs",
+      "priceRange",
+      "areaServed",
+      "url",
+      "logo",
+      "description",
+      "hasOfferCatalog",
       "email"
      ],
-     "excerpt": "{\n  \"@context\": \"http://schema.org\",\n  \"@type\": \"Organization\",\n  \"telephone\": \"901-206-5535\",\n  \"address\": \"2366 Eastlake Avenue East #402\\nSeattle, WA, 98102\\nUnited States\",\n  \"sameAs\": [\n    \"https://www.instagram.com/moderntherapyseattle/\",\n    \"https://www.facebook.com/ModernTherapySeattle/\"\n  ]\n}"
+     "excerpt": "{\n  \"@type\": [\n    \"MedicalBusiness\",\n    \"LocalBusiness\",\n    \"Organization\"\n  ],\n  \"name\": \"Modern Therapy Seattle\",\n  \"url\": \"https://moderntherapyseattle.com\",\n  \"telephone\": \"+1-901-206-5535\",\n  \"priceRange\": \"$80 - $250\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"streetAddress\": \"2366 Eastlake Ave E #402\",\n    \"addressLocality\": \"Seattle\",\n    \"addressRegion\": \"WA\",\n    \"postalCode\": \"98102\",\n    \"addressCountry\": \"US\"\n  },\n  \"areaServed\": [\n    {\n      \"@type\": \"City\",\n      \"name\": \"Seattle\",\n      \"containedInPlace\": {\n        \"@type\": \"State\",\n        \"name\": \"Washington\"\n      }\n    },\n    {\n      \"@type\": \"City\",\n      \"name\": \"Bellingham\",\n      \"containedInPlace\": {\n        \"@type\": \"State\",\n        \"name\": \"Washington\"\n      }\n    },\n    {\n      \"@type\": \"State\",\n      \"name\": \"Washington\"\n    }\n  ],\n  \"hasOfferCatalog\": {\n    \"@type\": \"OfferCatalog\",\n    \"name\": \"Therapy Services & Private Pay Rates\",\n    \"itemListElement\": [\n      {\n        \"@type\": \"Offer\",\n        \"name\": \"50-Minute Therapy Session with a Clinical Intern\",\n        \"description\": \"Low-cost individual, relationship, or sex therapy session with a Clinical Intern (Private pay, no insurance).\",\n        \"price\": \"80.00\",\n        \"priceCurrency\": \"USD\"\n      },\n      {\n        \"@type\": \"Offer\",\n        \"name\": \"50-Minute Therapy Session with an Associate Licensed Clinician\",\n        \"description\": \"Individual, relationship, or sex therapy session with an Associate Licensed Clinician (Private pay, no insurance).\",\n        \"price\": \"180.00\",\n        \"priceCurrency\": \"USD\"\n      }\n    ]\n  }\n}"
     },
     "actions": []
    },
@@ -59089,7 +59130,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:59.201Z"
+   "collectedAt": "2026-12-23T19:37:03.028Z"
   },
   "fecto": null
  },
@@ -61783,7 +61824,7 @@
  "nicklesdental.com": {
   "industry": "dental",
   "firstSeen": "2026-12-09T13:58:59.884Z",
-  "lastChecked": "2026-12-09T13:58:59.884Z",
+  "lastChecked": "2026-12-23T19:37:04.209Z",
   "listed": true,
   "listedSince": "2026-12-09T13:58:59.884Z",
   "signals": {
@@ -61805,12 +61846,12 @@
     "valid": true,
     "title": "Nickles Dental Oral Surgery and Family Dentistry",
     "summary": null,
-    "links": 614,
+    "links": 615,
     "sections": [
      "Pages",
      "Blog Posts"
     ],
-    "lines": 1238,
+    "lines": 1240,
     "generator": null,
     "handwritten": false,
     "excerpt": "# Nickles Dental Oral Surgery and Family Dentistry\n\n\n\n## Pages\n\n\n- [cosmetic-dental-services](https://www.nicklesdental.com/what-we-do/cosmetic-dental-services)\n\n- [emergency-dental-services](https://www.nicklesdental.com/what-we-do/emergency-dental-services)\n\n- [general-dentistry-services](https://www.nicklesdental.com/what-we-do/general-dentistry-services)\n\n- [oral-surgery-and-extractions](https://www.nicklesdental.com/what-we-do/oral-surgery-and-extractions)"
@@ -61863,7 +61904,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:59.884Z"
+   "collectedAt": "2026-12-23T19:37:04.209Z"
   },
   "fecto": {
    "score": 71,
@@ -75534,7 +75575,7 @@
  "seattleanxiety.com": {
   "industry": "health-and-wellness",
   "firstSeen": "2026-12-09T13:58:56.202Z",
-  "lastChecked": "2026-12-09T13:58:56.202Z",
+  "lastChecked": "2026-12-23T19:37:00.646Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -75563,13 +75604,13 @@
      "LocalBusiness"
     ],
     "business": {
-     "type": "LocalBusiness",
+     "type": "Organization",
      "fields": [
       "name",
       "address",
-      "openingHours"
+      "sameAs"
      ],
-     "excerpt": "{\n  \"@context\": \"http://schema.org\",\n  \"@type\": \"LocalBusiness\",\n  \"name\": \"Seattle Anxiety Specialists\",\n  \"address\": \"1218 3rd Avenue - Suite 1000\\nSeattle, WA, 98101\\nUnited States\",\n  \"openingHours\": \"Mo 00:00-00:00, Tu 00:00-00:00, We 00:00-00:00, Th 00:00-00:00, Fr 00:00-00:00, Sa 00:00-00:00, Su 00:00-00:00\"\n}"
+     "excerpt": "{\n  \"@context\": \"http://schema.org\",\n  \"@type\": \"Organization\",\n  \"name\": \"Seattle Anxiety Specialists\",\n  \"telephone\": \"\",\n  \"address\": \"1218 3rd Avenue - Suite 1000\\nSeattle, WA, 98101\\nUnited States\",\n  \"sameAs\": [\n    \"http://www.facebook.com/178744455895236\",\n    \"http://instagram.com/seattleanxiety\"\n  ]\n}"
     },
     "actions": []
    },
@@ -75601,7 +75642,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:56.202Z"
+   "collectedAt": "2026-12-23T19:37:00.646Z"
   },
   "fecto": null
  },
@@ -77293,7 +77334,7 @@
  "shopify.com": {
   "industry": "saas-and-dev-tools",
   "firstSeen": "2026-12-09T13:58:57.486Z",
-  "lastChecked": "2026-12-09T13:58:57.486Z",
+  "lastChecked": "2026-12-23T19:37:01.975Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -77357,7 +77398,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:57.486Z"
+   "collectedAt": "2026-12-23T19:37:01.975Z"
   },
   "fecto": null
  },
@@ -78601,7 +78642,7 @@
  "sltcreative.com": {
   "industry": "agencies-and-consultants",
   "firstSeen": "2026-12-09T13:58:56.890Z",
-  "lastChecked": "2026-12-09T13:58:56.890Z",
+  "lastChecked": "2026-12-23T19:37:01.762Z",
   "listed": true,
   "listedSince": "2026-12-09T13:58:56.890Z",
   "signals": {
@@ -78623,7 +78664,7 @@
     "valid": true,
     "title": "Salt Creative",
     "summary": null,
-    "links": 258,
+    "links": 517,
     "sections": [
      "Pages",
      "Blog Posts"
@@ -78631,7 +78672,7 @@
     "lines": 529,
     "generator": null,
     "handwritten": false,
-    "excerpt": "# Salt Creative\n\n\n\n## Pages\n\n\n- [Idaho&#x27;s Dairy Dynasty: Major Players Keep State at Industry Forefront](https://www.sltcreative.com/web-design-boise-idaho/idaho-dairy-dynasty): While famous for potatoes, Idaho stands tall as the nations third largest dairy state, a powerhouse fueled by vast milk production and sophisticated processing capabilities.\n\n- [Functional Medicine Web Design](https://www.sltcreative.com/functional-medicine-web-design): Functional Medicine web design agency Salt Creative offers web design, and exclusive SEO consulting to grow your clinic or practice.\n\n- [The SALT Creative Master Level Certification](https://www.sltcreative.com/the-salt-creative-master-level-certification)\n\n- [Home](https://www.sltcreative.com/): Salt Creative builds custom websites for small businesses — mobile-optimized, SEO-ready, and designed to generate leads from day one."
+    "excerpt": "# Salt Creative\n\n\n\n## Pages\n\n\n- [Idaho's Dairy Dynasty: Major Players Keep State at Industry Forefront](https://www.sltcreative.com/web-design-boise-idaho/idaho-dairy-dynasty): While famous for potatoes, Idaho stands tall as the nations third largest dairy state, a powerhouse fueled by vast milk production and sophisticated processing capabilities. [Markdown](https://www.sltcreative.com/web-design-boise-idaho/idaho-dairy-dynasty.md)\n\n- [Functional Medicine Web Design](https://www.sltcreative.com/functional-medicine-web-design): Functional Medicine web design agency Salt Creative offers web design, and exclusive SEO consulting to grow your clinic or practice. [Markdown](https://www.sltcreative.com/functional-medicine-web-design.md)\n\n- [The SALT Creative Master Level Certification](https://www.sltcreative.com/the-salt-creative-master-level-certification): [Markdown](https://www.sltcreative.com/the-salt-creative-master-level-certification.md)\n\n- [Home](https://www.sltcreative.com/): Salt Creative builds custom websites for small businesses — mobile-optimized, SEO-ready, and designed to generate leads from day one. [Markdown](https://www.sltcreative.com/home.md)"
    },
    "jsonLd": {
     "blocks": 3,
@@ -78678,7 +78719,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:56.890Z"
+   "collectedAt": "2026-12-23T19:37:01.762Z"
   },
   "fecto": {
    "score": 71,
@@ -82698,7 +82739,7 @@
  "tally.so": {
   "industry": "saas-and-dev-tools",
   "firstSeen": "2026-12-09T13:59:00.059Z",
-  "lastChecked": "2026-12-09T13:59:00.059Z",
+  "lastChecked": "2026-12-23T19:37:04.068Z",
   "listed": true,
   "listedSince": "2026-12-09T13:59:00.059Z",
   "signals": {
@@ -82779,7 +82820,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:00.059Z"
+   "collectedAt": "2026-12-23T19:37:04.068Z"
   },
   "fecto": {
    "score": 79,
@@ -85560,12 +85601,12 @@
  "thelyonbrand.com": {
   "industry": "agencies-and-consultants",
   "firstSeen": "2026-12-09T13:58:58.335Z",
-  "lastChecked": "2026-12-09T13:58:58.335Z",
+  "lastChecked": "2026-12-23T19:37:02.889Z",
   "listed": true,
   "listedSince": "2026-12-09T13:58:58.335Z",
   "signals": {
-   "llmsTxt": true,
-   "businessRecord": false,
+   "llmsTxt": false,
+   "businessRecord": true,
    "actionPath": true,
    "declaredAction": false,
    "aiCrawlersAllowed": true
@@ -85575,29 +85616,36 @@
    "url": "https://www.thelyonbrand.com",
    "reachable": true,
    "status": 200,
-   "title": "Landscaping SEO Agency | The Lyon Brand | Salt Lake City",
+   "title": "Home Service SEO &amp; Marketing Agency | The Lyon Brand",
    "claudeBotStatus": 200,
    "llms": {
-    "present": true,
-    "valid": true,
-    "title": "The Lyon Brand",
-    "summary": null,
-    "links": 14,
-    "sections": [
-     "Pages"
-    ],
-    "lines": 34,
-    "generator": null,
-    "handwritten": false,
-    "excerpt": "# The Lyon Brand\n\n\n\n## Pages\n\n\n- [About](https://www.thelyonbrand.com/about): The Lyon Brand is a boutique local SEO agency helping landscapers and service businesses grow with search-first marketing strategies.\n\n- [Website (One-Time Build)](https://www.thelyonbrand.com/website--one-time-build)\n\n- [SEO Ready Start](https://www.thelyonbrand.com/services/seo-ready-start): Launch with a strong SEO foundation. Website build, Google Business Profile setup, and local SEO prep before scaling with The Lyon Brand.\n\n- [Website Portfolio](https://www.thelyonbrand.com/case-studies/website-portfolio): View SEO-optimized websites built by The Lyon Brand for landscaping, home service, and professional service businesses."
+    "present": false
    },
    "jsonLd": {
     "blocks": 1,
     "parseErrors": 0,
     "types": [
-     "WebSite"
+     "WebSite",
+     "Organization",
+     "ProfessionalService",
+     "PostalAddress",
+     "Country"
     ],
-    "business": null,
+    "business": {
+     "type": "Organization",
+     "fields": [
+      "name",
+      "address",
+      "telephone",
+      "sameAs",
+      "areaServed",
+      "url",
+      "logo",
+      "image",
+      "email"
+     ],
+     "excerpt": "{\n  \"@type\": [\n    \"Organization\",\n    \"ProfessionalService\"\n  ],\n  \"name\": \"The Lyon Brand\",\n  \"url\": \"https://www.thelyonbrand.com/\",\n  \"telephone\": \"+13852101255\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"streetAddress\": \"347 E 4020 S\",\n    \"addressLocality\": \"Murray\",\n    \"addressRegion\": \"UT\",\n    \"postalCode\": \"84107\",\n    \"addressCountry\": \"US\"\n  },\n  \"areaServed\": {\n    \"@type\": \"Country\",\n    \"name\": \"United States\"\n  },\n  \"sameAs\": [\n    \"https://www.linkedin.com/company/the-lyon-brand\"\n  ]\n}"
+    },
     "actions": []
    },
    "booking": {
@@ -85605,7 +85653,20 @@
      "Cal.com",
      "TidyCal"
     ],
-    "links": []
+    "links": [
+     {
+      "href": "/contact",
+      "label": "Book a Strategy Call"
+     },
+     {
+      "href": "/contact",
+      "label": "Schedule Consultation"
+     },
+     {
+      "href": "/contact",
+      "label": "Schedule Consultation"
+     }
+    ]
    },
    "robots": {
     "GPTBot": "allowed",
@@ -85618,7 +85679,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:58.335Z"
+   "collectedAt": "2026-12-23T19:37:02.889Z"
   },
   "fecto": {
    "score": 65,
@@ -88725,7 +88786,7 @@
  "trianglewebdesign.com": {
   "industry": "agencies-and-consultants",
   "firstSeen": "2026-12-09T13:59:00.052Z",
-  "lastChecked": "2026-12-09T13:59:00.052Z",
+  "lastChecked": "2026-12-23T19:37:03.818Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -88819,7 +88880,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:59:00.052Z"
+   "collectedAt": "2026-12-23T19:37:03.818Z"
   },
   "fecto": null
  },
@@ -89823,7 +89884,7 @@
  "typeform.com": {
   "industry": "saas-and-dev-tools",
   "firstSeen": "2026-12-09T13:58:59.697Z",
-  "lastChecked": "2026-12-09T13:58:59.697Z",
+  "lastChecked": "2026-12-23T19:37:03.855Z",
   "listed": true,
   "listedSince": "2026-12-09T13:58:59.697Z",
   "signals": {
@@ -89897,7 +89958,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:59.697Z"
+   "collectedAt": "2026-12-23T19:37:03.855Z"
   },
   "fecto": {
    "score": 68,
@@ -90966,7 +91027,7 @@
  "utahseoexperts.com": {
   "industry": "agencies-and-consultants",
   "firstSeen": "2026-12-09T13:58:59.727Z",
-  "lastChecked": "2026-12-09T13:58:59.727Z",
+  "lastChecked": "2026-12-23T19:37:04.861Z",
   "listed": false,
   "listedSince": null,
   "signals": {
@@ -91036,7 +91097,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:59.727Z"
+   "collectedAt": "2026-12-23T19:37:04.861Z"
   },
   "fecto": null
  },
@@ -93715,7 +93776,7 @@
  "webflow.com": {
   "industry": "saas-and-dev-tools",
   "firstSeen": "2026-12-09T13:58:58.295Z",
-  "lastChecked": "2026-12-09T13:58:58.295Z",
+  "lastChecked": "2026-12-23T19:37:02.645Z",
   "listed": true,
   "listedSince": "2026-12-09T13:58:58.295Z",
   "signals": {
@@ -93806,7 +93867,7 @@
     "Applebot-Extended": "allowed"
    },
    "sitemap": true,
-   "collectedAt": "2026-12-09T13:58:58.295Z"
+   "collectedAt": "2026-12-23T19:37:02.645Z"
   },
   "fecto": {
    "score": 78,

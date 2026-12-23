@@ -4,7 +4,7 @@ Real websites that AI assistants can read, understand and act on, sorted by indu
 
 A bot re-checks the list every day, so entries come and go as sites change.
 
-**Updated 2026-12-22 · 1185 sites checked · 425 listed**
+**Updated 2026-12-23 · 1185 sites checked · 425 listed**
 
 People now ask ChatGPT, Claude, Gemini and Perplexity to find a dentist, a lawyer or a plumber, and more and more often to book one. The assistant can only recommend what it can read, and can only book what it can find a way to book. Most advice on this is abstract. This list is the concrete version: what the sites that get it right actually publish.
 
@@ -31,7 +31,7 @@ A site is listed when it lets AI crawlers in and shows at least two of the first
 | [Home services](industries/home-services.md) | 78 | 40 | 46% | 41% | 69% | 1% | 40% | 7% |
 | [Health and wellness](industries/health-and-wellness.md) | 139 | 36 | 32% | 40% | 70% | 2% | 6% | 11% |
 | [Restaurants and hospitality](industries/restaurants-and-hospitality.md) | 76 | 21 | 12% | 0% | 45% | 10% | 45% | 5% |
-| [Agencies and consultants](industries/agencies-and-consultants.md) | 127 | 40 | 44% | 48% | 82% | 0% | 13% | 17% |
+| [Agencies and consultants](industries/agencies-and-consultants.md) | 127 | 40 | 43% | 47% | 82% | 0% | 13% | 17% |
 | [SaaS and developer tools](industries/saas-and-dev-tools.md) | 552 | 225 | 71% | 19% | 56% | 2% | 8% | 6% |
 | **All** | 1185 | 425 | 52% | 28% | 65% | 2% | 13% | 10% |
 

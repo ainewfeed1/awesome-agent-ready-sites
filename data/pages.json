@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "repo": "https://github.com/makloai/awesome-agent-ready-sites",
  "total": {
   "checked": 1185,
-  "reachable": 1065,
+  "reachable": 1066,
   "listed": 425,
   "pct": {
    "businessRecord": 65,
@@ -18,24 +18,24 @@
   },
   "counts": {
    "checked": 1185,
-   "reachable": 1065,
+   "reachable": 1066,
    "listed": 425,
-   "llmsTxt": 556,
-   "llmsGenerated": 156,
-   "businessRecord": 689,
+   "llmsTxt": 555,
+   "llmsGenerated": 155,
+   "businessRecord": 691,
    "declaredAction": 26,
    "bookingProvider": 139,
-   "blocksAi": 103,
+   "blocksAi": 104,
    "blockedByRobots": 33,
-   "blockedByServer": 91,
-   "sitemap": 989
+   "blockedByServer": 92,
+   "sitemap": 990
   }
  },
  "industries": {
   "dental": {
    "name": "Dental",
    "checked": 137,
-   "reachable": 117,
+   "reachable": 118,
    "listed": 37,
    "pct": {
     "businessRecord": 78,
@@ -50,17 +50,17 @@
    },
    "counts": {
     "checked": 137,
-    "reachable": 117,
+    "reachable": 118,
     "listed": 37,
     "llmsTxt": 38,
     "llmsGenerated": 18,
-    "businessRecord": 91,
+    "businessRecord": 92,
     "declaredAction": 4,
     "bookingProvider": 15,
-    "blocksAi": 23,
+    "blocksAi": 24,
     "blockedByRobots": 7,
-    "blockedByServer": 23,
-    "sitemap": 109
+    "blockedByServer": 24,
+    "sitemap": 110
    },
    "businessTypes": [
     [
@@ -77,7 +77,7 @@
     ],
     [
      "MedicalBusiness",
-     3
+     4
     ],
     [
      "MedicalOrganization",
@@ -95,7 +95,7 @@
     ],
     [
      "openingHours",
-     67
+     68
     ],
     [
      "geo",
@@ -103,11 +103,11 @@
     ],
     [
      "priceRange",
-     47
+     48
     ],
     [
      "areaServed",
-     32
+     31
     ],
     [
      "aggregateRating",
@@ -123,7 +123,7 @@
     ],
     [
      "image",
-     75
+     74
     ]
    ],
    "providers": [
@@ -409,6 +409,19 @@
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/legal.md#sweet-james-accident-attorneys"
     },
     {
+     "name": "Dansker &amp; Aspromonte Associates LLP",
+     "domain": "dandalaw.com",
+     "url": "https://www.dandalaw.com",
+     "industry": "legal",
+     "businessType": "LegalService",
+     "fields": 9,
+     "actions": [],
+     "providers": [],
+     "llmsTxt": true,
+     "fectoScore": 79,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/legal.md#dansker-amp-aspromonte-associates-llp"
+    },
+    {
      "name": "Dolman Law Group",
      "domain": "dolmanlaw.com",
      "url": "https://www.dolmanlaw.com",
@@ -433,19 +446,6 @@
      "llmsTxt": true,
      "fectoScore": 79,
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/legal.md#ramos-law"
-    },
-    {
-     "name": "Dansker &amp; Aspromonte Associates LLP",
-     "domain": "dandalaw.com",
-     "url": "https://www.dandalaw.com",
-     "industry": "legal",
-     "businessType": "LegalService",
-     "fields": 9,
-     "actions": [],
-     "providers": [],
-     "llmsTxt": true,
-     "fectoScore": 78,
-     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/legal.md#dansker-amp-aspromonte-associates-llp"
     }
    ],
    "sampleJsonLd": {
@@ -701,11 +701,11 @@
     ],
     [
      "LocalBusiness",
-     22
+     21
     ],
     [
      "MedicalBusiness",
-     8
+     9
     ],
     [
      "MedicalOrganization",
@@ -731,7 +731,7 @@
     ],
     [
      "openingHours",
-     30
+     29
     ],
     [
      "geo",
@@ -739,11 +739,11 @@
     ],
     [
      "priceRange",
-     20
+     21
     ],
     [
      "areaServed",
-     22
+     23
     ],
     [
      "aggregateRating",
@@ -755,7 +755,7 @@
     ],
     [
      "description",
-     35
+     36
     ],
     [
      "image",
@@ -824,6 +824,19 @@
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/health-and-wellness.md#therapy-center-of-new-york"
     },
     {
+     "name": "Beyond Your Valley",
+     "domain": "beyondyourvalley.com",
+     "url": "https://www.beyondyourvalley.com",
+     "industry": "health-and-wellness",
+     "businessType": "MedicalClinic",
+     "fields": 16,
+     "actions": [],
+     "providers": [],
+     "llmsTxt": true,
+     "fectoScore": 72,
+     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/health-and-wellness.md#beyond-your-valley"
+    },
+    {
      "name": "The Joint Chiropractic",
      "domain": "thejoint.com",
      "url": "https://www.thejoint.com",
@@ -835,19 +848,6 @@
      "llmsTxt": true,
      "fectoScore": 72,
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/health-and-wellness.md#the-joint-chiropractic"
-    },
-    {
-     "name": "Beyond Your Valley",
-     "domain": "beyondyourvalley.com",
-     "url": "https://www.beyondyourvalley.com",
-     "industry": "health-and-wellness",
-     "businessType": "MedicalClinic",
-     "fields": 16,
-     "actions": [],
-     "providers": [],
-     "llmsTxt": true,
-     "fectoScore": 71,
-     "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/health-and-wellness.md#beyond-your-valley"
     },
     {
      "name": "Orangetheory Fitness",
@@ -1099,17 +1099,17 @@
     "blocksAi": 17,
     "blockedByRobots": 6,
     "blockedByServer": 15,
-    "llmsTxt": 44,
-    "llmsGenerated": 48,
+    "llmsTxt": 43,
+    "llmsGenerated": 47,
     "sitemap": 97
    },
    "counts": {
     "checked": 127,
     "reachable": 119,
     "listed": 40,
-    "llmsTxt": 52,
-    "llmsGenerated": 25,
-    "businessRecord": 97,
+    "llmsTxt": 51,
+    "llmsGenerated": 24,
+    "businessRecord": 98,
     "declaredAction": 0,
     "bookingProvider": 15,
     "blocksAi": 20,
@@ -1120,7 +1120,7 @@
    "businessTypes": [
     [
      "Organization",
-     45
+     46
     ],
     [
      "ProfessionalService",
@@ -1150,7 +1150,7 @@
     ],
     [
      "geo",
-     27
+     26
     ],
     [
      "priceRange",
@@ -1166,11 +1166,11 @@
     ],
     [
      "sameAs",
-     70
+     71
     ],
     [
      "description",
-     63
+     62
     ],
     [
      "image",
@@ -1518,10 +1518,10 @@
    "name": "Cal.com",
    "sites": 32,
    "counts": {
-    "businessRecord": 24,
+    "businessRecord": 25,
     "declaredAction": 1,
     "aiAllowed": 27,
-    "llmsTxt": 28
+    "llmsTxt": 27
    },
    "industries": [
     [
@@ -1542,10 +1542,10 @@
     ]
    ],
    "pct": {
-    "businessRecord": 75,
+    "businessRecord": 78,
     "declaredAction": 3,
     "aiAllowed": 84,
-    "llmsTxt": 88
+    "llmsTxt": 84
    },
    "examples": [
     {
@@ -2648,10 +2648,10 @@
    "name": "TidyCal",
    "sites": 2,
    "counts": {
-    "businessRecord": 1,
+    "businessRecord": 2,
     "declaredAction": 0,
     "aiAllowed": 1,
-    "llmsTxt": 1
+    "llmsTxt": 0
    },
    "industries": [
     [
@@ -2660,10 +2660,10 @@
     ]
    ],
    "pct": {
-    "businessRecord": 50,
+    "businessRecord": 100,
     "declaredAction": 0,
     "aiAllowed": 50,
-    "llmsTxt": 50
+    "llmsTxt": 0
    },
    "examples": [
     {
@@ -2671,14 +2671,14 @@
      "domain": "thelyonbrand.com",
      "url": "https://www.thelyonbrand.com",
      "industry": "agencies-and-consultants",
-     "businessType": null,
-     "fields": 0,
+     "businessType": "Organization",
+     "fields": 9,
      "actions": [],
      "providers": [
       "Cal.com",
       "TidyCal"
      ],
-     "llmsTxt": true,
+     "llmsTxt": false,
      "fectoScore": 65,
      "repo": "https://github.com/makloai/awesome-agent-ready-sites/blob/main/industries/agencies-and-consultants.md#the-lyon-brand"
     }
@@ -4048,6 +4048,95 @@
      "blockedByServer": 15,
      "llmsTxt": 44,
      "llmsGenerated": 48,
+     "sitemap": 97
+    },
+    "saas-and-dev-tools": {
+     "reachable": 506,
+     "businessRecord": 56,
+     "declaredAction": 2,
+     "bookingProvider": 8,
+     "blocksAi": 6,
+     "blockedByRobots": 3,
+     "blockedByServer": 4,
+     "llmsTxt": 71,
+     "llmsGenerated": 19,
+     "sitemap": 90
+    }
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "industries": {
+    "dental": {
+     "reachable": 118,
+     "businessRecord": 78,
+     "declaredAction": 3,
+     "bookingProvider": 13,
+     "blocksAi": 20,
+     "blockedByRobots": 6,
+     "blockedByServer": 20,
+     "llmsTxt": 32,
+     "llmsGenerated": 47,
+     "sitemap": 93
+    },
+    "legal": {
+     "reachable": 68,
+     "businessRecord": 84,
+     "declaredAction": 1,
+     "bookingProvider": 6,
+     "blocksAi": 13,
+     "blockedByRobots": 1,
+     "blockedByServer": 13,
+     "llmsTxt": 43,
+     "llmsGenerated": 52,
+     "sitemap": 99
+    },
+    "home-services": {
+     "reachable": 70,
+     "businessRecord": 69,
+     "declaredAction": 1,
+     "bookingProvider": 40,
+     "blocksAi": 7,
+     "blockedByRobots": 0,
+     "blockedByServer": 7,
+     "llmsTxt": 46,
+     "llmsGenerated": 41,
+     "sitemap": 97
+    },
+    "health-and-wellness": {
+     "reachable": 125,
+     "businessRecord": 70,
+     "declaredAction": 2,
+     "bookingProvider": 6,
+     "blocksAi": 11,
+     "blockedByRobots": 2,
+     "blockedByServer": 10,
+     "llmsTxt": 32,
+     "llmsGenerated": 40,
+     "sitemap": 98
+    },
+    "restaurants-and-hospitality": {
+     "reachable": 60,
+     "businessRecord": 45,
+     "declaredAction": 10,
+     "bookingProvider": 45,
+     "blocksAi": 5,
+     "blockedByRobots": 0,
+     "blockedByServer": 5,
+     "llmsTxt": 12,
+     "llmsGenerated": 0,
+     "sitemap": 88
+    },
+    "agencies-and-consultants": {
+     "reachable": 119,
+     "businessRecord": 82,
+     "declaredAction": 0,
+     "bookingProvider": 13,
+     "blocksAi": 17,
+     "blockedByRobots": 6,
+     "blockedByServer": 15,
+     "llmsTxt": 43,
+     "llmsGenerated": 47,
      "sitemap": 97
     },
     "saas-and-dev-tools": {

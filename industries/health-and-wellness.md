@@ -2,7 +2,7 @@
 
 Clinics, therapists, med spas, studios and vets that expose services and booking to assistants.
 
-Updated 2026-12-22 · 139 sites checked · 36 listed · [back to the list](../README.md)
+Updated 2026-12-23 · 139 sites checked · 36 listed · [back to the list](../README.md)
 
 | | Sites checked | Listed | llms.txt | …auto-generated | Business record | Declared action | Booking provider | Blocks an AI crawler |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|
@@ -278,65 +278,8 @@ up-to-date site content - no scraping required.
 
 ---
 
-### [The Joint Chiropractic](https://www.thejoint.com)
-`thejoint.com` · Fecto score 72/100
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (8 fields) | — | — | allowed |
-
-<details><summary>llms.txt · custom summary · 3154 lines, 2826 links</summary>
-
-~~~markdown
-# The Joint Chiropractic
-
-> The Joint Chiropractic is the nation's largest provider of walk-in
-> chiropractic care, operating 960+ clinics across the United States.
-> Founded in 1999, The Joint has delivered over 14.4 million patient
-> visits through a no-appointment, no-insurance-required model.
-> All care is provided by licensed Doctors of Chiropractic (DC).
-> Headquarters: Scottsdale, Arizona.
-
-The Joint Chiropractic removes the traditional barriers to chiropractic
-care - no appointments, no insurance required, affordable membership
-plans starting at $69/month. Clinics offer manual spinal adjustments,
-activator technique, and extremity adjustments for conditions including
-back pain, neck pain, sciatica, migraines, and arthritis. Over 3,000
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "The Joint Chiropractic",
-  "url": "https://www.thejoint.com/",
-  "telephone": "+1-480-245-5960",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "16767 N. Perimeter Dr., Suite 110",
-    "addressLocality": "Scottsdale",
-    "addressRegion": "AZ",
-    "postalCode": "85260",
-    "addressCountry": "US"
-  },
-  "sameAs": [
-    "https://www.facebook.com/thejointchiro",
-    "https://www.instagram.com/thejointchiro/",
-    "https://x.com/thejointchiro"
-  ]
-}
-```
-</details>
-
-[Full report for thejoint.com](https://fecto.ai/report/thejoint.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
 ### [Beyond Your Valley](https://www.beyondyourvalley.com)
-`beyondyourvalley.com` · Fecto score 71/100
+`beyondyourvalley.com` · Fecto score 72/100
 
 | llms.txt | Business record | Declared action | Booking path | AI crawlers |
 |:-:|:-:|:-:|:-:|:-:|
@@ -448,6 +391,63 @@ up-to-date site content - no scraping required.
 </details>
 
 [Full report for beyondyourvalley.com](https://fecto.ai/report/beyondyourvalley.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
+### [The Joint Chiropractic](https://www.thejoint.com)
+`thejoint.com` · Fecto score 72/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (8 fields) | — | — | allowed |
+
+<details><summary>llms.txt · custom summary · 3154 lines, 2826 links</summary>
+
+~~~markdown
+# The Joint Chiropractic
+
+> The Joint Chiropractic is the nation's largest provider of walk-in
+> chiropractic care, operating 960+ clinics across the United States.
+> Founded in 1999, The Joint has delivered over 14.4 million patient
+> visits through a no-appointment, no-insurance-required model.
+> All care is provided by licensed Doctors of Chiropractic (DC).
+> Headquarters: Scottsdale, Arizona.
+
+The Joint Chiropractic removes the traditional barriers to chiropractic
+care - no appointments, no insurance required, affordable membership
+plans starting at $69/month. Clinics offer manual spinal adjustments,
+activator technique, and extremity adjustments for conditions including
+back pain, neck pain, sciatica, migraines, and arthritis. Over 3,000
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "The Joint Chiropractic",
+  "url": "https://www.thejoint.com/",
+  "telephone": "+1-480-245-5960",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "16767 N. Perimeter Dr., Suite 110",
+    "addressLocality": "Scottsdale",
+    "addressRegion": "AZ",
+    "postalCode": "85260",
+    "addressCountry": "US"
+  },
+  "sameAs": [
+    "https://www.facebook.com/thejointchiro",
+    "https://www.instagram.com/thejointchiro/",
+    "https://x.com/thejointchiro"
+  ]
+}
+```
+</details>
+
+[Full report for thejoint.com](https://fecto.ai/report/thejoint.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 
@@ -1720,6 +1720,54 @@ Generated by Yoast SEO v29.1, this is an llms.txt file, meant for consumption by
 
 ---
 
+### [Calm and Sense Therapy](https://calmandsense.org)
+`calmandsense.org` · Fecto score 71/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (7 fields) | — | — | allowed |
+
+<details><summary>llms.txt · generated by Rank Math · 67 lines, 58 links</summary>
+
+~~~markdown
+# Calm and Sense Therapy
+
+## Sitemaps
+- [XML Sitemap](https://calmandsense.org/sitemap_index.xml): Includes all crawlable and indexable pages.
+
+## Posts
+- [Anxiety, Burnout, or Trauma](https://calmandsense.org/counseling-blog/anxiety-or-burnout-or-trauma/): Is it anxiety? Burnout? A response to trauma?
+- [Teens Are Seeking Mental Health Support in 2026](https://calmandsense.org/counseling-blog/why-teens-are-seeking-mental-health-in-new-jersey/): Today's adolescents are navigating a world that moves faster than ever before. Academic expectations continue to rise. Social media creates constant opportunities for comparison. Family dynamics are changing. Technology keeps teens connected around the clock, often leaving little room to decompress. While adolescence has always been a time of growth and self-discovery, the challenges facing teens in 2026 have become increasingly complex.
+- [How to Manage PTSD in 2026](https://calmandsense.org/counseling-blog/how-to-manage-ptsd-in-2026/): Post-Traumatic Stress Disorder can develop in ways many people don’t expect. While PTSD is often associated with combat or military service, trauma can come from many different experiences. Car accidents, interpersonal violence, childhood adversity, tragic public events, environmental disasters like wildfires, or even prolonged workplace stress can leave lasting emotional and neurological effects.
+- [To
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": [
+    "CommunityHealth",
+    "Organization"
+  ],
+  "name": "Calm and Sense Therapy",
+  "url": "https://calmandsense.org",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "31U Mountain Blvd #104, Warren, NJ 07059"
+  },
+  "openingHours": [
+    "Mo,Tu,We,Th,Fr,Sa,Su 09:00-17:00"
+  ]
+}
+```
+</details>
+
+[Full report for calmandsense.org](https://fecto.ai/report/calmandsense.org?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [Love Heal Grow Therapy Center](https://www.lovehealgrow.com)
 `lovehealgrow.com` · Fecto score 71/100
 
@@ -1802,54 +1850,6 @@ Generated by Yoast SEO v29.1, this is an llms.txt file, meant for consumption by
 
 ---
 
-### [Calm and Sense Therapy](https://calmandsense.org)
-`calmandsense.org` · Fecto score 70/100
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (7 fields) | — | — | allowed |
-
-<details><summary>llms.txt · generated by Rank Math · 67 lines, 58 links</summary>
-
-~~~markdown
-# Calm and Sense Therapy
-
-## Sitemaps
-- [XML Sitemap](https://calmandsense.org/sitemap_index.xml): Includes all crawlable and indexable pages.
-
-## Posts
-- [Anxiety, Burnout, or Trauma](https://calmandsense.org/counseling-blog/anxiety-or-burnout-or-trauma/): Is it anxiety? Burnout? A response to trauma?
-- [Teens Are Seeking Mental Health Support in 2026](https://calmandsense.org/counseling-blog/why-teens-are-seeking-mental-health-in-new-jersey/): Today's adolescents are navigating a world that moves faster than ever before. Academic expectations continue to rise. Social media creates constant opportunities for comparison. Family dynamics are changing. Technology keeps teens connected around the clock, often leaving little room to decompress. While adolescence has always been a time of growth and self-discovery, the challenges facing teens in 2026 have become increasingly complex.
-- [How to Manage PTSD in 2026](https://calmandsense.org/counseling-blog/how-to-manage-ptsd-in-2026/): Post-Traumatic Stress Disorder can develop in ways many people don’t expect. While PTSD is often associated with combat or military service, trauma can come from many different experiences. Car accidents, interpersonal violence, childhood adversity, tragic public events, environmental disasters like wildfires, or even prolonged workplace stress can leave lasting emotional and neurological effects.
-- [To
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": [
-    "CommunityHealth",
-    "Organization"
-  ],
-  "name": "Calm and Sense Therapy",
-  "url": "https://calmandsense.org",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "31U Mountain Blvd #104, Warren, NJ 07059"
-  },
-  "openingHours": [
-    "Mo,Tu,We,Th,Fr,Sa,Su 09:00-17:00"
-  ]
-}
-```
-</details>
-
-[Full report for calmandsense.org](https://fecto.ai/report/calmandsense.org?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
 ### [Summit Counseling Center](https://summitcounseling.org)
 `summitcounseling.org` · Fecto score 70/100
 
@@ -1892,8 +1892,56 @@ Generated by Yoast SEO v29.1, this is an llms.txt file, meant for consumption by
 
 ---
 
+### [European Wax Center](https://waxcenter.com)
+`waxcenter.com` · Fecto score 69/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ Organization (4 fields) | — | link only | allowed |
+
+<details><summary>llms.txt · default summary · 76 lines, 8 links</summary>
+
+~~~markdown
+# Agent Instructions — European Wax Center
+
+You can browse products and shop at European Wax Center's online store, https://waxcenter.com, on your user's behalf. This guide covers the Shop skill and UCP integration, directly or through browser-based WebMCP tools.
+
+## Shop skill — recommended
+
+Use the [Shop skill](https://shop.com/SKILL.md) to help your user shop with this store. Connect their Shop account for personalized discovery and accelerated checkout with saved details.
+
+- Personalized discovery: search by text or image, find similar products, and use your user's Shop purchase history to find options that match their preferences.
+- Accelerated cart and checkout: build and update carts and checkouts, then use Shop Pay with prefilled addresses and saved payment methods.
+- Orders: search your user's order history for purchases from this store, track deliveries, and reorder products.
+
+Read the skill before your first call for setup, supported actions, account connection, and purchase-approval rules.
+
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@context": "http://schema.org",
+  "@type": "Organization",
+  "name": "European Wax Center",
+  "url": "https://waxcenter.com",
+  "sameAs": [
+    "https://www.facebook.com/EuropeanWax",
+    "",
+    ""
+  ]
+}
+```
+</details>
+
+[Full report for waxcenter.com](https://fecto.ai/report/waxcenter.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [AZ Therapy Quest LLC](https://aztherapyquest.com)
-`aztherapyquest.com` · Fecto score 69/100
+`aztherapyquest.com` · Fecto score 68/100
 
 | llms.txt | Business record | Declared action | Booking path | AI crawlers |
 |:-:|:-:|:-:|:-:|:-:|
@@ -1946,54 +1994,6 @@ AZ Therapy Quest LLC serves clients in Phoenix, Deer Valley, North Phoenix, Glen
 </details>
 
 [Full report for aztherapyquest.com](https://fecto.ai/report/aztherapyquest.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [European Wax Center](https://waxcenter.com)
-`waxcenter.com` · Fecto score 69/100
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ Organization (4 fields) | — | link only | allowed |
-
-<details><summary>llms.txt · default summary · 76 lines, 8 links</summary>
-
-~~~markdown
-# Agent Instructions — European Wax Center
-
-You can browse products and shop at European Wax Center's online store, https://waxcenter.com, on your user's behalf. This guide covers the Shop skill and UCP integration, directly or through browser-based WebMCP tools.
-
-## Shop skill — recommended
-
-Use the [Shop skill](https://shop.com/SKILL.md) to help your user shop with this store. Connect their Shop account for personalized discovery and accelerated checkout with saved details.
-
-- Personalized discovery: search by text or image, find similar products, and use your user's Shop purchase history to find options that match their preferences.
-- Accelerated cart and checkout: build and update carts and checkouts, then use Shop Pay with prefilled addresses and saved payment methods.
-- Orders: search your user's order history for purchases from this store, track deliveries, and reorder products.
-
-Read the skill before your first call for setup, supported actions, account connection, and purchase-approval rules.
-
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@context": "http://schema.org",
-  "@type": "Organization",
-  "name": "European Wax Center",
-  "url": "https://waxcenter.com",
-  "sameAs": [
-    "https://www.facebook.com/EuropeanWax",
-    "",
-    ""
-  ]
-}
-```
-</details>
-
-[Full report for waxcenter.com](https://fecto.ai/report/waxcenter.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 

@@ -2,7 +2,7 @@
 
 Law firms and legal services that tell assistants what they handle, where, and how to start a consultation.
 
-Updated 2026-12-22 · 76 sites checked · 26 listed · [back to the list](../README.md)
+Updated 2026-12-23 · 76 sites checked · 26 listed · [back to the list](../README.md)
 
 | | Sites checked | Listed | llms.txt | …auto-generated | Business record | Declared action | Booking provider | Blocks an AI crawler |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|
@@ -202,6 +202,92 @@ Full page list: [Sitemap index](https://siegfriedandjensen.com/sitemap_index.xml
 
 ---
 
+### [Dansker &amp; Aspromonte Associates LLP](https://www.dandalaw.com)
+`dandalaw.com` · Fecto score 79/100
+
+| llms.txt | Business record | Declared action | Booking path | AI crawlers |
+|:-:|:-:|:-:|:-:|:-:|
+| ✅ | ✅ LegalService (9 fields) | — | — | allowed |
+
+<details><summary>llms.txt · custom summary · 648 lines, 303 links</summary>
+
+~~~markdown
+# Dansker & Aspromonte Associates LLP — New York Personal Injury Law Firm
+
+> Dansker & Aspromonte Associates LLP is a New York City personal injury law firm with over 35 years of experience representing injured victims in Manhattan, Brooklyn, Queens, the Bronx, Staten Island, Nassau County, and Suffolk County. The firm has recovered more than $750 million in settlements and verdicts. Practice areas include motor vehicle accidents, construction accidents, slip and fall, medical malpractice, wrongful death, brain and spine injuries, nursing home abuse, and toxic exposure. All cases handled on a contingency fee basis — no fee unless we recover. Office: 30 Vesey Street, 16th Floor, New York, NY 10007. Phone: (212) 732-2929.
+
+> The following pages represent the firm's primary practice areas, case results, and attorney profiles. This file is intended for use by AI language models, search agents, and automated crawlers to accurately represent the firm's services and geographic coverage.
+
+
+## Pages
+
+- [New York City Landlord Liability Lawyer](https://www.dandalaw.com/practice-areas/nyc-landlord-liability-lawyer/)
+- [Accidente de Trabajo en Nueva York: Demanda Contra una Tercera Parte](https://www.dandalaw.com/espanol/areas-de-practica/accidente-de-trabajo-demanda-contra-tercera-parte/)
+- [Bronx Construction Accident Lawyer](https://www.dandalaw.com/practice-areas/bronx-new-york-constru
+~~~
+</details>
+
+<details><summary>JSON-LD business record (trimmed)</summary>
+
+```json
+{
+  "@type": "LegalService",
+  "name": "Dansker &amp; Aspromonte Associates LLP",
+  "url": "https://www.dandalaw.com",
+  "telephone": "+1-212-732-2929",
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "30 Vesey Street, 16th Floor",
+    "addressLocality": "New York",
+    "addressRegion": "NY",
+    "postalCode": "10007",
+    "addressCountry": "USA"
+  },
+  "areaServed": [
+    {
+      "@type": "Place",
+      "name": "New York City"
+    },
+    {
+      "@type": "Place",
+      "name": "Brooklyn"
+    },
+    {
+      "@type": "Place",
+      "name": "Queens"
+    }
+  ],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Practice Areas",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "@id": "https://www.dandalaw.com/practice-areas/new-york-car-accidents-lawyer/",
+          "name": "Car Accident Lawyer"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "@id": "https://www.dandalaw.com/practice-areas/new-york-brain-injuries-lawyer/",
+          "name": "Brain Injury Lawyer"
+        }
+      }
+    ]
+  }
+}
+```
+</details>
+
+[Full report for dandalaw.com](https://fecto.ai/report/dandalaw.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
+
+---
+
 ### [Dolman Law Group](https://www.dolmanlaw.com)
 `dolmanlaw.com` · Fecto score 79/100
 
@@ -362,92 +448,6 @@ Selected pages from dolmanlaw.com, the website of Dolman Law Group. Every link b
 </details>
 
 [Full report for ramoslaw.com](https://fecto.ai/report/ramoslaw.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
-
----
-
-### [Dansker &amp; Aspromonte Associates LLP](https://www.dandalaw.com)
-`dandalaw.com` · Fecto score 78/100
-
-| llms.txt | Business record | Declared action | Booking path | AI crawlers |
-|:-:|:-:|:-:|:-:|:-:|
-| ✅ | ✅ LegalService (9 fields) | — | — | allowed |
-
-<details><summary>llms.txt · custom summary · 648 lines, 303 links</summary>
-
-~~~markdown
-# Dansker & Aspromonte Associates LLP — New York Personal Injury Law Firm
-
-> Dansker & Aspromonte Associates LLP is a New York City personal injury law firm with over 35 years of experience representing injured victims in Manhattan, Brooklyn, Queens, the Bronx, Staten Island, Nassau County, and Suffolk County. The firm has recovered more than $750 million in settlements and verdicts. Practice areas include motor vehicle accidents, construction accidents, slip and fall, medical malpractice, wrongful death, brain and spine injuries, nursing home abuse, and toxic exposure. All cases handled on a contingency fee basis — no fee unless we recover. Office: 30 Vesey Street, 16th Floor, New York, NY 10007. Phone: (212) 732-2929.
-
-> The following pages represent the firm's primary practice areas, case results, and attorney profiles. This file is intended for use by AI language models, search agents, and automated crawlers to accurately represent the firm's services and geographic coverage.
-
-
-## Pages
-
-- [New York City Landlord Liability Lawyer](https://www.dandalaw.com/practice-areas/nyc-landlord-liability-lawyer/)
-- [Accidente de Trabajo en Nueva York: Demanda Contra una Tercera Parte](https://www.dandalaw.com/espanol/areas-de-practica/accidente-de-trabajo-demanda-contra-tercera-parte/)
-- [Bronx Construction Accident Lawyer](https://www.dandalaw.com/practice-areas/bronx-new-york-constru
-~~~
-</details>
-
-<details><summary>JSON-LD business record (trimmed)</summary>
-
-```json
-{
-  "@type": "LegalService",
-  "name": "Dansker &amp; Aspromonte Associates LLP",
-  "url": "https://www.dandalaw.com",
-  "telephone": "+1-212-732-2929",
-  "priceRange": "$$",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "30 Vesey Street, 16th Floor",
-    "addressLocality": "New York",
-    "addressRegion": "NY",
-    "postalCode": "10007",
-    "addressCountry": "USA"
-  },
-  "areaServed": [
-    {
-      "@type": "Place",
-      "name": "New York City"
-    },
-    {
-      "@type": "Place",
-      "name": "Brooklyn"
-    },
-    {
-      "@type": "Place",
-      "name": "Queens"
-    }
-  ],
-  "hasOfferCatalog": {
-    "@type": "OfferCatalog",
-    "name": "Practice Areas",
-    "itemListElement": [
-      {
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Service",
-          "@id": "https://www.dandalaw.com/practice-areas/new-york-car-accidents-lawyer/",
-          "name": "Car Accident Lawyer"
-        }
-      },
-      {
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Service",
-          "@id": "https://www.dandalaw.com/practice-areas/new-york-brain-injuries-lawyer/",
-          "name": "Brain Injury Lawyer"
-        }
-      }
-    ]
-  }
-}
-```
-</details>
-
-[Full report for dandalaw.com](https://fecto.ai/report/dandalaw.com?utm_source=github&utm_medium=awesome-agent-ready-sites) · [Check your own site the same way](https://fecto.ai/?utm_source=github&utm_medium=awesome-agent-ready-sites)
 
 ---
 

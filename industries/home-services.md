@@ -2,7 +2,7 @@
 
 HVAC, plumbing, electrical, cleaning and repair companies with service areas and online booking an agent can use.
 
-Updated 2026-12-22 · 78 sites checked · 40 listed · [back to the list](../README.md)
+Updated 2026-12-23 · 78 sites checked · 40 listed · [back to the list](../README.md)
 
 | | Sites checked | Listed | llms.txt | …auto-generated | Business record | Declared action | Booking provider | Blocks an AI crawler |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|
@@ -839,7 +839,7 @@ Mr. Rooter helps homeowners and businesses with plumbing repair, drain cleaning,
 ---
 
 ### [Aire Serv](https://www.aireserv.com)
-`aireserv.com` · Fecto score 68/100
+`aireserv.com` · Fecto score 67/100
 
 | llms.txt | Business record | Declared action | Booking path | AI crawlers |
 |:-:|:-:|:-:|:-:|:-:|
